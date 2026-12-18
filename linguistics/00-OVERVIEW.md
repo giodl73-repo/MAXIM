@@ -465,3 +465,13 @@ See also [Semantic change](43-SEMANTIC-CHANGE.md).
 See also [Abugidas](44-ABUGIDAS.md).
 
 See also [Stress and rhythm](45-STRESS-AND-RHYTHM.md).
+
+See also [Grammaticalization](46-GRAMMATICALIZATION.md).
+
+See also [Logographic writing](47-LOGOGRAPHIC-WRITING.md).
+
+See also [Intonation](48-INTONATION.md).
+
+See also [Lexical borrowing](49-LEXICAL-BORROWING.md).
+
+See also [Orthography](50-ORTHOGRAPHY.md).

@@ -644,3 +644,5 @@ See also [Standard Chinese and regional varieties](135-STANDARD-CHINESE-AND-REGI
 See also [The Latin alphabet reform in Turkey](136-THE-LATIN-ALPHABET-REFORM-IN-TURKEY.md).
 
 See also [The Bengali language](137-BENGALI-LANGUAGE.md).
+
+See also [Cantonese](138-CANTONESE.md).
