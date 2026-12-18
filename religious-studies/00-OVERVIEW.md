@@ -609,3 +609,5 @@ See also [Pueblo religious traditions](PUEBLO-RELIGIOUS-TRADITIONS.md).
 See also [Religious education](RELIGIOUS-EDUCATION.md).
 
 See also [The Christian creeds](CHRISTIAN-CREEDS.md).
+
+See also [Hindu philosophical traditions](HINDU-PHILOSOPHICAL-TRADITIONS.md).
