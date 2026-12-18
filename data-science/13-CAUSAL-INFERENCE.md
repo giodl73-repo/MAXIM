@@ -483,3 +483,5 @@ Not all causal queries are identifiable from observational data, even with a kno
 6. **"Machine learning can solve causal inference with enough data"** — No. More data doesn't resolve confounding. You can estimate correlations precisely with infinite data, but without causal assumptions (RCT or structure), you can't identify causal effects.
 
 7. **"Mediation analysis gives you direct and indirect effects"** — Only under sequential ignorability assumptions. If the mediator is also confounded, natural direct/indirect effects are not identified from data alone.
+
+See also [Target trial emulation](TARGET-TRIAL-EMULATION.md).

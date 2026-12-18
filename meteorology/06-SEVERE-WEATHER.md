@@ -285,3 +285,5 @@ RAINBANDS:
 **Eye = calm but not the weakest winds** — The eye is calm/clear, but the eyewall immediately surrounding it has the strongest winds. The transition from violent eyewall to calm eye can be abrupt. Ships and aircraft can be suddenly thrown into intense conditions when emerging from the eye on the other side.
 
 See [Hail Growth and Storm Structure](10-HAIL-GROWTH-STORM-STRUCTURE.md) for how updrafts and supercooled water shape hailstones.
+
+See also [Rapid intensification in tropical cyclones](RAPID-INTENSIFICATION-IN-TROPICAL-CYCLONES.md).
