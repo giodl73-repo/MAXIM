@@ -493,3 +493,5 @@ See also [Etymological respelling in English](ETYMOLOGICAL-RESPELLING-IN-ENGLISH
 See also [Consonant inventories](CONSONANT-INVENTORIES.md).
 
 See also [Romanization](ROMANIZATION.md).
+
+See also [Interlinear glosses and word structure](INTERLINEAR-GLOSSES-AND-WORD-STRUCTURE.md).
