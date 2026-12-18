@@ -220,3 +220,4 @@ See also [Irrigated agriculture](23-IRRIGATED-AGRICULTURE.md).
 See also [Rain-fed agriculture](24-RAIN-FED-AGRICULTURE.md).
 
 See also [The rice terraces of the Philippine Cordilleras](25-RICE-TERRACES-OF-THE-PHILIPPINE-CORDILLERAS.md).
+See also [Pastoralism and seasonal herd mobility](PASTORALISM-AND-SEASONAL-HERD-MOBILITY.md).
