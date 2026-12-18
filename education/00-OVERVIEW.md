@@ -305,3 +305,5 @@ See also [Educational attainment](EDUCATIONAL-ATTAINMENT.md).
 See also [Finland's comprehensive school reform](FINLANDS-COMPREHENSIVE-SCHOOL-REFORM.md).
 
 See also [School health services](../public-health/SCHOOL-HEALTH-SERVICES.md).
+
+See also [Educational credentials and labor markets](EDUCATIONAL-CREDENTIALS-AND-LABOR-MARKETS.md).

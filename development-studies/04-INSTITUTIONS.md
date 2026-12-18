@@ -418,3 +418,5 @@ advantage          biotech               specialty chemicals, luxury goods
 **Ostrom doesn't say privatization never works**: She showed that for CPRs (rivalrous but non-excludable goods like fisheries, groundwater, forests), community governance can outperform both privatization and state management. She does not claim this applies to all goods.
 
 **Varieties of Capitalism is descriptive, not prescriptive**: VoC identifies institutional complementarities but doesn't say one variety is better. The LME/CME distinction is a positive typology, not a normative ranking. Comparative advantage in both is real — German manufacturing and US tech are both world-leading.
+
+See also [Cooperative enterprises](../economics/COOPERATIVE-ENTERPRISES.md).
