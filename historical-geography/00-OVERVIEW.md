@@ -634,3 +634,5 @@ See also [Colonial rule in Southeast Asia](COLONIAL-RULE-IN-SOUTHEAST-ASIA.md).
 See also [Atlantic port cities and forced migration](ATLANTIC-PORT-CITIES-AND-FORCED-MIGRATION.md).
 
 See also [Independence movements in Africa](INDEPENDENCE-MOVEMENTS-IN-AFRICA.md).
+
+See also [Pacific labor migration to New Zealand](PACIFIC-LABOR-MIGRATION-TO-NEW-ZEALAND.md).
