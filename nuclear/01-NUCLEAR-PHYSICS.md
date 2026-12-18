@@ -289,3 +289,5 @@ Fuel resources: D from seawater (abundant), T must be bred from Li-6 in blanket
 | Fission vs fusion energy | Compare Q-values | Fusion ~4× more per nucleon |
 | Cross section units | 1 barn = 10⁻²⁴ cm² | Macro: Σ = nσ |
 | Dose from gamma | HVL = ln2/μ | 1 cm Pb per MeV gamma |
+
+See also [Nuclear binding energy](../physics/NUCLEAR-BINDING-ENERGY.md).
