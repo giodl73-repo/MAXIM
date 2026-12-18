@@ -496,3 +496,5 @@ See also [History painting](53-HISTORY-PAINTING.md).
 See also [Still life painting](58-STILL-LIFE-PAINTING.md).
 
 See also [Public sculpture](59-PUBLIC-SCULPTURE.md).
+
+See also [Printmaking](60-PRINTMAKING.md).

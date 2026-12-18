@@ -268,3 +268,7 @@ See also [The Odessa Steps sequence in Battleship Potemkin](18-THE-ODESSA-STEPS-
 See also [Animation](19-ANIMATION.md).
 
 See also [Film sound](20-FILM-SOUND.md).
+
+See also [Film aspect ratio](21-FILM-ASPECT-RATIO.md).
+
+See also [Nonfiction film ethics](22-NONFICTION-FILM-ETHICS.md).
