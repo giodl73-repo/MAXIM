@@ -102,3 +102,5 @@ See also [Installation Art and Site Documentation](06-INSTALLATION-ART-DOCUMENTA
 See also [Community Archives of Performance](07-COMMUNITY-PERFORMANCE-ARCHIVES.md).
 
 See also [Museum Exhibition Loan Registers](08-MUSEUM-EXHIBITION-LOAN-REGISTERS.md).
+
+See also [How museums build exhibitions around objects](HOW-MUSEUMS-BUILD-EXHIBITIONS-AROUND-OBJECTS.md).
