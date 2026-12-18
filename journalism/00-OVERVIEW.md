@@ -312,3 +312,5 @@ See also [Public broadcasting](14-PUBLIC-BROADCASTING.md).
 See also [Public-service announcements](15-PUBLIC-SERVICE-ANNOUNCEMENTS.md).
 
 See also [News agencies](16-NEWS-AGENCIES.md).
+
+See also [Editorial independence](17-EDITORIAL-INDEPENDENCE.md).
