@@ -563,3 +563,15 @@ See also [The Lakota Sun Dance at Standing Rock in 1936](173-THE-LAKOTA-SUN-DANC
 See also [The Hebrew Bible](177-HEBREW-BIBLE.md).
 
 See also [Buddhist ethics](178-BUDDHIST-ETHICS.md).
+
+See also [Religious traditions of the Andes](179-RELIGIOUS-TRADITIONS-OF-THE-ANDES.md).
+
+See also [Prayer across traditions](180-PRAYER-ACROSS-TRADITIONS.md).
+
+See also [Jewish dietary law](181-JEWISH-DIETARY-LAW.md).
+
+See also [Dependent origination in Buddhism](182-DEPENDENT-ORIGINATION-IN-BUDDHISM.md).
+
+See also [Religious traditions of Mesoamerica](183-RELIGIOUS-TRADITIONS-OF-MESOAMERICA.md).
+
+See also [Fasting across traditions](184-FASTING-ACROSS-TRADITIONS.md).
