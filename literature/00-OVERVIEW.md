@@ -713,3 +713,7 @@ See also [Homeric Similes and Everyday Labor](HOMERIC-SIMILES-AND-EVERYDAY-LABOR
 See also [Gulliver and the King of Brobdingnag](GULLIVER-AND-THE-KING-OF-BROBDINGNAG.md).
 
 See also [Literary genres](LITERARY-GENRES.md).
+
+See also [Nineteenth-century American literature](NINETEENTH-CENTURY-AMERICAN-LITERATURE.md).
+
+See also [The classical Arabic ode](THE-CLASSICAL-ARABIC-ODE.md).
