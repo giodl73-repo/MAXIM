@@ -269,3 +269,5 @@ blackouts, contaminated water, pipeline pressure surges. IT and OT security requ
 different approaches, different tools, and different expertise.
 
 See also [Water supply networks](WATER-SUPPLY-NETWORKS.md).
+
+See also [Intermittent water supply](INTERMITTENT-WATER-SUPPLY.md).

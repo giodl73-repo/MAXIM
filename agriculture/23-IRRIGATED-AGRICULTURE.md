@@ -13,3 +13,5 @@ Within a turn, a farmer decides which field or section to water and how to distr
 ## See also
 
 - [Irrigation — Water Delivery, Efficiency, Salinization](03-IRRIGATION.md)
+
+See also [Community irrigation institutions](COMMUNITY-IRRIGATION-INSTITUTIONS.md).

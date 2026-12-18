@@ -14,3 +14,5 @@ The World Health Organization uses *primary health care* for a broader approach 
 
 - [Public Health — Landscape Overview](00-OVERVIEW.md)
 - [Screening and diagnostic follow-up](19-SCREENING-AND-DIAGNOSTIC-FOLLOW-UP.md)
+
+See also [Closing the loop on health service referrals](CLOSING-THE-LOOP-ON-HEALTH-SERVICE-REFERRALS.md).
