@@ -403,3 +403,5 @@ The deeper argument is about the "economy of gratitude" and gender ideology: men
 Aging populations do create structural challenges for pay-as-you-go pension systems and elder care capacity. But absolute population size is not a welfare metric. The problem is the transition speed — the ratio of workers to retirees shifts faster than institutions adapt. Immigration can buffer but is politically contested everywhere it's needed.
 
 [Informal Care Networks and Social Support](10-INFORMAL-CARE-NETWORKS-SOCIAL-SUPPORT.md) examines how relatives, friends, and neighbors share care work.
+
+See also [Multilingual households](MULTILINGUAL-HOUSEHOLDS.md).
