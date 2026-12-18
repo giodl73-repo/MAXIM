@@ -55,3 +55,5 @@ Read the way recognition is staged in Kalidasa. Ask what the audience knows when
 | How does fiction represent household obligations? | Opening chapters of *Godaan* in a named edition |
 
 See also [The Urdu ghazal](THE-URDU-GHAZAL.md).
+
+See also [Kazi Nazrul Islam and Bengali poetry](KAZI-NAZRUL-ISLAM-AND-BENGALI-POETRY.md).
