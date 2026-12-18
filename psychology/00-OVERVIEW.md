@@ -456,3 +456,7 @@ See also [Forgetting](64-FORGETTING.md).
 See also [Temperament and goodness of fit](65-TEMPERAMENT-AND-GOODNESS-OF-FIT.md).
 
 See also [Reward schedules](66-REWARD-SCHEDULES.md).
+
+See also [Piaget’s conservation tasks](67-PIAGETS-CONSERVATION-TASKS.md).
+
+See also [Ebbinghaus’s savings method](68-EBBINGHAUS-SAVINGS-METHOD.md).

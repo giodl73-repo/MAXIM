@@ -559,3 +559,7 @@ See also [Hawaiian religious traditions](165-HAWAIIAN-RELIGIOUS-TRADITIONS.md).
 - [Afro-Brazilian Catholic brotherhoods](162-AFRO-BRAZILIAN-CATHOLIC-BROTHERHOODS.md)
 
 See also [The Lakota Sun Dance at Standing Rock in 1936](173-THE-LAKOTA-SUN-DANCE-AT-STANDING-ROCK-IN-1936.md).
+
+See also [The Hebrew Bible](177-HEBREW-BIBLE.md).
+
+See also [Buddhist ethics](178-BUDDHIST-ETHICS.md).

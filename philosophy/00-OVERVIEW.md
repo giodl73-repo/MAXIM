@@ -587,3 +587,7 @@ See also [Moral realism](101-MORAL-REALISM.md).
 See also [Theories of concepts](102-THEORIES-OF-CONCEPTS.md).
 
 See also [Moral demandingness](103-MORAL-DEMANDINGNESS.md).
+
+See also [The problem of mental causation](104-PROBLEM-OF-MENTAL-CAUSATION.md).
+
+See also [Buddhist philosophy](105-BUDDHIST-PHILOSOPHY.md).
