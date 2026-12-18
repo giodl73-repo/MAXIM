@@ -592,3 +592,15 @@ See also [Mediterranean grain routes](215-MEDITERRANEAN-GRAIN-ROUTES.md).
 See also [Tributary diplomacy in East Asia](216-TRIBUTARY-DIPLOMACY-IN-EAST-ASIA.md).
 
 See also [Abolition in the Americas](217-ABOLITION-IN-THE-AMERICAS.md).
+
+See also [West African empires](218-WEST-AFRICAN-EMPIRES.md).
+
+See also [The arrival of the Black Ships in Japan](219-ARRIVAL-OF-BLACK-SHIPS-IN-JAPAN.md).
+
+See also [The Louisiana Purchase and territorial government](220-LOUISIANA-PURCHASE-AND-TERRITORIAL-GOVERNMENT.md).
+
+See also [The Strait of Gibraltar and nearby port cities](221-STRAIT-OF-GIBRALTAR-AND-NEARBY-PORT-CITIES.md).
+
+See also [The 1848 revolutions in Vienna](222-1848-REVOLUTIONS-IN-VIENNA.md).
+
+See also [The transfer of power in the Dutch East Indies](223-TRANSFER-OF-POWER-IN-THE-DUTCH-EAST-INDIES.md).
