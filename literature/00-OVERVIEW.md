@@ -883,3 +883,5 @@ See also [The frame of Attar's Conference of the Birds](THE-FRAME-OF-ATTARS-CONF
 See also [Trains and narrative time in Train to Pakistan](TRAINS-AND-NARRATIVE-TIME-IN-TRAIN-TO-PAKISTAN.md).
 
 See also [The detective novel](THE-DETECTIVE-NOVEL.md).
+
+See also [Science fiction](SCIENCE-FICTION.md).

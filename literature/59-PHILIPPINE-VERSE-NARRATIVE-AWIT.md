@@ -39,3 +39,5 @@ When comparing editions, give the section and stanza where available. An excerpt
 See also [Burmese court poetry and modern fiction](58-BURMESE-COURT-POETRY-MODERN-FICTION.md) for another comparison of verse form and narrative circulation.
 
 [Reading Noli Me Tangere](60-READING-NOLI-ME-TANGERE.md) examines the opening gathering in Rizal's Spanish-language novel.
+
+See also [Philippine literature in English](PHILIPPINE-LITERATURE-IN-ENGLISH.md).
