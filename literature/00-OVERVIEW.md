@@ -811,3 +811,15 @@ See also [Yiddish literature](227-YIDDISH-LITERATURE.md).
 See also [Japanese literary diaries](228-JAPANESE-LITERARY-DIARIES.md).
 
 See also [Epistolary fiction](229-EPISTOLARY-FICTION.md).
+
+See also [The American Renaissance](230-AMERICAN-RENAISSANCE.md).
+
+See also [Arabic and French in the Maghrebi novel](231-ARABIC-AND-FRENCH-IN-THE-MAGHREBI-NOVEL.md).
+
+See also [Postwar Japanese fiction](232-POSTWAR-JAPANESE-FICTION.md).
+
+See also [Utopian literature](233-UTOPIAN-LITERATURE.md).
+
+See also [Russian Symbolism](234-RUSSIAN-SYMBOLISM.md).
+
+See also [Persian mystical literature](235-PERSIAN-MYSTICAL-LITERATURE.md).
