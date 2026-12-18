@@ -765,3 +765,7 @@ See also [Bildungsroman](BILDUNGSROMAN.md).
 See also [The Harlem Renaissance](THE-HARLEM-RENAISSANCE.md).
 
 See also [Night travel in Ibn Battuta’s Rihla](NIGHT-TRAVEL-IN-IBN-BATTUTAS-RIHLA.md).
+
+See also [Naming the garden in Dream of the Red Chamber](NAMING-THE-GARDEN-IN-DREAM-OF-THE-RED-CHAMBER.md).
+
+See also [The frame of Mary Shelley’s The Last Man](THE-FRAME-OF-MARY-SHELLEYS-THE-LAST-MAN.md).
