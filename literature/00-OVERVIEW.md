@@ -887,3 +887,7 @@ See also [The detective novel](THE-DETECTIVE-NOVEL.md).
 See also [Science fiction](SCIENCE-FICTION.md).
 
 See also [Modern Nepali literature](MODERN-NEPALI-LITERATURE.md).
+
+See also [Modern Polish literature](MODERN-POLISH-LITERATURE.md).
+
+See also [Australian literature](AUSTRALIAN-LITERATURE.md).
