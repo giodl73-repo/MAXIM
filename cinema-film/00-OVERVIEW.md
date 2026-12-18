@@ -256,3 +256,5 @@ Early commercial exhibition took several forms. Edison’s Kinetoscope served in
 **"The auteur theory means the director makes all the decisions."** Auteur theory (Cahiers du Cinéma critics, 1950s) is a critical interpretive framework claiming a consistent personal vision across a director's body of work. It's a theory of criticism, not of production. Directors work within studio constraints, with strong creative contributors (DPs, editors, composers). The auteur theory correctly identifies directorial vision as often the through-line, but overstates the director's singular control.
 
 See also [Documentary film](DOCUMENTARY-FILM.md).
+
+See also [Film genres](FILM-GENRES.md).

@@ -405,3 +405,5 @@ See also [Multipart Singing at Baltic Festivals](MULTIPART-SINGING-AT-BALTIC-FES
 See also [Nubian Wedding Music in Cairo](NUBIAN-WEDDING-MUSIC-IN-CAIRO.md).
 
 See also [Binary and ternary musical forms](BINARY-AND-TERNARY-MUSICAL-FORMS.md).
+
+See also [Hearing and notating syncopation](HEARING-AND-NOTATING-SYNCOPATION.md).

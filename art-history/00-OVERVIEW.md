@@ -484,3 +484,5 @@ See also [Decorated Japanese Lacquer Writing Boxes](DECORATED-JAPANESE-LACQUER-W
 See also [George Inness and Tonalist Dusk](GEORGE-INNESS-AND-TONALIST-DUSK.md).
 
 See also [Painting genres](PAINTING-GENRES.md).
+
+See also [Landscape painting](LANDSCAPE-PAINTING.md).
