@@ -562,3 +562,7 @@ See also [The Erie Canal and New York’s hinterland](201-THE-ERIE-CANAL-AND-NEW
 See also [The Rhine–Meuse–Scheldt delta as a port region](182-THE-RHINE-MEUSE-SCHELDT-DELTA-AS-A-PORT-REGION.md).
 
 See also [Venetian trade with Alexandria](192-VENETIAN-TRADE-WITH-ALEXANDRIA.md).
+
+See also [Byzantine court diplomacy](203-BYZANTINE-COURT-DIPLOMACY.md).
+
+See also [The Mughal Empire](204-MUGHAL-EMPIRE.md).

@@ -823,3 +823,11 @@ See also [Utopian literature](233-UTOPIAN-LITERATURE.md).
 See also [Russian Symbolism](234-RUSSIAN-SYMBOLISM.md).
 
 See also [Persian mystical literature](235-PERSIAN-MYSTICAL-LITERATURE.md).
+
+See also [Changing viewpoints in Rashōmon’s modern literary afterlife](236-CHANGING-VIEWPOINTS-IN-RASHOMONS-MODERN-LITERARY-AFTERLIFE.md).
+
+See also [The narrator’s digressions in Tristram Shandy](237-NARRATORS-DIGRESSIONS-IN-TRISTRAM-SHANDY.md).
+
+See also [Chronology in García Márquez’s Chronicle of a Death Foretold](238-CHRONOLOGY-IN-CHRONICLE-OF-A-DEATH-FORETOLD.md).
+
+See also [Domestic space in Mahfouz’s Palace Walk](239-DOMESTIC-SPACE-IN-MAHFOUZS-PALACE-WALK.md).
