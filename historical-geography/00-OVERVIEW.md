@@ -624,3 +624,5 @@ See also [Reconstruction in the United States](RECONSTRUCTION-IN-THE-UNITED-STAT
 See also [The Napoleonic Wars and European coalitions](THE-NAPOLEONIC-WARS-AND-EUROPEAN-COALITIONS.md).
 
 See also [The Ming dynasty](THE-MING-DYNASTY.md).
+
+See also [Canadian Confederation](CANADIAN-CONFEDERATION.md).
