@@ -8,12 +8,17 @@ from urllib.parse import unquote, urlsplit
 
 @cache
 def catalog_routes():
-    catalog = Path(__file__).resolve().parents[1] / "context/waves/road-to-4000/DEWEY-ENTRIES.tsv"
-    with catalog.open(encoding="utf-8", newline="") as handle:
-        return {
-            row["entry_path"].removesuffix(".md")
-            for row in csv.DictReader(handle, delimiter="\t")
-        }
+    waves = Path(__file__).resolve().parents[1] / "context/waves"
+    catalogs = [waves / "road-to-4000/DEWEY-ENTRIES.tsv"]
+    catalogs.extend(sorted((waves / "road-to-5000").glob("BATCH-*-DELIVERY.tsv")))
+    routes = set()
+    for catalog in catalogs:
+        with catalog.open(encoding="utf-8-sig", newline="") as handle:
+            routes.update(
+                row["entry_path"].removesuffix(".md")
+                for row in csv.DictReader(handle, delimiter="\t")
+            )
+    return routes
 
 
 def guide_module(location):
