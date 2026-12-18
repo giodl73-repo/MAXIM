@@ -559,3 +559,5 @@ The class associations shift over time — chess was once aristocratic, now full
 See also [Handicap stones in competitive Go](HANDICAP-STONES-IN-COMPETITIVE-GO.md).
 
 See also [Draughts](DRAUGHTS.md).
+
+See also [Abstract strategy games](ABSTRACT-STRATEGY-GAMES.md).
