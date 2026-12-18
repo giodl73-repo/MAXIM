@@ -270,3 +270,5 @@ Example: Carburizing steel at 950°C vs 900°C
 See also [Porosity in Sintered Metal Bearings](POROSITY-IN-SINTERED-METAL-BEARINGS.md).
 
 See also [Springback in sheet metal forming](10-SPRINGBACK-IN-SHEET-METAL-FORMING.md).
+
+See also [Rolled sheet and extruded profiles](ROLLED-SHEET-AND-EXTRUDED-PROFILES.md).

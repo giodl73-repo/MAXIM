@@ -42,3 +42,5 @@ Read an English translation first for the sequence of images and changes in tone
 
 - [Epic and Lyric](02-EPIC-AND-LYRIC.md) introduces approaches to the lyric voice.
 - [Modern Irish-Language Literary Traditions](70-MODERN-IRISH-LANGUAGE-LITERATURE.md) discusses another modern literature’s passage into translation.
+
+See also [Folktale in Agnon's The Bridal Canopy](FOLKTALE-IN-AGNONS-THE-BRIDAL-CANOPY.md).

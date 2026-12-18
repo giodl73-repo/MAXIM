@@ -252,3 +252,13 @@ See also [Common-pool resources](46-COMMON-POOL-RESOURCES.md).
 See also [Labour-force participation](47-LABOUR-FORCE-PARTICIPATION.md).
 
 See also [The creation of the euro](48-CREATION-OF-THE-EURO.md).
+
+See also [Competition and monopoly](COMPETITION-AND-MONOPOLY.md).
+
+See also [Labor markets](LABOR-MARKETS.md).
+
+See also [Wage determination](WAGE-DETERMINATION.md).
+
+See also [Measuring economic growth](MEASURING-ECONOMIC-GROWTH.md).
+
+See also [Industrial relations](INDUSTRIAL-RELATIONS.md).

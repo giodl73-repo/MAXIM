@@ -295,3 +295,5 @@ Water balance model           Discrete-time state-space model
 **Water table is not a flat plane**: The water table follows topography (at reduced amplitude). It rises under hills and falls toward streams. The slope of the water table drives groundwater flow toward streams and rivers. Springs emerge where the water table intersects the ground surface.
 
 **Consumptive use vs. diversion**: Agricultural water diversion from rivers is not consumed 100% — return flows go back to rivers or infiltrate. Consumptive use is the fraction that actually evaporates or transpires (does not return). Irrigation is ~70% consumptive use; municipal water is ~20–30% consumptive (the rest goes back to rivers via wastewater treatment).
+
+See also [The water cycle as stores and flows](WATER-CYCLE-AS-STORES-AND-FLOWS.md).

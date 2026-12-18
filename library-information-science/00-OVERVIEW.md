@@ -287,3 +287,7 @@ See also [Classification schedules](30-CLASSIFICATION-SCHEDULES.md).
 See also [National libraries](32-NATIONAL-LIBRARIES.md).
 
 See also [Cataloging in publication](33-CATALOGING-IN-PUBLICATION.md).
+
+See also [Subject headings](35-SUBJECT-HEADINGS.md) and [School libraries](36-SCHOOL-LIBRARIES.md).
+
+See also [Library of Congress Classification](37-LIBRARY-OF-CONGRESS-CLASSIFICATION.md).

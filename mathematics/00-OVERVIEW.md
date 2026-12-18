@@ -682,3 +682,7 @@ and start reading — the modules are ordered so that every prerequisite comes
 before the module that needs it.*
 
 See also [Mathematical induction](27-MATHEMATICAL-INDUCTION.md).
+
+See also [Graph isomorphism](GRAPH-ISOMORPHISM.md).
+
+See also [Affine transformations](AFFINE-TRANSFORMATIONS.md).

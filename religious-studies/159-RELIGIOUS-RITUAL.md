@@ -14,3 +14,5 @@ A repeated form can help participants know when to join, who is expected to lead
 
 - [Sacred space and ordinary place](121-SACRED-SPACE-ORDINARY-PLACE.md)
 - [Ritual language and sincerity](110-RITUAL-LANGUAGE-SINCERITY.md)
+
+See also [Religious processions](RELIGIOUS-PROCESSIONS.md).

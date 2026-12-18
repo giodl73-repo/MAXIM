@@ -331,3 +331,9 @@ See also [Snowball Sampling in Social Research](12-SNOWBALL-SAMPLING.md).
 See also [Choosing Cases for Comparative Research](13-CHOOSING-COMPARATIVE-CASES.md).
 
 See also [Life-Course Transitions and Institutions](LIFE-COURSE-TRANSITIONS-AND-INSTITUTIONS.md).
+
+See also [Community organization](COMMUNITY-ORGANIZATION.md).
+
+See also [Social capital](SOCIAL-CAPITAL.md).
+
+See also [Comparative welfare states](COMPARATIVE-WELFARE-STATES.md).

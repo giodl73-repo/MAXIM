@@ -52,14 +52,18 @@ class SearchBuildTests(unittest.TestCase):
     def test_cataloged_unnumbered_article_is_searchable(self):
         with tempfile.TemporaryDirectory() as directory:
             site = Path(directory)
-            route = "library-information-science/ARCHIVAL-COMPONENT-LEVELS-IN-EAD/"
-            page = site / route / "index.html"
-            page.parent.mkdir(parents=True)
-            page.touch()
-            guide = {"location": route, "title": "Archival component levels", "text": "Guide"}
-            uncataloged = {**guide, "location": "library-information-science/INTERNAL-NOTES/"}
-            result = module.entries_from_docs([guide, uncataloged], site)
-            self.assertEqual([entry["url"] for entry in result], [route])
+            for route in (
+                "library-information-science/ARCHIVAL-COMPONENT-LEVELS-IN-EAD/",
+                "historical-geography/THE-GREAT-FIRE-OF-1892-IN-ST-JOHNS/",
+            ):
+                with self.subTest(route=route):
+                    page = site / route / "index.html"
+                    page.parent.mkdir(parents=True)
+                    page.touch()
+                    guide = {"location": route, "title": "Catalog article", "text": "Guide"}
+                    uncataloged = {**guide, "location": "library-information-science/INTERNAL-NOTES/"}
+                    result = module.entries_from_docs([guide, uncataloged], site)
+                    self.assertEqual([entry["url"] for entry in result], [route])
 
 
 if __name__ == "__main__":

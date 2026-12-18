@@ -523,3 +523,7 @@ Each row is a before/after boundary. Before Leavitt, we had no extragalactic dis
 This directory is one of three in volume 3 of clubs — **The Timekeeper** — alongside `geology/` and `paleontology/`. The three directories share a unifying theme: the measurement of deep time through independent physical clocks. Astronomy provides the celestial clocks (precession, stellar evolution, cosmic expansion). Geology provides the terrestrial clocks (radiometric decay, stratigraphy, magnetic reversals). Paleontology provides the biological clocks (biostratigraphy, molecular clocks, isotope proxies). Together they form a single overdetermined chronometric framework spanning 44 orders of magnitude.
 
 The Timekeeper's discipline: patience, precision, calibration. Every number in this library has error bars. Every clock has a range of validity. Every measurement is a cross-check against another. The Timekeeper does not guess — the Timekeeper measures, waits, and measures again.
+
+See also [Dating star clusters with the main-sequence turnoff](DATING-STAR-CLUSTERS-WITH-THE-MAIN-SEQUENCE-TURNOFF.md).
+
+See also [Black holes and their observable surroundings](BLACK-HOLES-AND-THEIR-OBSERVABLE-SURROUNDINGS.md).

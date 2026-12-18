@@ -8,7 +8,7 @@ from collections import Counter
 import re
 from urllib.parse import unquote, urljoin, urlsplit
 
-from guide_routes import guide_module
+from guide_routes import catalog_routes, guide_module
 
 
 CITATION_LINK = re.compile(r'<a href="#(cite-ref-[^"]+)">')
@@ -155,6 +155,10 @@ def main():
     args = parser.parse_args()
     report = audit(args.site)
     if args.verify_directory:
+        indexed_routes = {row["route"].rstrip("/") for row in report["articles"] if row["indexed"]}
+        missing = sorted(catalog_routes() - indexed_routes)
+        if missing:
+            raise ValueError(f"{len(missing)} catalog articles missing from the rendered search index: {missing[:10]}")
         verify_directory(args.site, report)
     if args.verify_explore:
         verify_explore(args.site, report)

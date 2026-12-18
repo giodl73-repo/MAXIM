@@ -295,3 +295,5 @@ LABOR:
 **Denier and tex are inverse to Ne**: In denier/tex, higher = thicker. In Ne (English cotton count), higher = finer. This trips up everyone who crosses between systems.
 
 See also [Andean Tapestry Structures](14-ANDEAN-TAPESTRY-STRUCTURES.md).
+
+See also [Fiber blends and yarn construction](FIBER-BLENDS-AND-YARN-CONSTRUCTION.md).

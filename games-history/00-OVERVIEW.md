@@ -555,3 +555,5 @@ The class associations shift over time — chess was once aristocratic, now full
 **"Zero-sum games have a unique Nash equilibrium"**: Von Neumann's minimax theorem says they have a value (unique in payoffs), but multiple strategy profiles can achieve that value. In chess, many lines may be objectively equal draws at perfect play.
 
 **"Minimax requires full game tree"**: Alpha-beta pruning and forward pruning cut this drastically. AlphaZero's policy network provides even more aggressive pruning — it only explores moves the policy network considers plausible. The full game tree for chess is never built.
+
+See also [Handicap stones in competitive Go](HANDICAP-STONES-IN-COMPETITIVE-GO.md).

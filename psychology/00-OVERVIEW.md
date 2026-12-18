@@ -460,3 +460,19 @@ See also [Reward schedules](66-REWARD-SCHEDULES.md).
 See also [Piaget’s conservation tasks](67-PIAGETS-CONSERVATION-TASKS.md).
 
 See also [Ebbinghaus’s savings method](68-EBBINGHAUS-SAVINGS-METHOD.md).
+
+See also [Transfer of learning](TRANSFER-OF-LEARNING.md).
+
+See also [Adult development](ADULT-DEVELOPMENT.md).
+
+See also [Psychological resilience](PSYCHOLOGICAL-RESILIENCE.md).
+
+See also [Habituation](HABITUATION.md).
+
+See also [Emotion regulation](EMOTION-REGULATION.md).
+
+See also [Peer rejection](PEER-REJECTION.md).
+
+See also [Generalization and discrimination learning](GENERALIZATION-AND-DISCRIMINATION-LEARNING.md).
+
+See also [The Stroop color–word task](STROOP-COLOR-WORD-TASK.md).

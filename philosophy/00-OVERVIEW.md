@@ -591,3 +591,19 @@ See also [Moral demandingness](103-MORAL-DEMANDINGNESS.md).
 See also [The problem of mental causation](104-PROBLEM-OF-MENTAL-CAUSATION.md).
 
 See also [Buddhist philosophy](105-BUDDHIST-PHILOSOPHY.md).
+
+See also [Reliabilism](RELIABILISM.md).
+
+See also [The a priori](THE-A-PRIORI.md).
+
+See also [Practical reason](PRACTICAL-REASON.md).
+
+See also [Rationalism](RATIONALISM.md).
+
+See also [Autonomy](AUTONOMY.md).
+
+See also [Empiricism](EMPIRICISM.md).
+
+See also [Islamic philosophy](ISLAMIC-PHILOSOPHY.md).
+
+See also [African communitarian philosophy](AFRICAN-COMMUNITARIAN-PHILOSOPHY.md).

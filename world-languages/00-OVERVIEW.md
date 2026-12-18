@@ -652,3 +652,21 @@ See also [National varieties of Standard German](139-NATIONAL-VARIETIES-OF-STAND
 See also [Francophone language institutions](140-FRANCOPHONE-LANGUAGE-INSTITUTIONS.md).
 
 See also [Hong Kong written Cantonese in public signage](141-HONG-KONG-WRITTEN-CANTONESE-PUBLIC-SIGNAGE.md).
+
+See also [Portuguese in multilingual Luxembourg](PORTUGUESE-IN-MULTILINGUAL-LUXEMBOURG.md).
+
+See also [The branches of Indo-European](BRANCHES-OF-INDO-EUROPEAN.md).
+
+See also [French as a school subject and a medium of instruction](FRENCH-AS-A-SCHOOL-SUBJECT-AND-MEDIUM-OF-INSTRUCTION.md).
+
+See also [Afroasiatic languages](AFROASIATIC-LANGUAGES.md).
+
+See also [Russian in United Nations proceedings](RUSSIAN-IN-UNITED-NATIONS-PROCEEDINGS.md).
+
+See also [Niger-Congo and Atlantic-Congo languages](NIGER-CONGO-AND-ATLANTIC-CONGO-LANGUAGES.md).
+
+See also [Arabic in multilingual Morocco](ARABIC-IN-MULTILINGUAL-MOROCCO.md).
+
+See also [Austroasiatic languages](AUSTROASIATIC-LANGUAGES.md).
+
+See also [English in India's Union government](ENGLISH-IN-INDIAS-UNION-GOVERNMENT.md).

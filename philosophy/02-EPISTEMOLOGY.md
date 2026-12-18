@@ -510,3 +510,5 @@ See also [Philosophy of Testimony](12-PHILOSOPHY-OF-TESTIMONY.md).
 
 - [Disagreement Between Epistemic Peers](30-DISAGREEMENT-EPISTEMIC-PEERS.md)
 - [Virtue Epistemology and Intellectual Character](31-VIRTUE-EPISTEMOLOGY-INTELLECTUAL-CHARACTER.md)
+
+See also [The Gettier cases](GETTIER-CASES.md).

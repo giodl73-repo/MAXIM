@@ -598,3 +598,5 @@ variable; many trials lack active control groups.
 recover some sleep debt, but cognitive performance doesn't fully bounce back
 even after subjects report feeling fine. The subjective adaptation to chronic
 restriction fools both the person and naive self-assessments of performance.
+
+See also [Social support and stress](SOCIAL-SUPPORT-AND-STRESS.md).

@@ -56,3 +56,5 @@ See also [metaphysics](03-METAPHYSICS.md).
 See also [Philosophy of Historical Explanation](15-PHILOSOPHY-OF-HISTORICAL-EXPLANATION.md).
 
 See also [Grounding and Metaphysical Explanation](40-GROUNDING-AND-METAPHYSICAL-EXPLANATION.md).
+
+See also [Counterfactual theories of causation](COUNTERFACTUAL-THEORIES-OF-CAUSATION.md).

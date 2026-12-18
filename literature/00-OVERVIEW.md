@@ -831,3 +831,53 @@ See also [The narrator’s digressions in Tristram Shandy](237-NARRATORS-DIGRESS
 See also [Chronology in García Márquez’s Chronicle of a Death Foretold](238-CHRONOLOGY-IN-CHRONICLE-OF-A-DEATH-FORETOLD.md).
 
 See also [Domestic space in Mahfouz’s Palace Walk](239-DOMESTIC-SPACE-IN-MAHFOUZS-PALACE-WALK.md).
+
+See also [Western Armenian memoir and Zabel Yessayan](WESTERN-ARMENIAN-MEMOIR-AND-ZABEL-YESSAYAN.md).
+
+See also [Premchand and the modern Hindi novel](PREMCHAND-AND-THE-MODERN-HINDI-NOVEL.md).
+
+See also [Recognition and endings in dramatic comedy](RECOGNITION-AND-ENDINGS-IN-DRAMATIC-COMEDY.md).
+
+See also [English Romantic poetry and Lyrical Ballads](ENGLISH-ROMANTIC-POETRY-AND-LYRICAL-BALLADS.md).
+
+See also [Palestinian poetry and fiction of displacement](PALESTINIAN-POETRY-AND-FICTION-OF-DISPLACEMENT.md).
+
+See also [The novella](THE-NOVELLA.md).
+
+See also [Social institutions in the Victorian novel](SOCIAL-INSTITUTIONS-IN-THE-VICTORIAN-NOVEL.md).
+
+See also [Lebanese writers and the Mahjar literary movement](LEBANESE-WRITERS-AND-THE-MAHJAR-LITERARY-MOVEMENT.md).
+
+See also [The short story and unity of effect](THE-SHORT-STORY-AND-UNITY-OF-EFFECT.md).
+
+See also [Vernacular writing in medieval Europe](VERNACULAR-WRITING-IN-MEDIEVAL-EUROPE.md).
+
+See also [Modern Egyptian drama and Tawfiq al-Hakim](MODERN-EGYPTIAN-DRAMA-AND-TAWFIQ-AL-HAKIM.md).
+
+See also [The historical novel](THE-HISTORICAL-NOVEL.md).
+
+See also [The French Enlightenment philosophical tale](THE-FRENCH-ENLIGHTENMENT-PHILOSOPHICAL-TALE.md).
+
+See also [Malhun poetry in Morocco](MALHUN-POETRY-IN-MOROCCO.md).
+
+See also [Malay literary autobiography and Hikayat Abdullah](MALAY-LITERARY-AUTOBIOGRAPHY-AND-HIKAYAT-ABDULLAH.md).
+
+See also [Literary realism](LITERARY-REALISM.md).
+
+See also [Narrative perspective in British modernist fiction](NARRATIVE-PERSPECTIVE-IN-BRITISH-MODERNIST-FICTION.md).
+
+See also [Nâzım Hikmet and modern Turkish verse](NAZIM-HIKMET-AND-MODERN-TURKISH-VERSE.md).
+
+See also [Naturalism and the experimental novel](NATURALISM-AND-THE-EXPERIMENTAL-NOVEL.md).
+
+See also [Automatic writing in French Surrealism](AUTOMATIC-WRITING-IN-FRENCH-SURREALISM.md).
+
+See also [Partition in South Asian literature](PARTITION-IN-SOUTH-ASIAN-LITERATURE.md).
+
+See also [The narrator's address to readers in Northanger Abbey](THE-NARRATORS-ADDRESS-TO-READERS-IN-NORTHANGER-ABBEY.md).
+
+See also [Stevens's revised memories in The Remains of the Day](STEVENSS-REVISED-MEMORIES-IN-THE-REMAINS-OF-THE-DAY.md).
+
+See also [The frame of Attar's Conference of the Birds](THE-FRAME-OF-ATTARS-CONFERENCE-OF-THE-BIRDS.md).
+
+See also [Trains and narrative time in Train to Pakistan](TRAINS-AND-NARRATIVE-TIME-IN-TRAIN-TO-PAKISTAN.md).

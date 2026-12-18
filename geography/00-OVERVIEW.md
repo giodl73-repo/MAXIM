@@ -332,3 +332,15 @@ boundaries used [@unWup2025, Key message 2].
 See also [Parcel Delivery and Address Systems](12-PARCEL-DELIVERY-ADDRESS-SYSTEMS.md).
 
 See also [The Melaka River and Port Settlement](16-THE-MELAKA-RIVER-AND-PORT-SETTLEMENT.md).
+
+See also [Mapping wetlands](MAPPING-WETLANDS.md).
+
+See also [Savanna landscapes](SAVANNA-LANDSCAPES.md).
+
+See also [Mediterranean-climate regions](MEDITERRANEAN-CLIMATE-REGIONS.md).
+
+See also [Functional regions and commuting](FUNCTIONAL-REGIONS-AND-COMMUTING.md).
+
+See also [Alpine passes and settlement at the Gotthard](ALPINE-PASSES-AND-SETTLEMENT-AT-THE-GOTTHARD.md).
+
+See also [The Khyber Pass and routes between valleys](THE-KHYBER-PASS-AND-ROUTES-BETWEEN-VALLEYS.md).

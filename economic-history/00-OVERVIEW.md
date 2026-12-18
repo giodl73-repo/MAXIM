@@ -463,3 +463,5 @@ law/ (commercial law)   ←→  Contract enforcement, property rights
 | Convergence/divergence | Compare initial income, human capital, technology adoption, trade access, demographics, and policy regimes. | Total GDP and per-capita GDP answer different questions. |
 
 See also [Trade Fairs and Industrial Exhibitions](10-TRADE-FAIRS-INDUSTRIAL-EXHIBITIONS.md).
+
+See also [The Great Inflation in the United States](GREAT-INFLATION-IN-THE-UNITED-STATES.md).

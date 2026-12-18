@@ -242,3 +242,6 @@ See also [Health insurance](20-HEALTH-INSURANCE.md).
 See also [Health workforce](21-HEALTH-WORKFORCE.md).
 
 See also [Community health workers](22-COMMUNITY-HEALTH-WORKERS.md).
+See also [Hospitals in referral networks](HOSPITALS-IN-REFERRAL-NETWORKS.md).
+
+See also [Emergency medical services as a system](EMERGENCY-MEDICAL-SERVICES-AS-A-SYSTEM.md).
