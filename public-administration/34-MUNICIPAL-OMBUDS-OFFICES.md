@@ -21,3 +21,7 @@ Start with the service that made a decision and the steps available to raise the
 ## A recommendation and the response
 
 An ombuds report can document findings and say what the office thinks should change. A later response establishes what the city agency accepted and what it did. Reading the two together gives evidence about the office’s influence. The publication of a recommendation alone leaves its implementation open. [@r35TorontoOmbuds]
+
+## Related articles
+
+- [Municipal service requests and complaints](MUNICIPAL-SERVICE-REQUESTS-AND-COMPLAINTS.md)

@@ -409,3 +409,8 @@ See also [Attribution theory](ATTRIBUTION-THEORY.md).
 See also [Interpersonal attraction](INTERPERSONAL-ATTRACTION.md).
 
 See also [Sherif’s autokinetic experiments](SHERIFS-AUTOKINETIC-EXPERIMENTS.md).
+
+## Related social psychology
+
+- [Correspondence bias in attitude judgments](CORRESPONDENCE-BIAS-IN-ATTITUDE-JUDGMENTS.md)
+- [Audience effects and social facilitation](AUDIENCE-EFFECTS-AND-SOCIAL-FACILITATION.md)

@@ -17,3 +17,8 @@ New Zealand's census recorded 26,271 Pacific residents in 1966 and 61,354 in 197
 ## See also
 
 - [Pacific island settlement](31-PACIFIC-ISLAND-SETTLEMENT.md)
+
+## Related articles
+
+- [Samoan migration to New Zealand after independence](SAMOAN-MIGRATION-TO-NEW-ZEALAND-AFTER-INDEPENDENCE.md)
+- [Copra plantations and labor in New Britain](COPRA-PLANTATIONS-AND-LABOR-IN-NEW-BRITAIN.md)

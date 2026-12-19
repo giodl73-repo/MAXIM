@@ -57,3 +57,8 @@ See also [Reading the Shahnameh](21-READING-THE-SHAHNAMEH.md).
 See also [Ottoman Turkish Literary Traditions](24-OTTOMAN-TURKISH-LITERARY-TRADITIONS.md).
 
 See also [Couplet Sequence in Hafez’s First Ghazal](179-COUPLET-SEQUENCE-IN-HAFEZS-FIRST-GHAZAL.md).
+
+## Related language reference articles
+
+- [The prisoner and the two ministers in Sa’di’s Gulistan](THE-PRISONER-AND-THE-TWO-MINISTERS-IN-SADIS-GULISTAN.md)
+- [Prison and address in Mas’ud Sa’d Salman’s poetry](PRISON-AND-ADDRESS-IN-MASUD-SAD-SALMANS-POETRY.md)

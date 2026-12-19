@@ -23,3 +23,7 @@ Eusebius distinguishes recognized writings from disputed and other writings. Ath
 A report compiling views across churches and a bishop’s letter addressed to a specific community can document different practices and intentions. Comparing them with citations and manuscript collections helps separate the judgment announced in a document from the circulation and use of a book. [@r35EusebiusBooks] [@r35BrakkeCanon]
 
 See also [study and transmission of religious texts](24-RELIGIOUS-TEXTS-TRANSMISSION.md).
+
+## Related New Testament studies
+
+- [Reading the Muratorian Fragment](READING-THE-MURATORIAN-FRAGMENT.md)

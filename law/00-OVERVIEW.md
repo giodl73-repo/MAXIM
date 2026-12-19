@@ -381,3 +381,8 @@ See also [Appellate standards of review](APPELLATE-STANDARDS-OF-REVIEW.md).
 See also [Rule of law](RULE-OF-LAW.md).
 
 See also [Sources of international law](SOURCES-OF-INTERNATIONAL-LAW.md).
+
+## Related articles
+
+- [Court dockets and case files](COURT-DOCKETS-AND-CASE-FILES.md)
+- [Court rules and practice directions in England and Wales](COURT-RULES-AND-PRACTICE-DIRECTIONS-IN-ENGLAND-AND-WALES.md)

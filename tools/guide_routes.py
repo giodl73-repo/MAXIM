@@ -12,6 +12,7 @@ def catalog_routes():
     catalogs = [waves / "road-to-4000/DEWEY-ENTRIES.tsv"]
     catalogs.extend(sorted((waves / "road-to-5000").glob("BATCH-*-DELIVERY.tsv")))
     catalogs.extend(sorted((waves / "road-to-5500").glob("BATCH-*-DELIVERY.tsv")))
+    catalogs.extend(sorted((waves / "road-to-6000").glob("BATCH-*-DELIVERY.tsv")))
     routes = set()
     for catalog in catalogs:
         with catalog.open(encoding="utf-8-sig", newline="") as handle:

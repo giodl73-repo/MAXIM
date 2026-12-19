@@ -13,3 +13,7 @@ As instruments, observers, or sampling protocols change, records of those change
 ## See also
 
 - [Disturbance Ecology — IDH, Fire Ecology, Invasive Species](08-DISTURBANCE-ECOLOGY.md)
+
+## Related conservation practice
+
+- [Evaluating ecological recovery after planting](EVALUATING-ECOLOGICAL-RECOVERY-AFTER-PLANTING.md)

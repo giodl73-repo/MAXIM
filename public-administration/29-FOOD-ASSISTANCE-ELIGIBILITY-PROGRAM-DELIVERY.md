@@ -39,3 +39,4 @@ Suppose that in a set of 100 certified cases, 98 show a posted benefit by the re
 
 - [Public Program Take-Up and Administrative Burden](27-PROGRAM-TAKE-UP-ADMINISTRATIVE-BURDEN.md)
 - [Cash Transfers and Payment Systems](30-CASH-TRANSFERS-PAYMENT-SYSTEMS.md)
+- [Social registries and beneficiary registries](SOCIAL-REGISTRIES-AND-BENEFICIARY-REGISTRIES.md)

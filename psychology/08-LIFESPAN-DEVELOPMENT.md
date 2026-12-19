@@ -72,3 +72,7 @@ See also [Moral development](MORAL-DEVELOPMENT.md).
 
 - [Developmental Cascades](DEVELOPMENTAL-CASCADES.md)
 - [Sibling Relationships Across Development](SIBLING-RELATIONSHIPS-ACROSS-DEVELOPMENT.md)
+
+## Related lifespan development
+
+- [Socioemotional selectivity and later-life networks](SOCIOEMOTIONAL-SELECTIVITY-AND-LATER-LIFE-NETWORKS.md)

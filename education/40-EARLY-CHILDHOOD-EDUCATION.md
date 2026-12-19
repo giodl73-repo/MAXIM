@@ -14,3 +14,7 @@ A participation rate depends on the age group counted and on what qualifies as a
 
 - [16 — Childcare Markets and Public Provision](16-CHILDCARE-MARKETS-PUBLIC-PROVISION.md)
 - [Cognitive development in childhood](../psychology/63-COGNITIVE-DEVELOPMENT-IN-CHILDHOOD.md)
+
+## Related articles
+
+- [The transition from early childhood education to primary school](THE-TRANSITION-FROM-EARLY-CHILDHOOD-EDUCATION-TO-PRIMARY-SCHOOL.md)

@@ -11,3 +11,7 @@ Sacrifice at the Jerusalem Temple and pilgrimage to it gave the city a special p
 Jewish communities lived in different political and linguistic settings, and their texts preserve different approaches to law, worship, and communal life. Manuscripts from the Judean Desert are one kind of evidence for variation within the period. Pilgrimage accounts answer a different question: they show how some writers and travelers understood the Temple's place in their lives. The destruction of the sanctuary ended sacrifice there, while Jewish communities and traditions continued to develop. [@r42SecondTempleOxford] [@r42SecondTemplePilgrimage]
 
 See also [Judaism](11-JUDAISM.md).
+
+## Related New Testament studies
+
+- [The Second Temple setting of the New Testament](THE-SECOND-TEMPLE-SETTING-OF-THE-NEW-TESTAMENT.md)

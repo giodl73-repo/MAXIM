@@ -17,3 +17,8 @@ A writing system or a shared trait such as tone can help describe an individual 
 
 - [Tibetic Languages](TIBETIC-LANGUAGES.md)
 - [Classical Chinese as a Written Language](CLASSICAL-CHINESE-AS-A-WRITTEN-LANGUAGE.md)
+
+## Related language reference articles
+
+- [Karenic languages](KARENIC-LANGUAGES.md)
+- [Tani languages](TANI-LANGUAGES.md)

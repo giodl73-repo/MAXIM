@@ -14,3 +14,7 @@ The published guide illustrates the information the markup needs to preserve. A 
 
 - [Finding Aids for Community Archives](15-FINDING-AIDS-COMMUNITY-ARCHIVES.md)
 - [Archival Authority Records for Creators](ARCHIVAL-CREATOR-AUTHORITY-RECORDS.md)
+
+## Related articles
+
+- [Finding aids for mixed-media collections](FINDING-AIDS-FOR-MIXED-MEDIA-COLLECTIONS.md)

@@ -13,3 +13,7 @@ A water square must function as a usable public space and as a drainage asset. I
 ## See also
 
 - [Urban Stormwater Detention](33-URBAN-STORMWATER-DETENTION.md)
+
+## Related articles
+
+- [Rotterdam’s Benthemplein water square](../infrastructure-systems/ROTTERDAMS-BENTHEMPLEIN-WATER-SQUARE.md)

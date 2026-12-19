@@ -13,3 +13,7 @@ Time of year and lighting can change how vegetation appears even when its locati
 ## See also
 
 - [Disturbance Ecology — IDH, Fire Ecology, Invasive Species](08-DISTURBANCE-ECOLOGY.md)
+
+## Related articles
+
+- [Scale bars in archaeological field photography](../photography/SCALE-BARS-IN-ARCHAEOLOGICAL-FIELD-PHOTOGRAPHY.md)

@@ -11,3 +11,7 @@ The Pennsylvania description of NRCS practice 590 calls for a budget for nitroge
 ## See also
 
 - [Agriculture](00-OVERVIEW.md)
+
+## Related crop and soil stewardship
+
+- [What pulses contribute to a following cereal crop](WHAT-PULSES-CONTRIBUTE-TO-A-FOLLOWING-CEREAL-CROP.md)

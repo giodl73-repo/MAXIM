@@ -51,3 +51,7 @@ See also [census fieldwork](07-CENSUS-FIELDWORK.md).
 - Read the legend and disclosure notes before using small counts.
 - Confirm that both sides of a comparison use the same geographic and product specifications.
 - State any aggregation or other change you made to interpret the data.
+
+## Related articles
+
+- [Reading perturbed small-area census counts](READING-PERTURBED-SMALL-AREA-CENSUS-COUNTS.md)

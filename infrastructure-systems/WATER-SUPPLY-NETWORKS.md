@@ -20,3 +20,8 @@ See also [Water distribution pressure zones](../environmental-engineering/16-WAT
 See also [Drinking-water storage reservoirs](../environmental-engineering/19-DRINKING-WATER-STORAGE-RESERVOIRS.md).
 
 See also [Water service connections and meters](../environmental-engineering/20-WATER-SERVICE-CONNECTIONS-AND-METERS.md).
+
+## Related articles
+
+- [Leak detection in municipal water mains](LEAK-DETECTION-IN-MUNICIPAL-WATER-MAINS.md)
+- [Singapore’s NEWater distribution pathways](SINGAPORES-NEWATER-DISTRIBUTION-PATHWAYS.md)

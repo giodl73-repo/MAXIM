@@ -11,3 +11,7 @@ A field survey could record plants and light levels at regular distances across 
 ## See also
 
 - [Biomes](../botany/07-BIOMES.md)
+
+## Related conservation practice
+
+- [Managing roadside habitat across mowing zones](MANAGING-ROADSIDE-HABITAT-ACROSS-MOWING-ZONES.md)

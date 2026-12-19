@@ -23,3 +23,7 @@ At a site such as Talepakemalai, start with the deposits that produced pottery a
 Radiocarbon research can help narrow the date of occupation if samples are securely associated with the relevant activity. The age of one sample and the date of the first settlement are different claims. Compare several dated contexts before drawing a regional sequence, and identify any independent evidence used to propose a voyage route. [@r35LapitaDating]
 
 See also [Pacific island settlement and voyaging](31-PACIFIC-ISLAND-SETTLEMENT.md).
+
+## Related language reference articles
+
+- [Oceanic languages and the Lapita dispersal](../world-languages/OCEANIC-LANGUAGES-AND-THE-LAPITA-DISPERSAL.md)

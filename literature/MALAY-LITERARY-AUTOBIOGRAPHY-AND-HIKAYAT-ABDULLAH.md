@@ -15,3 +15,7 @@ Thomson renders the size of the stones and walls in fathoms and supplies a footn
 ## See also
 
 - [Malay hikayat manuscripts](155-MALAY-HIKAYAT-MANUSCRIPTS.md)
+
+## Related language reference articles
+
+- [Kampung Kambing in A. Samad Said’s Salina](KAMPUNG-KAMBING-IN-A-SAMAD-SAIDS-SALINA.md)

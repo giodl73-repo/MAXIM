@@ -156,3 +156,18 @@ See also [The Nicene Creed at Nicaea and Constantinople](NICENE-CREED-AT-NICAEA-
 See also [The Protestant Reformation](THE-PROTESTANT-REFORMATION.md).
 
 See also [Eastern Christianity](EASTERN-CHRISTIANITY.md).
+
+## Related Christian theology
+
+- [Adoptionism in early Christianity](ADOPTIONISM-IN-EARLY-CHRISTIANITY.md)
+- [The descent to the dead in Christian traditions](THE-DESCENT-TO-THE-DEAD-IN-CHRISTIAN-TRADITIONS.md)
+
+## Related church government and dialogue
+
+- [Congregational church government in the United Church of Christ](CONGREGATIONAL-CHURCH-GOVERNMENT-IN-THE-UNITED-CHURCH-OF-CHRIST.md)
+- [Ordained ministry in Anglican and Roman Catholic dialogue](ORDAINED-MINISTRY-IN-ANGLICAN-AND-ROMAN-CATHOLIC-DIALOGUE.md)
+
+## Related Christian history
+
+- [Village churches in late antique northern Syria](VILLAGE-CHURCHES-IN-LATE-ANTIQUE-NORTHERN-SYRIA.md)
+- [Eastern Catholic churches and their rites](EASTERN-CATHOLIC-CHURCHES-AND-THEIR-RITES.md)

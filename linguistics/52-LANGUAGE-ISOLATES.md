@@ -12,3 +12,8 @@ Genealogical isolation concerns ancestry. An **isolating** morphological structu
 
 - [Historical Linguistics — Language Change](06-HISTORICAL-LINGUISTICS.md)
 - [Morphology — The Structure of Words](02-MORPHOLOGY.md)
+
+## Related language reference articles
+
+- [Burushaski and its neighbors](../world-languages/BURUSHASKI-AND-ITS-NEIGHBORS.md)
+- [Yeniseian languages](../world-languages/YENISEIAN-LANGUAGES.md)

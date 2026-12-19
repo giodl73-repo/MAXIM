@@ -11,3 +11,7 @@ Bones still joined at a joint provide one kind of evidence about decay and movem
 ## See also
 
 - [Taphonomic Bias in Fossil Assemblages](12-TAPHONOMIC-BIAS.md)
+
+## Related fossils and deep time
+
+- [Time averaging in fossil shell assemblages](TIME-AVERAGING-IN-FOSSIL-SHELL-ASSEMBLAGES.md)

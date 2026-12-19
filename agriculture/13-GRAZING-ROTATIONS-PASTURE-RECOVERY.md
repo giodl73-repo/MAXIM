@@ -29,3 +29,7 @@ Consider two paddocks grazed on consecutive days. One receives favorable moistur
 Compare animals, forage conditions, and season before attributing a result to rotation alone. A rotation can change where and when grazing occurs. Total pressure also depends on how many animals graze and how much suitable forage is available. Keeping a record of actual dates and conditions makes it possible to see why a planned return was delayed or why an area needed more recovery time. [@r35NrcsGrazing]
 
 See also the [agriculture overview](00-OVERVIEW.md).
+
+## Related crop and soil stewardship
+
+- [How perennial forage plants regrow after cutting](HOW-PERENNIAL-FORAGE-PLANTS-REGROW-AFTER-CUTTING.md)

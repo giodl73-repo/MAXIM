@@ -336,3 +336,8 @@ SWISS CHARD (Beta vulgaris ssp. cicla):
 **Solanine in potato is real but not a daily risk.** A 60kg person would need to eat ~500g of green potato to approach toxic doses. Normal storage conditions (cool, dark) prevent greening. Don't eat obviously green potatoes; don't worry about normal ones.
 
 **"Garlic is good for X" depends heavily on preparation.** Raw garlic (allicin) ≠ cooked garlic (diallyl sulfides) ≠ aged black garlic (S-allylcysteine) ≠ garlic powder (no allicin). The health claims vary by compound; most research uses specific preparations.
+
+## Related food preservation
+
+- [How freezing rate changes vegetable texture](HOW-FREEZING-RATE-CHANGES-VEGETABLE-TEXTURE.md)
+- [Equilibrium pH in acidified vegetables](EQUILIBRIUM-PH-IN-ACIDIFIED-VEGETABLES.md)

@@ -29,3 +29,7 @@ See also [promises and voluntary obligation](45-PROMISES-VOLUNTARY-OBLIGATION.md
 - [Moral Remainder and Regret](MORAL-REMAINDER-AND-REGRET.md)
 - [Moral Uncertainty](MORAL-UNCERTAINTY.md)
 - [Proportionality in Moral Reasoning](PROPORTIONALITY-IN-MORAL-REASONING.md)
+
+## Related ethics articles
+
+- [Campaigning, governing and political compromise](../ethics/CAMPAIGNING-GOVERNING-AND-POLITICAL-COMPROMISE.md)

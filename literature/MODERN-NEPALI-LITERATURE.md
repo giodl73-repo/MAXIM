@@ -13,3 +13,7 @@ Parijat's *Shirishko Phool*, recognized with the Madan Puraskar in 1965 and tran
 ## See also
 
 - [Literature](00-OVERVIEW.md)
+
+## Related language reference articles
+
+- [Narration and distance in Blue Mimosa](NARRATION-AND-DISTANCE-IN-BLUE-MIMOSA.md)

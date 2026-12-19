@@ -13,3 +13,7 @@ A church family groups churches with a shared tradition, such as Anglican or Met
 ## See also
 
 - [Christianity](09-CHRISTIANITY.md)
+
+## Related Methodist history and practice
+
+- [The Methodist Union of 1932](THE-METHODIST-UNION-OF-1932.md)

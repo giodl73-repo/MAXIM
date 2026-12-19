@@ -11,3 +11,7 @@ A food exposed to air more humid than its equilibrium condition can gain moistur
 ## See also
 
 - [Salt Curing and Water Activity](10-SALT-CURING-AND-WATER-ACTIVITY.md)
+
+## Related food preservation
+
+- [Reading moisture sorption curves for dried fruit](../food-plants/READING-MOISTURE-SORPTION-CURVES-FOR-DRIED-FRUIT.md)

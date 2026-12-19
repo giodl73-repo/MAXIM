@@ -13,3 +13,7 @@ Augustine also asks whether an initial good choice earns the grace that follows.
 ## See also
 
 - [Christianity](09-CHRISTIANITY.md)
+
+## Related Christian theology
+
+- [Grace in Augustine and Pelagius](GRACE-IN-AUGUSTINE-AND-PELAGIUS.md)

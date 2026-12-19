@@ -15,3 +15,7 @@ In the Song period, Zhu Xi selected and commented on the *Analects*, *Mencius*, 
 - [Confucian ethics and ritual cultivation](../ethics/13-CONFUCIAN-ETHICS-AND-RITUAL-CULTIVATION.md)
 - [Mencius and moral judgment](26-MENCIUS-MORAL-JUDGMENT.md)
 - [Xunzi on ritual and human nature](25-XUNZI-RITUAL-HUMAN-NATURE.md)
+
+## Related philosophical traditions
+
+- [Moral cultivation in Zhu Xi](MORAL-CULTIVATION-IN-ZHU-XI.md)

@@ -316,3 +316,8 @@ See also [News agencies](16-NEWS-AGENCIES.md).
 See also [Editorial independence](17-EDITORIAL-INDEPENDENCE.md).
 
 See also [Opinion journalism](OPINION-JOURNALISM.md).
+
+## Related articles
+
+- [Verifying claims made at public meetings](VERIFYING-CLAIMS-MADE-AT-PUBLIC-MEETINGS.md)
+- [Tracking campaign promises in local journalism](TRACKING-CAMPAIGN-PROMISES-IN-LOCAL-JOURNALISM.md)

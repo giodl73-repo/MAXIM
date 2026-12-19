@@ -18,3 +18,8 @@ The concentration of early branches in Taiwan matters because a region can prese
 ## Related Language Coverage
 
 - [Papuan Languages](PAPUAN-LANGUAGES.md)
+
+## Related language reference articles
+
+- [Micronesian language relationships](MICRONESIAN-LANGUAGE-RELATIONSHIPS.md)
+- [Formosan languages](FORMOSAN-LANGUAGES.md)

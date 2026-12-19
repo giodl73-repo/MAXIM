@@ -447,3 +447,8 @@ Mahler: symphony as world — 60-90 minutes, multiple extra movements, expanded 
 **The second theme in recapitulation:** The defining characteristic of sonata form is that the second theme returns in the TONIC key (not the dominant). If the second theme doesn't come back in tonic, it's not a proper recapitulation.
 
 See also [Verse–chorus form in popular song](VERSE-CHORUS-FORM-IN-POPULAR-SONG.md).
+
+## Related articles
+
+- [Phrase elision in tonal music](PHRASE-ELISION-IN-TONAL-MUSIC.md)
+- [Phrase expansion in tonal music](PHRASE-EXPANSION-IN-TONAL-MUSIC.md)

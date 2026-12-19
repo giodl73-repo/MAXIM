@@ -11,3 +11,7 @@ Workers and families also created their own social and political institutions. T
 ## See also
 
 - [Historical geography](00-OVERVIEW.md)
+
+## Related articles
+
+- [Bolivian recruitment for Chilean nitrate towns](BOLIVIAN-RECRUITMENT-FOR-CHILEAN-NITRATE-TOWNS.md)

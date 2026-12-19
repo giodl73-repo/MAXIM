@@ -331,3 +331,7 @@ CONSERVATION TILLAGE SPECTRUM:
 - [California’s Central Valley Labor Settlements](../historical-geography/79-CENTRAL-VALLEY-LABOR-SETTLEMENTS.md)
 
 - [Community Seed Banks and Crop Diversity](11-COMMUNITY-SEED-BANKS-CROP-DIVERSITY.md)
+
+## Related crop and soil stewardship
+
+- [Pea and cereal mixtures for forage](PEA-AND-CEREAL-MIXTURES-FOR-FORAGE.md)

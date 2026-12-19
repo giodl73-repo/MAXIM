@@ -430,3 +430,7 @@ causal reasoning, or contextual knowledge at the level of an experienced infrast
 engineer. Best practice: AI identifies candidates for attention; engineer makes decisions.
 Especially in safety-critical decisions (bridge load ratings, dam safety), engineering
 judgment remains essential.
+
+## Related articles
+
+- [Interval metering in public buildings](INTERVAL-METERING-IN-PUBLIC-BUILDINGS.md)

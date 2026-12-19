@@ -61,3 +61,7 @@ See also [stagecraft](06-STAGECRAFT.md).
 - [Marionette Design and Staging](17-MARIONETTE-DESIGN-STAGING.md)
 
 - [Shadow Play Screens and Lighting](18-SHADOW-PLAY-SCREENS-LIGHTING.md)
+
+## Related articles
+
+- [Visible puppeteers in Bunraku](VISIBLE-PUPPETEERS-IN-BUNRAKU.md)

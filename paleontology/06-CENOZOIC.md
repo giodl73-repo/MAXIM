@@ -391,3 +391,9 @@ HOMO EVOLUTION:
 **The ice ages were not one continuous ice age**: There were 20+ glacial cycles in the Pleistocene. The "ice age" we commonly refer to is the last glaciation, which peaked 21,000 BP. Interglacials were warm (and sometimes warmer than today — Eemian Interglacial ~125,000 BP: ~1–2°C warmer, sea level ~6–9 m higher). We are currently in an interglacial (Holocene).
 
 **Neanderthals were not primitive brutes**: Neanderthals had brains as large as modern humans, used complex tools, buried their dead, used pigments, made jewelry (marine shells drilled and pigmented), and possibly had language. Their extinction ~40,000 BP coincides with modern human arrival in Europe. We interbred with them. They were a human species, not a subhuman precursor.
+
+## Related fossils and deep time
+
+- [Horse tooth wear and the spread of grasslands](HORSE-TOOTH-WEAR-AND-THE-SPREAD-OF-GRASSLANDS.md)
+- [The dwarf elephants of Pleistocene Sicily](THE-DWARF-ELEPHANTS-OF-PLEISTOCENE-SICILY.md)
+- [Fossil apes in the Rusinga Island forest](FOSSIL-APES-IN-THE-RUSINGA-ISLAND-FOREST.md)

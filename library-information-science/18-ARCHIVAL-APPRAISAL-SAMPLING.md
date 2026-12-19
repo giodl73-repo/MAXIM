@@ -23,3 +23,7 @@ Imagine a long series of applications filed by year. Selecting every tenth file 
 Record the scope and arrangement of the original series, the selection rule, and any records exempted from that rule. A future researcher can then identify what was sampled and what missing records might mean. This documentation is especially valuable when changes in filing or loss of records affected the sequence before the archive made its selection. [@r35SaaAppraisal] [@r35SaaSample]
 
 See also [finding aids for community archives](15-FINDING-AIDS-COMMUNITY-ARCHIVES.md).
+
+## Related articles
+
+- [Role-based appraisal of government electronic messages](ROLE-BASED-APPRAISAL-OF-GOVERNMENT-ELECTRONIC-MESSAGES.md)

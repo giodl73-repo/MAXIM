@@ -46,3 +46,7 @@ The formula usually applies to a specified set of revenues and costs. Start by c
 - [Childcare Markets and Public Provision](16-CHILDCARE-MARKETS-PUBLIC-PROVISION.md) compares funding and access in early childhood care.
 
 See also [School governance and local authorities](../public-administration/72-SCHOOL-GOVERNANCE-AND-LOCAL-AUTHORITIES.md).
+
+## Related articles
+
+- [How California counts pupils for supplemental school funding](HOW-CALIFORNIA-COUNTS-PUPILS-FOR-SUPPLEMENTAL-SCHOOL-FUNDING.md)

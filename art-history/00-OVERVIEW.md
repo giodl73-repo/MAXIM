@@ -508,3 +508,10 @@ See also [Art academies and public exhibitions](ART-ACADEMIES-AND-PUBLIC-EXHIBIT
 See also [The Bauhaus preliminary course and workshops](../architecture-history/THE-BAUHAUS-PRELIMINARY-COURSE-AND-WORKSHOPS.md).
 
 See also [The Ghent Altarpiece as a hinged polyptych](THE-GHENT-ALTARPIECE-AS-A-HINGED-POLYPTYCH.md).
+
+## Related articles
+
+- [Andrea Pozzo’s painted nave ceiling at Sant’Ignazio](ANDREA-POZZOS-PAINTED-NAVE-CEILING-AT-SANTIGNAZIO.md)
+- [Displaying Rothko’s Seagram paintings](DISPLAYING-ROTHKOS-SEAGRAM-PAINTINGS.md)
+- [Registration in color woodblock printing](REGISTRATION-IN-COLOR-WOODBLOCK-PRINTING.md)
+- [Color through stencils in pochoir prints](COLOR-THROUGH-STENCILS-IN-POCHOIR-PRINTS.md)

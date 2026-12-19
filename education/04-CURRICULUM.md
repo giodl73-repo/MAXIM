@@ -488,3 +488,7 @@ Every school transmits values through its structure and culture -- the hidden cu
 ## Further reading in MAXIM
 
 - [Language-of-Instruction Policy in Multilingual Schools](15-LANGUAGE-INSTRUCTION-MULTILINGUAL-SCHOOLS.md)
+
+## Related articles
+
+- [Teaching measurement in primary school](TEACHING-MEASUREMENT-IN-PRIMARY-SCHOOL.md)

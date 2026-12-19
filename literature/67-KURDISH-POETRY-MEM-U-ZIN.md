@@ -38,3 +38,7 @@ An oral telling preserves a version associated with a teller or collector. A pri
 
 - [Kurdish Literary Standards and Script Variation](../world-languages/35-KURDISH-LITERARY-STANDARDS-SCRIPT-VARIATION.md) explains the language and writing contexts in which editions circulate.
 - [Georgian Poetry and the Courtly Epic](65-GEORGIAN-POETRY-COURTLY-EPIC.md) examines another verse narrative built around love and obligations at court.
+
+## Related language reference articles
+
+- [Faqiyê Teyran and Kurdish narrative couplets](FAQIYE-TEYRAN-AND-KURDISH-NARRATIVE-COUPLETS.md)

@@ -51,3 +51,7 @@ See also [public records and administrative transparency](03-PUBLIC-RECORDS-TRAN
 - Find who controls methodology and release timing.
 - Identify the series and publication vintage being compared.
 - Match any revision to a documented adjustment, correction, or method change.
+
+## Related articles
+
+- [Revisions and vintages in official statistics](../statistics-applied/REVISIONS-AND-VINTAGES-IN-OFFICIAL-STATISTICS.md)

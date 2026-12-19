@@ -21,3 +21,7 @@ One volume may record daily marks, while another groups entries by weeks or list
 ## State what survives
 
 Record the school, date, volume, and any gaps or access restrictions. An apparent rise or fall in attendance can reflect a recording change or incomplete survival. Using logbooks, local records, and the register together gives separate evidence about conditions, policy, and recorded attendance. [@r35TnaSchools]
+
+## Related education articles
+
+- [Return to school after a health-related absence](RETURN-TO-SCHOOL-AFTER-A-HEALTH-RELATED-ABSENCE.md)

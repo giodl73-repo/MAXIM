@@ -327,3 +327,7 @@ Spectrograms of birdsong are short-time Fourier transforms (STFT) — exactly th
 **Song template**: The template is not just "hear song -> output song." Deafened birds develop abnormal songs even if they heard normal songs before deafening. The template must be maintained by ongoing auditory feedback (self-monitoring). Deafening after crystallization gradually degrades song in species that don't have annual re-learning.
 
 **Syrinx vs larynx**: Birds have a syrinx; humans have a larynx. Different anatomical position (bronchial junction vs top of trachea) and different developmental origin. The syrinx has two independent halves; the larynx doesn't. This is why birds can produce polyphonic sounds and humans cannot.
+
+## Related bird biology
+
+- [How social tutors shape zebra finch song learning](../zoology/HOW-SOCIAL-TUTORS-SHAPE-ZEBRA-FINCH-SONG-LEARNING.md)

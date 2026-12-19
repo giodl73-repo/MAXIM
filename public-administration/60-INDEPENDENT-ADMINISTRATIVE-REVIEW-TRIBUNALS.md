@@ -14,3 +14,7 @@ Tribunals may need a mix of legal and subject-specific expertise. The Australian
 
 - [Administrative Appeals Standards](17-ADMINISTRATIVE-APPEALS-STANDARDS.md)
 - [Administrative Appeals in Benefit Programs](47-ADMINISTRATIVE-APPEALS-IN-BENEFIT-PROGRAMS.md)
+
+## Related articles
+
+- [Appeals on points of law from the First-tier Tribunal](../law/APPEALS-ON-POINTS-OF-LAW-FROM-THE-FIRST-TIER-TRIBUNAL.md)

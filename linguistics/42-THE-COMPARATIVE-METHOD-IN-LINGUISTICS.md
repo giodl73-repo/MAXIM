@@ -22,3 +22,7 @@ The table alone leaves other explanations open. If A and C share a more recent a
 
 - [Language relatedness](35-LANGUAGE-RELATEDNESS.md)
 - [Historical Linguistics — Language Change](06-HISTORICAL-LINGUISTICS.md)
+
+## Related language reference articles
+
+- [Jê languages](../world-languages/JE-LANGUAGES.md)

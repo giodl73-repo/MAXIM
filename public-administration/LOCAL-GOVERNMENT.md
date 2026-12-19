@@ -17,3 +17,7 @@ Ontario's guide for municipal councillors distinguishes legally required service
 See also [Municipal councils and executives](49-MUNICIPAL-COUNCILS-AND-EXECUTIVES.md).
 
 See also [Public service delivery in remote regions](67-PUBLIC-SERVICES-IN-REMOTE-REGIONS.md).
+
+## Related articles
+
+- [Street closures for local special events](STREET-CLOSURES-FOR-LOCAL-SPECIAL-EVENTS.md)

@@ -14,3 +14,7 @@ Hmongic and Mienic communities are distributed across multiple countries. Migrat
 
 - [Linguistic Typology](../linguistics/10-LINGUISTIC-TYPOLOGY.md)
 - [Tone Sandhi and Phrase Boundaries](../linguistics/27-TONE-SANDHI-AND-PHRASE-BOUNDARIES.md)
+
+## Related language reference articles
+
+- [Tone development in Hmongic languages](TONE-DEVELOPMENT-IN-HMONGIC-LANGUAGES.md)

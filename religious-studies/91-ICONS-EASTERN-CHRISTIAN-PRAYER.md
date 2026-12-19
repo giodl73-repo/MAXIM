@@ -25,3 +25,7 @@ The Seventh Ecumenical Council is an important reference in Orthodox accounts of
 See also [Eastern Orthodox Christianity and conciliar authority](25-EASTERN-ORTHODOX-CONCILIAR-AUTHORITY.md).
 
 See also [Icon Veneration at the Second Council of Nicaea](ICON-VENERATION-AT-THE-SECOND-COUNCIL-OF-NICAEA.md).
+
+## Related Christian theology
+
+- [Theosis in Eastern Orthodox theology](THEOSIS-IN-EASTERN-ORTHODOX-THEOLOGY.md)

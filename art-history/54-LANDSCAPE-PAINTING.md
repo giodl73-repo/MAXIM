@@ -14,3 +14,7 @@ In Jacob van Ruisdael's *Wheat Fields*, cultivated ground and a broad sky share 
 
 - [Painting genres](55-PAINTING-GENRES.md)
 - [04 — Baroque and Rococo](04-BAROQUE-ROCOCO.md)
+
+## Related articles
+
+- [Peder Balke’s Norwegian coastal painting](PEDER-BALKES-NORWEGIAN-COASTAL-PAINTING.md)

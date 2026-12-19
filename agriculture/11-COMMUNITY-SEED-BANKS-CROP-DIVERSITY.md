@@ -45,3 +45,7 @@ Community Seed Bank Nepal describes a network devoted to conservation and use on
 ## See also
 
 - [Loan rules in community seed banks](../sociology/LOAN-RULES-IN-COMMUNITY-SEED-BANKS.md)
+
+## Related crop and soil stewardship
+
+- [On-farm seed saving and crop diversity](ON-FARM-SEED-SAVING-AND-CROP-DIVERSITY.md)

@@ -47,3 +47,7 @@ See also [Senegalese fiction in French](SENEGALESE-FICTION-IN-FRENCH.md).
 ## Related Literary Traditions
 
 - [Buur Tilleen and the Wolof Novel](BUUR-TILLEEN-AND-THE-WOLOF-NOVEL.md)
+
+## Related language reference articles
+
+- [Wolof Ajami poetry and Sëriñ Mbay Jaxate](WOLOF-AJAMI-POETRY-AND-SERIN-MBAY-JAXATE.md)

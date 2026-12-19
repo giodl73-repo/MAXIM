@@ -42,3 +42,7 @@ See also [Modern Burmese short fiction](MODERN-BURMESE-SHORT-FICTION.md).
 ## Related Literary Traditions
 
 - [Burmese Pyo Poetry](BURMESE-PYO-POETRY.md)
+
+## Related language reference articles
+
+- [Burmese stage plays in nineteenth-century print](BURMESE-STAGE-PLAYS-IN-NINETEENTH-CENTURY-PRINT.md)

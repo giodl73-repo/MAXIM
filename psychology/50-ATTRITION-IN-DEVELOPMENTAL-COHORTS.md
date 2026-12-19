@@ -11,3 +11,7 @@ A prevalence estimate can change if the people still participating differ from t
 ## See also
 
 - [Within-Person Designs](40-WITHIN-PERSON-DESIGNS.md)
+
+## Related lifespan development
+
+- [The Dunedin Study and developmental trajectories](THE-DUNEDIN-STUDY-AND-DEVELOPMENTAL-TRAJECTORIES.md)

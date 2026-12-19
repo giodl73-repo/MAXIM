@@ -327,3 +327,14 @@ AGRICULTURAL SIGNIFICANCE:
 **Self-incompatibility prevents inbreeding.** Many plants have molecular systems that reject self-pollen (or pollen from close relatives). This is why you often need two apple cultivars to get good fruit set — the trees can't pollinate themselves.
 
 **"Fruit" is not what you think it is.** A pea pod is a fruit (seed-bearing structure from ovary). A strawberry is not (receptacle tissue with seeds on surface). A pine cone is neither (gymnosperm — no ovary enclosing seeds). The botanical definition is strict; the culinary definition is loose.
+
+## Related plant structure and development
+
+- [Why floral meristems stop producing organs](WHY-FLORAL-MERISTEMS-STOP-PRODUCING-ORGANS.md)
+- [How the ovule integuments become a seed coat](HOW-THE-OVULE-INTEGUMENTS-BECOME-A-SEED-COAT.md)
+- [Pollen recognition at a Brassica stigma](POLLEN-RECOGNITION-AT-A-BRASSICA-STIGMA.md)
+- [Why some apomictic seeds still require pollen](WHY-SOME-APOMICTIC-SEEDS-STILL-REQUIRE-POLLEN.md)
+
+## Related plant diversity
+
+- [Daisy flower heads and their pollinators](DAISY-FLOWER-HEADS-AND-THEIR-POLLINATORS.md)

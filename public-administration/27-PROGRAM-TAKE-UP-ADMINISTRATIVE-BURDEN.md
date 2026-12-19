@@ -37,3 +37,8 @@ See also [administrative appeals and standards of review](17-ADMINISTRATIVE-APPE
 [Disability Benefit Administration and Work Transitions](28-DISABILITY-BENEFIT-ADMINISTRATION-WORK-TRANSITIONS.md) follows changes in earnings and employment after enrollment.
 
 [Food Assistance Eligibility and Program Delivery](29-FOOD-ASSISTANCE-ELIGIBILITY-PROGRAM-DELIVERY.md) follows participation from application through benefit redemption.
+
+## Related articles
+
+- [Closing out U.S. Emergency Rental Assistance grants](CLOSING-OUT-U-S-EMERGENCY-RENTAL-ASSISTANCE-GRANTS.md)
+- [Renewing Medicaid eligibility from available records](RENEWING-MEDICAID-ELIGIBILITY-FROM-AVAILABLE-RECORDS.md)

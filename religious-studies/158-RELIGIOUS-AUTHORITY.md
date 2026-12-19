@@ -14,3 +14,7 @@ The comparison gives readers two questions to ask of a source. Who had standing 
 
 - [Icon Veneration at the Second Council of Nicaea](ICON-VENERATION-AT-THE-SECOND-COUNCIL-OF-NICAEA.md)
 - [Sunni Schools of Jurisprudence and Teaching Lineages](45-SUNNI-JURISPRUDENCE-TEACHING-LINEAGES.md)
+
+## Related religious practice
+
+- [Reading Scripture in late medieval England](READING-SCRIPTURE-IN-LATE-MEDIEVAL-ENGLAND.md)

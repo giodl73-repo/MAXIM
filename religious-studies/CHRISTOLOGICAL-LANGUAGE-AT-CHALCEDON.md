@@ -11,3 +11,7 @@ The council’s record also describes its reception of earlier texts, including 
 ## See also
 
 - [Church Councils and the Reception of Rulings](85-CHURCH-COUNCILS-RECEPTION.md)
+
+## Related Christian theology
+
+- [The language of suffering in Cyril of Alexandria](THE-LANGUAGE-OF-SUFFERING-IN-CYRIL-OF-ALEXANDRIA.md)

@@ -14,3 +14,7 @@ A format that is usable today may become difficult to open or maintain. The US N
 
 - [Archives and Preservation](06-ARCHIVES-AND-PRESERVATION.md)
 - [Records in Government Information Systems](39-RECORDS-IN-GOVERNMENT-INFORMATION-SYSTEMS.md)
+
+## Related articles
+
+- [Transfer of permanent electronic records to the U.S. National Archives](TRANSFER-OF-PERMANENT-ELECTRONIC-RECORDS-TO-THE-U-S-NATIONAL-ARCHIVES.md)

@@ -11,3 +11,7 @@ A synod record can give two kinds of evidence about this organization. Its canon
 ## See also
 
 - [Syriac Christianity and Eastward Transmission](38-SYRIAC-CHRISTIANITY-EASTWARD-TRANSMISSION.md)
+
+## Related Christian history
+
+- [Timothy I and al-Mahdi in Abbasid Baghdad](TIMOTHY-I-AND-AL-MAHDI-IN-ABBASID-BAGHDAD.md)

@@ -14,3 +14,8 @@ Rehearsal can test a staging choice from different seats and at full speaking pa
 - [Brecht’s 1949 Berlin staging of Mother Courage](BRECHTS-1949-BERLIN-STAGING-OF-MOTHER-COURAGE.md)
 
 See also [Theatre audiences](THEATRE-AUDIENCES.md).
+
+## Related articles
+
+- [Opera staging from piano rehearsal to dress rehearsal](OPERA-STAGING-FROM-PIANO-REHEARSAL-TO-DRESS-REHEARSAL.md)
+- [Adaptable staging on the First Encounters tour](ADAPTABLE-STAGING-ON-THE-FIRST-ENCOUNTERS-TOUR.md)

@@ -11,3 +11,7 @@ A chronology can record the caption as written, its level of precision, and the 
 ## See also
 
 - [Photography](00-OVERVIEW.md)
+
+## Related articles
+
+- [The Scurlock family photograph album](THE-SCURLOCK-FAMILY-PHOTOGRAPH-ALBUM.md)

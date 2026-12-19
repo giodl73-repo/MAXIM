@@ -352,3 +352,7 @@ Background blur amount is a function of aperture, focal length, focus distance, 
 
 **f-stop isn't the only factor in exposure**
 Equivalent exposures: f/2.8 at 1/250s at ISO 400 = f/4 at 1/125s at ISO 400 = f/2.8 at 1/500s at ISO 800. All these produce the same total light exposure but have very different DoF, motion blur, and noise properties. Exposure is the sum; each triangle vertex trades against the others.
+
+## Related articles
+
+- [Lens rise in architectural photography](LENS-RISE-IN-ARCHITECTURAL-PHOTOGRAPHY.md)

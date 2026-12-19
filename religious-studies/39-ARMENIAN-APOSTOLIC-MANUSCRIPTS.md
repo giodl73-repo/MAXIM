@@ -45,3 +45,7 @@ The Gospel book that T‘oros Roslin made in 1262 at Hromkla in Armenian Cilicia
 See also [Oriental Orthodox liturgical families](26-ORIENTAL-ORTHODOX-LITURGICAL-FAMILIES.md).
 
 See also [Haghpat and Sanahin as Monastic Institutions](HAGHPAT-AND-SANAHIN-AS-MONASTIC-INSTITUTIONS.md).
+
+## Related Christian history
+
+- [The two catholicosates of the Armenian Apostolic Church](THE-TWO-CATHOLICOSATES-OF-THE-ARMENIAN-APOSTOLIC-CHURCH.md)

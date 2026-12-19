@@ -51,3 +51,8 @@ Use the boundary map and admissions rules for the relevant year and grade. Compa
 See also [School District Consolidation and Access](21-DISTRICT-CONSOLIDATION-SCHOOL-ACCESS.md).
 
 See also [The U.S. School Attendance Boundary Survey](28-US-SCHOOL-ATTENDANCE-BOUNDARY-SURVEY.md).
+
+## Related education articles
+
+- [School attendance boundary changes](SCHOOL-ATTENDANCE-BOUNDARY-CHANGES.md)
+- [Student transfers and school records](STUDENT-TRANSFERS-AND-SCHOOL-RECORDS.md)

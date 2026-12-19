@@ -14,3 +14,7 @@ A composition can be studied as written literature and in relation to its use in
 
 - [Poetry in Oral Performance](POETRY-IN-ORAL-PERFORMANCE.md)
 - [Early Armenian Translation](EARLY-ARMENIAN-TRANSLATION.md)
+
+## Related language reference articles
+
+- [Mary and Joseph in Syriac dialogue poetry](MARY-AND-JOSEPH-IN-SYRIAC-DIALOGUE-POETRY.md)

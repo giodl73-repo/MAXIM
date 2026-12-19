@@ -14,3 +14,7 @@ A finding aid can show the date coverage, arrangement, and scope of records at a
 
 - [Archives and preservation](06-ARCHIVES-AND-PRESERVATION.md)
 - [Finding aids for community archives](15-FINDING-AIDS-COMMUNITY-ARCHIVES.md)
+
+## Related articles
+
+- [Digitization priorities in Chronicling America](DIGITIZATION-PRIORITIES-IN-CHRONICLING-AMERICA.md)

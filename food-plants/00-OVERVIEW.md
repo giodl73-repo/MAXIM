@@ -255,3 +255,8 @@ Modern plant breeders and CGIAR institutes maintain **germplasm banks** (seed ba
 **F1 hybrid seeds ≠ GMO.** F1 hybrids are conventional crosses between inbred lines — no genetic engineering. The "farmer can't save seeds" issue applies to both F1 hybrids and GM crops, but for different reasons (F1 = genetic degradation in F2 generation; GM = IP/legal constraints).
 
 **Organic ≠ non-GMO ≠ heirloom.** Three independent axes. Organic = production method. Non-GMO = no recombinant DNA. Heirloom = open-pollinated variety predating ~1951 (F1 hybrid era). A plant can be any combination.
+
+## Related food preservation
+
+- [Oxidative rancidity in edible plant oils](OXIDATIVE-RANCIDITY-IN-EDIBLE-PLANT-OILS.md)
+- [Why crisp cereal softens next to dried fruit](WHY-CRISP-CEREAL-SOFTENS-NEXT-TO-DRIED-FRUIT.md)

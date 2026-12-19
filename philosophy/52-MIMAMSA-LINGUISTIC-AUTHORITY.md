@@ -25,3 +25,7 @@ Classical discussions distinguish accounts in which words first convey individua
 See also [Nyāya accounts of inference](41-NYAYA-INFERENCE.md) and [philosophy of testimony](12-PHILOSOPHY-OF-TESTIMONY.md).
 
 See also [Jain Perspectivism and Conditional Predication](59-JAIN-PERSPECTIVISM-CONDITIONAL-PREDICATION.md).
+
+## Related philosophical traditions
+
+- [Injunction and praise in Mīmāṃsā interpretation](INJUNCTION-AND-PRAISE-IN-MIMAMSA-INTERPRETATION.md)

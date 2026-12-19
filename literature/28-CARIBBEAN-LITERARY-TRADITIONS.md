@@ -50,3 +50,7 @@ See also [Spanish American literary traditions](15-SPANISH-AMERICAN-LITERARY-TRA
 - Identify the voice, language, and geographic reference in the passage.
 - Compare the roles of migration, return, and place across texts.
 - Check how performance and translation alter access to the work.
+
+## Related language reference articles
+
+- [A shared boat in Ana Lydia Vega’s Encancaranublado](A-SHARED-BOAT-IN-ANA-LYDIA-VEGAS-ENCANCARANUBLADO.md)

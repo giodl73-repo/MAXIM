@@ -14,3 +14,7 @@ In Book I of the *Masnavi*, read in Reynold A. Nicholson's translation, a reed t
 
 - [18 — Persian Literary Traditions](18-PERSIAN-LITERARY-TRADITIONS.md)
 - [Literary allegory](221-LITERARY-ALLEGORY.md)
+
+## Related language reference articles
+
+- [The elephant in the dark in Rumi’s Masnavi](THE-ELEPHANT-IN-THE-DARK-IN-RUMIS-MASNAVI.md)

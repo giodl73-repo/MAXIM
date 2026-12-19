@@ -48,3 +48,7 @@ See also [Christianity](09-CHRISTIANITY.md).
 - Distinguish a stated rule from the record of a meeting in practice.
 
 See also [Methodist Circuits and Itinerant Preaching](METHODIST-CIRCUITS-AND-ITINERANT-PREACHING.md).
+
+## Related Methodist history and practice
+
+- [Methodist class tickets as records of membership](METHODIST-CLASS-TICKETS-AS-RECORDS-OF-MEMBERSHIP.md)

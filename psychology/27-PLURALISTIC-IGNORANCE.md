@@ -25,3 +25,7 @@ Silence at a meeting may be interpreted as agreement, even if several participan
 See also [group polarization and information exchange](24-GROUP-POLARIZATION.md).
 
 See also [Social Comparison and Reference Groups](31-SOCIAL-COMPARISON-REFERENCE-GROUPS.md).
+
+## Related social psychology
+
+- [The false consensus effect](THE-FALSE-CONSENSUS-EFFECT.md)

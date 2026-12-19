@@ -566,3 +566,7 @@ The Hippocratic emphasis on prognosis (predict the course) over diagnosis (class
 **Ptolemy's model was genuinely useful.** It was used for navigation, calendars, and astrology for 1400 years. Its replacement by Copernicus was not because it was "wrong" in any obvious practical sense — the Ptolemaic model predicted positions as well as early Copernican models.
 
 **The Alexandrian library was not simply "burned."** The library declined over centuries. Julius Caesar's fire in 48 BCE was a warehouse fire, not the library. The main scholarly institution declined under Aurelian (~270 CE) and then Theophilus (~390 CE). One incident doesn't explain the end of Alexandrian science.
+
+## Related philosophical traditions
+
+- [Aristotle’s natural philosophy in the medieval Paris curriculum](../philosophy/ARISTOTLES-NATURAL-PHILOSOPHY-IN-THE-MEDIEVAL-PARIS-CURRICULUM.md)

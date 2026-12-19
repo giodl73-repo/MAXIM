@@ -13,3 +13,7 @@ A reader comparing emergencies should look at the source of authority, the scope
 ## See also
 
 - [Legislative Sunset Review](56-LEGISLATIVE-SUNSET-REVIEW.md)
+
+## Related articles
+
+- [Parliamentary confirmation under Canada’s Emergencies Act](../law/PARLIAMENTARY-CONFIRMATION-UNDER-CANADAS-EMERGENCIES-ACT.md)

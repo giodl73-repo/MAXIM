@@ -54,3 +54,7 @@ See also [Persian literary traditions](18-PERSIAN-LITERARY-TRADITIONS.md).
 ## Related encyclopedia entries
 
 - [Uyghur Poetry and Manuscript Circulation](45-UYGHUR-POETRY-MANUSCRIPT-CIRCULATION.md)
+
+## Related language reference articles
+
+- [Nizami and Fuzuli’s versions of Layla and Majnun](NIZAMI-AND-FUZULIS-VERSIONS-OF-LAYLA-AND-MAJNUN.md)

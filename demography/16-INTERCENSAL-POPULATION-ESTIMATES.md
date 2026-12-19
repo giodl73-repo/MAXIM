@@ -11,3 +11,7 @@ This matters when a population estimate serves as the denominator for a historic
 ## See also
 
 - [Demography](00-OVERVIEW.md)
+
+## Related articles
+
+- [The error of closure in population estimates](../statistics-applied/THE-ERROR-OF-CLOSURE-IN-POPULATION-ESTIMATES.md)

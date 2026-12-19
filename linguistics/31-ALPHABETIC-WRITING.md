@@ -14,3 +14,7 @@ Spelling can preserve conventions from a time when words were pronounced differe
 
 - [Phonetic transcription of speech sounds](37-PHONETIC-TRANSCRIPTION-OF-SPEECH-SOUNDS.md)
 - [01 — Writing Systems: From Marks to Alphabet](../typography/01-WRITING-SYSTEMS.md)
+
+## Related language reference articles
+
+- [How Arabic and Hebrew mark short vowels](HOW-ARABIC-AND-HEBREW-MARK-SHORT-VOWELS.md)

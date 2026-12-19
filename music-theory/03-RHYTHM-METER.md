@@ -400,3 +400,7 @@ See [West African Drum Ensembles and Timeline Patterns](13-WEST-AFRICAN-DRUM-ENS
 ## See also
 
 - [Gong cycles in Javanese gamelan](GONG-CYCLES-IN-JAVANESE-GAMELAN.md)
+
+## Related articles
+
+- [Changing meter and expectations of the downbeat](CHANGING-METER-AND-EXPECTATIONS-OF-THE-DOWNBEAT.md)

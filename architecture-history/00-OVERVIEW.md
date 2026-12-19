@@ -452,3 +452,13 @@ See also [Housing typologies in architectural history](HOUSING-TYPOLOGIES-IN-ARC
 See also [South Asian temple architecture](SOUTH-ASIAN-TEMPLE-ARCHITECTURE.md).
 
 See also [Chinese garden design](CHINESE-GARDEN-DESIGN.md).
+
+## Related articles
+
+- [Covered market pavilions at Les Halles in Paris](COVERED-MARKET-PAVILIONS-AT-LES-HALLES-IN-PARIS.md)
+- [St Pancras station as a railway entrance to London](ST-PANCRAS-STATION-AS-A-RAILWAY-ENTRANCE-TO-LONDON.md)
+- [Manchester’s Victoria Baths and municipal bathing](MANCHESTERS-VICTORIA-BATHS-AND-MUNICIPAL-BATHING.md)
+- [CLASP prefabrication at Chilwell Lower School](CLASP-PREFABRICATION-AT-CHILWELL-LOWER-SCHOOL.md)
+- [Appliance bays and crew accommodation at Lambeth Fire Station](APPLIANCE-BAYS-AND-CREW-ACCOMMODATION-AT-LAMBETH-FIRE-STATION.md)
+- [Shade and airflow in Tropical Modernist schools](SHADE-AND-AIRFLOW-IN-TROPICAL-MODERNIST-SCHOOLS.md)
+- [Escalators and circulation in department stores](ESCALATORS-AND-CIRCULATION-IN-DEPARTMENT-STORES.md)

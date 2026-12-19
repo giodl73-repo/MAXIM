@@ -16,3 +16,7 @@ A map of a pronunciation can be placed next to a map of a regional word. Their p
 - [Sociolinguistics](08-SOCIOLINGUISTICS.md)
 - [Dialect Continua](DIALECT-CONTINUA.md)
 - [Isoglosses in Dialect Geography](ISOGLOSSES-IN-DIALECT-GEOGRAPHY.md)
+
+## Related language reference articles
+
+- [Nivkh varieties](../world-languages/NIVKH-VARIETIES.md)

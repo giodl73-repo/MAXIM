@@ -39,3 +39,7 @@ A manuscript image shows the surviving arrangement of leaves and writing. To stu
 See also [Sinhala chronicle and narrative traditions](54-SINHALA-CHRONICLE-NARRATIVE-TRADITIONS.md).
 
 [Burmese court poetry and modern fiction](58-BURMESE-COURT-POETRY-MODERN-FICTION.md) compares evidence from manuscript copies and printed novels.
+
+## Related language reference articles
+
+- [The Lao epic of Sinxay in modern editions](THE-LAO-EPIC-OF-SINXAY-IN-MODERN-EDITIONS.md)

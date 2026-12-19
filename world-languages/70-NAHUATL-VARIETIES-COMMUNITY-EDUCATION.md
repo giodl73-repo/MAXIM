@@ -25,3 +25,7 @@ School materials can teach an established spelling convention, introduce a local
 See also [Nahuatl song collections and editorial transmission](../literature/78-NAHUATL-SONG-COLLECTIONS-EDITORIAL-TRANSMISSION.md).
 
 See also [Nahuatl Loanwords in Mexican Spanish](114-NAHUATL-LOANWORDS-IN-MEXICAN-SPANISH.md).
+
+## Related language reference articles
+
+- [Uto-Aztecan languages](UTO-AZTECAN-LANGUAGES.md)

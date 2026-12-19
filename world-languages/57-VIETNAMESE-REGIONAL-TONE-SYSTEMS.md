@@ -37,3 +37,7 @@ Use words written with *hỏi* and *ngã* in comparable syllables and record spe
 
 - [Other Asian Languages](12-OTHER-ASIAN.md)
 - [Lao Orthography and Cross-Border Variation](56-LAO-ORTHOGRAPHY-CROSS-BORDER-VARIATION.md)
+
+## Related language reference articles
+
+- [Tone marks in Vietnamese spelling](../linguistics/TONE-MARKS-IN-VIETNAMESE-SPELLING.md)

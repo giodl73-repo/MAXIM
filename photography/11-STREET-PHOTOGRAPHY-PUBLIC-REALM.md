@@ -56,3 +56,7 @@ See also [photographic books](10-PHOTOGRAPHIC-BOOKS.md).
 ## Further reading in MAXIM
 
 - [Panoramic Photography and Urban Representation](13-PANORAMIC-PHOTOGRAPHY-URBAN-REPRESENTATION.md)
+
+## Related articles
+
+- [New York City tax photographs and street records](NEW-YORK-CITY-TAX-PHOTOGRAPHS-AND-STREET-RECORDS.md)

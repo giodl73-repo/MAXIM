@@ -43,3 +43,11 @@ See also [Christianity](09-CHRISTIANITY.md).
 - Use local records to support a claim about who participated and when.
 
 See also [The Catechumenate and Adult Baptism](150-CATECHUMENATE-AND-ADULT-BAPTISM.md).
+
+## Related Christian theology
+
+- [Resurrection in First Corinthians](RESURRECTION-IN-FIRST-CORINTHIANS.md)
+
+## Related Christian history
+
+- [Anastasius of Sinai and Christian practice under the Umayyads](ANASTASIUS-OF-SINAI-AND-CHRISTIAN-PRACTICE-UNDER-THE-UMAYYADS.md)

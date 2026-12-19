@@ -13,3 +13,7 @@ A shared change in family resources or school support could affect several domai
 ## See also
 
 - [Lifespan Development](08-LIFESPAN-DEVELOPMENT.md)
+
+## Related lifespan development
+
+- [Continuity when behavior changes with age](CONTINUITY-WHEN-BEHAVIOR-CHANGES-WITH-AGE.md)

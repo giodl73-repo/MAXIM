@@ -18,3 +18,7 @@ A customary role can also contain expectations that should be questioned. An ins
 
 - [Moral Status and Relational Accounts](MORAL-STATUS-AND-RELATIONAL-ACCOUNTS.md)
 - [The Ethics of Accommodation](THE-ETHICS-OF-ACCOMMODATION.md)
+
+## Related ethics articles
+
+- [Conscience and the UK Civil Service Code](../ethics/CONSCIENCE-AND-THE-UK-CIVIL-SERVICE-CODE.md)

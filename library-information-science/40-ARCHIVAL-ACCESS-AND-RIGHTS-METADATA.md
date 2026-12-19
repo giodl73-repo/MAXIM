@@ -13,3 +13,7 @@ Standardized rights statements give aggregators a consistent way to display know
 ## See also
 
 - [Oral History Consent Records](ORAL-HISTORY-CONSENT-RECORDS.md)
+
+## Related articles
+
+- [Closure and opening dates for transferred public records](CLOSURE-AND-OPENING-DATES-FOR-TRANSFERRED-PUBLIC-RECORDS.md)

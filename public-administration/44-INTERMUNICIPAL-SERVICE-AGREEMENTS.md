@@ -11,3 +11,8 @@ For a recurring service such as sweeping, a city records index can establish tha
 ## See also
 
 - [Special-Purpose Districts and Accountability](42-SPECIAL-PURPOSE-DISTRICTS.md)
+
+## Related articles
+
+- [Countywide shared services planning in New York](COUNTYWIDE-SHARED-SERVICES-PLANNING-IN-NEW-YORK.md)
+- [Public service delivery agreements](PUBLIC-SERVICE-DELIVERY-AGREEMENTS.md)

@@ -293,3 +293,8 @@ See also [Cataloging in publication](33-CATALOGING-IN-PUBLICATION.md).
 See also [Subject headings](35-SUBJECT-HEADINGS.md) and [School libraries](36-SCHOOL-LIBRARIES.md).
 
 See also [Library of Congress Classification](37-LIBRARY-OF-CONGRESS-CLASSIFICATION.md).
+
+## Related articles
+
+- [Evaluating public library collections](EVALUATING-PUBLIC-LIBRARY-COLLECTIONS.md)
+- [The Round Reading Room at the British Museum](../architecture-history/THE-ROUND-READING-ROOM-AT-THE-BRITISH-MUSEUM.md)

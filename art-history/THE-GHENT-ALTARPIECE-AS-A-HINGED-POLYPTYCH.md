@@ -17,3 +17,8 @@ Conservators documented the exterior, the open lower register and the open upper
 ## See also
 
 - [Sienese altarpiece predella panels](50-SIENESE-ALTARPIECE-PREDELLA-PANELS.md)
+
+## Related articles
+
+- [The Merode Triptych and its three-part composition](THE-MERODE-TRIPTYCH-AND-ITS-THREE-PART-COMPOSITION.md)
+- [Hinged frames on portable devotional paintings](HINGED-FRAMES-ON-PORTABLE-DEVOTIONAL-PAINTINGS.md)

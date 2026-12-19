@@ -11,3 +11,7 @@ Monitoring gives the school a record of what was done and when. Evidence of impl
 ## See also
 
 - [education](00-OVERVIEW.md)
+
+## Related articles
+
+- [Private school registration in New Zealand](PRIVATE-SCHOOL-REGISTRATION-IN-NEW-ZEALAND.md)

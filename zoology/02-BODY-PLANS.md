@@ -404,3 +404,9 @@ DEEP HOMOLOGY:
 **Radial echinoderm symmetry is secondary**: Adult echinoderms have pentaradial symmetry; their larvae are bilateral. Phylogenetically, echinoderms are within Bilateria (Deuterostomia). Their radial symmetry is a secondary evolutionary acquisition from a bilateral ancestor, NOT a primitive state.
 
 **Deep homology vs analogy**: Pax6 specifies eyes in both flies and vertebrates. Does this mean fly eyes and vertebrate eyes are homologous? Not necessarily — the eyes themselves may have evolved independently, both co-opting the same ancient regulatory gene. This is "deep homology" — conserved gene network, independently deployed morphology.
+
+## Related invertebrate diversity
+
+- [The planarian body and its branched gut](THE-PLANARIAN-BODY-AND-ITS-BRANCHED-GUT.md)
+- [Hydrostatic support in velvet worm legs](HYDROSTATIC-SUPPORT-IN-VELVET-WORM-LEGS.md)
+- [Spider silk glands and the making of a thread](SPIDER-SILK-GLANDS-AND-THE-MAKING-OF-A-THREAD.md)

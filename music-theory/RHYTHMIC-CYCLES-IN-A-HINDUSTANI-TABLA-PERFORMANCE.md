@@ -11,3 +11,7 @@ Keeping the hand pattern while listening helps track the cycle as a melodic phra
 ## See also
 
 - [Overview](00-OVERVIEW.md)
+
+## Related articles
+
+- [Bell timelines and rhythmic orientation](BELL-TIMELINES-AND-RHYTHMIC-ORIENTATION.md)

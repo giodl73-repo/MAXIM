@@ -295,3 +295,7 @@ See also [Carnival Bands and Procession Design in Trinidad](22-TRINIDAD-CARNIVAL
 See also [Opera houses and paying audiences](OPERA-HOUSES-AND-PAYING-AUDIENCES.md).
 
 See also [Musical theatre traditions](MUSICAL-THEATRE-TRADITIONS.md).
+
+## Related articles
+
+- [Rotating repertory at the Stratford Festival](ROTATING-REPERTORY-AT-THE-STRATFORD-FESTIVAL.md)

@@ -14,3 +14,7 @@ Wickramasinghe also wrote about Sinhala Buddhist narratives. Scholars have exami
 
 - [Sinhala Chronicle and Narrative Traditions](54-SINHALA-CHRONICLE-NARRATIVE-TRADITIONS.md)
 - [The Novel](04-THE-NOVEL.md)
+
+## Related language reference articles
+
+- [Siri Gunasinghe and Sinhala free verse](SIRI-GUNASINGHE-AND-SINHALA-FREE-VERSE.md)

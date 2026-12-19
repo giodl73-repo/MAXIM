@@ -58,3 +58,9 @@ See also [Street Photography and the Public Realm](11-STREET-PHOTOGRAPHY-PUBLIC-
 ## Further reading in MAXIM
 
 - [Photographic Contact Sheets and Editorial Selection](12-CONTACT-SHEETS-EDITORIAL-SELECTION.md)
+
+## Related articles
+
+- [Words and photographs in An American Exodus](WORDS-AND-PHOTOGRAPHS-IN-AN-AMERICAN-EXODUS.md)
+- [Sequencing photographs in The Family of Man](SEQUENCING-PHOTOGRAPHS-IN-THE-FAMILY-OF-MAN.md)
+- [Francis Frith’s photographs in Egypt and Palestine](FRANCIS-FRITHS-PHOTOGRAPHS-IN-EGYPT-AND-PALESTINE.md)

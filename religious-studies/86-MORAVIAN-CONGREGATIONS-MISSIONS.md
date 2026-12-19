@@ -25,3 +25,7 @@ The UNESCO grouping links Herrnhut with Bethlehem in Pennsylvania, Gracehill in 
 See also [Christianity](09-CHRISTIANITY.md).
 
 See also [Moravian Burial at Bethlehem’s God’s Acre](141-MORAVIAN-BURIAL-AT-BETHLEHEM.md).
+
+## Related Christian history
+
+- [Protestant conversion and enslavement in the early Atlantic](PROTESTANT-CONVERSION-AND-ENSLAVEMENT-IN-THE-EARLY-ATLANTIC.md)

@@ -14,3 +14,7 @@ Adding a genealogical branch for B and C would imply that they share an ancestor
 
 - [Language relatedness](35-LANGUAGE-RELATEDNESS.md)
 - [The comparative method in linguistics](42-THE-COMPARATIVE-METHOD-IN-LINGUISTICS.md)
+
+## Related language reference articles
+
+- [Calibrating dates for language divergence](../world-languages/CALIBRATING-DATES-FOR-LANGUAGE-DIVERGENCE.md)

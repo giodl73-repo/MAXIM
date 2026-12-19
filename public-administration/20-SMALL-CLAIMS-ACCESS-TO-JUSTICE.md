@@ -45,3 +45,7 @@ For a related civil procedure based on facilitated settlement, see [Mediation Pr
 - Look for evidence about the costs and barriers at each step.
 
 See also [Civil Legal Aid Eligibility](CIVIL-LEGAL-AID-ELIGIBILITY.md).
+
+## Related articles
+
+- [Small claims hearings in California](../law/SMALL-CLAIMS-HEARINGS-IN-CALIFORNIA.md)

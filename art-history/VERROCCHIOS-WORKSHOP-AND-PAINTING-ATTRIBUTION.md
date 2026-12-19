@@ -14,3 +14,7 @@ A catalogue title that names Verrocchio’s workshop tells the reader how secure
 
 - [03 — The Renaissance](03-RENAISSANCE.md)
 - [Underdrawing and infrared reflectography](UNDERDRAWING-AND-INFRARED-REFLECTOGRAPHY.md)
+
+## Related articles
+
+- [Reproductive prints after Rubens’s paintings](REPRODUCTIVE-PRINTS-AFTER-RUBENSS-PAINTINGS.md)

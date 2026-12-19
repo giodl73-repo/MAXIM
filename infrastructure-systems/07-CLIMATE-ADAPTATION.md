@@ -539,3 +539,8 @@ strategy for highly exposed assets. In some locations -- low-lying barrier islan
 floodplains -- the engineering cost of protection exceeds the value of what is being protected.
 Continued investment in protection without transition planning creates stranded assets and
 increases the eventual disruption. The political difficulty does not diminish the economic case.
+
+## Related articles
+
+- [Copenhagen cloudburst streets](COPENHAGEN-CLOUDBURST-STREETS.md)
+- [Flood diversion in the Tokyo metropolitan region](FLOOD-DIVERSION-IN-THE-TOKYO-METROPOLITAN-REGION.md)

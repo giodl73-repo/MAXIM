@@ -335,3 +335,8 @@ MOISTURE MOVEMENT:
 **"Old growth" ≠ just big trees.** Old-growth forest is defined by structural complexity: multiple canopy layers, standing dead trees (snags), fallen logs, and the fungal/soil ecosystem that comes with centuries of undisturbed succession. A big tree in a second-growth forest is not old-growth.
 
 **Cambium ≠ cambium layer visible on outside.** The vascular cambium is one cell thick, invisible to the naked eye, located between bark (phloem) and wood (xylem). The thin greenish layer under bark that smells like pine = sapwood + phloem, not the cambium itself.
+
+## Related plant structure and development
+
+- [Cambial initials and the two directions of wood anatomy](CAMBIAL-INITIALS-AND-THE-TWO-DIRECTIONS-OF-WOOD-ANATOMY.md)
+- [Apical dominance and the release of axillary buds](APICAL-DOMINANCE-AND-THE-RELEASE-OF-AXILLARY-BUDS.md)

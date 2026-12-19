@@ -13,3 +13,8 @@ An unfinished edge or an area of damage can expose the ground below the paint. S
 ## See also
 
 - [Colour and Oil Glazes in Titian’s Bacchus and Ariadne](46-TITIAN-COLOR-AND-OIL-GLAZES.md)
+
+## Related articles
+
+- [Oil painting on copper panels](OIL-PAINTING-ON-COPPER-PANELS.md)
+- [Glazes and scumbles in oil painting](GLAZES-AND-SCUMBLES-IN-OIL-PAINTING.md)

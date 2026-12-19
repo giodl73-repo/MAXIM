@@ -14,3 +14,8 @@ A chronicle can provide evidence about events and about how a participant unders
 
 - [Javanese Speech Levels and Social Context](../world-languages/59-JAVANESE-SPEECH-LEVELS-SOCIAL-CONTEXT.md)
 - [Literary Manuscript Finding Aids](../library-information-science/LITERARY-MANUSCRIPT-FINDING-AIDS.md)
+
+## Related language reference articles
+
+- [Singing and interpreting kakawin in Bali](SINGING-AND-INTERPRETING-KAKAWIN-IN-BALI.md)
+- [The fall of Majapahit in Babad Tanah Jawi](THE-FALL-OF-MAJAPAHIT-IN-BABAD-TANAH-JAWI.md)

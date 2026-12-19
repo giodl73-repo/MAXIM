@@ -11,3 +11,7 @@ The Commission describes recording the results of research in IATE and making va
 ## See also
 
 - [Translation](00-OVERVIEW.md)
+
+## Related language reference articles
+
+- [Revising translations of public-service documents](REVISING-TRANSLATIONS-OF-PUBLIC-SERVICE-DOCUMENTS.md)

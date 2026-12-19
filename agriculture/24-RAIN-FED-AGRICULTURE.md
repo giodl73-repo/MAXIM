@@ -14,3 +14,8 @@ Capturing runoff in a planting pit helps rain infiltrate where a crop can use it
 
 - [Irrigation — Water Delivery, Efficiency, Salinization](03-IRRIGATION.md)
 - [Soil conservation](22-SOIL-CONSERVATION.md)
+
+## Related crop and soil stewardship
+
+- [Rainfall timing in dryland pearl millet cultivation](RAINFALL-TIMING-IN-DRYLAND-PEARL-MILLET-CULTIVATION.md)
+- [Stay-green sorghum and water use before flowering](STAY-GREEN-SORGHUM-AND-WATER-USE-BEFORE-FLOWERING.md)

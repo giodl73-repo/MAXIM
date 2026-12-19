@@ -59,3 +59,11 @@ See also [The Greek Torah and the Letter of Aristeas](77-GREEK-TORAH-LETTER-OF-A
 See also [Masoretic Reading Traditions](89-MASORETIC-READING-TRADITIONS.md).
 
 See also [The Formation of the New Testament Canon](100-FORMATION-NEW-TESTAMENT-CANON.md).
+
+## Related New Testament studies
+
+- [How textual critics evaluate the ending of Mark](HOW-TEXTUAL-CRITICS-EVALUATE-THE-ENDING-OF-MARK.md)
+
+## Related Christian history
+
+- [The 1593 Manila catechism in Spanish, Tagalog and Baybayin](THE-1593-MANILA-CATECHISM-IN-SPANISH-TAGALOG-AND-BAYBAYIN.md)

@@ -13,3 +13,7 @@ Where pollinizer trees are placed affects whether insects moving among blossoms 
 ## See also
 
 - [Agriculture](00-OVERVIEW.md)
+
+## Related crop and soil stewardship
+
+- [Almond pollination in commercial orchards](ALMOND-POLLINATION-IN-COMMERCIAL-ORCHARDS.md)

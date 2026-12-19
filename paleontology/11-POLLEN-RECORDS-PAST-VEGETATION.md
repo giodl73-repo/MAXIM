@@ -40,3 +40,7 @@ If one type rises from 20 to 40 percent, it may have contributed more grains, or
 See also [paleoclimatology](10-PALEOCLIMATOLOGY.md) for how pollen compares with other climate proxies.
 
 See also [Pollen Source Areas in Lake Sediments](POLLEN-SOURCE-AREAS-IN-LAKE-SEDIMENTS.md).
+
+## Related fossils and deep time
+
+- [Linking dispersed fossil pollen to its parent plants](LINKING-DISPERSED-FOSSIL-POLLEN-TO-ITS-PARENT-PLANTS.md)

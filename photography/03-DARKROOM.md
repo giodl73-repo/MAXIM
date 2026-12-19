@@ -391,3 +391,8 @@ Adams developed the zone system as a framework for consistent creative vision �
 
 **Dodging and burning are additive, not magic**
 You can only work with what's in the negative. If shadow detail was never captured (negative too thin in shadows — underexposure), no amount of dodging will reveal it. If highlights blocked up (negative too dense — overexposure + overdevelopment), burning will only reveal what texture survived. The darkroom refines a well-exposed negative; it cannot rescue a fundamentally flawed one.
+
+## Related articles
+
+- [Contact printing and enlarging photographs](CONTACT-PRINTING-AND-ENLARGING-PHOTOGRAPHS.md)
+- [Tonal range in Ansel Adams’s black-and-white prints](TONAL-RANGE-IN-ANSEL-ADAMSS-BLACK-AND-WHITE-PRINTS.md)

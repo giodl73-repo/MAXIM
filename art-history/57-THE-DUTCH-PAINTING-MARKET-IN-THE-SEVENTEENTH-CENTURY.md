@@ -14,3 +14,7 @@ Household inventories and dealers' records show that history paintings circulate
 
 - [Painting genres](55-PAINTING-GENRES.md)
 - [Landscape painting](54-LANDSCAPE-PAINTING.md)
+
+## Related articles
+
+- [Domestic thresholds in Pieter de Hooch’s paintings](DOMESTIC-THRESHOLDS-IN-PIETER-DE-HOOCHS-PAINTINGS.md)

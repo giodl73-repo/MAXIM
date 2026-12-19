@@ -14,3 +14,7 @@ Yvonne Vera's *Nehanda* (1993) reimagines resistance to colonial rule in what is
 
 - [African literary traditions](12-AFRICAN-LITERARY-TRADITIONS.md)
 - [The historical novel](THE-HISTORICAL-NOVEL.md)
+
+## Related language reference articles
+
+- [UShaka and historical fiction in isiZulu](USHAKA-AND-HISTORICAL-FICTION-IN-ISIZULU.md)

@@ -38,11 +38,31 @@ def verify_directory(site, report):
     if 'href="guides/"' not in home:
         raise ValueError("The rendered home page lacks a Guides link")
     modules = {
-        route for route in article_links(site, "guides/")
-        if route.startswith("guides/") and route != "guides/"
+        route for route in article_links(site, "guides/modules/")
+        if re.fullmatch(r"guides/[a-z][a-z0-9-]*/", route)
     }
-    linked = set().union(*(article_links(site, route) for route in modules))
-    linked.discard("guides/")
+    directory = article_links(site, "guides/")
+    areas = {route for route in directory if route.startswith("guides/areas/")}
+    if len(areas) != 13 or "cards/0/" not in directory:
+        raise ValueError("The rendered directory must link to 13 areas and Read This First")
+    subjects = []
+    for area in sorted(areas):
+        links = {route for route in article_links(site, area) if route.startswith("cards/")}
+        if len(links) != 4:
+            raise ValueError(f"Expected four subjects in {area}, found {len(links)}")
+        subjects.extend(links)
+    if len(set(subjects)) != 52 or "cards/0/" in subjects:
+        raise ValueError("The rendered areas must link to 52 distinct subjects")
+    placements = Counter(
+        route for subject in [*subjects, "cards/0/"] for route in article_links(site, subject)
+        if re.fullmatch(r"guides/[a-z][a-z0-9-]*/", route)
+    )
+    if placements != Counter(modules):
+        raise ValueError("The rendered subjects must link to every module exactly once")
+    linked = {
+        link for route in modules for link in article_links(site, route)
+        if guide_module(link) is not None
+    }
     expected = {guide["route"] for guide in report["articles"]}
     missing = expected - linked
     extra = linked - expected
@@ -61,6 +81,8 @@ def verify_directory(site, report):
         )
     report["directory_modules"] = len(modules)
     report["directory_guides"] = len(linked)
+    report["directory_areas"] = len(areas)
+    report["directory_subjects"] = len(subjects)
 
 
 def verify_explore(site, report):

@@ -13,3 +13,7 @@ The nominations describe a person in relation to the peers who supplied them at 
 ## See also
 
 - [Social psychology](01-SOCIAL-PSYCHOLOGY.md)
+
+## Related lifespan development
+
+- [Being liked and being seen as popular at school](BEING-LIKED-AND-BEING-SEEN-AS-POPULAR-AT-SCHOOL.md)

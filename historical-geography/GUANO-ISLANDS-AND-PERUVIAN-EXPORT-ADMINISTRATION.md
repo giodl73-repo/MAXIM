@@ -11,3 +11,7 @@ Island and shipping records can show how much guano entered trade. A contract ca
 ## See also
 
 - [Historical Geography](00-OVERVIEW.md)
+
+## Related articles
+
+- [Shipping guano from Peru’s Chincha Islands](SHIPPING-GUANO-FROM-PERUS-CHINCHA-ISLANDS.md)

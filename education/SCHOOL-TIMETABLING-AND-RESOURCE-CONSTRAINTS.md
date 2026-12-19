@@ -1,0 +1,15 @@
+# School timetabling and resource constraints
+
+A school timetable assigns lessons to periods and allocates resources such as teachers, classes, and rooms. The assignments interact. A room can be available for a lesson while its teacher is already assigned elsewhere, or two courses with open seats can meet at the same time. The High School Timetabling Project represents these choices as events that use resources at assigned times. [@r60XHSTTTutorial, Events, resources and required constraints]
+
+## Feasibility and preferences
+
+A required constraint identifies something a schedule has to satisfy. For example, if two lessons use the same science laboratory, they cannot occupy it in the same period. A preference can distinguish between two feasible schedules. Spreading a course’s meetings through the week may be preferable to concentrating them on consecutive days. The distinction matters because moving a lesson to satisfy a preference can create a resource clash elsewhere. [@r60XHSTTTutorial, Events, resources and required constraints]
+
+## Why a local change can spread
+
+Consider two courses that draw pupils from the same group. Moving one may remove their clash, but the lesson now needs a room and teacher in its new period. If either is occupied, making room may require moving further lessons. A timetable can thus constrain the combinations of subjects available to pupils even when each course appears separately in the school’s catalog. [@r60XHSTTTutorial, Events, resources and required constraints]
+
+## See also
+
+- [23 — Curricular Tracking and Course Placement](23-CURRICULAR-TRACKING-COURSE-PLACEMENT.md)

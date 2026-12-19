@@ -11,3 +11,7 @@ The presence of several grades identifies a classroom arrangement. To determine 
 ## See also
 
 - [Education](00-OVERVIEW.md)
+
+## Related articles
+
+- [Mixed-age primary classrooms](MIXED-AGE-PRIMARY-CLASSROOMS.md)

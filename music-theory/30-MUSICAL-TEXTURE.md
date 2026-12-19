@@ -14,3 +14,7 @@ A single keyboard player can produce several independent lines, and a large grou
 
 - [Voice Leading & Counterpoint](05-VOICE-LEADING-COUNTERPOINT.md)
 - [Heterophony in gagaku winds](HETEROPHONY-IN-GAGAKU-WINDS.md)
+
+## Related articles
+
+- [Register and grouping in musical texture](REGISTER-AND-GROUPING-IN-MUSICAL-TEXTURE.md)

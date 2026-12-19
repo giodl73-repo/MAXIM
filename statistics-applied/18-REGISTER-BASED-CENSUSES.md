@@ -31,3 +31,7 @@ Some countries rely principally on registers. Others combine administrative reco
 See also [census fieldwork](07-CENSUS-FIELDWORK.md).
 
 See also [Household Surveys After Displacement](19-HOUSEHOLD-SURVEYS-AFTER-DISPLACEMENT.md).
+
+## Related articles
+
+- [Population register checks in Germany’s 2022 census](POPULATION-REGISTER-CHECKS-IN-GERMANYS-2022-CENSUS.md)

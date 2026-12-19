@@ -11,3 +11,7 @@ Abhidharma traditions analyze experience and reality in terms of *dharmas*, the 
 ## See also
 
 - [philosophy](00-OVERVIEW.md)
+
+## Related philosophical traditions
+
+- [The two truths in Nāgārjuna’s Madhyamaka](THE-TWO-TRUTHS-IN-NAGARJUNAS-MADHYAMAKA.md)

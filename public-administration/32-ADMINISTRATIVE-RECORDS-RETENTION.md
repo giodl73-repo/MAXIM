@@ -34,3 +34,8 @@ See also [public records and administrative transparency](03-PUBLIC-RECORDS-TRAN
 See also [Records Holds and Disposition Freezes](RECORDS-HOLDS-AND-DISPOSITION-FREEZES.md).
 
 See also [Records in Government Information Systems](../library-information-science/39-RECORDS-IN-GOVERNMENT-INFORMATION-SYSTEMS.md).
+
+## Related articles
+
+- [Administrative records in official statistics](../statistics-applied/ADMINISTRATIVE-RECORDS-IN-OFFICIAL-STATISTICS.md)
+- [Event-based records retention schedules](../library-information-science/EVENT-BASED-RECORDS-RETENTION-SCHEDULES.md)

@@ -43,3 +43,7 @@ That example gives a teacher a concrete way to unpack a commentary. Read the ver
 
 - [Islam](10-ISLAM.md) places the Qur’an within Muslim scripture and practice.
 - [Hadith Collections and Transmission Chains](52-HADITH-COLLECTIONS-TRANSMISSION.md) explains how reports identify their transmitters.
+
+## Related religious practice
+
+- [Parallel texts in religious translation](PARALLEL-TEXTS-IN-RELIGIOUS-TRANSLATION.md)

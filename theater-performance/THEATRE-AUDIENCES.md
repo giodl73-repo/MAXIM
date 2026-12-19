@@ -12,3 +12,7 @@ Reviews, questionnaires, and observations record different aspects of reception.
 
 - [Dramatic staging](DRAMATIC-STAGING.md)
 - [Performance studies](09-PERFORMANCE-STUDIES.md)
+
+## Related articles
+
+- [Matinees and theater audiences in late Victorian London](MATINEES-AND-THEATER-AUDIENCES-IN-LATE-VICTORIAN-LONDON.md)

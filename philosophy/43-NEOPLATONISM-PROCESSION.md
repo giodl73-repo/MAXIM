@@ -25,3 +25,9 @@ A comparison can start with a living organism. Its visible organization points t
 Plotinus also describes an orientation back toward a source. The language of turning or contemplation helps explain how a derivative level is constituted through its relation to what precedes it. In discussion of human life, an upward orientation has an ethical and contemplative significance as well. It is worth keeping those uses distinct when moving from an account of the levels of reality to advice about how a person should live. [@r35Plotinus, §§2–3]
 
 See also [comparative philosophical traditions](10-COMPARATIVE-PHILOSOPHICAL-TRADITIONS.md).
+
+## Related philosophical traditions
+
+- [Beauty and the work of the sculptor in Plotinus](BEAUTY-AND-THE-WORK-OF-THE-SCULPTOR-IN-PLOTINUS.md)
+- [Marsilio Ficino’s Latin Plato](MARSILIO-FICINOS-LATIN-PLATO.md)
+- [Remaining, procession and reversion in Proclus](REMAINING-PROCESSION-AND-REVERSION-IN-PROCLUS.md)

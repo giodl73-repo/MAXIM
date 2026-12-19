@@ -228,3 +228,7 @@ See also [Stomatal Density and Index](STOMATAL-DENSITY-AND-INDEX.md).
 See also [Clonal Plant Growth and Spatial Spread](CLONAL-PLANT-GROWTH-AND-SPATIAL-SPREAD.md).
 
 See also [Alternation of generations in land plants](ALTERNATION-OF-GENERATIONS-IN-LAND-PLANTS.md).
+
+## Related plant diversity
+
+- [Gnetophytes and the seed plant family tree](GNETOPHYTES-AND-THE-SEED-PLANT-FAMILY-TREE.md)

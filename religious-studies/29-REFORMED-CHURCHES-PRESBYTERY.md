@@ -52,3 +52,7 @@ See also [Christianity](09-CHRISTIANITY.md).
 - Identify the denomination and dated governing document.
 - Follow the decision across the bodies with a formal role.
 - Distinguish what the confession teaches from what the governing text authorizes.
+
+## Related church government and dialogue
+
+- [Calling a pastor in the Presbyterian Church (U.S.A.)](CALLING-A-PASTOR-IN-THE-PRESBYTERIAN-CHURCH-U-S-A.md)

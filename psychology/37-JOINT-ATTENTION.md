@@ -11,3 +11,7 @@ Shared attention creates opportunities for learning. If an adult gives a name wh
 ## See also
 
 - [psychology](00-OVERVIEW.md)
+
+## Related lifespan development
+
+- [Infant pointing to share interest](INFANT-POINTING-TO-SHARE-INTEREST.md)

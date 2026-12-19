@@ -37,3 +37,11 @@ The University of Texas Indo-European lexicon lists Ancient Greek *treîs*, Old 
 - [East Slavic Languages](EAST-SLAVIC-LANGUAGES.md)
 - [West Slavic Languages](WEST-SLAVIC-LANGUAGES.md)
 - [South Slavic Languages](SOUTH-SLAVIC-LANGUAGES.md)
+
+## Related language reference articles
+
+- [How linguists name and rename language families](HOW-LINGUISTS-NAME-AND-RENAME-LANGUAGE-FAMILIES.md)
+- [Dardic languages](DARDIC-LANGUAGES.md)
+- [Nuristani languages](NURISTANI-LANGUAGES.md)
+- [Kashmiri sound patterns](KASHMIRI-SOUND-PATTERNS.md)
+- [Central Pahari languages](CENTRAL-PAHARI-LANGUAGES.md)

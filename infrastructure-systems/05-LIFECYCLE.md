@@ -329,3 +329,9 @@ better. The other 50% have partial or poor data. Transportation: many states hav
 bridge databases (FHWA requirement) but poor data on culverts, retaining walls, and
 structures below bridge inventory threshold. Energy: generation assets well-documented;
 distribution less so.
+
+## Related articles
+
+- [Pavement condition monitoring](PAVEMENT-CONDITION-MONITORING.md)
+- [Road marking retroreflectivity and maintenance cycles](ROAD-MARKING-RETROREFLECTIVITY-AND-MAINTENANCE-CYCLES.md)
+- [Street-lighting circuits and controls](STREET-LIGHTING-CIRCUITS-AND-CONTROLS.md)
