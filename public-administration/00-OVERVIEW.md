@@ -132,3 +132,9 @@ See also [Local government](LOCAL-GOVERNMENT.md).
 See also [Administrative agencies](ADMINISTRATIVE-AGENCIES.md).
 
 See also [Public administration of fisheries](68-PUBLIC-ADMINISTRATION-OF-FISHERIES.md).
+
+## Related articles
+
+- [Community resource directories and social service referrals](COMMUNITY-RESOURCE-DIRECTORIES-AND-SOCIAL-SERVICE-REFERRALS.md)
+- [Coordinating family services through a shared plan](COORDINATING-FAMILY-SERVICES-THROUGH-A-SHARED-PLAN.md)
+- [Community needs assessments for Arizona Community Action agencies](COMMUNITY-NEEDS-ASSESSMENTS-FOR-ARIZONA-COMMUNITY-ACTION-AGENCIES.md)

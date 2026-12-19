@@ -17,3 +17,7 @@ A basic single-season model assumes occupancy stays fixed during repeat visits a
 - [Animal tracks as field evidence](ANIMAL-TRACKS-AS-FIELD-EVIDENCE.md)
 - [Acoustic monitoring of bats](ACOUSTIC-MONITORING-OF-BATS.md)
 - [Camera traps and wildlife detection](CAMERA-TRAPS-AND-WILDLIFE-DETECTION.md)
+
+## Related conservation practice
+
+- [Planning and testing ecological corridors](PLANNING-AND-TESTING-ECOLOGICAL-CORRIDORS.md)

@@ -13,3 +13,7 @@ Coffee exports strengthened São Paulo, and alliances with other influential sta
 ## See also
 
 - [Provincial government in the Empire of Brazil](115-EMPIRE-BRAZIL-PROVINCIAL-GOVERNMENT.md)
+
+## Related language reference articles
+
+- [Land and military narrative in Euclides da Cunha’s Backlands](../literature/LAND-AND-MILITARY-NARRATIVE-IN-EUCLIDES-DA-CUNHAS-BACKLANDS.md)

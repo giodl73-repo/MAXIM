@@ -11,3 +11,9 @@ A reader can distinguish what Paul explicitly says about how he learned of an is
 ## See also
 
 - [Christianity](09-CHRISTIANITY.md)
+
+## Related New Testament studies
+
+- [The structure of First Corinthians](THE-STRUCTURE-OF-FIRST-CORINTHIANS.md)
+- [The rhetoric of Galatians](THE-RHETORIC-OF-GALATIANS.md)
+- [Paul and the collection for Jerusalem](PAUL-AND-THE-COLLECTION-FOR-JERUSALEM.md)

@@ -12,3 +12,7 @@ A table of contents can differ in order, in how books are counted, and in which 
 
 - [Abrahamic Religions — Judaism, Christianity, Islam](01-ABRAHAMIC.md)
 - [The Masorah and the transmission of the Hebrew Bible](MASORAH-AND-THE-HEBREW-BIBLE.md)
+
+## Related New Testament studies
+
+- [Daniel’s beasts and the sea beast in Revelation](DANIELS-BEASTS-AND-THE-SEA-BEAST-IN-REVELATION.md)

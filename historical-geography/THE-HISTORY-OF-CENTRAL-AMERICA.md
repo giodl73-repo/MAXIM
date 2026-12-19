@@ -11,3 +11,10 @@ Panama followed a different political course through union with Colombia before 
 ## See also
 
 - [The Panama Isthmus before the canal](83-PANAMA-ISTHMUS-BEFORE-CANAL.md)
+
+## Related articles
+
+- [The El Salvador–Honduras boundary and colonial records](THE-EL-SALVADORHONDURAS-BOUNDARY-AND-COLONIAL-RECORDS.md)
+- [Coffee estates in Guatemala’s Alta Verapaz](COFFEE-ESTATES-IN-GUATEMALAS-ALTA-VERAPAZ.md)
+- [Federal and state authority in nineteenth-century Central America](FEDERAL-AND-STATE-AUTHORITY-IN-NINETEENTH-CENTURY-CENTRAL-AMERICA.md)
+- [The nineteenth-century boundary convention between Belize and Guatemala](THE-NINETEENTH-CENTURY-BOUNDARY-CONVENTION-BETWEEN-BELIZE-AND-GUATEMALA.md)

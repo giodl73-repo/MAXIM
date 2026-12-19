@@ -11,3 +11,7 @@ Identifying a trackmaker is a further inference. The Smithsonian describes *Aust
 ## See also
 
 - [Fossilization](02-FOSSILIZATION.md)
+
+## Related fossils and deep time
+
+- [When parallel dinosaur trackways suggest group movement](WHEN-PARALLEL-DINOSAUR-TRACKWAYS-SUGGEST-GROUP-MOVEMENT.md)

@@ -343,3 +343,7 @@ CULINARY FORMS:
 **Soy is the world's most processed food protein.** Soy protein isolate in "natural" protein bars is about as processed as it gets — hexane extraction, acid wash, ion exchange. This is not an argument against soy but against the "natural" label.
 
 **Antinutrients in legumes are manageable.** Lectins (phytohemagglutinin in raw kidney beans — toxic), phytate (mineral binding), trypsin inhibitors — all reduced significantly by cooking/soaking. Don't eat raw kidney beans. Everything else: normal preparation is fine.
+
+## Related plant diversity
+
+- [Flower diversity in the legume family](../botany/FLOWER-DIVERSITY-IN-THE-LEGUME-FAMILY.md)

@@ -131,3 +131,8 @@ See also [Neoplatonism and Procession in Plotinus](43-NEOPLATONISM-PROCESSION.md
 See also [Scottish Common-Sense Philosophy](49-SCOTTISH-COMMON-SENSE-PHILOSOPHY.md).
 
 See also [Mīmāṃsā Theories of Linguistic Authority](52-MIMAMSA-LINGUISTIC-AUTHORITY.md).
+
+## Related philosophical traditions
+
+- [Recollection and the geometry lesson in Plato’s Meno](RECOLLECTION-AND-THE-GEOMETRY-LESSON-IN-PLATOS-MENO.md)
+- [Middle Platonism and Alcinous’s Handbook](MIDDLE-PLATONISM-AND-ALCINOUSS-HANDBOOK.md)

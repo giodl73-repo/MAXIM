@@ -23,3 +23,7 @@ Consider a clay pot that persists as clay while its shape changes. A description
 Accounts of conditional predication discuss affirmative, negative, and other qualified forms of statement. In reading an argument, first identify what is being predicated, then what condition is attached to it. This makes it possible to examine where accounts can coexist and where speakers really disagree under the same conditions. [@r35JainPerspectives]
 
 See also [comparative philosophical traditions](10-COMPARATIVE-PHILOSOPHICAL-TRADITIONS.md).
+
+## Related philosophical traditions
+
+- [Kinds of knowledge in Jain philosophy](KINDS-OF-KNOWLEDGE-IN-JAIN-PHILOSOPHY.md)

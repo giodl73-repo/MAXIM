@@ -700,3 +700,7 @@ See also [Pama–Nyungan languages](PAMA-NYUNGAN-LANGUAGES.md).
 - [Mongolic Languages](MONGOLIC-LANGUAGES.md)
 - [Tungusic Languages](TUNGUSIC-LANGUAGES.md)
 - [Kra–Dai Languages](KRA-DAI-LANGUAGES.md)
+
+## Related language reference articles
+
+- [Itelmen within Chukotko-Kamchatkan](ITELMEN-WITHIN-CHUKOTKO-KAMCHATKAN.md)

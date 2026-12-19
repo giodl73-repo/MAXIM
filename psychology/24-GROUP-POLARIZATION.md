@@ -27,3 +27,7 @@ Group polarization describes the direction of change in judgments. Assessing whe
 See also [social identity and intergroup categorization](16-SOCIAL-IDENTITY-INTERGROUP-CATEGORIZATION.md).
 
 See also [Social loafing](SOCIAL-LOAFING.md).
+
+## Related social psychology
+
+- [Shared information bias in group decisions](SHARED-INFORMATION-BIAS-IN-GROUP-DECISIONS.md)

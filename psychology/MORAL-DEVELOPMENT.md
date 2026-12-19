@@ -13,3 +13,7 @@ Kohlberg analyzed how people explained their choices in hypothetical dilemmas. A
 ## See also
 
 - [Lifespan Development](08-LIFESPAN-DEVELOPMENT.md)
+
+## Related lifespan development
+
+- [Moral, conventional and personal judgments in adolescence](MORAL-CONVENTIONAL-AND-PERSONAL-JUDGMENTS-IN-ADOLESCENCE.md)

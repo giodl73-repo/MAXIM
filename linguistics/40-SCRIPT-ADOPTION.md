@@ -15,3 +15,7 @@ Readers who already know a script can bring their literacy skills to an adapted 
 - [Alphabetic writing](31-ALPHABETIC-WRITING.md)
 - [Abjads](30-ABJADS.md)
 - [01 — Writing Systems: From Marks to Alphabet](../typography/01-WRITING-SYSTEMS.md)
+
+## Related language reference articles
+
+- [Jawi in Malay print and manuscripts](JAWI-IN-MALAY-PRINT-AND-MANUSCRIPTS.md)

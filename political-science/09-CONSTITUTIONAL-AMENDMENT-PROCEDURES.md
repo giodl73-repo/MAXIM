@@ -41,3 +41,7 @@ See also [comparative politics](04-COMPARATIVE-POLITICS.md).
 - Identify the stages and the actor at each stage.
 - Record the threshold and denominator in the constitution's own terms.
 - Check whether substantive limits apply before comparing the voting procedure.
+
+## Related articles
+
+- [Ratifying U.S. constitutional amendments under Article V](../law/RATIFYING-U-S-CONSTITUTIONAL-AMENDMENTS-UNDER-ARTICLE-V.md)

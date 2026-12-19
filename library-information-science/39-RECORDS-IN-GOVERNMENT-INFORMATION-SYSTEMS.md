@@ -14,3 +14,7 @@ Replacing software is a useful time to check whether an export will carry the re
 
 - [Administrative Records Retention](../public-administration/32-ADMINISTRATIVE-RECORDS-RETENTION.md)
 - [Digital Preservation of Government Records](41-DIGITAL-PRESERVATION-OF-GOVERNMENT-RECORDS.md)
+
+## Related articles
+
+- [Archival metadata for public datasets](ARCHIVAL-METADATA-FOR-PUBLIC-DATASETS.md)

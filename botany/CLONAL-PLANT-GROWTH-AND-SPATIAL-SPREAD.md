@@ -11,3 +11,8 @@ A map of individual shoots can show the pattern of growth above ground. Evidence
 ## See also
 
 - [Botany](00-OVERVIEW.md)
+
+## Related plant structure and development
+
+- [Resource sharing among connected clonal shoots](RESOURCE-SHARING-AMONG-CONNECTED-CLONAL-SHOOTS.md)
+- [Turions as overwintering buds in aquatic plants](TURIONS-AS-OVERWINTERING-BUDS-IN-AQUATIC-PLANTS.md)

@@ -23,3 +23,7 @@ Demonstration aims at knowledge through premises appropriate to the field and a 
 Ibn Rushd argues that truths reached through sound demonstration cannot conflict with the truth of revelation. A passage whose apparent meaning seems to conflict with a demonstrative finding may call for interpretation. The proposal depends on whether the conclusion really is demonstrative and whether the interpretation is admissible. Ibn Rushd also restricts how certain interpretations should be communicated. The argument deals with relations among reasoning, reading, and audience as well as with the status of philosophy itself. [@r35IbnRushd]
 
 See also [logic](01-LOGIC.md) and [medieval and Islamic philosophy](../philosophers-thinkers/03-MEDIEVAL-ISLAMIC.md).
+
+## Related philosophical traditions
+
+- [Averroes on the shared intellect](AVERROES-ON-THE-SHARED-INTELLECT.md)

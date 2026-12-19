@@ -366,3 +366,8 @@ The discovery that "monogamous" birds regularly produce extra-pair offspring —
 **Cuckoo gentes are matrilineal**: Female cuckoos belong to one gens (host-specific line); male cuckoos are not gens-specific. Males can mate with females from any gens. Egg-mimicry gene is on the W chromosome (female-specific, equivalent to Y in male-heterogametic birds), so only transmitted through females. This explains why female cuckoos are host-specific but male cuckoos are generalists.
 
 **Altricialness vs intelligence**: Altricial chicks require intensive parental care, but this does not mean they develop slower cognition. Corvids (altricial) are among the most cognitively capable birds. Precocial chicks (geese) are mobile quickly but show less flexible problem-solving. The relationship between developmental mode and adult cognition is not simple.
+
+## Related bird biology
+
+- [How birds choose materials for a nest](../zoology/HOW-BIRDS-CHOOSE-MATERIALS-FOR-A-NEST.md)
+- [How cuckoo hosts recognize and reject eggs](../zoology/HOW-CUCKOO-HOSTS-RECOGNIZE-AND-REJECT-EGGS.md)

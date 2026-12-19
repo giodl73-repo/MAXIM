@@ -55,3 +55,7 @@ See also [translation](08-TRANSLATION.md).
 ## Related Literary Traditions
 
 - [Vietnamese Poetry in chữ Nôm](VIETNAMESE-POETRY-IN-CHU-NOM.md)
+
+## Related language reference articles
+
+- [Line and stanza in Vietnamese New Poetry](LINE-AND-STANZA-IN-VIETNAMESE-NEW-POETRY.md)

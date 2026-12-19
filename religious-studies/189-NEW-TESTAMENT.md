@@ -14,3 +14,16 @@ Revelation closes the collection. It addresses churches and presents symbolic vi
 
 - [Abrahamic Religions — Judaism, Christianity, Islam](01-ABRAHAMIC.md)
 - [The Hebrew Bible](177-HEBREW-BIBLE.md)
+
+## Related New Testament studies
+
+- [Pseudonymity and authorship in Second Peter](PSEUDONYMITY-AND-AUTHORSHIP-IN-SECOND-PETER.md)
+- [How scholars date New Testament writings](HOW-SCHOLARS-DATE-NEW-TESTAMENT-WRITINGS.md)
+- [The birth narratives of Matthew and Luke](THE-BIRTH-NARRATIVES-OF-MATTHEW-AND-LUKE.md)
+- [Women as disciples and witnesses in Luke](WOMEN-AS-DISCIPLES-AND-WITNESSES-IN-LUKE.md)
+- [The household codes in the New Testament](THE-HOUSEHOLD-CODES-IN-THE-NEW-TESTAMENT.md)
+- [The Pastoral Epistles and church order](THE-PASTORAL-EPISTLES-AND-CHURCH-ORDER.md)
+- [The seven churches of Revelation](THE-SEVEN-CHURCHES-OF-REVELATION.md)
+- [Babylon and imperial imagery in Revelation](BABYLON-AND-IMPERIAL-IMAGERY-IN-REVELATION.md)
+- [Millennial readings of Revelation 20](MILLENNIAL-READINGS-OF-REVELATION-20.md)
+- [The New Jerusalem at the end of Revelation](THE-NEW-JERUSALEM-AT-THE-END-OF-REVELATION.md)

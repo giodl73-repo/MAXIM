@@ -56,3 +56,7 @@ See also the [historical geography overview](00-OVERVIEW.md).
 See also [Indigenous Australian Trade and Exchange](42-INDIGENOUS-AUSTRALIAN-TRADE.md).
 
 See also [Hōkūleʻa’s 1976 voyage to Tahiti](HOKULEAS-1976-VOYAGE-TO-TAHITI.md).
+
+## Related articles
+
+- [Chart surveys and Pacific island maritime baselines](CHART-SURVEYS-AND-PACIFIC-ISLAND-MARITIME-BASELINES.md)

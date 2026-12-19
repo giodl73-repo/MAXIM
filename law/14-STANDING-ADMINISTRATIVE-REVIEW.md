@@ -21,3 +21,8 @@ In *Lujan v. National Wildlife Federation*, the U.S. Supreme Court examined the 
 ## Separate the questions before comparing cases
 
 Record the court, the review statute, and the precise ruling. A case can turn on standing, reviewability, or the merits of the agency decision. Naming the ground avoids treating every threshold dismissal as a judgment that the underlying agency action was lawful. [@r35ApaReview] [@r35LujanNwf]
+
+## Related articles
+
+- [Statutory appeals and judicial review of Canadian administrative decisions](STATUTORY-APPEALS-AND-JUDICIAL-REVIEW-OF-CANADIAN-ADMINISTRATIVE-DECISIONS.md)
+- [Article III standing in U.S. federal courts](ARTICLE-III-STANDING-IN-U-S-FEDERAL-COURTS.md)

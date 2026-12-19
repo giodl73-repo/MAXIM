@@ -332,3 +332,9 @@ See also [Labor Force Participation Denominators](LABOR-FORCE-PARTICIPATION-DENO
 See also [Robust measures of spread](ROBUST-MEASURES-OF-SPREAD.md).
 
 See also [Simpson’s paradox in admissions data](SIMPSONS-PARADOX-IN-ADMISSIONS-DATA.md).
+
+## Related articles
+
+- [Residual seasonality in official GDP statistics](RESIDUAL-SEASONALITY-IN-OFFICIAL-GDP-STATISTICS.md)
+- [Commuting flows in official statistics](COMMUTING-FLOWS-IN-OFFICIAL-STATISTICS.md)
+- [Measuring language use in the Canadian census](MEASURING-LANGUAGE-USE-IN-THE-CANADIAN-CENSUS.md)

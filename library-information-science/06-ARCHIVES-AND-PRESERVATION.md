@@ -273,3 +273,8 @@ See also [Archives accessioning](ARCHIVES-ACCESSIONING.md).
 See also [Research archives](RESEARCH-ARCHIVES.md).
 
 See also [Digital Preservation of Government Records](41-DIGITAL-PRESERVATION-OF-GOVERNMENT-RECORDS.md).
+
+## Related articles
+
+- [Preservation masters and access copies](PRESERVATION-MASTERS-AND-ACCESS-COPIES.md)
+- [Industrial work in engineering photograph archives](../photography/INDUSTRIAL-WORK-IN-ENGINEERING-PHOTOGRAPH-ARCHIVES.md)

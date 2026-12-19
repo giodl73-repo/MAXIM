@@ -11,3 +11,7 @@ Luke 15 begins with a complaint about Jesus welcoming sinners. The stories of th
 ## See also
 
 - [Christianity](09-CHRISTIANITY.md)
+
+## Related New Testament studies
+
+- [Meals in the Gospel of Luke](MEALS-IN-THE-GOSPEL-OF-LUKE.md)

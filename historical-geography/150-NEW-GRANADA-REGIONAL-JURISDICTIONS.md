@@ -11,3 +11,7 @@ Distance and transport affected how quickly officials could consult one another.
 ## See also
 
 - [Historical geography](00-OVERVIEW.md)
+
+## Related articles
+
+- [Creating and restoring the Viceroyalty of New Granada](CREATING-AND-RESTORING-THE-VICEROYALTY-OF-NEW-GRANADA.md)

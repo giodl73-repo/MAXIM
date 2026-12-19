@@ -441,3 +441,7 @@ The classical morphogen gradient model predicts pattern by concentration thresho
 **ROS as both activator and inhibitor.** H₂O₂ gradient *activates* neoblasts in planaria and is required for zebrafish fin/heart regeneration. Yet elevated ROS in adult mammalian cardiomyocytes (from oxidative metabolism) *blocks* proliferation via DNA damage checkpoints. Context, concentration, and duration matter.
 
 **"Axolotl" ≠ salamander sensu stricto.** Axolotl is a neotenic form of *Ambystoma mexicanum* — retains larval (aquatic) form permanently. Most salamanders metamorphose and lose significant regenerative capacity. Neoteny may be mechanistically coupled to regenerative retention.
+
+## Related plant structure and development
+
+- [How Arabidopsis roots regenerate a lost tip](../botany/HOW-ARABIDOPSIS-ROOTS-REGENERATE-A-LOST-TIP.md)

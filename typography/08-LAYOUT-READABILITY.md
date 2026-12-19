@@ -613,3 +613,7 @@ Justified alignment can look professional in book design where Knuth-Plass line-
 
 **The ch unit is an approximation**
 `1ch = width of the '0' character` in the current font. Average character width is somewhat less. The common formula `65ch ≈ 65 characters per line` is an approximation; actual characters per line depends on the specific typeface. Check your layout visually, not just by the ch value.
+
+## Related language reference articles
+
+- [Vertical and horizontal Japanese page layout](../linguistics/VERTICAL-AND-HORIZONTAL-JAPANESE-PAGE-LAYOUT.md)

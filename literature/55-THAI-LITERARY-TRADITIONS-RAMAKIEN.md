@@ -41,3 +41,8 @@ See also [Modern Thai fiction](MODERN-THAI-FICTION.md).
 ## Related Literary Traditions
 
 - [Sunthorn Phu and Thai Narrative Verse](SUNTHORN-PHU-AND-THAI-NARRATIVE-VERSE.md)
+
+## Related language reference articles
+
+- [Reamker and Cambodian court performance](REAMKER-AND-CAMBODIAN-COURT-PERFORMANCE.md)
+- [Inao and early Bangkok court literature](INAO-AND-EARLY-BANGKOK-COURT-LITERATURE.md)

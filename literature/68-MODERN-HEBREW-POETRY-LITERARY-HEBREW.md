@@ -44,3 +44,7 @@ Read an English translation first for the sequence of images and changes in tone
 - [Modern Irish-Language Literary Traditions](70-MODERN-IRISH-LANGUAGE-LITERATURE.md) discusses another modern literature’s passage into translation.
 
 See also [Folktale in Agnon's The Bridal Canopy](FOLKTALE-IN-AGNONS-THE-BRIDAL-CANOPY.md).
+
+## Related language reference articles
+
+- [Moses in Ahad Ha’am’s Hebrew essays](MOSES-IN-AHAD-HAAMS-HEBREW-ESSAYS.md)

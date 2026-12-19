@@ -11,3 +11,9 @@ A woodblock print makes its image through the surfaces left in relief to receive
 ## See also
 
 - [Japanese Woodblock Edition States](37-JAPANESE-WOODBLOCK-EDITION-STATES.md)
+
+## Related articles
+
+- [The drypoint burr in printmaking](THE-DRYPOINT-BURR-IN-PRINTMAKING.md)
+- [Aquatint and tonal printmaking](AQUATINT-AND-TONAL-PRINTMAKING.md)
+- [Proofs and states in Rembrandt’s Christ Presented to the People](PROOFS-AND-STATES-IN-REMBRANDTS-CHRIST-PRESENTED-TO-THE-PEOPLE.md)

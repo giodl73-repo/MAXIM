@@ -233,3 +233,9 @@ See also [Urban agriculture](URBAN-AGRICULTURE.md).
 See also [Food cold chains](FOOD-COLD-CHAINS.md).
 
 See also [Agricultural geography](../geography/AGRICULTURAL-GEOGRAPHY.md).
+
+## Related crop and soil stewardship
+
+- [How field windbreaks shelter crops and soil](HOW-FIELD-WINDBREAKS-SHELTER-CROPS-AND-SOIL.md)
+- [Rootstock, scion and graft compatibility](ROOTSTOCK-SCION-AND-GRAFT-COMPATIBILITY.md)
+- [Olive alternate bearing in Mediterranean orchards](OLIVE-ALTERNATE-BEARING-IN-MEDITERRANEAN-ORCHARDS.md)

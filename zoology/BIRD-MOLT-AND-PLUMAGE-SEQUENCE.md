@@ -11,3 +11,7 @@ A boundary between feather generations can help identify a partial molt. The obs
 ## See also
 
 - [Zoology](00-OVERVIEW.md)
+
+## Related bird biology
+
+- [How a feather grows from its follicle](HOW-A-FEATHER-GROWS-FROM-ITS-FOLLICLE.md)

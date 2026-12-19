@@ -11,3 +11,7 @@ A proposed remedy can include return, compensation, or changed access. Philosoph
 ## See also
 
 - [Global justice](09-GLOBAL-JUSTICE.md)
+
+## Related ethics articles
+
+- [Political apology and repair](POLITICAL-APOLOGY-AND-REPAIR.md)

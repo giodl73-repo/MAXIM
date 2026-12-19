@@ -57,3 +57,7 @@ The ode makes a place meaningful through a speaker’s recollection and direct a
 | Trace address and memory | Imru’ al-Qays, opening of the ode |
 | Identify how voice changes the action | Al-Hariri, opening encounter, translated by Cooperson |
 | Follow family life across historical time | Mahfouz, opening of *Palace Walk* and the later trilogy volumes |
+
+## Related language reference articles
+
+- [May Ziadeh’s Cairo literary salon](MAY-ZIADEHS-CAIRO-LITERARY-SALON.md)

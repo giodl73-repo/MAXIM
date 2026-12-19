@@ -11,3 +11,8 @@ A city's cabildo could continue dealing with municipal business while judicial a
 ## See also
 
 - [115 — Colonial Quito and Textile Districts](115-COLONIAL-QUITO-TEXTILE-DISTRICTS.md)
+
+## Related articles
+
+- [Towns along New Spain’s Camino Real de Tierra Adentro](TOWNS-ALONG-NEW-SPAINS-CAMINO-REAL-DE-TIERRA-ADENTRO.md)
+- [The Huancavelica–Potosí mercury corridor](THE-HUANCAVELICAPOTOSI-MERCURY-CORRIDOR.md)

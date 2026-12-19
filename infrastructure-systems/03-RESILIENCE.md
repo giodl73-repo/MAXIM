@@ -349,3 +349,8 @@ entire factory (resilience requires adaptability and recovery, not just precisio
 also includes response planning, mutual aid agreements, pre-positioned spare parts, and
 training -- often low-cost interventions with high return. The $6:1 FEMA BCR includes
 the full range of measures, many of which are planning rather than capital investment.
+
+## Related articles
+
+- [Redundancy in municipal emergency communications](REDUNDANCY-IN-MUNICIPAL-EMERGENCY-COMMUNICATIONS.md)
+- [Backup power at Montgomery County’s Public Safety Headquarters](BACKUP-POWER-AT-MONTGOMERY-COUNTYS-PUBLIC-SAFETY-HEADQUARTERS.md)

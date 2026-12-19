@@ -38,3 +38,7 @@ Chein and colleagues compared decisions in simulated driving with and without fr
 - [Social Identity and Intergroup Categorization](16-SOCIAL-IDENTITY-INTERGROUP-CATEGORIZATION.md)
 
 See also [Adolescent Reward Sensitivity](ADOLESCENT-REWARD-SENSITIVITY.md).
+
+## Related lifespan development
+
+- [Friendship networks across school transitions](FRIENDSHIP-NETWORKS-ACROSS-SCHOOL-TRANSITIONS.md)

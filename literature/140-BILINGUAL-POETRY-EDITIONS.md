@@ -15,3 +15,8 @@ Introductions and notes can explain whether the translation aims at sense, verse
 ## Related Literary Forms
 
 - [Facing-Page Editions of Classical Literature](FACING-PAGE-EDITIONS-OF-CLASSICAL-LITERATURE.md)
+
+## Related language reference articles
+
+- [Elicura Chihuailaf’s bilingual Sueño azul](ELICURA-CHIHUAILAFS-BILINGUAL-SUENO-AZUL.md)
+- [Markoosie Patsauq’s Hunter with Harpoon in print](MARKOOSIE-PATSAUQS-HUNTER-WITH-HARPOON-IN-PRINT.md)

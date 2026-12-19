@@ -13,3 +13,7 @@ The referendum took place from 23 to 25 April 1993. The United Nations mission w
 ## See also
 
 - [Decolonization in Africa](242-DECOLONIZATION-IN-AFRICA.md)
+
+## Related Christian history
+
+- [Autocephaly in the Eritrean Orthodox Tewahedo Church](../religious-studies/AUTOCEPHALY-IN-THE-ERITREAN-ORTHODOX-TEWAHEDO-CHURCH.md)

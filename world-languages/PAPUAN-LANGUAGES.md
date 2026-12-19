@@ -14,3 +14,7 @@ New Guinea and its neighbouring islands are also home to Austronesian languages.
 
 - [Austronesian Languages](AUSTRONESIAN-LANGUAGES.md)
 - [Language Relatedness](../linguistics/35-LANGUAGE-RELATEDNESS.md)
+
+## Related language reference articles
+
+- [Pronoun evidence in Trans-New Guinea classification](PRONOUN-EVIDENCE-IN-TRANS-NEW-GUINEA-CLASSIFICATION.md)

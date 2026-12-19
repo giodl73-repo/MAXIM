@@ -14,3 +14,7 @@ The shared publishing route made two formally different novels visible to reader
 
 - [15 — Spanish American Literary Traditions](15-SPANISH-AMERICAN-LITERARY-TRADITIONS.md)
 - [The Brazilian novel and Machado de Assis](194-THE-BRAZILIAN-NOVEL-AND-MACHADO-DE-ASSIS.md)
+
+## Related language reference articles
+
+- [The forged decree in I the Supreme](THE-FORGED-DECREE-IN-I-THE-SUPREME.md)

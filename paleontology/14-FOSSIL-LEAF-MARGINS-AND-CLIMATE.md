@@ -11,3 +11,8 @@ An estimate should identify the calibration used and explain how uncertain or in
 ## See also
 
 - [Paleoclimatology](10-PALEOCLIMATOLOGY.md)
+
+## Related fossils and deep time
+
+- [Fossil leaf cuticles and ancient carbon dioxide](FOSSIL-LEAF-CUTICLES-AND-ANCIENT-CARBON-DIOXIDE.md)
+- [Using fossil leaf area to estimate rainfall](USING-FOSSIL-LEAF-AREA-TO-ESTIMATE-RAINFALL.md)

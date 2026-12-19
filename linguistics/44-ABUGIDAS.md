@@ -12,3 +12,8 @@ In Devanagari, the virama in क् suppresses the inherent vowel. A suppressed 
 ## See also
 
 - [01 — Writing Systems: From Marks to Alphabet](../typography/01-WRITING-SYSTEMS.md)
+
+## Related language reference articles
+
+- [Consonant clusters in Devanagari](CONSONANT-CLUSTERS-IN-DEVANAGARI.md)
+- [Reading Ethiopic vowel orders](READING-ETHIOPIC-VOWEL-ORDERS.md)

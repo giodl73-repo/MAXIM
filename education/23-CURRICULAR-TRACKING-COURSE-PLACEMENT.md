@@ -25,3 +25,7 @@ Comparisons should record the age of selection, the subject, and whether the sys
 See also [school catchment areas and enrollment rules](10-SCHOOL-CATCHMENTS-ENROLLMENT.md).
 
 See also [School Leaving Certificates](SCHOOL-LEAVING-CERTIFICATES.md).
+
+## Related education articles
+
+- [School timetabling and resource constraints](SCHOOL-TIMETABLING-AND-RESOURCE-CONSTRAINTS.md)

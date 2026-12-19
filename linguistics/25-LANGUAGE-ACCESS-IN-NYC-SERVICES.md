@@ -15,3 +15,7 @@ The law also requires covered agencies to develop implementation plans. A plan i
 ## Related Public Life Entry
 
 - [Language Mediation in Local Public Institutions](LANGUAGE-MEDIATION-IN-LOCAL-PUBLIC-INSTITUTIONS.md)
+
+## Related language reference articles
+
+- [Language access in New York City environmental review notices](../translation/LANGUAGE-ACCESS-IN-NEW-YORK-CITY-ENVIRONMENTAL-REVIEW-NOTICES.md)

@@ -469,3 +469,8 @@ Verismo (Italian: truth/realism) is a specific late-19th-c Italian operatic styl
 
 **Recitative is not the unimportant part**
 The conventional wisdom is: recitative (speech-like) advances the plot; the aria (song) is the important part. In opera buffa and in Mozart, the recitatives are often where the drama is most alive — the plot turns, the characters reveal themselves, the fun happens. The aria pauses and reflects. Both matter.
+
+## Related articles
+
+- [Crowd and chorus in Mozart’s Idomeneo](CROWD-AND-CHORUS-IN-MOZARTS-IDOMENEO.md)
+- [Surtitles and operatic translation](SURTITLES-AND-OPERATIC-TRANSLATION.md)

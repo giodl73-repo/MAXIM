@@ -13,3 +13,10 @@ In Swahili, *mtu* ‘person’ and *watu* ‘people’ belong to different noun 
 ## See also
 
 - [Language relatedness](../linguistics/35-LANGUAGE-RELATEDNESS.md)
+
+## Related language reference articles
+
+- [Gur languages](GUR-LANGUAGES.md)
+- [Kwa languages](KWA-LANGUAGES.md)
+- [Atlantic languages of West Africa](ATLANTIC-LANGUAGES-OF-WEST-AFRICA.md)
+- [Kordofanian languages](KORDOFANIAN-LANGUAGES.md)

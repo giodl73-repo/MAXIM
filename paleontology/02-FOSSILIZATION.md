@@ -398,3 +398,8 @@ RANGE CONFIDENCE INTERVALS:
 **Conservation Lagerstätten are not random**: They occur under specific conditions: anoxic bottom water (no scavengers, no bioturbation), fine-grained rapid burial, often associated with restricted basins. They're geographically and temporally clustered. The major windows (Burgess Shale, Chengjiang, Solnhofen, Yixian) tell us what was alive at specific times and places — but they may not be representative of global diversity.
 
 **Rarefaction corrects sample size bias, not all biases**: Rarefaction handles the problem of different collecting effort between time periods. It doesn't correct for: different depositional environments, different preservation potential between groups, taxonomic inflation over time, or the Signor-Lipps effect. Diversity analyses need multiple corrections to be robust.
+
+## Related fossils and deep time
+
+- [Why Burgess Shale-type deposits preserve soft tissues](WHY-BURGESS-SHALE-TYPE-DEPOSITS-PRESERVE-SOFT-TISSUES.md)
+- [How petrified forests preserve or rearrange a landscape](HOW-PETRIFIED-FORESTS-PRESERVE-OR-REARRANGE-A-LANDSCAPE.md)

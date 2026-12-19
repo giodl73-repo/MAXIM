@@ -16,3 +16,10 @@ After elections in 1972, Somare headed a ministry that pursued self-government a
 
 - [Decolonization in the Pacific Islands](224-DECOLONIZATION-IN-THE-PACIFIC-ISLANDS.md)
 - [Papuan Patrol Posts and District Government](PAPUAN-PATROL-POSTS-AND-DISTRICT-GOVERNMENT.md)
+
+## Related articles
+
+- [Salt and stone exchange in the Papua New Guinea Highlands](SALT-AND-STONE-EXCHANGE-IN-THE-PAPUA-NEW-GUINEA-HIGHLANDS.md)
+- [Samarai as a colonial port in Papua](SAMARAI-AS-A-COLONIAL-PORT-IN-PAPUA.md)
+- [Building the Highlands Highway in Papua New Guinea](BUILDING-THE-HIGHLANDS-HIGHWAY-IN-PAPUA-NEW-GUINEA.md)
+- [Port Moresby from the waterfront to Waigani](PORT-MORESBY-FROM-THE-WATERFRONT-TO-WAIGANI.md)

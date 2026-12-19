@@ -67,3 +67,7 @@ See also [Receptive multilingualism](RECEPTIVE-MULTILINGUALISM.md).
 See also [Language shift](LANGUAGE-SHIFT.md).
 
 See also [Language policy](LANGUAGE-POLICY.md).
+
+## Related language reference articles
+
+- [Substrate influence in language contact](../world-languages/SUBSTRATE-INFLUENCE-IN-LANGUAGE-CONTACT.md)

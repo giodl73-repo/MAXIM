@@ -14,3 +14,7 @@ In *Sugar Street*, Kamal's nephews pursue different political commitments, one d
 
 - [10 — Arabic Literary Traditions](10-ARABIC-LITERARY-TRADITIONS.md)
 - [122 — Yusuf Idris and Arabic Short Fiction in Periodicals](122-YUSUF-IDRIS-ARABIC-LITERARY-JOURNALS.md)
+
+## Related language reference articles
+
+- [Village voices in Tayeb Salih’s The Wedding of Zein](VILLAGE-VOICES-IN-TAYEB-SALIHS-THE-WEDDING-OF-ZEIN.md)

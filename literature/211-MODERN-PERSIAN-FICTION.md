@@ -11,3 +11,7 @@ In *The Blind Owl*, the narrator addresses his shadow and revisits images and ep
 ## See also
 
 - [18 — Persian Literary Traditions](18-PERSIAN-LITERARY-TRADITIONS.md)
+
+## Related language reference articles
+
+- [Rahnaward Zaryab and the Afghan Persian short story](RAHNAWARD-ZARYAB-AND-THE-AFGHAN-PERSIAN-SHORT-STORY.md)

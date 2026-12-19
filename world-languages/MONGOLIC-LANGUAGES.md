@@ -14,3 +14,7 @@ Turkic, Mongolic and Tungusic languages have been compared because of geographic
 
 - [Tungusic Languages](TUNGUSIC-LANGUAGES.md)
 - [Turkic Languages](TURKIC-LANGUAGES.md)
+
+## Related language reference articles
+
+- [Vowel harmony across Mongolic languages](VOWEL-HARMONY-ACROSS-MONGOLIC-LANGUAGES.md)

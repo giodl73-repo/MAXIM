@@ -25,3 +25,7 @@ If participants know their own scores but estimate others’ scores, their react
 See also [pluralistic ignorance](27-PLURALISTIC-IGNORANCE.md).
 
 See also [Self-evaluation maintenance](SELF-EVALUATION-MAINTENANCE.md).
+
+## Related social psychology
+
+- [Upward social comparison and attainable role models](UPWARD-SOCIAL-COMPARISON-AND-ATTAINABLE-ROLE-MODELS.md)

@@ -13,3 +13,7 @@ When comparing leaves, record the sampled surface and developmental stage alongs
 ## See also
 
 - [Leaves and Photosynthesis](04-LEAVES-PHOTOSYNTHESIS.md)
+
+## Related plant structure and development
+
+- [How stomata form and keep their spacing](HOW-STOMATA-FORM-AND-KEEP-THEIR-SPACING.md)

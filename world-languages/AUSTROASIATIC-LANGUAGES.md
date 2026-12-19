@@ -13,3 +13,8 @@ Khmer uses a script descended from Indic writing traditions. Vietnamese today is
 ## See also
 
 - [Language relatedness](../linguistics/35-LANGUAGE-RELATEDNESS.md)
+
+## Related language reference articles
+
+- [Palaungic languages](PALAUNGIC-LANGUAGES.md)
+- [Vietnamese within the Vietic languages](VIETNAMESE-WITHIN-THE-VIETIC-LANGUAGES.md)

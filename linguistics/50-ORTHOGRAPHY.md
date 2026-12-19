@@ -12,3 +12,10 @@ Choosing Latin letters alone would not settle these decisions. Readers learn whe
 
 - [01 — Writing Systems: From Marks to Alphabet](../typography/01-WRITING-SYSTEMS.md)
 - [Abugidas](44-ABUGIDAS.md)
+
+## Related language reference articles
+
+- [How Japanese kana represent morae](HOW-JAPANESE-KANA-REPRESENT-MORAE.md)
+- [Word division across scripts](WORD-DIVISION-ACROSS-SCRIPTS.md)
+- [Unicode normalization in written text](UNICODE-NORMALIZATION-IN-WRITTEN-TEXT.md)
+- [Arabic and Latin text on the same line](ARABIC-AND-LATIN-TEXT-ON-THE-SAME-LINE.md)

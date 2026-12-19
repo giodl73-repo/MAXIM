@@ -14,3 +14,7 @@ Bengali prose had manuscript uses before modern print expanded its readership. L
 
 - [Bengali Fiction and Literary Periodicals](52-BENGALI-FICTION-LITERARY-PERIODICALS.md)
 - [Kazi Nazrul Islam and Bengali Poetry](KAZI-NAZRUL-ISLAM-AND-BENGALI-POETRY.md)
+
+## Related language reference articles
+
+- [The boat image in the Charyapada](THE-BOAT-IMAGE-IN-THE-CHARYAPADA.md)

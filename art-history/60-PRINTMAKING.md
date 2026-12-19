@@ -13,3 +13,8 @@ A printed black line can consequently come from the top of a block, the recess o
 ## See also
 
 - [12 — Woodblock Printmaking](12-WOODBLOCK-PRINTMAKING.md)
+
+## Related articles
+
+- [Collecting prints in Friedrich Augustus’s albums](COLLECTING-PRINTS-IN-FRIEDRICH-AUGUSTUSS-ALBUMS.md)
+- [Currier and Ives’s American Fireman print series](CURRIER-AND-IVESS-AMERICAN-FIREMAN-PRINT-SERIES.md)

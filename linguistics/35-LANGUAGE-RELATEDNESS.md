@@ -13,3 +13,9 @@ Historical linguists compare many candidate cognates and look for recurring corr
 ## See also
 
 - [Historical Linguistics — Language Change](06-HISTORICAL-LINGUISTICS.md)
+
+## Related language reference articles
+
+- [Eastern Sudanic languages](../world-languages/EASTERN-SUDANIC-LANGUAGES.md)
+- [Salishan languages](../world-languages/SALISHAN-LANGUAGES.md)
+- [Chibchan languages](../world-languages/CHIBCHAN-LANGUAGES.md)

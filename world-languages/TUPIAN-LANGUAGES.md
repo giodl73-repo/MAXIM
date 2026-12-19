@@ -14,3 +14,7 @@ A historical account may use *Tupí* for a particular language or for traditions
 
 - [Guarani Bilingualism in Paraguay](62-GUARANI-BILINGUALISM-PARAGUAY.md)
 - [Language Relatedness](../linguistics/35-LANGUAGE-RELATEDNESS.md)
+
+## Related language reference articles
+
+- [Nheengatu and the Amazonian Língua Geral](NHEENGATU-AND-THE-AMAZONIAN-LINGUA-GERAL.md)

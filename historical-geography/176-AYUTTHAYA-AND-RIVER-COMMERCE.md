@@ -11,3 +11,7 @@ The Siamese minister known as the *Phrakhlang* oversaw treasury and foreign trad
 ## See also
 
 - [Historical Geography](00-OVERVIEW.md)
+
+## Related articles
+
+- [Iquitos and river commerce in the Peruvian Amazon](IQUITOS-AND-RIVER-COMMERCE-IN-THE-PERUVIAN-AMAZON.md)

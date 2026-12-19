@@ -11,3 +11,7 @@ In *Pedro Páramo*, Juan Preciado goes to Comala in search of his father. The no
 ## See also
 
 - [Urban Observation in the Mexican Crónica](150-MEXICAN-CRONICA-URBAN-OBSERVATION.md)
+
+## Related language reference articles
+
+- [Demetrio Macías and the Revolution in The Underdogs](DEMETRIO-MACIAS-AND-THE-REVOLUTION-IN-THE-UNDERDOGS.md)

@@ -11,3 +11,8 @@ During drier conditions, water can also move upward from the water table toward 
 ## See also
 
 - [Soils and Fertility](01-SOILS-FERTILITY.md)
+
+## Related crop and soil stewardship
+
+- [Harvesting field runoff for rainfed crops](HARVESTING-FIELD-RUNOFF-FOR-RAINFED-CROPS.md)
+- [How compacted soil changes crop rooting](HOW-COMPACTED-SOIL-CHANGES-CROP-ROOTING.md)

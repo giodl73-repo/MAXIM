@@ -13,3 +13,7 @@ A literary text can carry the rhythms of speech, names for places, or words from
 - [New Zealand literature](NEW-ZEALAND-LITERATURE.md)
 
 See also [Pacific diaspora fiction](PACIFIC-DIASPORA-FICTION.md).
+
+## Related language reference articles
+
+- [Wild Dogs Under My Skirt from page to stage](WILD-DOGS-UNDER-MY-SKIRT-FROM-PAGE-TO-STAGE.md)

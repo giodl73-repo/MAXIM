@@ -427,3 +427,7 @@ STRUCTURAL CONVENTIONS
 **The nut graf is not optional in long-form.** A story that opens with four paragraphs of scene-setting and never explicitly states what the story is about loses readers rapidly. The nut graf must appear by the fifth paragraph at the very latest. "Why am I reading this?" must be answered explicitly.
 
 **Data journalism requires expert review before publication.** Computational journalists can make statistical errors. Before publishing data findings, have a statistician or subject-matter expert review the methodology. The story's credibility depends on the analysis being sound — and errors in data stories can be politically significant.
+
+## Related articles
+
+- [Reporting on municipal budgets](REPORTING-ON-MUNICIPAL-BUDGETS.md)

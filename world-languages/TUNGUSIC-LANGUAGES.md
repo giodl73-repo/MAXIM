@@ -14,3 +14,7 @@ Evenki and Even are generally discussed among northern Tungusic languages, and N
 
 - [Mongolic Languages](MONGOLIC-LANGUAGES.md)
 - [Language Relatedness](../linguistics/35-LANGUAGE-RELATEDNESS.md)
+
+## Related language reference articles
+
+- [Evenki recordings in a language documentation corpus](EVENKI-RECORDINGS-IN-A-LANGUAGE-DOCUMENTATION-CORPUS.md)

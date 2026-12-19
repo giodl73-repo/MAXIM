@@ -13,3 +13,8 @@ Studies of modern death assemblages compare remains with surveys of living organ
 - [paleontology](00-OVERVIEW.md)
 
 See also [Bonebeds and Depositional Events](BONEBEDS-AND-DEPOSITIONAL-EVENTS.md).
+
+## Related fossils and deep time
+
+- [Microwear and mesowear in fossil teeth](MICROWEAR-AND-MESOWEAR-IN-FOSSIL-TEETH.md)
+- [How paleontologists estimate a fossil range beyond its last find](HOW-PALEONTOLOGISTS-ESTIMATE-A-FOSSIL-RANGE-BEYOND-ITS-LAST-FIND.md)

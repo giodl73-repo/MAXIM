@@ -51,3 +51,7 @@ See also [epic and lyric](02-EPIC-AND-LYRIC.md).
 - Identify the episode and what comes before it.
 - Mark the repetition and the change that gives it significance.
 - Record whether an observation comes from the K’iche’ text, a manuscript rendering, or a modern translation.
+
+## Related language reference articles
+
+- [Humberto Ak’abal’s Paradise in three languages](HUMBERTO-AKABALS-PARADISE-IN-THREE-LANGUAGES.md)

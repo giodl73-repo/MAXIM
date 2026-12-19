@@ -11,3 +11,8 @@ A scheduled service records an assignment. If the question is whether it took pl
 ## See also
 
 - [Methodism and the Class Meeting](30-METHODISM-CLASS-MEETING.md)
+
+## Related Methodist history and practice
+
+- [The Methodist Conference and the British Connexion](THE-METHODIST-CONFERENCE-AND-THE-BRITISH-CONNEXION.md)
+- [Training Methodist local preachers in Britain](TRAINING-METHODIST-LOCAL-PREACHERS-IN-BRITAIN.md)

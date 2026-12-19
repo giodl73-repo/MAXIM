@@ -14,3 +14,8 @@ A microphone, a live audience and the conventions of a reading affect a recordin
 
 - [Poetry Forms](05-POETRY-FORMS.md)
 - [Cataloguing Oral Literature Recordings](../library-information-science/CATALOGUING-ORAL-LITERATURE-RECORDINGS.md)
+
+## Related language reference articles
+
+- [Marui in Sindhi Sufi poetry](MARUI-IN-SINDHI-SUFI-POETRY.md)
+- [Aymara song and print in Elvira Espejo’s Kirki Qhañi](AYMARA-SONG-AND-PRINT-IN-ELVIRA-ESPEJOS-KIRKI-QHANI.md)

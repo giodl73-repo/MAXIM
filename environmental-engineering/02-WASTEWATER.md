@@ -534,3 +534,8 @@ See also [Condominial sewerage](30-CONDOMINIAL-SEWERAGE.md).
 See also [Combined sewer overflows](31-COMBINED-SEWER-OVERFLOWS.md).
 
 See also [Wastewater reclamation for urban uses](36-WASTEWATER-RECLAMATION-FOR-URBAN-USES.md).
+
+## Related articles
+
+- [Wastewater pump stations and wet wells](../infrastructure-systems/WASTEWATER-PUMP-STATIONS-AND-WET-WELLS.md)
+- [London’s Thames Tideway Tunnel and combined sewer overflows](../infrastructure-systems/LONDONS-THAMES-TIDEWAY-TUNNEL-AND-COMBINED-SEWER-OVERFLOWS.md)

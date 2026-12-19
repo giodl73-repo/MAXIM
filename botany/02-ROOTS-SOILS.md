@@ -345,3 +345,11 @@ CONTROL STRATEGIES:
 **Mycorrhizae need living plants.** When you remove a forest tree, the mycorrhizal network associated with it degrades. Clearing old-growth forest removes not just trees but the entire fungal infrastructure that made the forest possible. Replanting in cleared area has minimal mycorrhizal support.
 
 **Not all soil microbes are beneficial.** Pathogens (*Phytophthora*, Fusarium, etc.) also live in soil. The balance between beneficial and pathogenic microbes depends on soil organic matter, moisture, crop rotation. Monocultures shift the balance toward pathogens.
+
+## Related plant structure and development
+
+- [How roots sense gravity and bend](HOW-ROOTS-SENSE-GRAVITY-AND-BEND.md)
+
+## Related plant diversity
+
+- [How parasitic flowering plants obtain resources](HOW-PARASITIC-FLOWERING-PLANTS-OBTAIN-RESOURCES.md)

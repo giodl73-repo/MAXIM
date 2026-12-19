@@ -18,3 +18,7 @@ A single resemblance might result from inheritance or independent change. An are
 ## Related Linguistic Methods
 
 - [Language Geography and Dialect Maps](LANGUAGE-GEOGRAPHY-AND-DIALECT-MAPS.md)
+
+## Related language reference articles
+
+- [Language contact in the Hindukush–Karakoram](../world-languages/LANGUAGE-CONTACT-IN-THE-HINDUKUSH-KARAKORAM.md)

@@ -21,3 +21,7 @@ A court can determine eligibility and appoint counsel, while a defender office u
 ## Compare a plan and a case record
 
 To describe institutional access, distinguish eligibility, time of appointment, and continuity of representation. A court’s filing can show when counsel formally appeared. The district plan explains the options available for the appointment. State and local defender systems can operate under separate rules, so the federal structure is best used as an identified example. [@r35Cja220]
+
+## Related articles
+
+- [Assignment of cases to federal judges](ASSIGNMENT-OF-CASES-TO-FEDERAL-JUDGES.md)

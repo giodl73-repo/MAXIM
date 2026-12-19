@@ -62,3 +62,8 @@ See also [the art history overview](00-OVERVIEW.md).
 - [Artist Books and Sequence](26-ARTIST-BOOKS-AND-SEQUENCE.md)
 
 See also [Japanese Woodblock Edition States](37-JAPANESE-WOODBLOCK-EDITION-STATES.md).
+
+## Related articles
+
+- [Publishers and workshops in ukiyo-e printmaking](PUBLISHERS-AND-WORKSHOPS-IN-UKIYO-E-PRINTMAKING.md)
+- [Devotional woodcuts pasted into manuscripts](DEVOTIONAL-WOODCUTS-PASTED-INTO-MANUSCRIPTS.md)

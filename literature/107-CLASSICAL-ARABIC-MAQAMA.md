@@ -23,3 +23,7 @@ In a selected assembly, mark the narrator’s arrival, the situation in which an
 The 1237 illustrated manuscript associated with al-Wāsiṭī preserves one way readers and makers pictured the social settings of the assemblies. Compare an image with the text or a translation of the corresponding episode. An illustration can direct attention to listeners and place, while rhyme and shifts into verse need examination in the language of the text. The manuscript supplies a witness to reception alongside the narrative. [@r35HaririLoc]
 
 See also [Arabic literary traditions](10-ARABIC-LITERARY-TRADITIONS.md).
+
+## Related language reference articles
+
+- [Al-Wasiti’s illustrated Maqamat manuscript](AL-WASITIS-ILLUSTRATED-MAQAMAT-MANUSCRIPT.md)

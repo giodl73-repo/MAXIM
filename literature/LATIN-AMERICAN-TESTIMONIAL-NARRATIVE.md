@@ -14,3 +14,9 @@ Rigoberta Menchú's testimony was recorded in interviews with Elisabeth Burgos i
 
 - [Literary genres](182-LITERARY-GENRES.md)
 - [Autobiography](AUTOBIOGRAPHY.md)
+
+## Related language reference articles
+
+- [Editing Domitila Barrios de Chungara’s testimony](EDITING-DOMITILA-BARRIOS-DE-CHUNGARAS-TESTIMONY.md)
+- [The edited report in Senselessness](THE-EDITED-REPORT-IN-SENSELESSNESS.md)
+- [A day’s accounting in Carolina Maria de Jesus’s Child of the Dark](A-DAYS-ACCOUNTING-IN-CAROLINA-MARIA-DE-JESUSS-CHILD-OF-THE-DARK.md)

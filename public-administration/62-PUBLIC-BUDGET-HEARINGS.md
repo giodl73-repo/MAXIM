@@ -16,3 +16,7 @@ The hearing is useful when the decision is still open to input. Written submissi
 - [Municipal Capital Improvement Plans](61-MUNICIPAL-CAPITAL-IMPROVEMENT-PLANS.md)
 
 See also [Community-driven development institutions](69-COMMUNITY-DRIVEN-DEVELOPMENT-INSTITUTIONS.md).
+
+## Related articles
+
+- [Preliminary and executive budget hearings in New York City](PRELIMINARY-AND-EXECUTIVE-BUDGET-HEARINGS-IN-NEW-YORK-CITY.md)

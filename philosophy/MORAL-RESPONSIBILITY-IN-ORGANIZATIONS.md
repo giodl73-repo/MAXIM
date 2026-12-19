@@ -19,3 +19,7 @@ The manufacturer's reporting rules may also explain why complaints never reached
 ## Related Ethical Questions
 
 - [Role Morality](ROLE-MORALITY.md)
+
+## Related ethics articles
+
+- [Truth commissions and institutional wrongdoing](../ethics/TRUTH-COMMISSIONS-AND-INSTITUTIONAL-WRONGDOING.md)

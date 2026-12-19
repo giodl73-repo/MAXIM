@@ -13,3 +13,11 @@ The Ramadan example draws a daily boundary between fasting hours and hours in wh
 
 - [Jain Fasting and Lay Observance](120-JAIN-FASTING-LAY-OBSERVANCE.md)
 - [Fasting in the Christian Liturgical Year](149-FASTING-IN-THE-CHRISTIAN-LITURGICAL-YEAR.md)
+
+## Related Christian theology
+
+- [Sanctification in Wesleyan theology](SANCTIFICATION-IN-WESLEYAN-THEOLOGY.md)
+
+## Related religious practice
+
+- [Shared meals and religious belonging](SHARED-MEALS-AND-RELIGIOUS-BELONGING.md)

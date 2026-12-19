@@ -13,3 +13,12 @@ In seed plants such as pines and flowering plants, the visible plant is also the
 ## See also
 
 - [Flowers and reproduction](05-FLOWERS-REPRODUCTION.md)
+
+## Related plant structure and development
+
+- [Homospory and the repeated evolution of heterospory](HOMOSPORY-AND-THE-REPEATED-EVOLUTION-OF-HETEROSPORY.md)
+
+## Related plant diversity
+
+- [Lycophytes and the evolution of leaves](LYCOPHYTES-AND-THE-EVOLUTION-OF-LEAVES.md)
+- [Fern gametophytes beyond the range of adult plants](FERN-GAMETOPHYTES-BEYOND-THE-RANGE-OF-ADULT-PLANTS.md)

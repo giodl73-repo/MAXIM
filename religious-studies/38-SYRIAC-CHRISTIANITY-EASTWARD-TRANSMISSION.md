@@ -45,3 +45,7 @@ The stele is a retrospective monument. Its erection dates the act of commemorati
 See also [Christianity](09-CHRISTIANITY.md) for the wider history of Christian institutions.
 
 See also [Metropolitan Sees in the Church of the East](153-METROPOLITAN-SEES-IN-THE-CHURCH-OF-THE-EAST.md).
+
+## Related Christian history
+
+- [The Syriac Orthodox patriarchate of Antioch](THE-SYRIAC-ORTHODOX-PATRIARCHATE-OF-ANTIOCH.md)

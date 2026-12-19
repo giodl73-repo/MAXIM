@@ -11,3 +11,7 @@ Sanahin offers a comparison in the same region. The arrangement and dates of its
 ## See also
 
 - [Armenian Apostolic Tradition and Manuscripts](39-ARMENIAN-APOSTOLIC-MANUSCRIPTS.md)
+
+## Related Christian history
+
+- [Gelati Monastery and Academy in medieval Georgia](GELATI-MONASTERY-AND-ACADEMY-IN-MEDIEVAL-GEORGIA.md)

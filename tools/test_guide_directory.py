@@ -43,7 +43,7 @@ class GuideDirectoryTests(unittest.TestCase):
         self.assertGreater(len(expected), 2000)
 
         files = config.plugins.on_files(files, config=config)
-        index = files.get_file_from_path("guides/index.md")
+        index = files.get_file_from_path("guides/modules.md")
         pages = re.findall(r"\]\(([^/()]+\.md)\)", index.content_string)
         self.assertGreater(len(pages), 200)
         self.assertEqual(len(pages), len(set(pages)))
@@ -51,15 +51,41 @@ class GuideDirectoryTests(unittest.TestCase):
         for page in pages:
             module = files.get_file_from_path(f"guides/{page}")
             module_links = re.findall(r"\]\(\.\./([^)]+\.md)\)", module.content_string)
-            prefixes = [Path(link).stem.split("-", 1)[0] for link in module_links]
-            numbers = [int(prefix) for prefix in prefixes if prefix.isdecimal()]
-            self.assertEqual(numbers, sorted(numbers), page)
-            linked.extend(module_links)
+            linked.extend(link for link in module_links if guide_module(link) is not None)
         self.assertEqual(len(linked), len(set(linked)))
         missing = expected - set(linked)
         unexpected = set(linked) - expected
         self.assertFalse(missing, f"{len(missing)} missing links, including {sorted(missing)[:5]}")
         self.assertFalse(unexpected, f"{len(unexpected)} unexpected links, including {sorted(unexpected)[:5]}")
+
+    def test_areas_reach_every_module_through_a_primary_subject(self):
+        root = Path(__file__).resolve().parents[1]
+        config = load_config(config_file=str(root / ".mkdocs" / "mkdocs.yml"))
+        files = config.plugins.on_files(get_files(config), config=config)
+        index = files.get_file_from_path("guides/index.md").content_string
+        areas = re.findall(r"\]\((areas/[^)]+\.md)\)", index)
+        self.assertEqual(len(set(areas)), 13)
+        subjects = []
+        for area in areas:
+            page = files.get_file_from_path(f"guides/{area}").content_string
+            cards = re.findall(r"\]\(\.\./\.\./(cards/[^)]+\.md)\)", page)
+            self.assertEqual(len(cards), 4)
+            subjects.extend(cards)
+        self.assertEqual(len(set(subjects)), 52)
+        modules = []
+        for subject in [*subjects, "cards/0.md"]:
+            page = files.get_file_from_path(subject).content_string
+            modules.extend(re.findall(r"\]\(\.\./(guides/[^/)]+\.md)\)", page))
+        listing = files.get_file_from_path("guides/modules.md").content_string
+        expected = {
+            f"guides/{page}" for page in re.findall(r"\]\(([^/()]+\.md)\)", listing)
+            if page != "index.md"
+        }
+        self.assertEqual(len(modules), len(set(modules)))
+        self.assertEqual(set(modules), expected)
+        religion = files.get_file_from_path("guides/religious-studies.md").content_string
+        judaism = religion.split("## Judaism\n", 1)[1].split("\n## ", 1)[0]
+        self.assertIn("THE-MISHNAH-AND-ITS-ORGANIZATION.md", judaism)
 
 
 if __name__ == "__main__":

@@ -53,3 +53,9 @@ See also [Ancient Greek philosophy](../philosophers-thinkers/01-ANCIENT-GREEK.md
 - State the question about the object before naming a cause.
 - Compare a list of parts with an account of their unity.
 - Distinguish the organized thing from an explanation of what organizes it.
+
+## Related philosophical traditions
+
+- [Potentiality and actuality in Aristotle](POTENTIALITY-AND-ACTUALITY-IN-ARISTOTLE.md)
+- [The explanatory middle term in Aristotle’s demonstrations](THE-EXPLANATORY-MIDDLE-TERM-IN-ARISTOTLES-DEMONSTRATIONS.md)
+- [Alexander of Aphrodisias as an Aristotle commentator](ALEXANDER-OF-APHRODISIAS-AS-AN-ARISTOTLE-COMMENTATOR.md)

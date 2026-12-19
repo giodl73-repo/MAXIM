@@ -12,3 +12,7 @@ For example, a dispute can concern both what a legal deadline means and what dat
 
 - [Law](00-OVERVIEW.md)
 - [Overruling and distinguishing precedent](OVERRULING-AND-DISTINGUISHING-PRECEDENT.md)
+
+## Related articles
+
+- [Clear error review of civil bench trials](CLEAR-ERROR-REVIEW-OF-CIVIL-BENCH-TRIALS.md)

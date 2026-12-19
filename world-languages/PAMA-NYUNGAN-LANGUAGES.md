@@ -12,3 +12,7 @@ A family tree represents relationships inferred from language evidence. Communit
 
 - [World languages](00-OVERVIEW.md)
 - [Historical linguistics](../linguistics/06-HISTORICAL-LINGUISTICS.md)
+
+## Related language reference articles
+
+- [How researchers test Pama–Nyungan subgroups](HOW-RESEARCHERS-TEST-PAMANYUNGAN-SUBGROUPS.md)

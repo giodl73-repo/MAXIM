@@ -388,3 +388,7 @@ MEMORY IN THE BODY:
 **"The Homer of the 20th century" is Parry's phrase for Medjedovic, not a comparison of quality.** The point is that Medjedovic is performing in an analogous way to how Homer (or the Homeric tradition) performed — composition-in-performance at exceptional scale.
 
 **Oral performance occasions determine what the text says.** There is no version-independent text. What a singer performs at a wedding is not the same as what they perform at a funeral, even for "the same song." The text is always the text-for-this-occasion.
+
+## Related language reference articles
+
+- [Si Gale-Gale in Toba Batak storytelling](../literature/SI-GALE-GALE-IN-TOBA-BATAK-STORYTELLING.md)

@@ -67,3 +67,7 @@ See also [Liturgical time and remembrance](157-LITURGICAL-TIME-AND-REMEMBRANCE.m
 ## Related Religious Studies
 
 - [Intercalation in Religious Calendars](INTERCALATION-IN-RELIGIOUS-CALENDARS.md)
+
+## Related religious practice
+
+- [How movable religious festivals get their dates](HOW-MOVABLE-RELIGIOUS-FESTIVALS-GET-THEIR-DATES.md)

@@ -11,3 +11,7 @@ Titles and court orders record the outcomes and administrative consequences of p
 ## See also
 
 - [Historical geography](00-OVERVIEW.md)
+
+## Related articles
+
+- [Māori land incorporations under the 1993 Act](MAORI-LAND-INCORPORATIONS-UNDER-THE-1993-ACT.md)

@@ -51,3 +51,7 @@ See also [local government finance](02-LOCAL-GOVERNMENT-FINANCE.md).
 - Identify the service obligation and how the allowed costs are defined.
 - Calculate bills for several usage levels rather than one typical customer.
 - Check which institution bears any gap between revenues and costs.
+
+## Related articles
+
+- [Cost of service in municipal electricity rates](COST-OF-SERVICE-IN-MUNICIPAL-ELECTRICITY-RATES.md)

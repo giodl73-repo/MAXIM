@@ -14,3 +14,7 @@ New South Wales and Victoria charged miners for licences. A fixed monthly sum ap
 
 - [The Victorian Gold Rush of 1851](THE-VICTORIAN-GOLD-RUSH-OF-1851.md)
 - [The History of Australia](THE-HISTORY-OF-AUSTRALIA.md)
+
+## Related articles
+
+- [From Otago to the West Coast in New Zealand’s gold rushes](FROM-OTAGO-TO-THE-WEST-COAST-IN-NEW-ZEALANDS-GOLD-RUSHES.md)

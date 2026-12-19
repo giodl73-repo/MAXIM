@@ -21,3 +21,7 @@ Suppose a permit office starts processing more applications per staff hour. That
 ## Findings and later action
 
 A report can document a performance gap and recommend corrective measures. A follow-up can then establish whether the measures were implemented and whether the relevant outcomes changed. Separating those steps helps a reader distinguish an audit conclusion from evidence about a subsequent reform. [@r35Issai300]
+
+## Related articles
+
+- [Federal inspectors general](FEDERAL-INSPECTORS-GENERAL.md)

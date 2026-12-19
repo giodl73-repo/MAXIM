@@ -533,3 +533,7 @@ See also [Dance Notation and Reconstruction](13-DANCE-NOTATION-RECONSTRUCTION.md
 ## Further reading in MAXIM
 
 - [South Asian Classical Dance Recital Structure](19-SOUTH-ASIAN-CLASSICAL-DANCE-RECITAL.md)
+
+## Related articles
+
+- [Dance interludes in Gluck’s Orpheus and Eurydice](DANCE-INTERLUDES-IN-GLUCKS-ORPHEUS-AND-EURYDICE.md)

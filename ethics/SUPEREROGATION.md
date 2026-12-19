@@ -12,3 +12,7 @@ The topic poses a problem for accounts that say a person must always choose the 
 
 - [Moral demandingness](../philosophy/103-MORAL-DEMANDINGNESS.md)
 - [Virtue ethics](04-VIRTUE-ETHICS.md)
+
+## Related ethics articles
+
+- [Susan Wolf on moral sainthood](SUSAN-WOLF-ON-MORAL-SAINTHOOD.md)

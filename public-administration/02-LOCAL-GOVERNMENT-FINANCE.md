@@ -73,3 +73,7 @@ See also [Public Utilities and Tariff Setting](07-PUBLIC-UTILITY-TARIFFS.md).
 See also [Municipal capital improvement plans](61-MUNICIPAL-CAPITAL-IMPROVEMENT-PLANS.md).
 
 See also [Public asset registers](64-PUBLIC-ASSET-REGISTERS.md).
+
+## Related articles
+
+- [Municipal capital asset accounting](MUNICIPAL-CAPITAL-ASSET-ACCOUNTING.md)

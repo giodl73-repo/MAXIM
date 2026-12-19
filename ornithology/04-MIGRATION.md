@@ -381,3 +381,8 @@ The redundancy model maps to fault-tolerant systems design: each cue is independ
 **Migration is not just N-S**: Many migrations are NE-SW, diagonal, or circular. European warblers migrating to sub-Saharan Africa often fly SW from Europe, then turn more southward — the orientation is a vector that bends, and this bending is encoded in the migratory program.
 
 **Stopover habitat is as critical as breeding/wintering habitat**: A chain is as strong as its weakest link. Population modeling shows that loss of key stopover sites can cause population declines even if breeding and wintering habitats are intact. Migratory species conservation requires international cooperation across the entire flyway.
+
+## Related animal physiology
+
+- [How experiments reveal birds’ magnetic inclination compass](../zoology/HOW-EXPERIMENTS-REVEAL-BIRDS-MAGNETIC-INCLINATION-COMPASS.md)
+- [Fuel and organ change in long-distance shorebird migration](../zoology/FUEL-AND-ORGAN-CHANGE-IN-LONG-DISTANCE-SHOREBIRD-MIGRATION.md)

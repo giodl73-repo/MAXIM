@@ -12,3 +12,8 @@ The Library of Congress lists Encoded Archival Context for Corporate Bodies, Per
 
 - [Finding Aids for Community Archives](15-FINDING-AIDS-COMMUNITY-ARCHIVES.md)
 - [Controlled Vocabularies](03-CONTROLLED-VOCABULARIES.md)
+
+## Related articles
+
+- [Authority records for renamed public institutions](AUTHORITY-RECORDS-FOR-RENAMED-PUBLIC-INSTITUTIONS.md)
+- [Administrative histories in archival description](ADMINISTRATIVE-HISTORIES-IN-ARCHIVAL-DESCRIPTION.md)

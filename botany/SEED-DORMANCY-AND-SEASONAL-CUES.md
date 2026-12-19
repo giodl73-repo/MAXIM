@@ -11,3 +11,8 @@ Different *Arabidopsis* populations can show different seasonal patterns. Specif
 ## See also
 
 - [Botany](00-OVERVIEW.md)
+
+## Related plant structure and development
+
+- [Persistent soil seed banks](PERSISTENT-SOIL-SEED-BANKS.md)
+- [How cereal seedlings draw on endosperm reserves](HOW-CEREAL-SEEDLINGS-DRAW-ON-ENDOSPERM-RESERVES.md)

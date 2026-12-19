@@ -33,3 +33,7 @@ The example gives the hearer a way to examine the connection the argument relies
 A property that accompanies the conclusion in one familiar case may also occur without it. The classical discussions examined the strength and form of the relation connecting a reason to what it establishes. Accounts of the role of examples and of the relation between the reason and the conclusion changed across authors and schools. The five-member presentation is one way to expose that reasoning to scrutiny. [@r35IndianLogic, §§3–5]
 
 See also [comparative philosophical traditions](10-COMPARATIVE-PHILOSOPHICAL-TRADITIONS.md).
+
+## Related philosophical traditions
+
+- [Testimony in Nyāya epistemology](TESTIMONY-IN-NYAYA-EPISTEMOLOGY.md)

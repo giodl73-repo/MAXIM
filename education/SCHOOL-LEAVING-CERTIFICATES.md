@@ -13,3 +13,7 @@ For many higher education courses in Ireland, the Central Applications Office fi
 ## See also
 
 - [Curricular Tracking and Course Placement](23-CURRICULAR-TRACKING-COURSE-PLACEMENT.md)
+
+## Related articles
+
+- [Recognition of overseas school qualifications](RECOGNITION-OF-OVERSEAS-SCHOOL-QUALIFICATIONS.md)

@@ -21,3 +21,7 @@ Look for a change of pronoun, a name, or a form of address that identifies someo
 ## Compare oral and printed examples
 
 Kofi Awoonor’s literary use of the dirge offers a specific case for comparing song and a printed poem. The printed poem has its own arrangement of voices, pauses, and audience. A performance remains evidence about its own occasion. Document the version, location, and role of each source before extending a finding from one setting to the other. [@r35AwoonorDirge]
+
+## Related language reference articles
+
+- [The poet’s loneliness in Ewe oral tradition](THE-POETS-LONELINESS-IN-EWE-ORAL-TRADITION.md)

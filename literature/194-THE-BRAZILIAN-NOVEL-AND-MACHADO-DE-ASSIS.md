@@ -14,3 +14,8 @@ The note to the reader anticipates different reactions and sets a teasing tone. 
 
 - [75 — Brazilian Modernism and the Modern Art Week](75-BRAZILIAN-MODERNISM-MODERN-ART-WEEK.md)
 - [The Novel](04-THE-NOVEL.md)
+
+## Related language reference articles
+
+- [Reversing the diagnosis in Machado de Assis’s The Alienist](REVERSING-THE-DIAGNOSIS-IN-MACHADO-DE-ASSISS-THE-ALIENIST.md)
+- [Riobaldo’s opening in The Devil to Pay in the Backlands](RIOBALDOS-OPENING-IN-THE-DEVIL-TO-PAY-IN-THE-BACKLANDS.md)

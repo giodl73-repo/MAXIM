@@ -23,3 +23,7 @@ The baptism section discusses meaning, practice, and the prospect of mutual reco
 Start with the practice named in an agreement and the conditions under which it applies. Then compare the institutions that approved it and the kinds of practice it addresses. This is more informative than inferring recognition between all participants from their use of a common dialogue document. [@r35LimaText]
 
 See also [church councils and the reception of rulings](85-CHURCH-COUNCILS-RECEPTION.md).
+
+## Related church government and dialogue
+
+- [The Porvoo Agreement and mutual recognition of ministry](THE-PORVOO-AGREEMENT-AND-MUTUAL-RECOGNITION-OF-MINISTRY.md)

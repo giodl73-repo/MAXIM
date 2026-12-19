@@ -41,3 +41,7 @@ The 1992 title pairs *Tataypýpe* with *Junto al fuego*, which places the reader
 ## Related Literary Traditions
 
 - [Susy Delgado and Roa Bastos in Guaraní](SUSY-DELGADO-AND-ROA-BASTOS-IN-GUARANI.md)
+
+## Related language reference articles
+
+- [Guaraní theater in Julio Correa’s Sandia yvyguy](GUARANI-THEATER-IN-JULIO-CORREAS-SANDIA-YVYGUY.md)

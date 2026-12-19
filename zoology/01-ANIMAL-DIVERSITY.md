@@ -384,3 +384,10 @@ SUBPHYLA:
 **C. elegans is not representative of Nematoda**: C. elegans is a soil bacterivore. Most nematodes are not like it. Parasitic nematodes (Strongylida, Trichinella, filarial worms) have completely different biology. C. elegans is a model for cell biology and development; extrapolating to nematode biology generally requires caution.
 
 **Echinoderm radial symmetry is secondary**: Echinoderm adults have pentaradial symmetry. Their larvae are bilaterally symmetric. The radial symmetry evolved secondarily within Bilateria from a bilateral ancestor — confirmed by larval symmetry and phylogenetic position within Deuterostomia.
+
+## Related invertebrate diversity
+
+- [Comb jellies and the root of the animal tree](COMB-JELLIES-AND-THE-ROOT-OF-THE-ANIMAL-TREE.md)
+- [Rotifers and their microscopic feeding structures](ROTIFERS-AND-THEIR-MICROSCOPIC-FEEDING-STRUCTURES.md)
+- [Bryozoans and their modular colonies](BRYOZOANS-AND-THEIR-MODULAR-COLONIES.md)
+- [Brachiopod valves, pedicles and feeding](BRACHIOPOD-VALVES-PEDICLES-AND-FEEDING.md)

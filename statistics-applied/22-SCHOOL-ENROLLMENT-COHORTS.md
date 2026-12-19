@@ -11,3 +11,7 @@ Following the same individuals requires records capable of linking their appeara
 ## See also
 
 - [statistics applied](00-OVERVIEW.md)
+
+## Related articles
+
+- [School enrollment forecasts and local capacity](../education/SCHOOL-ENROLLMENT-FORECASTS-AND-LOCAL-CAPACITY.md)

@@ -14,3 +14,9 @@ Researchers use the family label for a recognized group, while older literature 
 
 - [Tupian Languages](TUPIAN-LANGUAGES.md)
 - [Language Relatedness](../linguistics/35-LANGUAGE-RELATEDNESS.md)
+
+## Related language reference articles
+
+- [Modeling Arawakan language dispersal](MODELING-ARAWAKAN-LANGUAGE-DISPERSAL.md)
+- [Cariban languages](CARIBAN-LANGUAGES.md)
+- [Panoan languages](PANOAN-LANGUAGES.md)

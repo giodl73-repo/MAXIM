@@ -43,3 +43,7 @@ A later development can change the story even when the earlier account was accur
 
 - [Editorial Standards](04-EDITORIAL-STANDARDS.md) covers reporting ethics and the decision to issue a correction.
 - [Digital Journalism](09-DIGITAL-JOURNALISM.md) discusses publication through digital channels.
+
+## Related articles
+
+- [Correction notices in digital news distribution](CORRECTION-NOTICES-IN-DIGITAL-NEWS-DISTRIBUTION.md)

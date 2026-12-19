@@ -585,3 +585,7 @@ Aristotle required only unity of action. Unity of time and unity of place were i
 
 **Brecht's V-Effekt is not just "anti-realism"**
 Anti-realism includes symbolism, expressionism, surrealism — all kinds of non-literal theater. The V-Effekt is specifically about making the THEATRICAL APPARATUS visible, not just departing from realistic representation. A symbolist play may be non-realistic but is still designed to immerse you. Brecht wants you to remain outside, watching.
+
+## Related language reference articles
+
+- [The mock trial in Tendulkar’s Silence! The Court Is in Session](THE-MOCK-TRIAL-IN-TENDULKARS-SILENCE-THE-COURT-IS-IN-SESSION.md)

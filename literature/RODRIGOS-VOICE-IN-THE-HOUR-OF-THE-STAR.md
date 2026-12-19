@@ -11,3 +11,7 @@ That small scene shows how access to Macabéa’s inner life depends on the way 
 ## See also
 
 - [Reading Madame Bovary Through Free Indirect Discourse](116-MADAME-BOVARY-FREE-INDIRECT-DISCOURSE.md)
+
+## Related language reference articles
+
+- [Fear and voice in Clarice Lispector’s crônicas](FEAR-AND-VOICE-IN-CLARICE-LISPECTORS-CRONICAS.md)

@@ -13,3 +13,7 @@ Governments can recruit for a career stream or fill a particular post. Central p
 ## See also
 
 - [French Civil Service Concours](33-FRENCH-CIVIL-SERVICE-CONCOURS.md)
+
+## Related articles
+
+- [Succession planning in public agencies](SUCCESSION-PLANNING-IN-PUBLIC-AGENCIES.md)

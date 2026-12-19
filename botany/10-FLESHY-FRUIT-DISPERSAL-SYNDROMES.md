@@ -11,3 +11,7 @@ An animal can consume pulp without carrying a viable seed away. Identifying a di
 ## See also
 
 - [Flowers and Reproduction](05-FLOWERS-REPRODUCTION.md)
+
+## Related plant structure and development
+
+- [How dry fruits open to release seeds](HOW-DRY-FRUITS-OPEN-TO-RELEASE-SEEDS.md)

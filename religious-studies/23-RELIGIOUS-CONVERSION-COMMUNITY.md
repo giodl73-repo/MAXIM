@@ -51,3 +51,7 @@ See also [religion and society](06-SOCIOLOGY-RELIGION.md).
 - Identify whose definition of conversion is being used.
 - Compare personal accounts, observed practice, and institutional dates.
 - State which changes the sources can establish and over what period.
+
+## Related religious practice
+
+- [How surveys measure religious switching](HOW-SURVEYS-MEASURE-RELIGIOUS-SWITCHING.md)

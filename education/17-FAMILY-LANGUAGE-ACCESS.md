@@ -25,3 +25,7 @@ Consider a school preparing for a conference about attendance. A notice should l
 A published plan and the way people reach the service provide different evidence. Compare where the district records a family’s language preference, how someone requests an interpreter, what materials get translated in advance, and what happens when staff cannot immediately arrange support. A list of available languages is one part of that picture. Access also depends on whether the family can bring questions to the school and receive an answer it can use. [@r35SeattleAccess]
 
 See also [language-of-instruction policy in multilingual schools](15-LANGUAGE-INSTRUCTION-MULTILINGUAL-SCHOOLS.md).
+
+## Related articles
+
+- [Family participation in primary schools](FAMILY-PARTICIPATION-IN-PRIMARY-SCHOOLS.md)

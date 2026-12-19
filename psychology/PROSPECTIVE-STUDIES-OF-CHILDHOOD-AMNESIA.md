@@ -11,3 +11,7 @@ The study measured what children reported in a particular interview. An event th
 ## See also
 
 - [Autobiographical Memory Across the Lifespan](../cognitive-science/12-AUTOBIOGRAPHICAL-MEMORY-LIFESPAN.md)
+
+## Related lifespan development
+
+- [Reminiscing with caregivers and childhood memory](REMINISCING-WITH-CAREGIVERS-AND-CHILDHOOD-MEMORY.md)

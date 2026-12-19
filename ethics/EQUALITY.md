@@ -14,3 +14,7 @@ An account of **relational equality** asks whether people can meet as equals in 
 
 - [Rawls and justice as fairness](05-RAWLS.md)
 - [Political philosophy](../philosophy/08-POLITICAL-PHILOSOPHY.md)
+
+## Related ethics articles
+
+- [The moral limits of majority rule](THE-MORAL-LIMITS-OF-MAJORITY-RULE.md)

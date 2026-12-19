@@ -392,3 +392,12 @@ Q4 EVOLUTION (Phylogeny):
 **Fixed action patterns are not fully rigid**: FAPs vary with motivational state. A well-fed animal shows less intense food-related FAPs; a highly aroused animal shows more intense/frequent FAPs. "Fixed" refers to the motor program structure (stereotyped sequence) not to the absolute threshold or intensity.
 
 **Supernormal stimuli in humans**: Human visual system responds to supernormal stimuli too: infantile facial features (large eyes, round face, small nose) trigger caregiving responses; exaggerated human proportions in advertising exploit these preferences. The concept generalizes across vertebrates.
+
+## Related animal physiology
+
+- [How barn owls align maps of sound and sight](HOW-BARN-OWLS-ALIGN-MAPS-OF-SOUND-AND-SIGHT.md)
+- [Circadian rhythms in constant darkness](CIRCADIAN-RHYTHMS-IN-CONSTANT-DARKNESS.md)
+
+## Related fish physiology and behavior
+
+- [Vision and the lateral line in fish schooling](VISION-AND-THE-LATERAL-LINE-IN-FISH-SCHOOLING.md)

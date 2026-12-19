@@ -23,3 +23,8 @@ Trace a route from the street to the threshold, then toward the court and a room
 The same broad plan can be adapted to different lots, household sizes, and patterns of use. Compare the number of stories, entrances, and room openings before attributing a particular environmental or social function to every courtyard. Also distinguish a historic house from its use after conversion to a lodging or exhibition space. The present entrance sequence can reflect later work. [@r35MoroccoCourts]
 
 See also the [architectural history overview](00-OVERVIEW.md).
+
+## Related articles
+
+- [The courtyard of the Doge’s Palace](THE-COURTYARD-OF-THE-DOGES-PALACE.md)
+- [Low-rise public housing at Cressingham Gardens](LOW-RISE-PUBLIC-HOUSING-AT-CRESSINGHAM-GARDENS.md)

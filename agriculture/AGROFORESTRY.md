@@ -16,3 +16,11 @@ A windbreak places rows of trees or shrubs where they can shelter crops, soil or
 
 - [Crop systems](02-CROP-SYSTEMS.md)
 - [Livestock systems](07-LIVESTOCK-SYSTEMS.md)
+
+## Related conservation practice
+
+- [Comparing land sharing and land sparing on farms](../ecology/COMPARING-LAND-SHARING-AND-LAND-SPARING-ON-FARMS.md)
+
+## Related crop and soil stewardship
+
+- [Coffee shade management in Central America](COFFEE-SHADE-MANAGEMENT-IN-CENTRAL-AMERICA.md)

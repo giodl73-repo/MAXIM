@@ -13,3 +13,9 @@ A council might adopt a service plan and authorize spending, while the executive
 ## See also
 
 - [Local Government](LOCAL-GOVERNMENT.md)
+
+## Related articles
+
+- [Local council committee systems in England](LOCAL-COUNCIL-COMMITTEE-SYSTEMS-IN-ENGLAND.md)
+- [Municipal clerks and the public meeting record](MUNICIPAL-CLERKS-AND-THE-PUBLIC-MEETING-RECORD.md)
+- [Council-manager government](COUNCIL-MANAGER-GOVERNMENT.md)

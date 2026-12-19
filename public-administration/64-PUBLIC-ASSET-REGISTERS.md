@@ -13,3 +13,7 @@ A register needs updates when assets are acquired, transferred, significantly al
 ## See also
 
 - [Municipal Capital Improvement Plans](61-MUNICIPAL-CAPITAL-IMPROVEMENT-PLANS.md)
+
+## Related articles
+
+- [Asset criticality in municipal water systems](ASSET-CRITICALITY-IN-MUNICIPAL-WATER-SYSTEMS.md)

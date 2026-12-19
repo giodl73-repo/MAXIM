@@ -13,3 +13,7 @@ Performance tables provide information for comparison. Inspection involves a fur
 ## See also
 
 - [Assessment: Formative, Summative, and Authentic](05-ASSESSMENT.md)
+
+## Related education articles
+
+- [How school boards make policy](HOW-SCHOOL-BOARDS-MAKE-POLICY.md)

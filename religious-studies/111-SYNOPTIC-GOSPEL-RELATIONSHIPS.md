@@ -11,3 +11,8 @@ Scholars compare wording, narrative sequence and where one writer seems to clari
 ## See also
 
 - [Christianity](09-CHRISTIANITY.md)
+
+## Related New Testament studies
+
+- [The geography of the Gospel narratives](THE-GEOGRAPHY-OF-THE-GOSPEL-NARRATIVES.md)
+- [The trial narratives in the four Gospels](THE-TRIAL-NARRATIVES-IN-THE-FOUR-GOSPELS.md)

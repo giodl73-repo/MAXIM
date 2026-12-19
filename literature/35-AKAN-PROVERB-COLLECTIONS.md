@@ -46,3 +46,7 @@ See also [African literary traditions](12-AFRICAN-LITERARY-TRADITIONS.md).
 - Find the collection, translation, or performance record.
 - Describe the image and how it carries the argument.
 - Identify the speaker's purpose using the exchange in which the proverb occurs.
+
+## Related language reference articles
+
+- [Akan drum praise poetry](AKAN-DRUM-PRAISE-POETRY.md)
