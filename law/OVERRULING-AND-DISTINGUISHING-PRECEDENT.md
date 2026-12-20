@@ -14,3 +14,7 @@ In *Knauer v Ministry of Justice* (2016), the UK Supreme Court departed from ear
 
 - [Law](00-OVERVIEW.md)
 - [Precedent across Scotland and England](12-PRECEDENT-ACROSS-SCOTLAND-ENGLAND.md)
+
+## Related civil procedure topics
+
+- [Ratio decidendi and obiter dicta](RATIO-DECIDENDI-AND-OBITER-DICTA.md)

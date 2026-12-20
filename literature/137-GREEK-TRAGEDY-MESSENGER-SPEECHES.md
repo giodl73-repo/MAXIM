@@ -17,3 +17,8 @@ See also [Antigone and Rival Accounts of Duty](ANTIGONE-AND-RIVAL-ACCOUNTS-OF-DU
 See also [The Kingship Ode in Seneca’s Thyestes](KINGSHIP-ODE-IN-SENECAS-THYESTES.md).
 
 See also [Socrates in the Basket in Clouds](SOCRATES-IN-THE-BASKET-IN-CLOUDS.md).
+
+## Related Greek literature
+
+- [Greek tragedy](GREEK-TRAGEDY.md)
+- [Sophocles' Oedipus Tyrannus and recognition](SOPHOCLES-OEDIPUS-TYRANNUS-AND-RECOGNITION.md)

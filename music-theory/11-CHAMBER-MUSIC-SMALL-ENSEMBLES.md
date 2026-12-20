@@ -51,3 +51,7 @@ See also [orchestration](08-ORCHESTRATION.md).
 - Identify the instrument carrying the main material in each phrase.
 - Follow one handoff in the score and recording.
 - Listen for how accompaniment, cueing, and balance make that handoff audible.
+
+## Related forms and performance practices
+
+- [The string quartet as a genre](THE-STRING-QUARTET-AS-A-GENRE.md)

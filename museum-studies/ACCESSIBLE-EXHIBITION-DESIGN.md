@@ -12,3 +12,7 @@ Information can also be conveyed through text, audio, tactile materials, or capt
 
 - [How museums build exhibitions around objects](HOW-MUSEUMS-BUILD-EXHIBITIONS-AROUND-OBJECTS.md)
 - [Wayfinding design](../graphic-design/WAYFINDING-DESIGN.md)
+
+## Related reading
+
+- [Museum visitor observation studies](MUSEUM-VISITOR-OBSERVATION-STUDIES.md)

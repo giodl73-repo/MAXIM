@@ -25,3 +25,7 @@ If a parish register has gaps, check which volume or copy survives and whether n
 See also [Christianity](09-CHRISTIANITY.md).
 
 See also [Nonconformist Registers in England and Wales](139-NONCONFORMIST-REGISTERS-ENGLAND-WALES.md).
+
+## Related parish life and ministry
+
+- [Christian congregational membership rolls](CHRISTIAN-CONGREGATIONAL-MEMBERSHIP-ROLLS.md)

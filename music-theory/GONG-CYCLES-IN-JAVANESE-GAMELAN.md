@@ -13,3 +13,7 @@ The gongs’ pattern and the placement of subdivisions can differ among forms. R
 ## See also
 
 - [Rhythm & Meter](03-RHYTHM-METER.md)
+
+## Related forms and performance practices
+
+- [Comparing ketawang and ladrang gong cycles](COMPARING-KETAWANG-AND-LADRANG-GONG-CYCLES.md)

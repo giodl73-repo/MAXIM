@@ -16,3 +16,7 @@ A community may support a local temple, commission a ritual, or participate in a
 - [Administrations of the Daoist Celestial Masters](ADMINISTRATIONS-OF-THE-DAOIST-CELESTIAL-MASTERS.md)
 
 See also [Daoist pantheons](DAOIST-PANTHEONS.md).
+
+## Related practices and institutions
+
+- [Daoist scripture and ritual recitation](DAOIST-SCRIPTURE-AND-RITUAL-RECITATION.md)

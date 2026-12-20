@@ -21,3 +21,5 @@ An honorific decree and a verse inscription from the same area can use different
 ## Compare dated inscriptions
 
 Look for the feature in several inscriptions of comparable date and genre. It matters whether a feature occurs in ordinary formulaic prose, appears as a literary marker, or belongs to the wider use of Attic forms. The comparison supports a claim about the written contexts represented by those inscriptions, with further evidence needed for everyday speech. [@r35DoricEpigrams] [@r35AtticInscriptions]
+
+See also [Ancient Greek language and its written varieties](ANCIENT-GREEK-LANGUAGE-AND-ITS-WRITTEN-VARIETIES.md).

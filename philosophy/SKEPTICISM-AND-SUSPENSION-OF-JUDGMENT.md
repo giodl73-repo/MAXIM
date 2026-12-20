@@ -1,0 +1,11 @@
+# Skepticism and suspension of judgment
+
+In Sextus Empiricus, Pyrrhonian inquiry compares opposing appearances or arguments. When they seem to have equal force, suspension of judgment can follow. Suspension withholds endorsement of both claims at issue. It remains possible to report how things appear or act in ordinary circumstances. [@r65B333, skeptical ability and appearances]
+
+## Keep the claim and the appearance apart
+
+Imagine a surface that looks bright outdoors and dim under another light. Each report can accurately state what someone sees in its setting. A further judgment about how the surface is in itself raises a different question. If the competing grounds for that judgment seem balanced, the skeptic can withhold it while continuing to navigate by what presently appears. This example illustrates why suspension is a response to the state of inquiry. It need not be a conclusion that the subject is in principle unknowable. [@r65B333, opposition and suspension]
+
+## See also
+
+- [Philosophical skepticism](96-PHILOSOPHICAL-SKEPTICISM.md)

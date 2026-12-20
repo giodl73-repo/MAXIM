@@ -616,3 +616,7 @@ The BAS analogy: Tridium Niagara is to building controllers what the .NET CLR is
 **BIM is not CAD**: BIM (Building Information Modeling) is a database of building objects with properties. CAD is 2D drafting. A Revit model contains wall type, fire rating, material, cost, area — not just geometry. A BIM clash is a spatial database query. The confusion is that both produce drawings — but the drawing is a byproduct of BIM, not its purpose.
 
 **Structural grid is not modular grid**: The structural grid (column spacing) is not the same as the facade module or the ceiling grid. They need to be coordinated but are not automatically aligned. A 30'-0" structural bay with 5'-0" facade modules means 6 modules per bay — clean. A 31'-6" bay with 5'-0" modules means 6.3 modules — fraction at the bay joint. Fractional modules at structural joints are a design and fabrication problem. Set them to coordinate at Schematic Design.
+
+## Related reading
+
+- [Access planning for building maintenance](ACCESS-PLANNING-FOR-BUILDING-MAINTENANCE.md)

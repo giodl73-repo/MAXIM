@@ -13,3 +13,8 @@ Comparison with neighboring collections can show where titles are duplicated and
 ## See also
 
 - [Library & Information Science — The Landscape](00-OVERVIEW.md)
+
+## Related cataloging and collection topics
+
+- [Public library weeding decisions](PUBLIC-LIBRARY-WEEDING-DECISIONS.md)
+- [Collection mapping by reader interest](COLLECTION-MAPPING-BY-READER-INTEREST.md)

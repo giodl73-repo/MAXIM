@@ -11,3 +11,7 @@ Similar wear patterns across unrelated mammals can support an inference about si
 ## See also
 
 - [Zoology](00-OVERVIEW.md)
+
+## Related reading
+
+- [Mammalian dentition and tooth replacement](MAMMALIAN-DENTITION-AND-TOOTH-REPLACEMENT.md)

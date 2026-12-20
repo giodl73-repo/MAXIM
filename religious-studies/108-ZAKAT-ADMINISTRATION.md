@@ -21,3 +21,7 @@ Indonesia’s BAZNAS is a national body with functions described in regulation. 
 ## Keep category and program distinct
 
 A contemporary program can be presented by its administrators as fulfilling a specified purpose. To explain that relationship, identify the recipient category or obligation being invoked and the institution’s criteria for administering it. Other countries and communities can organize the same religious obligation through different arrangements. [@r35Quran960] [@r35BaznasRule]
+
+## Related Islamic practices and institutions
+
+- [Zakat al-fitr and the timing of distribution](ZAKAT-AL-FITR-AND-THE-TIMING-OF-DISTRIBUTION.md)

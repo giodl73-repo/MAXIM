@@ -41,3 +41,7 @@ A newspaper listing can establish that a title was advertised at a given theater
 
 - [Industry Economics](09-INDUSTRY-ECONOMICS.md) puts theater exhibition in the film business.
 - [The Silent Era](02-SILENT-ERA.md) introduces the production and presentation of early films.
+
+## Related film forms and techniques
+
+- [The cinema newsreel](THE-CINEMA-NEWSREEL.md)

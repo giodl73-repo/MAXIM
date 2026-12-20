@@ -392,3 +392,9 @@ Thin-walled approximation (r_i/t > 10):
 | Thick-walled cylinder | Lamé equations | r_i/t < 10 |
 | First yield load | M_y = S × S_y | S = section modulus |
 | Collapse load | M_p = Z × S_y | Z = plastic section modulus |
+
+## Related structural mechanisms and practices
+
+- [Movement joints in masonry walls](MOVEMENT-JOINTS-IN-MASONRY-WALLS.md)
+- [The serviceability limit state](THE-SERVICEABILITY-LIMIT-STATE.md)
+- [Connection stiffness in timber frames](CONNECTION-STIFFNESS-IN-TIMBER-FRAMES.md)

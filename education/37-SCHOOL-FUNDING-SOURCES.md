@@ -14,3 +14,7 @@ Two districts may have different property tax bases, receive different amounts o
 
 - [13 — Public School Finance and Equalization](13-PUBLIC-SCHOOL-FINANCE-EQUALIZATION.md)
 - [Education systems and pathways](34-EDUCATION-SYSTEMS-AND-PATHWAYS.md)
+
+## Related education policies and practices
+
+- [School funding for small rural systems](SCHOOL-FUNDING-FOR-SMALL-RURAL-SYSTEMS.md)

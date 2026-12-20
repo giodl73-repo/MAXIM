@@ -13,3 +13,7 @@ A terrace’s height gives its position relative to the present channel. Dating 
 ## See also
 
 - [Surficial Geology — Glacial, Fluvial, Karst, Coastal, Pedogenesis](09-SURFICIAL-GEOLOGY.md)
+
+## Related field evidence and processes
+
+- [Knickpoints and river profile adjustment](KNICKPOINTS-AND-RIVER-PROFILE-ADJUSTMENT.md)

@@ -16,3 +16,7 @@ A keyword search can retrieve a record because the term appears in its title or 
 - [Classification schedules](30-CLASSIFICATION-SCHEDULES.md)
 
 See also [Free-floating subject subdivisions](FREE-FLOATING-SUBJECT-SUBDIVISIONS.md).
+
+## Related cataloging and collection topics
+
+- [Related topical terms in library authority records](RELATED-TOPICAL-TERMS-IN-LIBRARY-AUTHORITY-RECORDS.md)

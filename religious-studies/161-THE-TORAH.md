@@ -14,3 +14,8 @@ In rabbinic usage, the distinction between Written Torah and Oral Torah places t
 
 - [Judaism](11-JUDAISM.md)
 - [The Greek Torah and the Letter of Aristeas](77-GREEK-TORAH-LETTER-OF-ARISTEAS.md)
+
+## Related Jewish practices and institutions
+
+- [Jewish Torah reading cycles](JEWISH-TORAH-READING-CYCLES.md)
+- [Jewish biblical interpretation and midrash](JEWISH-BIBLICAL-INTERPRETATION-AND-MIDRASH.md)

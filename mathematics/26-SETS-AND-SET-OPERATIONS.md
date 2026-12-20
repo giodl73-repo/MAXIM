@@ -22,3 +22,9 @@ If one vector field is defined on A and another on B, their pointwise sum is def
 
 - [Vector Calculus — The Language of Maxwell's Equations](01-VECTOR-CALC.md)
 - [05 — Groups, Sets, and Abstract Algebra](05-GROUPS-SETS-ALGEBRA.md)
+
+## Related methods and examples
+
+- [Inclusion–exclusion and overlapping sets](INCLUSION-EXCLUSION-AND-OVERLAPPING-SETS.md)
+- [The distinction between countable and uncountable sets](THE-DISTINCTION-BETWEEN-COUNTABLE-AND-UNCOUNTABLE-SETS.md)
+- [The Cartesian product and ordered tuples](THE-CARTESIAN-PRODUCT-AND-ORDERED-TUPLES.md)

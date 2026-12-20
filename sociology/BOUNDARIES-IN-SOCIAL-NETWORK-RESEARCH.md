@@ -13,3 +13,7 @@ Someone who appears to have few ties within the block may rely on relatives else
 ## See also
 
 - [Social Network Analysis of Neighborhoods](11-NEIGHBORHOOD-SOCIAL-NETWORKS.md)
+
+## Related sociological questions
+
+- [First-generation college student networks](FIRST-GENERATION-COLLEGE-STUDENT-NETWORKS.md)

@@ -13,3 +13,7 @@ A phone call can help relatives coordinate, while a visit can make hands-on care
 ## See also
 
 - [Kinship](../anthropology/KINSHIP.md)
+
+## Related sociological questions
+
+- [Social remittances in transnational migration](SOCIAL-REMITTANCES-IN-TRANSNATIONAL-MIGRATION.md)

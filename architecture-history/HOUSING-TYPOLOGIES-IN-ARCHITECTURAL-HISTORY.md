@@ -11,3 +11,7 @@ A type can recur under different ownership arrangements or building regulations.
 ## See also
 
 - [Architecture history](00-OVERVIEW.md)
+
+## Related buildings and building traditions
+
+- [Garden suburbs and domestic architecture](GARDEN-SUBURBS-AND-DOMESTIC-ARCHITECTURE.md)

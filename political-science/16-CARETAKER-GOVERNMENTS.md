@@ -11,3 +11,7 @@ Imagine an agency is ready to sign a long-term contract implementing a political
 ## See also
 
 - [Coalition Agreements and Cabinet Formation](08-COALITION-AGREEMENTS-CABINET-FORMATION.md)
+
+## Related political institutions and procedures
+
+- [Caretaker decisions during New Zealand government formation](CARETAKER-DECISIONS-DURING-NEW-ZEALAND-GOVERNMENT-FORMATION.md)

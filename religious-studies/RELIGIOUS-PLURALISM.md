@@ -12,3 +12,7 @@ The practical question might be whose dietary requirements a hospital kitchen ca
 
 - [Sociology of religion](06-SOCIOLOGY-RELIGION.md)
 - [Religious law](RELIGIOUS-LAW.md)
+
+## Related questions in philosophy of religion
+
+- [Religious pluralism and truth claims](RELIGIOUS-PLURALISM-AND-TRUTH-CLAIMS.md)

@@ -11,3 +11,7 @@ The itinerary continues across the desert toward Walata. On that route, Ibn Batt
 ## See also
 
 - [Historical Geography](00-OVERVIEW.md)
+
+## Related reading
+
+- [Taoudenni and the salt caravans to Timbuktu](TAOUDENNI-AND-THE-SALT-CARAVANS-TO-TIMBUKTU.md)

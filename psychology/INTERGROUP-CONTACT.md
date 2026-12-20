@@ -12,3 +12,7 @@ A 2006 synthesis by Thomas Pettigrew and Linda Tropp found that more contact was
 
 - [Social identity and intergroup categorization](16-SOCIAL-IDENTITY-INTERGROUP-CATEGORIZATION.md)
 - [Social influence](SOCIAL-INFLUENCE.md)
+
+## Related studies in social psychology
+
+- [Anxiety and empathy in intergroup contact](ANXIETY-AND-EMPATHY-IN-INTERGROUP-CONTACT.md)

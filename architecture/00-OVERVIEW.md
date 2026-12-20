@@ -414,3 +414,7 @@ See also [Water in the Generalife Courtyards](WATER-IN-GENERALIFE-COURTYARDS.md)
 - [Building insulation and thermal bridging](BUILDING-INSULATION-AND-THERMAL-BRIDGING.md)
 
 See also [Landscape architecture](LANDSCAPE-ARCHITECTURE.md).
+
+## Related reading
+
+- [The building condition survey](THE-BUILDING-CONDITION-SURVEY.md)

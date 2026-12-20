@@ -657,3 +657,7 @@ thinking.
 ## Related encyclopedia entries
 
 - [Ottoman Tilework and Architectural Programs](10-OTTOMAN-TILEWORK-PROGRAMS.md)
+
+## Related buildings and building traditions
+
+- [Ottoman mosque complexes](OTTOMAN-MOSQUE-COMPLEXES.md)

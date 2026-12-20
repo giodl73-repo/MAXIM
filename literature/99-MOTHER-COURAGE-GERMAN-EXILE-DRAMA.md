@@ -25,3 +25,7 @@ Read the Zurich production record alongside the publication history of the text.
 See also the [literature overview](00-OVERVIEW.md).
 
 See also [Postwar German Radio Drama](POSTWAR-GERMAN-RADIO-DRAMA.md).
+
+## Related German literature
+
+- [Brecht's epic theater as a literary form](BRECHTS-EPIC-THEATER-AS-A-LITERARY-FORM.md)

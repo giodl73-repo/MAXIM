@@ -17,3 +17,7 @@ The pan-Indian Char Dham grouping includes Badrinath with Dwarka, Puri, and Rame
 
 - [109 — Hindu Pilgrimage in Pandharpur](109-PANDHARPUR-WARI.md)
 - [20 — Religion and Pilgrimage Networks](20-RELIGION-PILGRIMAGE-NETWORKS.md)
+
+## Related practices and observances
+
+- [Sacred boundaries on the Panchakroshi Yatra](SACRED-BOUNDARIES-ON-THE-PANCHAKROSHI-YATRA.md)

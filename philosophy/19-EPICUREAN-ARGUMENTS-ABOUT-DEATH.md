@@ -51,3 +51,7 @@ See also [ancient Greek philosophy](../philosophers-thinkers/01-ANCIENT-GREEK.md
 - Check whether an objection disputes that premise or changes the subject.
 
 See also [Honey and Wormwood in Lucretius](../literature/HONEY-AND-WORMWOOD-IN-LUCRETIUS.md).
+
+## Related readings in ancient philosophy
+
+- [Epicurean friendship](EPICUREAN-FRIENDSHIP.md)

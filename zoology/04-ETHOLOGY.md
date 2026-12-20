@@ -401,3 +401,7 @@ Q4 EVOLUTION (Phylogeny):
 ## Related fish physiology and behavior
 
 - [Vision and the lateral line in fish schooling](VISION-AND-THE-LATERAL-LINE-IN-FISH-SCHOOLING.md)
+
+## Related reading
+
+- [Animal courtship displays and species recognition](ANIMAL-COURTSHIP-DISPLAYS-AND-SPECIES-RECOGNITION.md)

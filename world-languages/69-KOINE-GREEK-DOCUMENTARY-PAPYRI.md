@@ -27,3 +27,5 @@ See also [Greek from Katharevousa to Demotic](30-GREEK-KATHAREVOUSA-DEMOTIC.md).
 See also [Greek Dialects in Inscriptions](79-GREEK-DIALECTS-INSCRIPTIONS.md).
 
 See also [Greek Petitions in Ptolemaic Egypt](127-GREEK-PETITIONS-IN-PTOLEMAIC-EGYPT.md).
+
+See also [Attic Greek and the Koine](ATTIC-GREEK-AND-THE-KOINE.md).

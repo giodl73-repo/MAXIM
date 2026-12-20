@@ -370,3 +370,7 @@ Strongylocentrotus purpuratus (sea urchin):
 ## Related fish physiology and behavior
 
 - [Egg laying and live birth in sharks and rays](EGG-LAYING-AND-LIVE-BIRTH-IN-SHARKS-AND-RAYS.md)
+
+## Related reading
+
+- [Metamorphosis in amphibian life cycles](METAMORPHOSIS-IN-AMPHIBIAN-LIFE-CYCLES.md)

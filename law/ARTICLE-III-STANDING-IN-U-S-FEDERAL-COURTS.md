@@ -13,3 +13,7 @@ Redressability asks what a favorable ruling could change for the plaintiff. An o
 ## See also
 
 - [14 — Legal Standing in Administrative Review](14-STANDING-ADMINISTRATIVE-REVIEW.md)
+
+## Related civil procedure topics
+
+- [Mootness and continuing controversy in federal courts](MOOTNESS-AND-CONTINUING-CONTROVERSY-IN-FEDERAL-COURTS.md)

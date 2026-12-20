@@ -25,3 +25,7 @@ Identify who tells each story and how a new speaker takes over. The sequence can
 See also [narrative theory](01-NARRATIVE-THEORY.md).
 
 See also [Venus as Storyteller in Ovid’s Metamorphoses](VENUS-AS-STORYTELLER-IN-OVIDS-METAMORPHOSES.md).
+
+## Related Latin literature
+
+- [Ovid's Fasti and the Roman year](OVIDS-FASTI-AND-THE-ROMAN-YEAR.md)

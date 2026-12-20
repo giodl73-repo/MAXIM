@@ -41,3 +41,7 @@ Congolese rumba is practiced on both sides of the river, especially in Kinshasa 
 
 - [Wolof in Multilingual Senegal](44-WOLOF-MULTILINGUAL-SENEGAL.md) compares shared urban speech in a different setting.
 - [World Languages](00-OVERVIEW.md) provides a broader view of language families and contact.
+
+## Related language structures
+
+- [Lingala varieties and verbal agreement](LINGALA-VARIETIES-AND-VERBAL-AGREEMENT.md)

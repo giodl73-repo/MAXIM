@@ -598,3 +598,14 @@ See also [Urban Waterfront Promenades](15-URBAN-WATERFRONT-PROMENADES.md).
 See also [Canal Towpaths and Public Access](20-CANAL-TOWPATHS-AND-PUBLIC-ACCESS.md).
 
 See also [Urban Tree Pits and Streetscape Design](URBAN-TREE-PITS-AND-STREETSCAPE-DESIGN.md).
+
+## Related public space and access topics
+
+- [Green belts and metropolitan growth](GREEN-BELTS-AND-METROPOLITAN-GROWTH.md)
+- [Neighborhood open-space standards](NEIGHBORHOOD-OPEN-SPACE-STANDARDS.md)
+- [Public squares and municipal programming](PUBLIC-SQUARES-AND-MUNICIPAL-PROGRAMMING.md)
+- [Street networks and pedestrian permeability](STREET-NETWORKS-AND-PEDESTRIAN-PERMEABILITY.md)
+- [Public easements through private developments](PUBLIC-EASEMENTS-THROUGH-PRIVATE-DEVELOPMENTS.md)
+- [Housing estates and public open space](HOUSING-ESTATES-AND-PUBLIC-OPEN-SPACE.md)
+- [Parks and school shared-use agreements](PARKS-AND-SCHOOL-SHARED-USE-AGREEMENTS.md)
+- [The public realm in station-area plans](THE-PUBLIC-REALM-IN-STATION-AREA-PLANS.md)

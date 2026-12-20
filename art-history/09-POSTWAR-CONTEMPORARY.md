@@ -545,3 +545,7 @@ among the highest for any American artist. The market dynamics — a young Black
 who died at 27, the contemporary art market's hunger for diversity narratives, the
 NFT moment creating new buyers — are entangled with the genuine quality of the work.
 Separating the two requires looking at the work, not the price.
+
+## Related works and painting traditions
+
+- [Australian Aboriginal acrylic painting and art centers](AUSTRALIAN-ABORIGINAL-ACRYLIC-PAINTING-AND-ART-CENTERS.md)

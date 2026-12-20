@@ -11,3 +11,7 @@ At the end of the account, Thucydides considers how people remembered an old ver
 ## See also
 
 - [Literature](00-OVERVIEW.md)
+
+## Related Greek literature
+
+- [Xenophon's Anabasis](XENOPHONS-ANABASIS.md)

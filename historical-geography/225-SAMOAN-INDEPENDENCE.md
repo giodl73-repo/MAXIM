@@ -23,3 +23,7 @@ Samoa's constitutional history belongs to the wider history of Pacific decoloniz
 - [Decolonization in the Pacific Islands](224-DECOLONIZATION-IN-THE-PACIFIC-ISLANDS.md)
 - [Samoan Plantation Districts](SAMOAN-PLANTATION-DISTRICTS.md)
 - [The Women’s Mau in Samoa](THE-WOMENS-MAU-IN-SAMOA.md)
+
+## Related reading
+
+- [Village lands and district boundaries on ʻUpolu in Samoa](VILLAGE-LANDS-AND-DISTRICT-BOUNDARIES-ON-UPOLU-IN-SAMOA.md)

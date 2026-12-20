@@ -18,3 +18,7 @@ The weekday Amidah follows the Shema and its blessings. Its blessings move throu
 See also [The minyan in Jewish worship](THE-MINYAN-IN-JEWISH-WORSHIP.md).
 - [Jewish liturgical poetry and piyyut](JEWISH-LITURGICAL-POETRY-AND-PIYYUT.md)
 - [Jewish prayer books and rites](JEWISH-PRAYER-BOOKS-AND-RITES.md)
+
+## Related Jewish practices and institutions
+
+- [The Jewish new year and liturgy](THE-JEWISH-NEW-YEAR-AND-LITURGY.md)

@@ -11,3 +11,7 @@ Later, Sor Juana describes observations made while cooking. She follows them wit
 ## See also
 
 - [Literature](00-OVERVIEW.md)
+
+## Related Spanish-language literature
+
+- [Sor Juana's Reply to Sor Filotea](SOR-JUANAS-REPLY-TO-SOR-FILOTEA.md)

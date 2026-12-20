@@ -13,3 +13,7 @@ If reports from a group are routinely discounted, an organization can miss relev
 ## See also
 
 - [Epistemology](02-EPISTEMOLOGY.md)
+
+## Related questions in epistemology
+
+- [Hermeneutical injustice and shared interpretive resources](HERMENEUTICAL-INJUSTICE-AND-SHARED-INTERPRETIVE-RESOURCES.md)

@@ -112,3 +112,9 @@ See also [Sunni Islam](SUNNI-ISLAM.md).
 See also [The Qur’an](THE-QURAN.md).
 
 See also [Islamic theology](ISLAMIC-THEOLOGY.md).
+
+## Related Islamic practices and institutions
+
+- [Islamic burial and funeral prayer](ISLAMIC-BURIAL-AND-FUNERAL-PRAYER.md)
+- [Islamic religious education in neighborhood schools](ISLAMIC-RELIGIOUS-EDUCATION-IN-NEIGHBORHOOD-SCHOOLS.md)
+- [Islamic marriage contracts and local practice](ISLAMIC-MARRIAGE-CONTRACTS-AND-LOCAL-PRACTICE.md)

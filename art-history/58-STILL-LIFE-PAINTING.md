@@ -12,3 +12,7 @@ Francisco de Zurbarán's *A Cup of Water and a Rose* places a cup, saucer, and f
 
 - [Object Grouping in Dutch Still-Life Painting](43-DUTCH-STILL-LIFE-OBJECT-GROUPING.md)
 - [Spanish Bodegón Painting](SPANISH-BODEGON-PAINTING.md)
+
+## Related works and painting traditions
+
+- [Spanish Golden Age still life](SPANISH-GOLDEN-AGE-STILL-LIFE.md)

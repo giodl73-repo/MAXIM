@@ -19,3 +19,7 @@ In the Song period, Zhu Xi selected and commented on the *Analects*, *Mencius*, 
 ## Related philosophical traditions
 
 - [Moral cultivation in Zhu Xi](MORAL-CULTIVATION-IN-ZHU-XI.md)
+
+## Related readings in ancient philosophy
+
+- [Confucius and the practice of ritual](CONFUCIUS-AND-THE-PRACTICE-OF-RITUAL.md)

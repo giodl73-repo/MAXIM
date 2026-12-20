@@ -13,3 +13,7 @@ Consultation can occur at other stages, including when an agency seeks early inf
 - [public administration](00-OVERVIEW.md)
 
 See also [Legislative sunset review](56-LEGISLATIVE-SUNSET-REVIEW.md).
+
+## Related administrative procedures and measures
+
+- [Regulatory consultation summaries](REGULATORY-CONSULTATION-SUMMARIES.md)

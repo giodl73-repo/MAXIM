@@ -551,3 +551,7 @@ Höch all had political positions — pacifism, socialism, anti-nationalism. The
 destruction of cultural hierarchy was in service of human values that the
 destroyed culture had betrayed. Dada is not "nothing matters" — it is "these
 particular claims to matter are fraudulent."
+
+## Related works and painting traditions
+
+- [American regionalist painting](AMERICAN-REGIONALIST-PAINTING.md)

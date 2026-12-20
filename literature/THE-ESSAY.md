@@ -14,3 +14,7 @@ In “Shooting an Elephant,” published in *New Writing* in 1936, George Orwell
 
 - [Literary genres](182-LITERARY-GENRES.md)
 - [British periodical essays](143-BRITISH-PERIODICAL-ESSAYS.md)
+
+## Related American literature
+
+- [James Baldwin's essay collections](JAMES-BALDWINS-ESSAY-COLLECTIONS.md)

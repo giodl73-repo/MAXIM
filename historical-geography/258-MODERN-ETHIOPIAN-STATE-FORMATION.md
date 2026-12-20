@@ -14,3 +14,7 @@ In 1896 Ethiopian forces defeated an Italian invasion at Adwa. The ensuing settl
 
 - [Eritrean Independence](250-ERITREAN-INDEPENDENCE.md)
 - [Decolonization in Africa](242-DECOLONIZATION-IN-AFRICA.md)
+
+## Related reading
+
+- [Hirmata and the market routes of highland Ethiopia](HIRMATA-AND-THE-MARKET-ROUTES-OF-HIGHLAND-ETHIOPIA.md)

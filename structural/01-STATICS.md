@@ -322,3 +322,7 @@ Virtual displacement δ: consistent with constraints (don't violate supports)
 | Distributed load → resultant | Centroid of load area | Before applying eq. |
 | Shear/moment diagram | Differential relations | Building block for MoM |
 | Self-locking check | Compare λ vs φ | Screw, wedge, wedge brake |
+
+## Related structural mechanisms and practices
+
+- [Tributary area and load distribution](TRIBUTARY-AREA-AND-LOAD-DISTRIBUTION.md)

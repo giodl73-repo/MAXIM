@@ -411,3 +411,7 @@ return when O₂ recovers — unless the zone persists and sediment becomes perm
 ## Further reading in MAXIM
 
 - [Intertidal Zonation and Rocky Shore Communities](10-INTERTIDAL-ZONATION-ROCKY-SHORES.md)
+
+## Related reading
+
+- [Animal cleaning symbioses](../zoology/ANIMAL-CLEANING-SYMBIOSES.md)

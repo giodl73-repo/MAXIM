@@ -21,3 +21,7 @@ Compare the exchange before the parabasis with the opening of the chorus’s add
 ## Distinguish staging and reception
 
 A surviving text can establish how a chorus’s speech is arranged and what claims it makes. To reconstruct what an Athenian audience thought requires independent evidence. The passage can be useful for describing the form of the address even when the historical reaction is uncertain. [@r35AcharniansParabasis]
+
+## Related Greek literature
+
+- [Aristophanes' Frogs and literary judgment](ARISTOPHANES-FROGS-AND-LITERARY-JUDGMENT.md)

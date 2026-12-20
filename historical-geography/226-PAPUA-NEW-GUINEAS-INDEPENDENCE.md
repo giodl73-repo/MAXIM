@@ -23,3 +23,7 @@ After elections in 1972, Somare headed a ministry that pursued self-government a
 - [Samarai as a colonial port in Papua](SAMARAI-AS-A-COLONIAL-PORT-IN-PAPUA.md)
 - [Building the Highlands Highway in Papua New Guinea](BUILDING-THE-HIGHLANDS-HIGHWAY-IN-PAPUA-NEW-GUINEA.md)
 - [Port Moresby from the waterfront to Waigani](PORT-MORESBY-FROM-THE-WATERFRONT-TO-WAIGANI.md)
+
+## Related reading
+
+- [The Kula exchange and maritime geography in the Massim](THE-KULA-EXCHANGE-AND-MARITIME-GEOGRAPHY-IN-THE-MASSIM.md)

@@ -1,0 +1,11 @@
+# Piraeus and the harbor approaches to classical Athens
+
+Piraeus became Athens’ principal port in the classical period. The peninsula’s natural harbors included Kantharos to the west and Zea and Mounichia to the east. Their shores contained facilities for commerce and the fleet. The Long Walls linked the port to Athens, providing a fortified connection across the land between them. [@r65B572, site description]
+
+## A port made up of several basins
+
+Warehouses and quays supported the transfer of goods, while shipsheds and arsenals served naval needs. Those facilities were distributed across a harbor settlement that also had its own streets and public spaces. Piraeus thus gave Athens a maritime connection through a separate urban center, with a route inland as important to the arrangement as the sheltered approaches from the sea. [@r65B572, harbor facilities and town layout]
+
+## See also
+
+- [The Greek polis](188-THE-GREEK-POLIS.md)

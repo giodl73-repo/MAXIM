@@ -11,3 +11,7 @@ Mohist discussions of parallel expressions examine when an inference that works 
 ## See also
 
 - [philosophy](00-OVERVIEW.md)
+
+## Related readings in ancient philosophy
+
+- [Mohist impartial concern](MOHIST-IMPARTIAL-CONCERN.md)

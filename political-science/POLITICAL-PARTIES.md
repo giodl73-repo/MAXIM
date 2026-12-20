@@ -13,3 +13,8 @@ Inside New Zealand's Parliament, party whips help arrange speaking schedules and
 ## See also
 
 - [Political institutions](05-INSTITUTIONS.md)
+
+## Related political institutions and procedures
+
+- [Political party candidate selection](POLITICAL-PARTY-CANDIDATE-SELECTION.md)
+- [Campaign finance disclosure systems](CAMPAIGN-FINANCE-DISCLOSURE-SYSTEMS.md)

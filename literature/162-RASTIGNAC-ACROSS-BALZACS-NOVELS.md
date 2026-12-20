@@ -11,3 +11,7 @@ Balzac’s recurring characters connect separate works of *La Comédie humaine*.
 ## See also
 
 - [Literature](00-OVERVIEW.md)
+
+## Related French-language literature
+
+- [Balzac and the recurring characters of the Human Comedy](BALZAC-AND-THE-RECURRING-CHARACTERS-OF-THE-HUMAN-COMEDY.md)

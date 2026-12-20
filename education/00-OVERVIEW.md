@@ -307,3 +307,11 @@ See also [Finland's comprehensive school reform](FINLANDS-COMPREHENSIVE-SCHOOL-R
 See also [School health services](../public-health/SCHOOL-HEALTH-SERVICES.md).
 
 See also [Educational credentials and labor markets](EDUCATIONAL-CREDENTIALS-AND-LABOR-MARKETS.md).
+
+## Related education policies and practices
+
+- [School admissions lotteries](SCHOOL-ADMISSIONS-LOTTERIES.md)
+- [Student mobility across districts](STUDENT-MOBILITY-ACROSS-DISTRICTS.md)
+- [School library collection policies](SCHOOL-LIBRARY-COLLECTION-POLICIES.md)
+- [Multilingual report cards](MULTILINGUAL-REPORT-CARDS.md)
+- [Dual enrollment between schools and colleges](DUAL-ENROLLMENT-BETWEEN-SCHOOLS-AND-COLLEGES.md)

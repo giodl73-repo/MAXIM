@@ -25,3 +25,7 @@ Asking who received assistance and how the society was funded gives more informa
 ## See also
 
 - [Tahara and shemirah before Jewish burial](TAHARA-AND-SHEMIRAH-BEFORE-JEWISH-BURIAL.md)
+
+## Related Jewish practices and institutions
+
+- [Jewish mourning and the shiva household](JEWISH-MOURNING-AND-THE-SHIVA-HOUSEHOLD.md)

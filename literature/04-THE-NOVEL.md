@@ -497,3 +497,32 @@ See also [Serialized Fiction and Periodicals](27-SERIALIZED-FICTION-PERIODICALS.
 [Reading Frankenstein Across the 1818 and 1831 Editions](86-READING-FRANKENSTEIN-1818-1831.md) examines how Mary Shelley revised Elizabeth Lavenza’s introduction.
 
 [Reading Mrs Dalloway Through Time Signals](87-READING-MRS-DALLOWAY-TIME-SIGNALS.md) follows how public clocks connect separate scenes.
+
+## Related Greek literature
+
+- [The Greek novel and Chariton](THE-GREEK-NOVEL-AND-CHARITON.md)
+
+## Related German literature
+
+- [Fontane and the social novel](FONTANE-AND-THE-SOCIAL-NOVEL.md)
+- [Thomas Mann's Buddenbrooks](THOMAS-MANNS-BUDDENBROOKS.md)
+
+## Related American literature
+
+- [Mark Twain and vernacular dialogue](MARK-TWAIN-AND-VERNACULAR-DIALOGUE.md)
+- [Henry James and narrative point of view](HENRY-JAMES-AND-NARRATIVE-POINT-OF-VIEW.md)
+- [Edith Wharton and the novel of manners](EDITH-WHARTON-AND-THE-NOVEL-OF-MANNERS.md)
+- [Nella Larsen's Passing](NELLA-LARSENS-PASSING.md)
+- [Zora Neale Hurston and narrative voice](ZORA-NEALE-HURSTON-AND-NARRATIVE-VOICE.md)
+
+## Related French-language literature
+
+- [The Princess of Cleves and interior conflict](THE-PRINCESS-OF-CLEVES-AND-INTERIOR-CONFLICT.md)
+- [Voltaire's Candide and philosophical fiction](VOLTAIRES-CANDIDE-AND-PHILOSOPHICAL-FICTION.md)
+- [Stendhal's The Red and the Black and social ambition](STENDHALS-THE-RED-AND-THE-BLACK-AND-SOCIAL-AMBITION.md)
+
+## Related Spanish-language literature
+
+- [Galdós and the national episodes](GALDOS-AND-THE-NATIONAL-EPISODES.md)
+- [Cortázar's Hopscotch and reading order](CORTAZARS-HOPSCOTCH-AND-READING-ORDER.md)
+- [Isabel Allende and the family saga](ISABEL-ALLENDE-AND-THE-FAMILY-SAGA.md)

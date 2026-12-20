@@ -55,3 +55,7 @@ See also [Caucasus trade corridors](33-CAUCASUS-TRADE-CORRIDORS.md).
 See also [Khiva and the Oasis Capital of a Khanate](KHIVA-KHANATE-AND-OASIS-CAPITAL.md).
 
 See also [Central Asian Independence after the Soviet Union](270-CENTRAL-ASIAN-INDEPENDENCE-AFTER-THE-SOVIET-UNION.md).
+
+## Related reading
+
+- [Dunhuang and the oasis towns of China's Silk Roads](DUNHUANG-AND-THE-OASIS-TOWNS-OF-CHINAS-SILK-ROADS.md)

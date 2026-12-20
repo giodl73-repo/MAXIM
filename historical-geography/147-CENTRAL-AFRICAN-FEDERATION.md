@@ -11,3 +11,7 @@ Records of the federation's dissolution show how territorial questions returned 
 ## See also
 
 - [Historical geography](00-OVERVIEW.md)
+
+## Related reading
+
+- [Nkana and mining-town growth on Zambia's Copperbelt](NKANA-AND-MINING-TOWN-GROWTH-ON-ZAMBIAS-COPPERBELT.md)

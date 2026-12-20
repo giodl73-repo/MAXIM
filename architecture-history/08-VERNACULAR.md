@@ -729,3 +729,8 @@ They are highly adaptive. The chattel house incorporated jalousie glass windows
 Traditional Japanese buildings adopted new joining technologies while maintaining
 the spatial principles. Vernacular traditions are not museums — they are living
 responses to constraints that update when better tools become available.
+
+## Related buildings and building traditions
+
+- [Timber framing in medieval towns](TIMBER-FRAMING-IN-MEDIEVAL-TOWNS.md)
+- [Andean adobe churches](ANDEAN-ADOBE-CHURCHES.md)

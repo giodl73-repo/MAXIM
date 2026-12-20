@@ -72,7 +72,7 @@ def on_files(files, config):
     cards = deck(files.get_file_from_path("BILL-OF-MATERIALS.md").content_string)
     delivered_topics = {}
     for file in files:
-        if re.fullmatch(r"context/waves/road-to-6000/BATCH-\d{2}-DELIVERY.tsv", file.src_uri):
+        if re.fullmatch(r"context/waves/road-to-(?:6000|6500)/BATCH-\d{2}-DELIVERY.tsv", file.src_uri):
             for row in csv.DictReader(file.content_string.splitlines(), delimiter="\t"):
                 if row["topic"]:
                     delivered_topics[row["entry_path"]] = row["topic"]

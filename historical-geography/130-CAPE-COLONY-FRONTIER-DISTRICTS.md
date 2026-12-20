@@ -23,3 +23,7 @@ The Batavian period provides a bounded case for examining policy on the eastern 
 A district record identifies institutions recognized by the colonial administration. Other sources are needed to reconstruct African political arrangements, farming, and movement. Compare the dates and purposes of the sources before reading one administrative district as the whole frontier. [@r35CapeFrontier]
 
 See also [The history of South Africa](THE-HISTORY-OF-SOUTH-AFRICA.md).
+
+## Related reading
+
+- [Crossing the Orange River at Hopetown](CROSSING-THE-ORANGE-RIVER-AT-HOPETOWN.md)

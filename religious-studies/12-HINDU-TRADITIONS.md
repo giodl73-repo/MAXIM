@@ -71,3 +71,10 @@ Consider a diaspora temple used by families with different regional languages an
 [The Bhagavad Gita and Its Commentarial Traditions](64-BHAGAVAD-GITA-COMMENTARIAL-TRADITIONS.md) compares readings of Krishna’s instruction on action and its fruits.
 
 See also [Bhakti](BHAKTI.md).
+
+## Related practices and observances
+
+- [Hindu household worship](HINDU-HOUSEHOLD-WORSHIP.md)
+- [Hindu life-cycle rites](HINDU-LIFE-CYCLE-RITES.md)
+- [Hindu festival calendars across regions](HINDU-FESTIVAL-CALENDARS-ACROSS-REGIONS.md)
+- [Hindu temple processions](HINDU-TEMPLE-PROCESSIONS.md)

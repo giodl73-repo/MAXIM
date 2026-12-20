@@ -36,3 +36,7 @@ MaqamWorld describes Bayati with Jins Bayati on the tonic and either Jins Nahawa
 
 - [Modes and Pentatonic Scales](02-MODES-PENTATONIC.md)
 - [North Indian Raga Performance and the Alap](15-NORTH-INDIAN-RAGA-ALAP.md)
+
+## Related forms and performance practices
+
+- [Maqam modulation in performance](MAQAM-MODULATION-IN-PERFORMANCE.md)

@@ -275,3 +275,7 @@ TIMING:          All must coincide — generation + migration +
 **Facies and time** — A facies is an environment indicator, not a time indicator. The same facies (e.g., beach sand) exists simultaneously at many ages. Fossils (biostratigraphy) constrain time; facies constrain environment.
 
 **Coal rank** — Not all coal is equal. Peat → Lignite → Bituminous → Anthracite reflects increasing burial and temperature (increasing carbon %, decreasing moisture and volatiles). Anthracite is nearly pure carbon; peat is wet, brown, low-energy.
+
+## Related field evidence and processes
+
+- [Cross-bedding and paleocurrent directions](CROSS-BEDDING-AND-PALEOCURRENT-DIRECTIONS.md)

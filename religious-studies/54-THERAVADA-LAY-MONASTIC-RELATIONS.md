@@ -42,3 +42,7 @@ In the monastic procedure for *kaṭhina*, donors give cloth to the community, w
 - [Buddhist Monastic Discipline and Ordination Lineages](53-BUDDHIST-MONASTIC-DISCIPLINE-ORDINATION.md) explains how communities admit and govern monastics.
 
 See also [The Theravāda Rains Residence](143-THERAVADA-RAINS-RESIDENCE.md).
+
+## Related practices and observances
+
+- [Buddhist protective chanting in lay households](BUDDHIST-PROTECTIVE-CHANTING-IN-LAY-HOUSEHOLDS.md)

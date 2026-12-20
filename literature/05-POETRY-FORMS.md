@@ -494,3 +494,7 @@ In a Petrarchan sonnet, the volta (turn) typically falls between the octave and 
 ## Related Poetry Coverage
 
 - [Poetry in Oral Performance](POETRY-IN-ORAL-PERFORMANCE.md)
+
+## Related Italian literature
+
+- [The Sicilian School and the early Italian sonnet](THE-SICILIAN-SCHOOL-AND-THE-EARLY-ITALIAN-SONNET.md)

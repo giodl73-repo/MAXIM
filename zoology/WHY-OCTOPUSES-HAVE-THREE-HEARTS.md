@@ -13,3 +13,7 @@ The systemic heart sends oxygenated blood to the body through arteries. Exchange
 ## See also
 
 - [Comparative Physiology](03-COMPARATIVE-PHYSIOLOGY.md)
+
+## Related reading
+
+- [Color change in cephalopods](COLOR-CHANGE-IN-CEPHALOPODS.md)

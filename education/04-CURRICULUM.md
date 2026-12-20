@@ -492,3 +492,7 @@ Every school transmits values through its structure and culture -- the hidden cu
 ## Related articles
 
 - [Teaching measurement in primary school](TEACHING-MEASUREMENT-IN-PRIMARY-SCHOOL.md)
+
+## Related education policies and practices
+
+- [Curriculum sequencing across grades](CURRICULUM-SEQUENCING-ACROSS-GRADES.md)

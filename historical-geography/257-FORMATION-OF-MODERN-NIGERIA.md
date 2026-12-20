@@ -14,3 +14,7 @@ The constitution that took effect at independence established a federal governme
 
 - [Decolonization in Africa](242-DECOLONIZATION-IN-AFRICA.md)
 - [Ghanaian Independence](243-GHANAIAN-INDEPENDENCE.md)
+
+## Related reading
+
+- [Carter Bridge and urban crossings in colonial Lagos](CARTER-BRIDGE-AND-URBAN-CROSSINGS-IN-COLONIAL-LAGOS.md)

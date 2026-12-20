@@ -11,3 +11,7 @@ The Trust also distinguishes paths it generally makes available for public use f
 ## See also
 
 - [Urban Planning](00-OVERVIEW.md)
+
+## Related public space and access topics
+
+- [Urban greenways and fragmented land ownership](URBAN-GREENWAYS-AND-FRAGMENTED-LAND-OWNERSHIP.md)

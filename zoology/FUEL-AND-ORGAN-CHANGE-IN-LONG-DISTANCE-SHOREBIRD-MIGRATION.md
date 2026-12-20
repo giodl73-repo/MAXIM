@@ -13,3 +13,7 @@ A bird’s total mass combines fuel with the tissues that carry and use it. Esti
 ## See also
 
 - [Migration: Navigation and Orientation](../ornithology/04-MIGRATION.md)
+
+## Related reading
+
+- [Seasonal torpor in birds](SEASONAL-TORPOR-IN-BIRDS.md)

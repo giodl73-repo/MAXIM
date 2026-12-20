@@ -23,3 +23,7 @@ For a named community, identify a ruler or officeholder, the source of their aut
 A dispute or appointment record speaks to the powers claimed in a particular case. Placing it alongside regional evidence from the same period helps determine whether it illustrates a common relationship or an exceptional situation. [@r35UnescoAfrica5] [@r35AsanteStudy]
 
 See also [Salaga and the Asante Kola Trade](SALAGA-AND-THE-ASANTE-KOLA-TRADE.md).
+
+## Related reading
+
+- [Elmina and its Gold Coast trading hinterland](ELMINA-AND-ITS-GOLD-COAST-TRADING-HINTERLAND.md)

@@ -55,3 +55,7 @@ See also the [religious studies overview](00-OVERVIEW.md).
 - Give dates and places when comparing Iranian, Parsi, and diaspora histories.
 
 See also [Zoroastrian Fire Temples in Iran and India](ZOROASTRIAN-FIRE-TEMPLES-IN-IRAN-AND-INDIA.md).
+
+## Related practices and institutions
+
+- [Zoroastrian calendars across communities](ZOROASTRIAN-CALENDARS-ACROSS-COMMUNITIES.md)

@@ -12,3 +12,7 @@ Comparing the language across places requires distinguishing first-language tran
 
 - [Turkish, Persian, Swahili, Polish, and Tamil](13-TURKIC-SWAHILI-OTHER.md)
 - [Swahili coast ports](../historical-geography/19-SWAHILI-COAST-PORTS.md)
+
+## Related language structures
+
+- [Swahili noun classes and agreement](SWAHILI-NOUN-CLASSES-AND-AGREEMENT.md)

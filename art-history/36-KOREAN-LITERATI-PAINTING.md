@@ -23,3 +23,7 @@ Compare the long marks that establish the stems with shorter marks describing le
 A description of a technique and a claim about who practiced it are different tasks. Date the object and compare the artist’s position and training with those of other painters. Similar subjects and ink techniques can circulate among artists in different institutional or social settings. [@r35KoreanRenaissance]
 
 See also the [art history overview](00-OVERVIEW.md).
+
+## Related works and painting traditions
+
+- [Korean court documentary painting](KOREAN-COURT-DOCUMENTARY-PAINTING.md)

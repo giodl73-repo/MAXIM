@@ -29,3 +29,7 @@ Start with the boundaries of a compound on the published plan. Trace a possible 
 Pikillacta helps illuminate organized building and activity in one part of the southern Andes. Claims about how that center communicated with another place require evidence at a larger scale. A specific road connection calls for a route that can be traced and associated with the relevant period, or other evidence tying its segments to Wari activity. A corridor inside the settlement can help interpret circulation within its walls. It does not, by itself, trace an interregional road. [@r35McewanPiki]
 
 See also [Andean settlement and exchange](20-ANDEAN-SETTLEMENT-EXCHANGE.md) and [pre-Columbian Americas](16-AMERICAS-PRE-COLUMBIAN.md).
+
+## Related reading
+
+- [Pakaytambo on a Wari road in the Peruvian Andes](PAKAYTAMBO-ON-A-WARI-ROAD-IN-THE-PERUVIAN-ANDES.md)

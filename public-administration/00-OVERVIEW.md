@@ -138,3 +138,7 @@ See also [Public administration of fisheries](68-PUBLIC-ADMINISTRATION-OF-FISHER
 - [Community resource directories and social service referrals](COMMUNITY-RESOURCE-DIRECTORIES-AND-SOCIAL-SERVICE-REFERRALS.md)
 - [Coordinating family services through a shared plan](COORDINATING-FAMILY-SERVICES-THROUGH-A-SHARED-PLAN.md)
 - [Community needs assessments for Arizona Community Action agencies](COMMUNITY-NEEDS-ASSESSMENTS-FOR-ARIZONA-COMMUNITY-ACTION-AGENCIES.md)
+
+## Related administrative procedures and measures
+
+- [Service standards and response times](SERVICE-STANDARDS-AND-RESPONSE-TIMES.md)

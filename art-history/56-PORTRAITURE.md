@@ -14,3 +14,7 @@ Velázquez's standing portrait of Philip IV shows the king in black court dress 
 
 - [Terracotta Portraiture in Ife](42-IFE-TERRACOTTA-PORTRAITURE.md)
 - [Painting genres](55-PAINTING-GENRES.md)
+
+## Related works and painting traditions
+
+- [Dutch civic group portraiture](DUTCH-CIVIC-GROUP-PORTRAITURE.md)

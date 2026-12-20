@@ -13,3 +13,7 @@ Participants can monitor the ongoing task for the cue, sometimes slowing their r
 ## See also
 
 - [Episodic Memory](58-EPISODIC-MEMORY.md)
+
+## Related studies of attention and memory
+
+- [Cue focality in prospective memory](CUE-FOCALITY-IN-PROSPECTIVE-MEMORY.md)

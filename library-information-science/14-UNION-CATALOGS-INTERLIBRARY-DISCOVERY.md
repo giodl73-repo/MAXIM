@@ -41,3 +41,7 @@ For a journal, check the volume and issue as well as the title. A library may re
 
 See also [Union Lists of Serials](20-UNION-LISTS-OF-SERIALS.md).
 - [Interlibrary loans across library systems](INTERLIBRARY-LOANS-ACROSS-LIBRARY-SYSTEMS.md)
+
+## Related cataloging and collection topics
+
+- [Union catalog holdings and potential lenders](UNION-CATALOG-HOLDINGS-AND-POTENTIAL-LENDERS.md)

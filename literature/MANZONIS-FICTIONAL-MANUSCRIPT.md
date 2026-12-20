@@ -11,3 +11,7 @@ The manuscript is a device within the novel. The records of Manzoni’s actual d
 ## See also
 
 - [Italian Verismo and Rural Narration](133-ITALIAN-VERISMO-RURAL-NARRATION.md)
+
+## Related Italian literature
+
+- [Manzoni and the historical novel](MANZONI-AND-THE-HISTORICAL-NOVEL.md)

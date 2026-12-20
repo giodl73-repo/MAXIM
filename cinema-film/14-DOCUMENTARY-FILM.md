@@ -13,3 +13,7 @@ The Lumière film *Workers Leaving the Lumière Factory* (1895) shows workers pa
 ## See also
 
 - [11 — Documentary Film Editing and Evidentiary Context](11-DOCUMENTARY-EDITING-EVIDENTIARY-CONTEXT.md)
+
+## Related film forms and techniques
+
+- [The documentary interview as a form](THE-DOCUMENTARY-INTERVIEW-AS-A-FORM.md)

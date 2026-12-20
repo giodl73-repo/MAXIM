@@ -53,3 +53,7 @@ See also [Art Outside Europe](10-NON-WESTERN.md).
 - Cite the accession record and name the particular side or detail.
 
 See also [Frames on a Mughal Album Leaf](FRAMES-ON-A-MUGHAL-ALBUM-LEAF.md).
+
+## Related works and painting traditions
+
+- [Safavid single-page painting and album patronage](SAFAVID-SINGLE-PAGE-PAINTING-AND-ALBUM-PATRONAGE.md)

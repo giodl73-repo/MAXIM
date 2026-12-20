@@ -11,3 +11,7 @@ The attic lets the court be both close to ordinary life and difficult to navigat
 ## See also
 
 - [Reading The Trial Through Legal Routines](114-KAFKA-TRIAL-LEGAL-ROUTINES.md)
+
+## Related Greek literature
+
+- [Attic public oratory](ATTIC-PUBLIC-ORATORY.md)

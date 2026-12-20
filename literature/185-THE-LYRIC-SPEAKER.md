@@ -14,3 +14,7 @@ In Robert Browning's *My Last Duchess*, the duke addresses an envoy involved in 
 
 - [Epic and Lyric](02-EPIC-AND-LYRIC.md)
 - [Literary genres](182-LITERARY-GENRES.md)
+
+## Related German literature
+
+- [Heine's lyric irony](HEINES-LYRIC-IRONY.md)

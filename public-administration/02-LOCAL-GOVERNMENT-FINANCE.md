@@ -77,3 +77,7 @@ See also [Public asset registers](64-PUBLIC-ASSET-REGISTERS.md).
 ## Related articles
 
 - [Municipal capital asset accounting](MUNICIPAL-CAPITAL-ASSET-ACCOUNTING.md)
+
+## Related administrative procedures and measures
+
+- [Municipal budget amendments during the fiscal year](MUNICIPAL-BUDGET-AMENDMENTS-DURING-THE-FISCAL-YEAR.md)

@@ -386,3 +386,8 @@ See also [Sources of international law](SOURCES-OF-INTERNATIONAL-LAW.md).
 
 - [Court dockets and case files](COURT-DOCKETS-AND-CASE-FILES.md)
 - [Court rules and practice directions in England and Wales](COURT-RULES-AND-PRACTICE-DIRECTIONS-IN-ENGLAND-AND-WALES.md)
+
+## Related civil procedure topics
+
+- [Evidence admissibility and evidentiary weight](EVIDENCE-ADMISSIBILITY-AND-EVIDENTIARY-WEIGHT.md)
+- [Court injunctions and final relief](COURT-INJUNCTIONS-AND-FINAL-RELIEF.md)

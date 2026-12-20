@@ -574,3 +574,8 @@ See also [Japanese ink painting](JAPANESE-INK-PAINTING.md).
 - [Bamana ci wara headdresses](BAMANA-CI-WARA-HEADDRESSES.md)
 - [Iatmul suspension hooks](IATMUL-SUSPENSION-HOOKS.md)
 - [Vietnamese lacquer painting](VIETNAMESE-LACQUER-PAINTING.md)
+
+## Related works and painting traditions
+
+- [Qing court painting and workshops](QING-COURT-PAINTING-AND-WORKSHOPS.md)
+- [Mexican retablo painting](MEXICAN-RETABLO-PAINTING.md)

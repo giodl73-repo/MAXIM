@@ -49,3 +49,7 @@ See also [legislative committees and public hearings](10-LEGISLATIVE-COMMITTEES-
 - Check which action a later document proves and what evidence would demonstrate the final result.
 
 See also [Supreme audit institutions](65-SUPREME-AUDIT-INSTITUTIONS.md).
+
+## Related administrative procedures and measures
+
+- [Evidence for closing municipal audit recommendations](EVIDENCE-FOR-CLOSING-MUNICIPAL-AUDIT-RECOMMENDATIONS.md)

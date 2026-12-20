@@ -13,3 +13,7 @@ The Metropolitan Museum of Art describes the central painting as preceding the w
 ## See also
 
 - [The Ghent Altarpiece as a hinged polyptych](THE-GHENT-ALTARPIECE-AS-A-HINGED-POLYPTYCH.md)
+
+## Related works and painting traditions
+
+- [Open and closed views in the Braque Triptych](OPEN-AND-CLOSED-VIEWS-IN-THE-BRAQUE-TRIPTYCH.md)

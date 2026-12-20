@@ -11,3 +11,7 @@ The memory starts with a particular domestic scene and opens into a much larger 
 ## See also
 
 - [Literature](00-OVERVIEW.md)
+
+## Related French-language literature
+
+- [Proust and involuntary memory](PROUST-AND-INVOLUNTARY-MEMORY.md)

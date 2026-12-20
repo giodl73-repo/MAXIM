@@ -520,3 +520,7 @@ Acemoglu and Robinson argue that institutional quality explains cross-country de
 ## Related ethics articles
 
 - [Iris Marion Young’s social connection model](IRIS-MARION-YOUNGS-SOCIAL-CONNECTION-MODEL.md)
+
+## Related questions in normative ethics
+
+- [Beneficence and duties to strangers](BENEFICENCE-AND-DUTIES-TO-STRANGERS.md)

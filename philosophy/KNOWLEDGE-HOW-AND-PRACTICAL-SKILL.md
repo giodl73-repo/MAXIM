@@ -11,3 +11,7 @@ A pianist with an injured hand may still know how to play while temporarily unab
 ## See also
 
 - [Philosophy](00-OVERVIEW.md)
+
+## Related questions in epistemology
+
+- [Knowledge-how and the regress of instructions](KNOWLEDGE-HOW-AND-THE-REGRESS-OF-INSTRUCTIONS.md)

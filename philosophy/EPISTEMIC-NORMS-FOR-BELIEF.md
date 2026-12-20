@@ -13,3 +13,7 @@ A person can have practical or moral reasons to investigate a question carefully
 ## See also
 
 - [Epistemology](02-EPISTEMOLOGY.md)
+
+## Related questions in epistemology
+
+- [Epistemic akrasia and judgments about belief](EPISTEMIC-AKRASIA-AND-JUDGMENTS-ABOUT-BELIEF.md)

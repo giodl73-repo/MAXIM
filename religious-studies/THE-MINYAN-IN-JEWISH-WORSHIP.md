@@ -14,3 +14,7 @@ Traditional Orthodox practice counts ten Jewish men who have reached religious m
 
 - [Jewish prayer](185-JEWISH-PRAYER.md)
 - [Judaism](11-JUDAISM.md)
+
+## Related Jewish practices and institutions
+
+- [Remote participation and the Jewish minyan](REMOTE-PARTICIPATION-AND-THE-JEWISH-MINYAN.md)

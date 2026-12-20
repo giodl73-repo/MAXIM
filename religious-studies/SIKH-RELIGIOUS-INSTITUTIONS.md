@@ -13,3 +13,7 @@ A management body can have responsibilities for particular shrines, staff, and r
 - [Sikhism](14-SIKHISM.md)
 - [Sikh scripture and kirtan](66-SIKH-SCRIPTURE-KIRTAN.md)
 - [Langar and congregational service](LANGAR-AND-CONGREGATIONAL-SERVICE.md)
+
+## Related practices and observances
+
+- [Sikh initiation and the Khalsa](SIKH-INITIATION-AND-THE-KHALSA.md)

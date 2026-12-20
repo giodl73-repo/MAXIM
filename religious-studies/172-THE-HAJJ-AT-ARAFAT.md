@@ -13,3 +13,7 @@ The rite joins personal prayer with a gathering of people who have arrived for t
 ## See also
 
 - [Hajj pilgrim infrastructures](97-HAJJ-PILGRIM-INFRASTRUCTURES.md)
+
+## Related Islamic practices and institutions
+
+- [Islamic pilgrimage beyond the Hajj](ISLAMIC-PILGRIMAGE-BEYOND-THE-HAJJ.md)

@@ -37,3 +37,7 @@ A meeting transcript might identify a person by an occupational title during int
 - [Other Asian Languages](12-OTHER-ASIAN.md)
 - [Khmer Orthography and Register](54-KHMER-ORTHOGRAPHY-REGISTER.md)
 - [Lao Orthography and Cross-Border Variation](56-LAO-ORTHOGRAPHY-CROSS-BORDER-VARIATION.md)
+
+## Related language structures
+
+- [Thai classifiers in counting and reference](THAI-CLASSIFIERS-IN-COUNTING-AND-REFERENCE.md)

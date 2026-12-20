@@ -431,3 +431,9 @@ STRUCTURAL CONVENTIONS
 ## Related articles
 
 - [Reporting on municipal budgets](REPORTING-ON-MUNICIPAL-BUDGETS.md)
+
+## Related reading
+
+- [The obituary as a reporting form](THE-OBITUARY-AS-A-REPORTING-FORM.md)
+- [Data notes accompanying public charts](DATA-NOTES-ACCOMPANYING-PUBLIC-CHARTS.md)
+- [Interview transcripts and quotation choices](INTERVIEW-TRANSCRIPTS-AND-QUOTATION-CHOICES.md)

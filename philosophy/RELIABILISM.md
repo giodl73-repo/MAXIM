@@ -13,3 +13,7 @@ Ada's belief could be described as the result of vision, reading a clock, or rea
 ## See also
 
 - [Epistemology](02-EPISTEMOLOGY.md)
+
+## Related questions in epistemology
+
+- [The new evil demon problem for reliabilism](THE-NEW-EVIL-DEMON-PROBLEM-FOR-RELIABILISM.md)

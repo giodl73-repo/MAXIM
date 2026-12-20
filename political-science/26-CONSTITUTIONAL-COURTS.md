@@ -14,3 +14,7 @@ The German Constitutional Court can declare a statutory provision void or find i
 
 - [Constitutional conventions](22-CONSTITUTIONAL-CONVENTIONS.md)
 - [Judicial review of legislation](../law/21-JUDICIAL-REVIEW-OF-LEGISLATION.md)
+
+## Related political institutions and procedures
+
+- [Constitutional courts and abstract review](CONSTITUTIONAL-COURTS-AND-ABSTRACT-REVIEW.md)

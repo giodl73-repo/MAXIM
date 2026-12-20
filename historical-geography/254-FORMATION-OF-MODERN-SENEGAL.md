@@ -14,3 +14,7 @@ The transfer of authority from France did not settle how the partners would shar
 
 - [Decolonization in Africa](242-DECOLONIZATION-IN-AFRICA.md)
 - [Independence and Union in Tanzania](247-INDEPENDENCE-AND-UNION-IN-TANZANIA.md)
+
+## Related reading
+
+- [Seasonal gum markets on the lower Senegal River](SEASONAL-GUM-MARKETS-ON-THE-LOWER-SENEGAL-RIVER.md)

@@ -25,3 +25,7 @@ An ombuds report can document findings and say what the office thinks should cha
 ## Related articles
 
 - [Municipal service requests and complaints](MUNICIPAL-SERVICE-REQUESTS-AND-COMPLAINTS.md)
+
+## Related administrative procedures and measures
+
+- [Ombudsman complaint triage](OMBUDSMAN-COMPLAINT-TRIAGE.md)

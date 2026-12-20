@@ -12,3 +12,7 @@ The cases matter because theories disagree about whether two people with subject
 
 - [Philosophy](00-OVERVIEW.md)
 - [Reliabilism](RELIABILISM.md)
+
+## Related questions in epistemology
+
+- [The value of knowledge](THE-VALUE-OF-KNOWLEDGE.md)

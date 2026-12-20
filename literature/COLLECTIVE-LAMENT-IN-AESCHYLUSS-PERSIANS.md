@@ -11,3 +11,7 @@ The exchange makes the chorus a participant in the ending. As requests, replies,
 ## See also
 
 - [Drama](03-DRAMA.md)
+
+## Related Greek literature
+
+- [Aeschylus's Oresteia and justice](AESCHYLUSS-ORESTEIA-AND-JUSTICE.md)

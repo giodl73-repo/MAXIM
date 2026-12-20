@@ -13,3 +13,7 @@ A mining camp could grow rapidly and lose residents when attention moved elsewhe
 ## See also
 
 - [The Australian Gold Rushes](240-THE-AUSTRALIAN-GOLD-RUSHES.md)
+
+## Related reading
+
+- [Thames goldfield tramways in New Zealand](THAMES-GOLDFIELD-TRAMWAYS-IN-NEW-ZEALAND.md)

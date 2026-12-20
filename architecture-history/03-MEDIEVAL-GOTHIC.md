@@ -625,3 +625,8 @@ failures (Beauvais) were how the system learned its limits. The analytical
 understanding came centuries later (19th–20th c. structural analysis of Gothic buildings).
 
 See also [Gothic window tracery](GOTHIC-WINDOW-TRACERY.md).
+
+## Related buildings and building traditions
+
+- [Romanesque pilgrimage churches](ROMANESQUE-PILGRIMAGE-CHURCHES.md)
+- [Gothic vault construction as architectural history](GOTHIC-VAULT-CONSTRUCTION-AS-ARCHITECTURAL-HISTORY.md)

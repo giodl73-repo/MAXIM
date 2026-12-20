@@ -14,3 +14,7 @@ Vanuatu's constitution established a unitary republic. Its legal system still re
 
 - [Decolonization in the Pacific Islands](224-DECOLONIZATION-IN-THE-PACIFIC-ISLANDS.md)
 - [Solomon Islands Independence](228-SOLOMON-ISLANDS-INDEPENDENCE.md)
+
+## Related reading
+
+- [Port Vila and regional shipping in the New Hebrides](PORT-VILA-AND-REGIONAL-SHIPPING-IN-THE-NEW-HEBRIDES.md)
