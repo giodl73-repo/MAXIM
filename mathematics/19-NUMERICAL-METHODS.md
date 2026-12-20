@@ -1241,3 +1241,7 @@ batch dimension — its behavior depends on batch size and is different at train
 (uses running statistics at test). LayerNorm normalizes across the feature dimension
 within each example — no batch dependence, same behavior train/test. Transformers
 use LayerNorm; CNNs historically used BatchNorm.
+
+## Related methods and examples
+
+- [The intermediate value theorem and root existence](THE-INTERMEDIATE-VALUE-THEOREM-AND-ROOT-EXISTENCE.md)

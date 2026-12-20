@@ -553,3 +553,12 @@ your position in the system.     whether you are a power user or a
 - [Moral Luck and Responsibility for Outcomes](35-MORAL-LUCK-RESPONSIBILITY-OUTCOMES.md)
 
 See also [Moral relativism](MORAL-RELATIVISM.md).
+
+## Related readings in modern philosophy
+
+- [Nietzsche and the genealogy of morality](NIETZSCHE-AND-THE-GENEALOGY-OF-MORALITY.md)
+
+## Related readings in ancient philosophy
+
+- [The Cynics and life according to nature](THE-CYNICS-AND-LIFE-ACCORDING-TO-NATURE.md)
+- [Aristotle on friendship](ARISTOTLE-ON-FRIENDSHIP.md)

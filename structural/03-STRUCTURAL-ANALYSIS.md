@@ -341,3 +341,10 @@ Applications:
 | Natural frequencies | Eigenvalue solve [K]φ = ω²[M]φ | LAPACK/ARPACK sparse solver |
 | Influence lines (design) | Müller-Breslau principle | Visual, fast for standard structures |
 | Mesh quality check | Jacobian, aspect ratio | Check before trusting results |
+
+## Related structural mechanisms and practices
+
+- [Lateral load transfer through floor diaphragms](LATERAL-LOAD-TRANSFER-THROUGH-FLOOR-DIAPHRAGMS.md)
+- [Support settlement and indeterminate frames](SUPPORT-SETTLEMENT-AND-INDETERMINATE-FRAMES.md)
+- [Temporary works and construction sequencing](TEMPORARY-WORKS-AND-CONSTRUCTION-SEQUENCING.md)
+- [Retrofit surveys for existing buildings](RETROFIT-SURVEYS-FOR-EXISTING-BUILDINGS.md)

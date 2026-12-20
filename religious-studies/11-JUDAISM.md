@@ -120,3 +120,8 @@ See also [Jewish liturgical languages](167-JEWISH-LITURGICAL-LANGUAGES.md).
 
 See also [The eruv and Shabbat carrying](THE-ERUV-AND-SHABBAT-CARRYING.md).
 - [Jewish responsa and legal questions](JEWISH-RESPONSA-AND-LEGAL-QUESTIONS.md)
+
+## Related Jewish practices and institutions
+
+- [The Jewish synagogue as assembly and institution](THE-JEWISH-SYNAGOGUE-AS-ASSEMBLY-AND-INSTITUTION.md)
+- [Jewish marriage contracts and ritual](JEWISH-MARRIAGE-CONTRACTS-AND-RITUAL.md)

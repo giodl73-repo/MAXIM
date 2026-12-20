@@ -367,3 +367,7 @@ Average utilitarianism (maximize average welfare) avoids the Repugnant Conclusio
 ## Related ethics articles
 
 - [Scalar consequentialism](SCALAR-CONSEQUENTIALISM.md)
+
+## Related questions in normative ethics
+
+- [Fair shares when others fail to help](FAIR-SHARES-WHEN-OTHERS-FAIL-TO-HELP.md)

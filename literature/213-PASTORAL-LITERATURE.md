@@ -13,3 +13,7 @@ In “October” from Edmund Spenser's *The Shepheardes Calender* (1579), Piers 
 ## See also
 
 - [Latin Pastoral and Imagined Landscapes](136-LATIN-PASTORAL-LANDSCAPES.md)
+
+## Related Greek literature
+
+- [Greek pastoral poetry and Theocritus](GREEK-PASTORAL-POETRY-AND-THEOCRITUS.md)

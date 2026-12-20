@@ -36,3 +36,8 @@ In many historical settings, mentioning a sovereign in the Friday sermon signale
 The historical practice helps explain why accounts of sermons may appear in records about governance. A contemporary sermon can serve different purposes in a congregation, so begin with the date, source, and institutional setting before comparing examples. [@r3KhutbaTeaching]
 
 See also [Islamic endowments and religious institutions](49-ISLAMIC-ENDOWMENTS-RELIGIOUS-INSTITUTIONS.md).
+
+## Related Islamic practices and institutions
+
+- [Islamic religious instruction in the mosque study circle](ISLAMIC-RELIGIOUS-INSTRUCTION-IN-THE-MOSQUE-STUDY-CIRCLE.md)
+- [The Islamic sermon outside Friday worship](THE-ISLAMIC-SERMON-OUTSIDE-FRIDAY-WORSHIP.md)

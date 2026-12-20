@@ -539,3 +539,7 @@ figures (including Maupassant, Dumas fils, Gounod) signed a petition calling it
 "a gigantic black factory chimney" and "a dishonor to Paris." The Eiffel Tower was
 supposed to be temporary (demolished after 20 years) but was saved by its utility
 as a radio transmitter (1898). It became beloved only after it proved its utility.
+
+## Related buildings and building traditions
+
+- [Art Nouveau apartment buildings](ART-NOUVEAU-APARTMENT-BUILDINGS.md)

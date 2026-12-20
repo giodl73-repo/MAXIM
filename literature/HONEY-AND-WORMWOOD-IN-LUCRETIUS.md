@@ -13,3 +13,7 @@ A version of the comparison also opens Book IV, before Lucretius begins his acco
 - [Epicurean Arguments About Death](../philosophy/19-EPICUREAN-ARGUMENTS-ABOUT-DEATH.md)
 
 See also [The Pleiades in Hesiod’s Works and Days](PLEIADES-IN-HESIODS-WORKS-AND-DAYS.md).
+
+## Related Latin literature
+
+- [Lucretius's On the Nature of Things](LUCRETIUSS-ON-THE-NATURE-OF-THINGS.md)

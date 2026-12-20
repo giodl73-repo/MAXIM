@@ -14,3 +14,7 @@ In a monastic context, *sangha* can refer to the ordained community. It can also
 
 - [08 — Buddhism](08-BUDDHISM.md)
 - [Buddhist ethics](178-BUDDHIST-ETHICS.md)
+
+## Related practices and observances
+
+- [Buddhist refuge and lay precepts](BUDDHIST-REFUGE-AND-LAY-PRECEPTS.md)

@@ -11,3 +11,8 @@ A test samples performance under stated conditions and at a specific location. T
 ## See also
 
 - [architecture](00-OVERVIEW.md)
+
+## Related reading
+
+- [Material mock-ups and acceptance criteria](MATERIAL-MOCK-UPS-AND-ACCEPTANCE-CRITERIA.md)
+- [Post-occupancy inspection of building fabric](POST-OCCUPANCY-INSPECTION-OF-BUILDING-FABRIC.md)

@@ -42,3 +42,7 @@ An apprenticeship certificate can describe occupational competence. Its value ac
 ## Related entries
 
 - [Community Colleges and Transfer Institutions](12-COMMUNITY-COLLEGES-TRANSFER.md) explains how another form of postsecondary learning carries into a receiving institution.
+
+## Related education policies and practices
+
+- [Assessment against occupational standards in English apprenticeships](ASSESSMENT-AGAINST-OCCUPATIONAL-STANDARDS-IN-ENGLISH-APPRENTICESHIPS.md)

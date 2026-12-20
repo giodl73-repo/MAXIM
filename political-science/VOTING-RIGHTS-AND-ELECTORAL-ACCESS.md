@@ -13,3 +13,7 @@ In *Shelby County v. Holder* in 2013, the U.S. Supreme Court struck down the use
 ## See also
 
 - [Citizenship](23-CITIZENSHIP.md)
+
+## Related political institutions and procedures
+
+- [Youth voting age and registration](YOUTH-VOTING-AGE-AND-REGISTRATION.md)

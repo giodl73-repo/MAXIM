@@ -443,3 +443,8 @@ a precedent directly applied to platform ecosystem cases a century later.
 **"Griffith invented everything he's credited with."** Many of the techniques attributed to Griffith (crosscutting, close-ups, tracking shots) appear in films by other directors before Griffith used them. What Griffith did was systematize and combine these elements into a coherent, reliable grammar of narrative film — and demonstrate the techniques' full potential in commercially successful films. The invention vs systematization distinction matters.
 
 **"The Birth of a Nation's racism was peripheral."** It was central to the film's narrative thesis. The entire emotional arc of the film treats KKK night riders as heroic. The film directly contributed to the revival of the Ku Klux Klan (KKK membership grew from 3,000 in 1915 to 4 million by 1924). Its technical achievements and its racial ideology are both real and cannot be separated from each other.
+
+## Related film forms and techniques
+
+- [The silent film intertitle](THE-SILENT-FILM-INTERTITLE.md)
+- [Film serials and cliffhangers](FILM-SERIALS-AND-CLIFFHANGERS.md)

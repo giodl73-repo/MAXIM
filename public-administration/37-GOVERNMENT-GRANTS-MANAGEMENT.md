@@ -21,3 +21,7 @@ A funded project begins with conditions and a plan for work and spending. During
 ## Compare performance with financial records
 
 A complete expenditure report describes how money was charged. A program report can show which activities or outputs were delivered. To evaluate whether a grant accomplished its purpose, compare those records with the objectives and the evidence proposed to measure them. A comparison of grant programs should also identify the responsible awarding body and its applicable reporting terms. [@r35GrantsPost]
+
+## Related administrative procedures and measures
+
+- [Risk-based monitoring of grant subrecipients](RISK-BASED-MONITORING-OF-GRANT-SUBRECIPIENTS.md)

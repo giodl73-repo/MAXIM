@@ -11,3 +11,7 @@ Anchises's account gives the journey a public and prophetic direction. The endin
 ## See also
 
 - [literature](00-OVERVIEW.md)
+
+## Related Latin literature
+
+- [Virgil's Aeneid](VIRGILS-AENEID.md)

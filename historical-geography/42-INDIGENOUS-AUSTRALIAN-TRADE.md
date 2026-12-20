@@ -51,3 +51,7 @@ See also [Pacific Island settlement and voyaging](31-PACIFIC-ISLAND-SETTLEMENT.m
 - Keep material origin, place of manufacture, and documented location distinct.
 - Read public community descriptions alongside museum records.
 - State how much of the movement is documented before drawing a route.
+
+## Related reading
+
+- [Canoe exchange through Saibai and the Torres Strait islands](CANOE-EXCHANGE-THROUGH-SAIBAI-AND-THE-TORRES-STRAIT-ISLANDS.md)

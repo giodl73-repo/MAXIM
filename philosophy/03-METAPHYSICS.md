@@ -527,3 +527,9 @@ Counterfactual reasoning.          causation is exactly the mental
 **Causal models are not just statistics:** Pearl's interventionist framework is designed to capture causal structure that survives intervention — which purely statistical models don't. When you ask "would X still cause Y if we intervened?" you're asking a Rung-2 question. Standard ML answers only Rung-1 questions, which is why it fails under distribution shift caused by interventions.
 
 See also [Philosophy of Causation](13-PHILOSOPHY-OF-CAUSATION.md).
+
+## Related readings in modern philosophy
+
+- [Spinoza's account of freedom](SPINOZAS-ACCOUNT-OF-FREEDOM.md)
+- [Leibniz and sufficient reason](LEIBNIZ-AND-SUFFICIENT-REASON.md)
+- [Berkeley and material substance](BERKELEY-AND-MATERIAL-SUBSTANCE.md)

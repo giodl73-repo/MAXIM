@@ -13,3 +13,7 @@ Rule 60 identifies grounds and timing rules for relief from a final judgment. Fo
 - [Law](00-OVERVIEW.md)
 
 See also [Cross-Border Service of Civil Process](CROSS-BORDER-SERVICE-OF-CIVIL-PROCESS.md).
+
+## Related civil procedure topics
+
+- [Void judgments and relief under Federal Rule 60(b)(4)](VOID-JUDGMENTS-AND-RELIEF-UNDER-FEDERAL-RULE-60-B-4-.md)

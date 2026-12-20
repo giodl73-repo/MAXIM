@@ -13,3 +13,7 @@ A district choosing materials for mathematics might review how the program seque
 ## See also
 
 - [Curriculum](04-CURRICULUM.md)
+
+## Related education policies and practices
+
+- [Social-content review in textbook adoption](SOCIAL-CONTENT-REVIEW-IN-TEXTBOOK-ADOPTION.md)

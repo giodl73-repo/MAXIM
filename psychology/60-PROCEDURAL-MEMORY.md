@@ -13,3 +13,8 @@ Researchers can separately ask participants to report the sequence or describe t
 ## See also
 
 - [Attention and Memory — Cognitive Science](../cognitive-science/02-ATTENTION-MEMORY.md)
+
+## Related studies of attention and memory
+
+- [Transfer after motor sequence learning](TRANSFER-AFTER-MOTOR-SEQUENCE-LEARNING.md)
+- [Practice schedules and contextual interference](PRACTICE-SCHEDULES-AND-CONTEXTUAL-INTERFERENCE.md)

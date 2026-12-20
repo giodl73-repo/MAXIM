@@ -36,3 +36,7 @@ The Folkways collection presents “Raga Gunakali: Alap” as a separate track. 
 
 - [Arab Maqam in Performance](14-ARAB-MAQAM-PERFORMANCE.md)
 - [Modes and Pentatonic Scales](02-MODES-PENTATONIC.md)
+
+## Related forms and performance practices
+
+- [Melodic development in Carnatic alapana](MELODIC-DEVELOPMENT-IN-CARNATIC-ALAPANA.md)

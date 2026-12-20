@@ -12,3 +12,7 @@ Nagara and Dravida are broad categories. A comparison can begin by identifying w
 
 - [Architecture history](00-OVERVIEW.md)
 - [Shaiva temple ritual](../religious-studies/62-SHAIVA-TEMPLE-RITUAL.md)
+
+## Related buildings and building traditions
+
+- [Bengali temple roof forms](BENGALI-TEMPLE-ROOF-FORMS.md)

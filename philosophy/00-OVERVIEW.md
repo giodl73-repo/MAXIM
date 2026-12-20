@@ -611,3 +611,7 @@ See also [African communitarian philosophy](AFRICAN-COMMUNITARIAN-PHILOSOPHY.md)
 See also [Pragmatism](PRAGMATISM.md).
 
 See also [Knowledge-first epistemology](KNOWLEDGE-FIRST-EPISTEMOLOGY.md).
+
+## Related readings in modern philosophy
+
+- [Kierkegaard on faith and commitment](KIERKEGAARD-ON-FAITH-AND-COMMITMENT.md)

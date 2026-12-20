@@ -18,3 +18,7 @@ An account of **relational equality** asks whether people can meet as equals in 
 ## Related ethics articles
 
 - [The moral limits of majority rule](THE-MORAL-LIMITS-OF-MAJORITY-RULE.md)
+
+## Related questions in normative ethics
+
+- [Priority to the worse off and equality](PRIORITY-TO-THE-WORSE-OFF-AND-EQUALITY.md)

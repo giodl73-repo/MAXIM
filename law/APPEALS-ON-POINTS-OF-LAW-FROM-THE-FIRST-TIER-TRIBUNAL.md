@@ -13,3 +13,8 @@ The permission process asks whether the proposed challenge can proceed on the gr
 ## See also
 
 - [Independent Administrative Review Tribunals](../public-administration/60-INDEPENDENT-ADMINISTRATIVE-REVIEW-TRIBUNALS.md)
+
+## Related civil procedure topics
+
+- [Civil appeals and permission to appeal](CIVIL-APPEALS-AND-PERMISSION-TO-APPEAL.md)
+- [Judicial review jurisdiction in the Upper Tribunal](JUDICIAL-REVIEW-JURISDICTION-IN-THE-UPPER-TRIBUNAL.md)

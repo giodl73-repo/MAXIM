@@ -21,3 +21,7 @@ Mark what the companion asks and how the speaker answers. Compare a remark spoke
 ## Draw a bounded historical inference
 
 The poem can illuminate tensions around introduction, patronage, and reputation as it dramatizes them. Claims about how Roman patrons and clients generally behaved need additional historical evidence. Start by specifying how this satirical persona presents the encounter and what the poem gives its readers reason to question. [@r35HoraceSatire]
+
+## Related Latin literature
+
+- [Juvenal and the Roman satiric persona](JUVENAL-AND-THE-ROMAN-SATIRIC-PERSONA.md)

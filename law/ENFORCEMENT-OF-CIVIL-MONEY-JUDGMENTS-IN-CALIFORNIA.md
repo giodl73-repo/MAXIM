@@ -13,3 +13,7 @@ The amount still due can change after judgment. Payments may reduce it, while ap
 ## See also
 
 - [Small claims hearings in California](SMALL-CLAIMS-HEARINGS-IN-CALIFORNIA.md)
+
+## Related civil procedure topics
+
+- [Registering federal judgments in another district](REGISTERING-FEDERAL-JUDGMENTS-IN-ANOTHER-DISTRICT.md)

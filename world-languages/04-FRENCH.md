@@ -386,3 +386,16 @@ In practice, "c'est" is expanding in spoken French.
 After negation, partitive collapses to "de/d'":
   J'ai du pain. → Je n'ai pas DE pain.
   Il y a des pommes. → Il n'y a pas DE pommes.
+
+## French grammar and pronunciation articles
+
+- [French clitic pronoun order](FRENCH-CLITIC-PRONOUN-ORDER.md)
+- [Subject pronouns in spoken French](SUBJECT-PRONOUNS-IN-SPOKEN-FRENCH.md)
+- [French agreement in compound tenses](FRENCH-AGREEMENT-IN-COMPOUND-TENSES.md)
+- [French nasal vowels](FRENCH-NASAL-VOWELS.md)
+- [French question formation](FRENCH-QUESTION-FORMATION.md)
+- [The French partitive](THE-FRENCH-PARTITIVE.md)
+- [Address and politeness in French](ADDRESS-AND-POLITENESS-IN-FRENCH.md)
+- [French negation in speech and writing](FRENCH-NEGATION-IN-SPEECH-AND-WRITING.md)
+- [French relative pronouns](FRENCH-RELATIVE-PRONOUNS.md)
+- [French tense choices in narrated events](FRENCH-TENSE-CHOICES-IN-NARRATED-EVENTS.md)

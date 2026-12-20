@@ -357,3 +357,7 @@ OWNERSHIP INFLUENCE ON EDITORIAL INDEPENDENCE
 ## Further reading in MAXIM
 
 - [News Corrections and the Record of Publication](10-NEWS-CORRECTIONS-PUBLICATION-RECORD.md)
+
+## Related reading
+
+- [Newsroom stylebooks and editorial consistency](NEWSROOM-STYLEBOOKS-AND-EDITORIAL-CONSISTENCY.md)

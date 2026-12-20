@@ -14,3 +14,7 @@ Imagine searching for the history of a railway. The printed book result gives a 
 
 - [Information retrieval](05-INFORMATION-RETRIEVAL.md)
 - [Union catalogs and interlibrary discovery](14-UNION-CATALOGS-INTERLIBRARY-DISCOVERY.md)
+
+## Related cataloging and collection topics
+
+- [Library discovery facets and search behavior](LIBRARY-DISCOVERY-FACETS-AND-SEARCH-BEHAVIOR.md)

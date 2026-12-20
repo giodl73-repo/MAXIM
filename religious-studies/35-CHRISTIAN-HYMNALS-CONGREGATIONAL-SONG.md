@@ -42,3 +42,7 @@ See also [Christianity](09-CHRISTIANITY.md).
 - Record the date and edition together with the hymn number or page.
 - Identify text and tune separately.
 - Use performance or service records for claims about a particular congregation.
+
+## Related Christian devotional practices
+
+- [Christian hymns as private devotion](CHRISTIAN-HYMNS-AS-PRIVATE-DEVOTION.md)

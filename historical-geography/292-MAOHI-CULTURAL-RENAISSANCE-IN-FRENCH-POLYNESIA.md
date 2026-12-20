@@ -13,3 +13,7 @@ The Maison de la culture provided a different setting for renewal, where perform
 ## See also
 
 - [The Pacific Islands Forum in Regional History](239-PACIFIC-ISLANDS-FORUM.md)
+
+## Related reading
+
+- [Papeʻete and Tuamotu copra shipments in French Polynesia](PAPEETE-AND-TUAMOTU-COPRA-SHIPMENTS-IN-FRENCH-POLYNESIA.md)

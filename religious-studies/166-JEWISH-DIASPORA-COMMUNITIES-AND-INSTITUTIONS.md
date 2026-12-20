@@ -16,3 +16,7 @@ Ashkenazi traditions developed among Jewish communities in central and eastern E
 - [Second Temple Judaism](171-SECOND-TEMPLE-JUDAISM.md)
 - [Sephardi liturgical traditions after Iberia](41-SEPHARDI-LITURGICAL-TRADITIONS-AFTER-IBERIA.md)
 - [Ashkenazi responsa and communal institutions](42-ASHKENAZI-RESPONSA-COMMUNAL-INSTITUTIONS.md)
+
+## Related Jewish practices and institutions
+
+- [Jewish communal charity institutions](JEWISH-COMMUNAL-CHARITY-INSTITUTIONS.md)

@@ -30,3 +30,7 @@ Consider an invented case of a repaired bowl in a display about household object
 A caption can be accurate on paper and still fail to connect with the object from the visitor’s viewpoint. Check whether the visitor can find the detail, whether neighboring labels and objects can be matched at a glance, and whether an unfamiliar term arrives with enough context to make sense. Place longer background elsewhere if reading it would interrupt the short connection between the text and the object. [@r35VamLabels]
 
 See also [museum studies](00-OVERVIEW.md).
+
+## Related reading
+
+- [Museum gallery label hierarchies](MUSEUM-GALLERY-LABEL-HIERARCHIES.md)

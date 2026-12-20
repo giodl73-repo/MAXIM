@@ -11,3 +11,7 @@ Motya’s lagoon position helps explain why a settlement could develop there. Th
 ## See also
 
 - [Greek Colonies in the Western Mediterranean](122-GREEK-COLONIES-WESTERN-MEDITERRANEAN.md)
+
+## Related reading
+
+- [Phoenician Gadir and the Bay of Cádiz](PHOENICIAN-GADIR-AND-THE-BAY-OF-CADIZ.md)

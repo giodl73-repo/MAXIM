@@ -434,3 +434,11 @@ See also [Reading Beloved](25-READING-BELOVED.md).
 ## Related Literary Forms
 
 - [Literary Adaptation Across Media](LITERARY-ADAPTATION-ACROSS-MEDIA.md)
+
+## Related Italian literature
+
+- [Calvino and combinatorial fiction](CALVINO-AND-COMBINATORIAL-FICTION.md)
+
+## Related French-language literature
+
+- [Duras and narrative silence](DURAS-AND-NARRATIVE-SILENCE.md)

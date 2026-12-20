@@ -421,3 +421,7 @@ STANDARD ASPECT RATIOS (modern):
 **"Anamorphic lenses just make the picture wider."** Anamorphic lenses have specific optical characteristics beyond aspect ratio: oval bokeh (out-of-focus highlights appear oval, not circular), characteristic lens flares (horizontal streaks), and slightly different depth-of-field behavior. These characteristics became associated with the "cinematic" aesthetic and are now sometimes deliberately applied to digital cameras to create the "anamorphic look."
 
 **"The transition to talkies was smooth and welcomed."** It was extraordinarily disruptive. Thousands of cinema musicians lost work (orchestras, accompanists). Many major stars lost careers. Early talkies were technically inferior (static camera, poor locations). Many filmmakers, critics, and artists mourned the loss of silent film's pure visual language. Charlie Chaplin refused sound (as character) until The Great Dictator (1940) — 13 years after the transition.
+
+## Related film forms and techniques
+
+- [The film musical and playback performance](THE-FILM-MUSICAL-AND-PLAYBACK-PERFORMANCE.md)

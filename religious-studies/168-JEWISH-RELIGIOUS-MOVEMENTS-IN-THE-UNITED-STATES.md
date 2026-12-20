@@ -11,3 +11,7 @@ The Union for Reform Judaism describes Reform Judaism as rooted in Jewish tradit
 In Pew Research Center's 2020 survey, 37% of U.S. Jewish adults identified as Reform, 17% as Conservative, and 9% as Orthodox. About 32% identified with no particular branch. Overall, 67% identified with a branch, while 35% reported that they or someone in their household belonged to a synagogue. The second figure includes household membership, so it should not be described as the share of individuals who personally belonged. The branch and membership questions measure different ties to Jewish communal life. [@r42PewJewishBranches, Identification with branches of American Judaism]
 
 See also [Judaism](11-JUDAISM.md).
+
+## Related Jewish practices and institutions
+
+- [Jewish coming-of-age ceremonies across communities](JEWISH-COMING-OF-AGE-CEREMONIES-ACROSS-COMMUNITIES.md)

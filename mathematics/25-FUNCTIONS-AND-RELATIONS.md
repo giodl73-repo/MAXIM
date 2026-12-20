@@ -14,3 +14,7 @@ Consider f(t) = (t, t²) with real inputs and codomain ℝ². Each real t gives 
 
 - [Sets and set operations](26-SETS-AND-SET-OPERATIONS.md)
 - [Vector Calculus — The Language of Maxwell's Equations](01-VECTOR-CALC.md)
+
+## Related methods and examples
+
+- [Partial orders and Hasse diagrams](PARTIAL-ORDERS-AND-HASSE-DIAGRAMS.md)

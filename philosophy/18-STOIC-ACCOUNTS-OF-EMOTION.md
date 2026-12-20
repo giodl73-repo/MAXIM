@@ -47,3 +47,7 @@ See also [ancient Greek philosophy](../philosophers-thinkers/01-ANCIENT-GREEK.md
 - Separate what happened from what the agent took it to mean.
 - Identify the judgment connecting the impression with the action.
 - Compare what the action expresses with what the relationship calls for.
+
+## Related readings in ancient philosophy
+
+- [Stoic impressions and assent](STOIC-IMPRESSIONS-AND-ASSENT.md)

@@ -371,3 +371,7 @@ The discovery that "monogamous" birds regularly produce extra-pair offspring —
 
 - [How birds choose materials for a nest](../zoology/HOW-BIRDS-CHOOSE-MATERIALS-FOR-A-NEST.md)
 - [How cuckoo hosts recognize and reject eggs](../zoology/HOW-CUCKOO-HOSTS-RECOGNIZE-AND-REJECT-EGGS.md)
+
+## Related reading
+
+- [Shared nests and cooperative breeding](../zoology/SHARED-NESTS-AND-COOPERATIVE-BREEDING.md)

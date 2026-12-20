@@ -439,3 +439,7 @@ Eusocial insect colonies are distributed systems running without central coordin
 **Queen bee vs queen ant**: In Apis, queens are continuously produced from worker larvae when a new queen is needed (swarming, supersedure). In ants, new queens (gynes) are produced only seasonally during nuptial flight period and are morphologically distinct from birth.
 
 **Trophallaxis is a communication channel**: Liquid food exchange (mouth-to-mouth or anus-to-mouth) among nestmates is not just nutrition transfer. It transmits pheromones, symbionts (in termites), and information about colony nutritional state.
+
+## Related reading
+
+- [Reproductive castes and worker roles in honey bees](../zoology/REPRODUCTIVE-CASTES-AND-WORKER-ROLES-IN-HONEY-BEES.md)

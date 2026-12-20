@@ -29,3 +29,7 @@ See also [School Leaving Certificates](SCHOOL-LEAVING-CERTIFICATES.md).
 ## Related education articles
 
 - [School timetabling and resource constraints](SCHOOL-TIMETABLING-AND-RESOURCE-CONSTRAINTS.md)
+
+## Related education policies and practices
+
+- [Comparing attainment grouping and mixed classes](COMPARING-ATTAINMENT-GROUPING-AND-MIXED-CLASSES.md)

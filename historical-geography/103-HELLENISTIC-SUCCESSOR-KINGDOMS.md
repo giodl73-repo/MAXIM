@@ -11,3 +11,7 @@ Objects show some of the ways rulers addressed subjects and competitors. Coins b
 ## See also
 
 - [historical geography](00-OVERVIEW.md)
+
+## Related reading
+
+- [Aï Khanoum and its Bactrian hinterland](AI-KHANOUM-AND-ITS-BACTRIAN-HINTERLAND.md)

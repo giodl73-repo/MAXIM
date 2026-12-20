@@ -12,3 +12,7 @@ In a 1955 study, Morton Deutsch and Harold Gerard varied the conditions of a lin
 
 - [Social psychology](01-SOCIAL-PSYCHOLOGY.md)
 - [Social norms in psychology](SOCIAL-NORMS-IN-PSYCHOLOGY.md)
+
+## Related studies in social psychology
+
+- [Public agreement and private acceptance](PUBLIC-AGREEMENT-AND-PRIVATE-ACCEPTANCE.md)

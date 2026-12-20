@@ -44,3 +44,7 @@ See also [comparative politics](04-COMPARATIVE-POLITICS.md).
 - Use the full count to explain an actual result.
 
 See also [Reserved Legislative Seats](RESERVED-LEGISLATIVE-SEATS.md).
+
+## Related political institutions and procedures
+
+- [The role of boundary commissions](THE-ROLE-OF-BOUNDARY-COMMISSIONS.md)

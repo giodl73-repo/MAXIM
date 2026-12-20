@@ -25,3 +25,7 @@ NHS England’s guidance describes chaplaincy as inclusive of people with religi
 See also [Christianity](09-CHRISTIANITY.md).
 
 See also [Referrals in Interfaith Hospital Chaplaincy](REFERRALS-IN-INTERFAITH-HOSPITAL-CHAPLAINCY.md).
+
+## Related parish life and ministry
+
+- [Christian hospital visiting before professional chaplaincy](CHRISTIAN-HOSPITAL-VISITING-BEFORE-PROFESSIONAL-CHAPLAINCY.md)

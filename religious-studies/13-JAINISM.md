@@ -61,3 +61,7 @@ See also [the Dharmic traditions survey](02-DHARMIC.md).
 See also [Jain Fasting and Lay Observance](120-JAIN-FASTING-LAY-OBSERVANCE.md).
 
 See also [Truthfulness in Jain ethics](TRUTHFULNESS-IN-JAIN-ETHICS.md).
+
+## Related practices and observances
+
+- [Jain lay vows](JAIN-LAY-VOWS.md)

@@ -455,3 +455,10 @@ The formula says "never as a means ONLY." It's permissible to use someone as a m
 ## Related ethics articles
 
 - [Associative duties](ASSOCIATIVE-DUTIES.md)
+
+## Related questions in normative ethics
+
+- [Doing harm and allowing harm](DOING-HARM-AND-ALLOWING-HARM.md)
+- [Contractualism and reasonable rejection](CONTRACTUALISM-AND-REASONABLE-REJECTION.md)
+- [Threshold deontology](THRESHOLD-DEONTOLOGY.md)
+- [Promises made under coercion](PROMISES-MADE-UNDER-COERCION.md)

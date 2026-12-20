@@ -15,3 +15,7 @@ A window opening changes the path of each control layer. Flashing directs liquid
 ## See also
 
 - [Building envelope commissioning](09-BUILDING-ENVELOPE-COMMISSIONING.md)
+
+## Related reading
+
+- [Air seals and drainage at window openings](AIR-SEALS-AND-DRAINAGE-AT-WINDOW-OPENINGS.md)

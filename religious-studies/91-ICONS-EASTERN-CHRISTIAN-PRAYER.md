@@ -29,3 +29,7 @@ See also [Icon Veneration at the Second Council of Nicaea](ICON-VENERATION-AT-TH
 ## Related Christian theology
 
 - [Theosis in Eastern Orthodox theology](THEOSIS-IN-EASTERN-ORTHODOX-THEOLOGY.md)
+
+## Related Christian devotional practices
+
+- [Christian devotion to relics](CHRISTIAN-DEVOTION-TO-RELICS.md)

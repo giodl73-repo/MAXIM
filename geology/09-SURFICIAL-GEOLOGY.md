@@ -421,3 +421,7 @@ See also [Permafrost and the active layer](PERMAFROST-AND-THE-ACTIVE-LAYER.md).
 
 - [River terraces and landscape history](RIVER-TERRACES-AND-LANDSCAPE-HISTORY.md)
 - [Coastal dune succession](COASTAL-DUNE-SUCCESSION.md)
+
+## Related field evidence and processes
+
+- [Alluvial fans and changes in slope](ALLUVIAL-FANS-AND-CHANGES-IN-SLOPE.md)

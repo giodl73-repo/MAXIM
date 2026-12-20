@@ -368,3 +368,7 @@ rock and pop — it appears so frequently it barely feels "borrowed" anymore.
 **The ♭7 in Mixolydian:** B♭ appears in C Mixolydian, making the I chord a natural dominant 7th (C-E-G-B♭). This is why rock and blues in a major key can use the "flat seven chord" — the mode is implicitly Mixolydian.
 
 **Extensions: the 9th, 11th, 13th ARE 2, 4, 6:** The 9th is the same note class as the 2nd; the 11th is the 4th; the 13th is the 6th. The higher numbers indicate they appear above the 7th (in the second octave of the chord stack). Practically: a C9 chord contains a D but voiced above the B♭.
+
+## Related forms and performance practices
+
+- [African American gospel harmony](AFRICAN-AMERICAN-GOSPEL-HARMONY.md)

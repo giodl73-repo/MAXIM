@@ -430,3 +430,7 @@ See also [Occupational prestige](OCCUPATIONAL-PRESTIGE.md).
 See also [Ethnic identity and classification](ETHNIC-IDENTITY-AND-CLASSIFICATION.md).
 
 See also [Absolute and relative social mobility](ABSOLUTE-AND-RELATIVE-SOCIAL-MOBILITY.md).
+
+## Related sociological questions
+
+- [Status groups and social closure](STATUS-GROUPS-AND-SOCIAL-CLOSURE.md)

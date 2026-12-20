@@ -414,3 +414,7 @@ This confuses descriptive relativism (moral beliefs vary) with normative relativ
 ## Related ethics articles
 
 - [Thick ethical concepts](THICK-ETHICAL-CONCEPTS.md)
+
+## Related questions in normative ethics
+
+- [Defeasible generalizations in moral reasoning](DEFEASIBLE-GENERALIZATIONS-IN-MORAL-REASONING.md)

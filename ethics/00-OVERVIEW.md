@@ -361,3 +361,8 @@ See also [Epistemic Injustice in Institutions](11-INSTITUTIONAL-EPISTEMIC-INJUST
 See also [Ethics of Intergenerational Restitution](12-INTERGENERATIONAL-RESTITUTION.md).
 
 See also [Confucian Ethics and Ritual Cultivation](13-CONFUCIAN-ETHICS-AND-RITUAL-CULTIVATION.md).
+
+## Related questions in normative ethics
+
+- [Complicity and shared wrongdoing](COMPLICITY-AND-SHARED-WRONGDOING.md)
+- [The ethics of forgiveness](THE-ETHICS-OF-FORGIVENESS.md)

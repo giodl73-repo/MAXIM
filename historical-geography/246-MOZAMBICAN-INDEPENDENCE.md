@@ -14,3 +14,7 @@ The Lusaka agreements explain the timetable and the transfer from Portuguese adm
 
 - [Decolonization in Africa](242-DECOLONIZATION-IN-AFRICA.md)
 - [Angolan Independence](245-ANGOLAN-INDEPENDENCE.md)
+
+## Related reading
+
+- [Delagoa Bay and the railway from southern Mozambique to the Transvaal](DELAGOA-BAY-AND-THE-RAILWAY-FROM-SOUTHERN-MOZAMBIQUE-TO-THE-TRANSVAAL.md)

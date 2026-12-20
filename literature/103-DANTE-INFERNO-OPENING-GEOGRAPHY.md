@@ -25,3 +25,7 @@ At the gate, an inscription prepares the pilgrim for what lies beyond it. Compar
 See also the [literature overview](00-OVERVIEW.md).
 
 See also [Exile and Poetic Duty in Paradiso XVII](EXILE-AND-POETIC-DUTY-IN-PARADISO.md).
+
+## Related Italian literature
+
+- [Dante's Divine Comedy as a whole](DANTES-DIVINE-COMEDY-AS-A-WHOLE.md)

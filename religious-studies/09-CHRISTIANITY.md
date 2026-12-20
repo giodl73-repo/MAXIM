@@ -171,3 +171,21 @@ See also [Eastern Christianity](EASTERN-CHRISTIANITY.md).
 
 - [Village churches in late antique northern Syria](VILLAGE-CHURCHES-IN-LATE-ANTIQUE-NORTHERN-SYRIA.md)
 - [Eastern Catholic churches and their rites](EASTERN-CATHOLIC-CHURCHES-AND-THEIR-RITES.md)
+
+## Related Christian devotional practices
+
+- [The Christian daily office](THE-CHRISTIAN-DAILY-OFFICE.md)
+- [Christian almsgiving and devotional practice](CHRISTIAN-ALMSGIVING-AND-DEVOTIONAL-PRACTICE.md)
+- [Christian retreat traditions](CHRISTIAN-RETREAT-TRADITIONS.md)
+- [The Christian examen across traditions](THE-CHRISTIAN-EXAMEN-ACROSS-TRADITIONS.md)
+- [Christian spiritual direction](CHRISTIAN-SPIRITUAL-DIRECTION.md)
+- [Christian devotional diaries](CHRISTIAN-DEVOTIONAL-DIARIES.md)
+- [Christian manuals of preparation for death](CHRISTIAN-MANUALS-OF-PREPARATION-FOR-DEATH.md)
+
+## Related parish life and ministry
+
+- [The Christian parish](THE-CHRISTIAN-PARISH.md)
+- [The deacon in local Christian churches](THE-DEACON-IN-LOCAL-CHRISTIAN-CHURCHES.md)
+- [Rural congregations and shared clergy](RURAL-CONGREGATIONS-AND-SHARED-CLERGY.md)
+- [Pastoral visiting in Christian communities](PASTORAL-VISITING-IN-CHRISTIAN-COMMUNITIES.md)
+- [Lay readers in Christian worship](LAY-READERS-IN-CHRISTIAN-WORSHIP.md)

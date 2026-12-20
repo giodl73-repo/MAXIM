@@ -11,3 +11,7 @@ Suppose there is water beneath a kitchen sink. A leaking pipe and a spilled bott
 If you consider only spilled water and water tracked in on shoes, one of those explanations may fit better while both miss the leak. This illustrates the best-of-a-bad-lot objection. The favored explanation may owe its ranking to a weak set of competitors. It helps to ask what evidence would distinguish the candidates and what plausible explanation the comparison may have missed. [@r42Abduction, section 3.2]
 
 See also [Philosophy of Science](06-PHILOSOPHY-OF-SCIENCE.md).
+
+## Related questions in epistemology
+
+- [The bad-lot objection to inference to the best explanation](THE-BAD-LOT-OBJECTION-TO-INFERENCE-TO-THE-BEST-EXPLANATION.md)

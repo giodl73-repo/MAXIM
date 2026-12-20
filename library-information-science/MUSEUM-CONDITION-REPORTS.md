@@ -14,3 +14,7 @@ Examiners can refer to earlier reports when an object moves or returns from a lo
 
 - [Collection Management — The Collection as a Managed Asset](07-COLLECTION-MANAGEMENT.md)
 - [Museum loan documentation](MUSEUM-LOAN-DOCUMENTATION.md)
+
+## Related reading
+
+- [Condition discrepancies at museum loan handovers](../museum-studies/CONDITION-DISCREPANCIES-AT-MUSEUM-LOAN-HANDOVERS.md)

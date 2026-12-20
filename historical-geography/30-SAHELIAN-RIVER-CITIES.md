@@ -54,3 +54,7 @@ See also [trans-Saharan caravan towns](26-TRANS-SAHARAN-CARAVAN-TOWNS.md).
 - Use monuments for evidence about offices, religion, and authority, and look for separate evidence about subsistence and trade.
 
 See also [The medieval Sahel](THE-MEDIEVAL-SAHEL.md).
+
+## Related reading
+
+- [Djenné-Djeno and early urban growth in the Inland Niger Delta](DJENNE-DJENO-AND-EARLY-URBAN-GROWTH-IN-THE-INLAND-NIGER-DELTA.md)

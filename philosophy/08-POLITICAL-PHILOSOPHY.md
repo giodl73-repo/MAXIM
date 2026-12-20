@@ -64,3 +64,11 @@ See also [Mill’s harm principle in On Liberty](90-MILLS-HARM-PRINCIPLE-IN-ON-L
 See also [Liberty](LIBERTY.md).
 
 See also [Equality](../ethics/EQUALITY.md).
+
+## Related readings in modern philosophy
+
+- [Hegel on recognition](HEGEL-ON-RECOGNITION.md)
+
+## Related readings in ancient philosophy
+
+- [Han Feizi and the role of standards](HAN-FEIZI-AND-THE-ROLE-OF-STANDARDS.md)

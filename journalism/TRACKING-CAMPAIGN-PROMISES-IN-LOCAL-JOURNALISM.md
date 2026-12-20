@@ -13,3 +13,7 @@ A mayor may propose funding that a council has to approve. A tracker can describ
 ## See also
 
 - [Journalism — Landscape Overview](00-OVERVIEW.md)
+
+## Related reading
+
+- [Local election candidate questionnaires](LOCAL-ELECTION-CANDIDATE-QUESTIONNAIRES.md)

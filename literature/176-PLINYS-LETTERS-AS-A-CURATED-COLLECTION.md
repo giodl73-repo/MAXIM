@@ -11,3 +11,8 @@ The pair shows how a letter can answer one person's request and take on another 
 ## See also
 
 - [Literature](00-OVERVIEW.md)
+
+## Related Latin literature
+
+- [Tacitus's Annals](TACITUSS-ANNALS.md)
+- [Roman literary biography and Suetonius](ROMAN-LITERARY-BIOGRAPHY-AND-SUETONIUS.md)

@@ -51,3 +51,7 @@ See also [religion and society](06-SOCIOLOGY-RELIGION.md).
 - Place the institution within the tradition's historical development.
 - Read responsibilities at the local, national, or international level.
 - Distinguish a practice in community life from a decision made by an elected body.
+
+## Related practices and institutions
+
+- [Baháʼí local spiritual assemblies](BAHAI-LOCAL-SPIRITUAL-ASSEMBLIES.md)

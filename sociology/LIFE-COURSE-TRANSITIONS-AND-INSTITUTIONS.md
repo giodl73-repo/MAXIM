@@ -11,3 +11,8 @@ A study can distinguish the point at which someone first takes a paid job from t
 ## See also
 
 - [Sociology](00-OVERVIEW.md)
+
+## Related sociological questions
+
+- [The life course and linked lives](THE-LIFE-COURSE-AND-LINKED-LIVES.md)
+- [Age segregation in everyday institutions](AGE-SEGREGATION-IN-EVERYDAY-INSTITUTIONS.md)

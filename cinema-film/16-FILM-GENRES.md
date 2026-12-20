@@ -14,3 +14,7 @@ Ridley Scott's *Alien* (1979) presents a crew aboard a commercial spacecraft, bu
 
 - [Film Narrative Grammar: Shot Types, Continuity Editing, Parallel Editing, Eisenstein Montage](03-NARRATIVE-GRAMMAR.md)
 - [Documentary film](14-DOCUMENTARY-FILM.md)
+
+## Related film forms and techniques
+
+- [The feature film anthology](THE-FEATURE-FILM-ANTHOLOGY.md)

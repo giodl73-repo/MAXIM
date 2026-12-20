@@ -11,3 +11,7 @@ The audience learns about that undertaking through the stage arrangement as well
 ## See also
 
 - [Literature](00-OVERVIEW.md)
+
+## Related Italian literature
+
+- [Goldoni's theater reform](GOLDONIS-THEATER-REFORM.md)

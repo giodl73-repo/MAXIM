@@ -14,3 +14,7 @@ Studies can define family income before or after taxes, measure it at different 
 
 - [Stratification and inequality](02-STRATIFICATION-INEQUALITY.md)
 - [Occupational prestige](OCCUPATIONAL-PRESTIGE.md)
+
+## Related sociological questions
+
+- [Intergenerational occupational mobility](INTERGENERATIONAL-OCCUPATIONAL-MOBILITY.md)

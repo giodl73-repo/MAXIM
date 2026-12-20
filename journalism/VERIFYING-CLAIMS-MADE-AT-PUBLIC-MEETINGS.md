@@ -13,3 +13,7 @@ A recording can show that an official said repairs would cost a given amount. Th
 ## See also
 
 - [Journalism — Landscape Overview](00-OVERVIEW.md)
+
+## Related reading
+
+- [Tracking decisions after public meetings](TRACKING-DECISIONS-AFTER-PUBLIC-MEETINGS.md)

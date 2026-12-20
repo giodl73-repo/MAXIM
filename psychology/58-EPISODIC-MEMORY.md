@@ -18,3 +18,7 @@ The experience of recollection and the accuracy of the details are separate ques
 
 - [Prospective Memory](PROSPECTIVE-MEMORY.md)
 - [Autobiographical Memory Specificity](AUTOBIOGRAPHICAL-MEMORY-SPECIFICITY.md)
+
+## Related studies of attention and memory
+
+- [Sleep-dependent memory consolidation](SLEEP-DEPENDENT-MEMORY-CONSOLIDATION.md)

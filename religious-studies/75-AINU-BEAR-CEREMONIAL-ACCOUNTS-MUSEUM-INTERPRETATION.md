@@ -35,3 +35,7 @@ The Smithsonian catalogs a bear skull decorated by Masahiro Nomoto of the Ainu M
 ## Related articles
 
 - [Indigenous Religions](04-INDIGENOUS.md)
+
+## Related practices and institutions
+
+- [Ainu oral traditions and religious transmission](AINU-ORAL-TRADITIONS-AND-RELIGIOUS-TRANSMISSION.md)

@@ -11,3 +11,7 @@ When both records survive, compare a dated assignment to the published or broadc
 ## See also
 
 - [Journalism](00-OVERVIEW.md)
+
+## Related reading
+
+- [The community newspaper beat](THE-COMMUNITY-NEWSPAPER-BEAT.md)

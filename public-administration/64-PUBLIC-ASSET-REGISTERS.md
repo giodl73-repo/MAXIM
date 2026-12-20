@@ -17,3 +17,7 @@ A register needs updates when assets are acquired, transferred, significantly al
 ## Related articles
 
 - [Asset criticality in municipal water systems](ASSET-CRITICALITY-IN-MUNICIPAL-WATER-SYSTEMS.md)
+
+## Related administrative procedures and measures
+
+- [Facility condition indices in public asset inventories](FACILITY-CONDITION-INDICES-IN-PUBLIC-ASSET-INVENTORIES.md)

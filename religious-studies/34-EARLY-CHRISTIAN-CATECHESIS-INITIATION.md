@@ -51,3 +51,7 @@ See also [The Catechumenate and Adult Baptism](150-CATECHUMENATE-AND-ADULT-BAPTI
 ## Related Christian history
 
 - [Anastasius of Sinai and Christian practice under the Umayyads](ANASTASIUS-OF-SINAI-AND-CHRISTIAN-PRACTICE-UNDER-THE-UMAYYADS.md)
+
+## Related parish life and ministry
+
+- [Christian catechesis](CHRISTIAN-CATECHESIS.md)

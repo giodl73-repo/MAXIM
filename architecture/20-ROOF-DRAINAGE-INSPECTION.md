@@ -11,3 +11,7 @@ Water discharging through a visible overflow scupper can indicate that the prima
 ## See also
 
 - [Architecture](00-OVERVIEW.md)
+
+## Related reading
+
+- [Water entry at wall and roof junctions](WATER-ENTRY-AT-WALL-AND-ROOF-JUNCTIONS.md)

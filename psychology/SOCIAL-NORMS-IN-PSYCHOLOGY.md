@@ -14,3 +14,7 @@ A survey can ask how many people respondents think litter and, separately, how m
 
 - [Social psychology](01-SOCIAL-PSYCHOLOGY.md)
 - [Pluralistic ignorance](27-PLURALISTIC-IGNORANCE.md)
+
+## Related studies in social psychology
+
+- [Norm formation in small groups](NORM-FORMATION-IN-SMALL-GROUPS.md)

@@ -21,3 +21,7 @@ Choose a few successive entries and distinguish personal details from distant sc
 ## Return to the room
 
 The vision has a location in Carlos Argentino’s house and appears within a story about several people’s rivalries and memories. Compare the descent into the basement with the narrator’s later account of what he remembers. This keeps the catalogue connected to the person claiming to have seen it and the circumstances under which he reports it. [@r35BorgesAleph]
+
+## Related Spanish-language literature
+
+- [Borges and the fictional encyclopedia](BORGES-AND-THE-FICTIONAL-ENCYCLOPEDIA.md)

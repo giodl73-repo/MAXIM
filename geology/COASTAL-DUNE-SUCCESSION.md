@@ -13,3 +13,7 @@ A blowout can open bare sand in an older dune, and sand deposited downwind can b
 ## See also
 
 - [Surficial Geology — Glacial, Fluvial, Karst, Coastal, Pedogenesis](09-SURFICIAL-GEOLOGY.md)
+
+## Related field evidence and processes
+
+- [Tracking blowout migration in coastal dunes](TRACKING-BLOWOUT-MIGRATION-IN-COASTAL-DUNES.md)

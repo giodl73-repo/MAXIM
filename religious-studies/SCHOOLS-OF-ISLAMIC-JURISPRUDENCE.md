@@ -14,3 +14,8 @@ The four widely recognized Sunni schools are Hanafi, Maliki, Shafi‘i, and Hanb
 
 - [Islam](10-ISLAM.md)
 - [Hadith collections and transmission](52-HADITH-COLLECTIONS-TRANSMISSION.md)
+
+## Related Islamic practices and institutions
+
+- [Islamic daily prayer across legal traditions](ISLAMIC-DAILY-PRAYER-ACROSS-LEGAL-TRADITIONS.md)
+- [Muslim minority religious councils](MUSLIM-MINORITY-RELIGIOUS-COUNCILS.md)

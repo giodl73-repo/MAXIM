@@ -414,3 +414,10 @@ See also [Sherif’s autokinetic experiments](SHERIFS-AUTOKINETIC-EXPERIMENTS.md
 
 - [Correspondence bias in attitude judgments](CORRESPONDENCE-BIAS-IN-ATTITUDE-JUDGMENTS.md)
 - [Audience effects and social facilitation](AUDIENCE-EFFECTS-AND-SOCIAL-FACILITATION.md)
+
+## Related studies in social psychology
+
+- [Self-efficacy and choices](SELF-EFFICACY-AND-CHOICES.md)
+- [Belonging uncertainty in education](BELONGING-UNCERTAINTY-IN-EDUCATION.md)
+- [Cognitive dissonance and effort justification](COGNITIVE-DISSONANCE-AND-EFFORT-JUSTIFICATION.md)
+- [The mere exposure effect](THE-MERE-EXPOSURE-EFFECT.md)

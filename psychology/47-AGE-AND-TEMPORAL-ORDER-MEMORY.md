@@ -11,3 +11,8 @@ A different study asked younger and older adults to read narratives in which sma
 ## See also
 
 - [Serial Position in Free Recall](43-SERIAL-POSITION-FREE-RECALL.md)
+
+## Related studies of attention and memory
+
+- [Temporal clustering in free recall](TEMPORAL-CLUSTERING-IN-FREE-RECALL.md)
+- [Cognitive aging and processing speed](COGNITIVE-AGING-AND-PROCESSING-SPEED.md)

@@ -486,3 +486,7 @@ SOUND BRIDGE:
 **"Eisenstein's theory is the opposite of Hollywood."** They're different aesthetic programs, but both are theories of how edited sequences create meaning. Hollywood continuity says meaning flows from immersive narrative; Eisenstein says meaning emerges from conceptual collision. Most films use both: continuity for scene structure, montage logic for thematic sequences (the Godfather baptism; match cuts; any dream sequence).
 
 **"The 'grammar' is universal."** It's not. Western continuity conventions are culturally learned. Research shows that audiences without exposure to Hollywood-style editing initially misread eyeline matches, temporal relationships, and spatial constructions from continuous editing. The grammar was learned by Western audiences over decades of cinema-going. Audiences in newly mediated cultures initially find cross-cutting confusing.
+
+## Related film forms and techniques
+
+- [The ensemble cast and ensemble staging](THE-ENSEMBLE-CAST-AND-ENSEMBLE-STAGING.md)

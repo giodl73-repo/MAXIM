@@ -480,3 +480,13 @@ See also [The Stroop color–word task](STROOP-COLOR-WORD-TASK.md).
 See also [Emotion recognition](EMOTION-RECOGNITION.md).
 
 See also [Psychological experiments](PSYCHOLOGICAL-EXPERIMENTS.md).
+
+## Related studies of attention and memory
+
+- [Working memory models](WORKING-MEMORY-MODELS.md)
+- [The vigilance decrement in sustained attention](THE-VIGILANCE-DECREMENT-IN-SUSTAINED-ATTENTION.md)
+- [Signal detection in psychological experiments](SIGNAL-DETECTION-IN-PSYCHOLOGICAL-EXPERIMENTS.md)
+
+## Related studies in social psychology
+
+- [Habit discontinuity after a change of setting](HABIT-DISCONTINUITY-AFTER-A-CHANGE-OF-SETTING.md)

@@ -11,3 +11,7 @@ The narrative repeatedly places heroic action within systems of allegiance, marr
 ## See also
 
 - [Literature](00-OVERVIEW.md)
+
+## Related German literature
+
+- [The Nibelungenlied and heroic memory](THE-NIBELUNGENLIED-AND-HEROIC-MEMORY.md)

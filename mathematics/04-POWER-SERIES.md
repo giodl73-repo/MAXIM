@@ -661,3 +661,7 @@ Both decompose functions into basis elements (xⁿ vs e^(inθ)). Power series ar
 ---
 
 *Next: `mathematics/05-GROUPS-SETS-ALGEBRA.md` — sets, groups, rings, fields, Artin review, and the symmetry groups that run all of physics (U(1), SU(2), SU(3)).*
+
+## Related methods and examples
+
+- [Generating functions for recurrence relations](GENERATING-FUNCTIONS-FOR-RECURRENCE-RELATIONS.md)

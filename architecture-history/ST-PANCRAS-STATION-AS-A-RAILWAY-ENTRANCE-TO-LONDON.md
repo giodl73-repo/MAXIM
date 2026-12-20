@@ -13,3 +13,7 @@ The hotel gives the terminus a facade with entrances, windows, and projecting fo
 ## See also
 
 - [Architecture History — Overview: Frozen Technology](00-OVERVIEW.md)
+
+## Related buildings and building traditions
+
+- [Adaptive reuse of railway stations](ADAPTIVE-REUSE-OF-RAILWAY-STATIONS.md)

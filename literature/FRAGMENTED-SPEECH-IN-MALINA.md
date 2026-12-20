@@ -11,3 +11,7 @@ The novel also shifts into forms such as interview and musical notation. The tel
 ## See also
 
 - [Orsina’s Accusation in Emilia Galotti](ORSINAS-ACCUSATION-IN-EMILIA-GALOTTI.md)
+
+## Related German literature
+
+- [Ingeborg Bachmann and postwar prose](INGEBORG-BACHMANN-AND-POSTWAR-PROSE.md)

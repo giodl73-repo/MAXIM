@@ -12,3 +12,7 @@ Some oversight occurs as part of regular budget work, and some begins with a spe
 
 - [Legislative committee jurisdictions](10-LEGISLATIVE-COMMITTEE-JURISDICTIONS.md)
 - [Legislative committees and public hearings](../public-administration/10-LEGISLATIVE-COMMITTEES-PUBLIC-HEARINGS.md)
+
+## Related political institutions and procedures
+
+- [Legislative question time](LEGISLATIVE-QUESTION-TIME.md)

@@ -12,3 +12,7 @@ If many students are repeatedly late to the same class but typically arrive on t
 
 - [Social psychology](01-SOCIAL-PSYCHOLOGY.md)
 - [Social influence](SOCIAL-INFLUENCE.md)
+
+## Related studies in social psychology
+
+- [Attributional styles](ATTRIBUTIONAL-STYLES.md)

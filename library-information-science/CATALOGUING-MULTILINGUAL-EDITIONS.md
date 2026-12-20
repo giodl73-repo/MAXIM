@@ -18,3 +18,7 @@ A preferred title can help bring different editions of a work together. The reco
 ## Related Collections
 
 - [Cataloguing Sacred Texts Across Editions](CATALOGUING-SACRED-TEXTS-ACROSS-EDITIONS.md)
+
+## Related cataloging and collection topics
+
+- [Searching across variant scripts in library catalogs](SEARCHING-ACROSS-VARIANT-SCRIPTS-IN-LIBRARY-CATALOGS.md)

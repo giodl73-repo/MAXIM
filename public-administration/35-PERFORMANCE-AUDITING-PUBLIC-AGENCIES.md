@@ -25,3 +25,7 @@ A report can document a performance gap and recommend corrective measures. A fol
 ## Related articles
 
 - [Federal inspectors general](FEDERAL-INSPECTORS-GENERAL.md)
+
+## Related administrative procedures and measures
+
+- [Municipal performance dashboards](MUNICIPAL-PERFORMANCE-DASHBOARDS.md)

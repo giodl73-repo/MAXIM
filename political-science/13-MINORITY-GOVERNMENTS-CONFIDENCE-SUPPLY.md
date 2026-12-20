@@ -13,3 +13,7 @@ An agreement is one way to make legislative support more predictable. The chambe
 - [political science](00-OVERVIEW.md)
 
 See also [Parliamentary government](PARLIAMENTARY-GOVERNMENT.md).
+
+## Related political institutions and procedures
+
+- [Coalition minority cabinets](COALITION-MINORITY-CABINETS.md)

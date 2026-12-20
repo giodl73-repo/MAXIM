@@ -11,3 +11,7 @@ The two scenes can be read together as episodes about making words commit someon
 ## See also
 
 - [Literature](00-OVERVIEW.md)
+
+## Related German literature
+
+- [Goethe's Faust and the wager](GOETHES-FAUST-AND-THE-WAGER.md)

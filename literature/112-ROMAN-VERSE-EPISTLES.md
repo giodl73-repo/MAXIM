@@ -11,3 +11,7 @@ Patronage gave writers relationships that could involve hospitality, material su
 ## See also
 
 - [Literature](00-OVERVIEW.md)
+
+## Related Latin literature
+
+- [Martial and the Roman epigram](MARTIAL-AND-THE-ROMAN-EPIGRAM.md)

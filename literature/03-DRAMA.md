@@ -589,3 +589,22 @@ Anti-realism includes symbolism, expressionism, surrealism — all kinds of non-
 ## Related language reference articles
 
 - [The mock trial in Tendulkar’s Silence! The Court Is in Session](THE-MOCK-TRIAL-IN-TENDULKARS-SILENCE-THE-COURT-IS-IN-SESSION.md)
+
+## Related Italian literature
+
+- [Alfieri's Saul and tragic kingship](ALFIERIS-SAUL-AND-TRAGIC-KINGSHIP.md)
+- [Pirandello and theatrical self-consciousness](PIRANDELLO-AND-THEATRICAL-SELF-CONSCIOUSNESS.md)
+
+## Related German literature
+
+- [Schiller's historical drama](SCHILLERS-HISTORICAL-DRAMA.md)
+
+## Related French-language literature
+
+- [Racine's Phèdre and tragic speech](RACINES-PHEDRE-AND-TRAGIC-SPEECH.md)
+
+## Related Spanish-language literature
+
+- [Lope de Vega and the Spanish stage](LOPE-DE-VEGA-AND-THE-SPANISH-STAGE.md)
+- [Calderón's Life Is a Dream](CALDERONS-LIFE-IS-A-DREAM.md)
+- [Lorca's rural tragedies](LORCAS-RURAL-TRAGEDIES.md)

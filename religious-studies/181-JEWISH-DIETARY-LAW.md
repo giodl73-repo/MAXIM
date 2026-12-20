@@ -12,3 +12,7 @@ Utensils and cookware can matter as well as ingredients. Separate equipment is o
 
 - [Abrahamic Religions — Judaism, Christianity, Islam](01-ABRAHAMIC.md)
 - [The Hebrew Bible](177-HEBREW-BIBLE.md)
+
+## Related Jewish practices and institutions
+
+- [Jewish dietary supervision](JEWISH-DIETARY-SUPERVISION.md)

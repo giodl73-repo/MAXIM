@@ -14,3 +14,7 @@ English compounds may be written together, hyphenated or separated by a space. A
 
 - [Morphology](02-MORPHOLOGY.md)
 - [Derivation](DERIVATION.md)
+
+## English grammar and usage articles
+
+- [English stress in noun compounds](../world-languages/ENGLISH-STRESS-IN-NOUN-COMPOUNDS.md)

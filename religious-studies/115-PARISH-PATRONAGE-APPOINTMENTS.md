@@ -11,3 +11,7 @@ The rules and the extent of parish participation have changed over time. A recor
 ## See also
 
 - [Christianity](09-CHRISTIANITY.md)
+
+## Related parish life and ministry
+
+- [Churchwardens and parish stewardship](CHURCHWARDENS-AND-PARISH-STEWARDSHIP.md)

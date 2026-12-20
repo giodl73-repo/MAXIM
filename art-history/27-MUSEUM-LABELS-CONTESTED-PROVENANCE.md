@@ -45,3 +45,7 @@ See also [Reset Ivory in a Medieval Book Cover](RESET-IVORY-IN-A-MEDIEVAL-BOOK-C
 ## See also
 
 - [The Smithsonian return of Benin bronzes](THE-SMITHSONIAN-RETURN-OF-BENIN-BRONZES.md)
+
+## Related reading
+
+- [Object provenance and custodial history](../museum-studies/OBJECT-PROVENANCE-AND-CUSTODIAL-HISTORY.md)

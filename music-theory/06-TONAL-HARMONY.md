@@ -362,3 +362,7 @@ MODAL BORROWING:
 **The Romantic ♭VI chord:** A♭ major in C major (♭VI) is simultaneously: a modal mixture chord (from parallel minor), a chromatic mediant, and potentially the Ger+6 with a missing F♯. Context distinguishes these — but often, in Romantic music, the chord is simply coloristic and defies single functional labeling.
 
 **Chromatic vs enharmonic:** "Chromatic" = using notes outside the diatonic key. "Enharmonic" = the same pitch spelled with different note names (C♯ = D♭). Enharmonic modulation requires a respelling, chromatic modulation doesn't necessarily.
+
+## Related forms and performance practices
+
+- [The blues turnaround](THE-BLUES-TURNAROUND.md)

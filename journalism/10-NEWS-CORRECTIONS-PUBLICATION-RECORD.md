@@ -47,3 +47,7 @@ A later development can change the story even when the earlier account was accur
 ## Related articles
 
 - [Correction notices in digital news distribution](CORRECTION-NOTICES-IN-DIGITAL-NEWS-DISTRIBUTION.md)
+
+## Related reading
+
+- [Clarifications in published news](CLARIFICATIONS-IN-PUBLISHED-NEWS.md)

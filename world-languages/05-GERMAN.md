@@ -420,3 +420,16 @@ natural contexts; strict grammar allows es. Don't overthink it.
 See also [German as an international language](GERMAN-AS-AN-INTERNATIONAL-LANGUAGE.md).
 
 See also [The High German consonant shift](HIGH-GERMAN-CONSONANT-SHIFT.md).
+
+## German grammar and usage articles
+
+- [German subordinate clause word order](GERMAN-SUBORDINATE-CLAUSE-WORD-ORDER.md)
+- [German modal particles](GERMAN-MODAL-PARTICLES.md)
+- [Separable verbs in German](SEPARABLE-VERBS-IN-GERMAN.md)
+- [German adjective endings](GERMAN-ADJECTIVE-ENDINGS.md)
+- [The German passive](THE-GERMAN-PASSIVE.md)
+- [German two-way prepositions](GERMAN-TWO-WAY-PREPOSITIONS.md)
+- [German sentence brackets](GERMAN-SENTENCE-BRACKETS.md)
+- [German compound nouns and linking elements](GERMAN-COMPOUND-NOUNS-AND-LINKING-ELEMENTS.md)
+- [German indirect speech and the subjunctive](GERMAN-INDIRECT-SPEECH-AND-THE-SUBJUNCTIVE.md)
+- [German pronouns of address](GERMAN-PRONOUNS-OF-ADDRESS.md)

@@ -13,3 +13,7 @@ The calculation describes a pattern at a particular geographic scale. Changing t
 - [School segregation](../education/SCHOOL-SEGREGATION.md)
 
 See also [Neighborhood change](NEIGHBORHOOD-CHANGE.md).
+
+## Related sociological questions
+
+- [Residential segregation and exposure indices](RESIDENTIAL-SEGREGATION-AND-EXPOSURE-INDICES.md)

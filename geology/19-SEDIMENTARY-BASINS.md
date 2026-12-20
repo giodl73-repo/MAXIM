@@ -19,3 +19,8 @@ Marine water covered the region during much of the Paleozoic, and sedimentation 
 
 - [Sedimentary Rocks — Stratigraphy, Steno, Depositional Environments](03-SEDIMENTARY-ROCKS.md)
 - [The rock cycle](17-ROCK-CYCLE.md)
+
+## Related field evidence and processes
+
+- [Evaporite deposits and sedimentary basins](EVAPORITE-DEPOSITS-AND-SEDIMENTARY-BASINS.md)
+- [The rock record of continental rifting](THE-ROCK-RECORD-OF-CONTINENTAL-RIFTING.md)

@@ -33,3 +33,7 @@ See also [False Memory and Semantic Association](FALSE-MEMORY-AND-SEMANTIC-ASSOC
 ## Related Memory Research
 
 - [Reality Monitoring and Imagined Events](REALITY-MONITORING-AND-IMAGINED-EVENTS.md)
+
+## Related studies of attention and memory
+
+- [Memory for who said what in adult conversations](MEMORY-FOR-WHO-SAID-WHAT-IN-ADULT-CONVERSATIONS.md)

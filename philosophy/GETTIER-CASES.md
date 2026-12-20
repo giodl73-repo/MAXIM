@@ -15,3 +15,7 @@ The example turns on the gap between the evidence that leads Smith to his conclu
 ## See also
 
 - [Epistemology](02-EPISTEMOLOGY.md)
+
+## Related questions in epistemology
+
+- [Safety and epistemic luck](SAFETY-AND-EPISTEMIC-LUCK.md)

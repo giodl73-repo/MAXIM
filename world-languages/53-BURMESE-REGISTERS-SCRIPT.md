@@ -38,3 +38,7 @@ A practical comparison is to mark the end of a clause in formal narration and th
 
 - [Other Asian Languages](12-OTHER-ASIAN.md)
 - [Sinhala Diglossia and Written Conventions](52-SINHALA-DIGLOSSIA-WRITTEN-CONVENTIONS.md)
+
+## Related language structures
+
+- [Burmese sentence-final particles](BURMESE-SENTENCE-FINAL-PARTICLES.md)

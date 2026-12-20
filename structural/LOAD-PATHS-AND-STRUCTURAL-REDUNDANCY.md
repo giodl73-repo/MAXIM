@@ -11,3 +11,8 @@ Bridge guidance distinguishes redundancy arising from multiple load paths from r
 ## See also
 
 - [Structural Engineering](00-OVERVIEW.md)
+
+## Related structural mechanisms and practices
+
+- [Load paths in masonry buildings](LOAD-PATHS-IN-MASONRY-BUILDINGS.md)
+- [Structural redundancy in roof systems](STRUCTURAL-REDUNDANCY-IN-ROOF-SYSTEMS.md)

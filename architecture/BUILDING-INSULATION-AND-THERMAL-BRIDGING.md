@@ -16,3 +16,7 @@ The calculation treats heat as flowing straight through each path under steady c
 
 - [Environmental systems](03-ENVIRONMENTAL.md)
 - [Building enclosure control layers](BUILDING-ENCLOSURE-CONTROL-LAYERS.md)
+
+## Related reading
+
+- [Quality checks before closing walls](QUALITY-CHECKS-BEFORE-CLOSING-WALLS.md)

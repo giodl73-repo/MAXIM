@@ -21,3 +21,7 @@ A period boundary summarizes changes that could unfold over several reigns. Duri
 
 - [104 — Old Kingdom Egypt and Provincial Administration](104-OLD-KINGDOM-EGYPT-PROVINCIAL-ADMIN.md)
 - [121 — Middle Kingdom Egypt and Nile Frontier Forts](121-MIDDLE-KINGDOM-NILE-FORTS.md)
+
+## Related reading
+
+- [Nile flood basins and Egyptian settlement patterns](NILE-FLOOD-BASINS-AND-EGYPTIAN-SETTLEMENT-PATTERNS.md)

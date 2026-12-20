@@ -11,3 +11,7 @@ A reader comparing editions can distinguish the 1588 printing, the annotated cop
 ## See also
 
 - [Authorial Manuscripts and Revision Sequences](109-MANUSCRIPTS-REVISION-SEQUENCES.md)
+
+## Related French-language literature
+
+- [Montaigne's Essays and self-portraiture](MONTAIGNES-ESSAYS-AND-SELF-PORTRAITURE.md)

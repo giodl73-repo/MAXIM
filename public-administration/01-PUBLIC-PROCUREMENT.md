@@ -60,3 +60,7 @@ After award, the city considers adding a fourth box. The contract owner checks w
 See also [Local Government Finance](02-LOCAL-GOVERNMENT-FINANCE.md).
 
 See also [Public Records and Administrative Transparency](03-PUBLIC-RECORDS-TRANSPARENCY.md).
+
+## Related administrative procedures and measures
+
+- [Public procurement needs assessments](PUBLIC-PROCUREMENT-NEEDS-ASSESSMENTS.md)

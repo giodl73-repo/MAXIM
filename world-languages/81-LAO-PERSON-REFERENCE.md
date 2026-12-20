@@ -23,3 +23,7 @@ A kin term can address a listener, refer to another participant, or supply infor
 Track whether speakers continue to use the same expression for a person after the topic or relationship in the conversation changes. Comparing more than one turn makes it possible to distinguish the choice of term from a simple list of dictionary equivalents. Regional and situational variation should be tied to the examples from which it was observed. [@r35LaoPersonReference] [@r35LaoGrammar]
 
 See also [Lao orthography and cross-border variation](56-LAO-ORTHOGRAPHY-CROSS-BORDER-VARIATION.md).
+
+## Related language structures
+
+- [Lao aspect marking in conversation](LAO-ASPECT-MARKING-IN-CONVERSATION.md)

@@ -13,3 +13,7 @@ The meaning of a job title can vary by country or period. Its duties, training, 
 ## See also
 
 - [Stratification and inequality](02-STRATIFICATION-INEQUALITY.md)
+
+## Related sociological questions
+
+- [Social class and occupational categories](SOCIAL-CLASS-AND-OCCUPATIONAL-CATEGORIES.md)

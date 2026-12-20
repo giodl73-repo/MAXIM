@@ -104,3 +104,8 @@ See also [Community Archives of Performance](07-COMMUNITY-PERFORMANCE-ARCHIVES.m
 See also [Museum Exhibition Loan Registers](08-MUSEUM-EXHIBITION-LOAN-REGISTERS.md).
 
 See also [How museums build exhibitions around objects](HOW-MUSEUMS-BUILD-EXHIBITIONS-AROUND-OBJECTS.md).
+
+## Related reading
+
+- [Museum accession numbers and object identification](MUSEUM-ACCESSION-NUMBERS-AND-OBJECT-IDENTIFICATION.md)
+- [Collections storage inventories](COLLECTIONS-STORAGE-INVENTORIES.md)

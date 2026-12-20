@@ -13,3 +13,7 @@ The diagonal of the original square becomes the side of the square with twice it
 ## See also
 
 - [10 — Comparative Philosophical Traditions](10-COMPARATIVE-PHILOSOPHICAL-TRADITIONS.md)
+
+## Related readings in ancient philosophy
+
+- [Plato's divided line](PLATOS-DIVIDED-LINE.md)

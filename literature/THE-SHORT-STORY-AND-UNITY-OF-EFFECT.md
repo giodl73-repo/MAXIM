@@ -16,3 +16,7 @@ Both stories use a small number of scenes to build pressure. Poe lets a first-pe
 
 - [The novella](THE-NOVELLA.md)
 - [The novel](04-THE-NOVEL.md)
+
+## Related German literature
+
+- [Kleist's novellas and unstable testimony](KLEISTS-NOVELLAS-AND-UNSTABLE-TESTIMONY.md)

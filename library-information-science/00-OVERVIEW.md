@@ -298,3 +298,7 @@ See also [Library of Congress Classification](37-LIBRARY-OF-CONGRESS-CLASSIFICAT
 
 - [Evaluating public library collections](EVALUATING-PUBLIC-LIBRARY-COLLECTIONS.md)
 - [The Round Reading Room at the British Museum](../architecture-history/THE-ROUND-READING-ROOM-AT-THE-BRITISH-MUSEUM.md)
+
+## Related cataloging and collection topics
+
+- [Local history collections and selection policy](LOCAL-HISTORY-COLLECTIONS-AND-SELECTION-POLICY.md)

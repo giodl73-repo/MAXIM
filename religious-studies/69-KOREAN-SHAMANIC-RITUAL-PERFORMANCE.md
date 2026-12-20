@@ -35,3 +35,7 @@ UNESCO’s account distinguishes the shamans who perform the rite from the women
 ## Related articles
 
 - [East Asian Religions](03-EAST-ASIAN.md)
+
+## Related practices and institutions
+
+- [Korean village guardian rites](KOREAN-VILLAGE-GUARDIAN-RITES.md)

@@ -905,3 +905,11 @@ See also [Modern Spanish literature](MODERN-SPANISH-LITERATURE.md).
 See also [Modern Greek poetry](MODERN-GREEK-POETRY.md).
 
 See also [The assembly in Lord of the Flies](THE-ASSEMBLY-IN-LORD-OF-THE-FLIES.md).
+
+## Related Latin literature
+
+- [Caesar's Gallic War as literature](CAESARS-GALLIC-WAR-AS-LITERATURE.md)
+
+## Related American literature
+
+- [The American slave narrative as a genre](THE-AMERICAN-SLAVE-NARRATIVE-AS-A-GENRE.md)

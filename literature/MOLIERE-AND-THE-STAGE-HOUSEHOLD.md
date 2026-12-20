@@ -13,3 +13,7 @@ The dispute eventually turns on a gift of property and the threat of eviction. B
 ## See also
 
 - [Literature](00-OVERVIEW.md)
+
+## Related French-language literature
+
+- [Molière and the comedy of manners](MOLIERE-AND-THE-COMEDY-OF-MANNERS.md)

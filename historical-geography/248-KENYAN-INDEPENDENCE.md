@@ -14,3 +14,7 @@ Kenya became a republic in 1964. Further amendments strengthened national instit
 
 - [Decolonization in Africa](242-DECOLONIZATION-IN-AFRICA.md)
 - [Independence and Union in Tanzania](247-INDEPENDENCE-AND-UNION-IN-TANZANIA.md)
+
+## Related reading
+
+- [Nakuru and railway market access in colonial Kenya](NAKURU-AND-RAILWAY-MARKET-ACCESS-IN-COLONIAL-KENYA.md)

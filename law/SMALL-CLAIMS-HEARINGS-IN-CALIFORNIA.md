@@ -17,3 +17,7 @@ A judgment establishes what the court decided. The party awarded money may still
 ## Related articles
 
 - [Enforcement of civil money judgments in California](ENFORCEMENT-OF-CIVIL-MONEY-JUDGMENTS-IN-CALIFORNIA.md)
+
+## Related civil procedure topics
+
+- [Small claims mediation compared with hearings](SMALL-CLAIMS-MEDIATION-COMPARED-WITH-HEARINGS.md)

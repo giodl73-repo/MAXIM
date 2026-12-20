@@ -25,3 +25,7 @@ Infrastructure and rules for access can change. An official description of arran
 See also [Islam](10-ISLAM.md).
 
 See also [The Hajj at Arafat](172-THE-HAJJ-AT-ARAFAT.md).
+
+## Related Islamic practices and institutions
+
+- [Islamic pilgrimage guidance and collective travel](ISLAMIC-PILGRIMAGE-GUIDANCE-AND-COLLECTIVE-TRAVEL.md)

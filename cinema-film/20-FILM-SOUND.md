@@ -13,3 +13,8 @@ A **sound bridge** carries sound across a picture cut. The sound of a transit an
 ## See also
 
 - [Film Narrative Grammar: Shot Types, Continuity Editing, Parallel Editing, Eisenstein Montage](03-NARRATIVE-GRAMMAR.md)
+
+## Related film forms and techniques
+
+- [Timing J cuts and L cuts in film editing](TIMING-J-CUTS-AND-L-CUTS-IN-FILM-EDITING.md)
+- [Film dubbing and voice performance](FILM-DUBBING-AND-VOICE-PERFORMANCE.md)

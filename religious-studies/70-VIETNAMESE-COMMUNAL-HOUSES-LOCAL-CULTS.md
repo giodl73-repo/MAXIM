@@ -37,3 +37,7 @@ The study *The One-Eyed God at the Vietnam Museum of Ethnology* follows disagree
 - [East Asian Religions](03-EAST-ASIAN.md)
 - [Confucian Ancestral Rites and the Household](68-CONFUCIAN-ANCESTRAL-RITES-HOUSEHOLD.md)
 - [Cao Dai and the Organization of Worship](71-CAO-DAI-ORGANIZATION-WORSHIP.md)
+
+## Related practices and institutions
+
+- [Vietnamese ancestor altars and family observance](VIETNAMESE-ANCESTOR-ALTARS-AND-FAMILY-OBSERVANCE.md)

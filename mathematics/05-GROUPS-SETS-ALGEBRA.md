@@ -744,3 +744,7 @@ Without AC, you cannot prove that every vector space has a basis, that every rin
 ---
 
 *Next: `mathematics/06-LINEAR-ALGEBRA.md` — vectors, matrices, eigenvalues, SVD, and the full machinery that QM is built on.*
+
+## Related methods and examples
+
+- [Symmetry groups of polygons](SYMMETRY-GROUPS-OF-POLYGONS.md)

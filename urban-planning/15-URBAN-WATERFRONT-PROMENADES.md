@@ -23,3 +23,7 @@ Start at a named entrance shown on the park map. Identify the shore route, the c
 A long line on a park map can represent connected segments with different hours, facilities, or physical conditions. To assess access on a real trip, compare the general plan with information about entrances and interruptions. Access to views, access to the water, and through movement along the shore can be arranged differently. [@r35HudsonPlan]
 
 See also [cemetery landscape design](13-CEMETERY-LANDSCAPE-DESIGN.md) for another example of reading a designed route.
+
+## Related public space and access topics
+
+- [Public access at working waterfronts](PUBLIC-ACCESS-AT-WORKING-WATERFRONTS.md)

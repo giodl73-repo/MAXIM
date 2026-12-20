@@ -39,3 +39,7 @@ See also [Records in Government Information Systems](../library-information-scie
 
 - [Administrative records in official statistics](../statistics-applied/ADMINISTRATIVE-RECORDS-IN-OFFICIAL-STATISTICS.md)
 - [Event-based records retention schedules](../library-information-science/EVENT-BASED-RECORDS-RETENTION-SCHEDULES.md)
+
+## Related administrative procedures and measures
+
+- [Records freezes and scheduled disposition](RECORDS-FREEZES-AND-SCHEDULED-DISPOSITION.md)

@@ -618,3 +618,7 @@ postmodernism: a self-conscious late style.
 ## See also
 
 - [Verrocchio’s workshop and painting attribution](VERROCCHIOS-WORKSHOP-AND-PAINTING-ATTRIBUTION.md)
+
+## Related works and painting traditions
+
+- [Venetian color in Renaissance painting](VENETIAN-COLOR-IN-RENAISSANCE-PAINTING.md)

@@ -369,3 +369,9 @@ See also [Descriptive metadata](DESCRIPTIVE-METADATA.md).
 ## See also
 
 - [Provenance of scientific datasets](PROVENANCE-OF-SCIENTIFIC-DATASETS.md)
+
+## Related cataloging and collection topics
+
+- [Series statements in library catalogs](SERIES-STATEMENTS-IN-LIBRARY-CATALOGS.md)
+- [Analytic cataloging for parts of works](ANALYTIC-CATALOGING-FOR-PARTS-OF-WORKS.md)
+- [Library holdings records and item records](LIBRARY-HOLDINGS-RECORDS-AND-ITEM-RECORDS.md)

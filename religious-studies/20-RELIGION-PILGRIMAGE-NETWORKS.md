@@ -59,3 +59,7 @@ See also [religion and society](06-SOCIOLOGY-RELIGION.md).
 See also [Jagannath’s Chariot Festival at Puri and Temple Service](103-PURI-JAGANNATH-CHARIOT-FESTIVAL.md).
 
 See also [Hindu Pilgrimage in Pandharpur](109-PANDHARPUR-WARI.md).
+
+## Related practices and institutions
+
+- [Andean mountain devotion and communal pilgrimage](ANDEAN-MOUNTAIN-DEVOTION-AND-COMMUNAL-PILGRIMAGE.md)

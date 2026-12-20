@@ -11,3 +11,7 @@ Imagine an event for which only one print reporter has a seat. That reporter can
 Sharing a report lets newsrooms cover an event they could not all attend. They still depend on where the pool could go and what it could see. A report from a short tour, for example, can describe conditions along the route. Claims about conditions elsewhere would require other evidence. Pool arrangements and duties vary by event and organization. [@r42WhcaPool]
 
 See also [News Gathering](02-NEWS-GATHERING.md).
+
+## Related reading
+
+- [Press briefings and attributed sourcing](PRESS-BRIEFINGS-AND-ATTRIBUTED-SOURCING.md)

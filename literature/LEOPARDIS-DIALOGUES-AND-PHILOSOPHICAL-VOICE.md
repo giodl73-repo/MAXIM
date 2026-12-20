@@ -11,3 +11,7 @@ At the close, the narrator offers two possible stories about the traveler's fate
 ## See also
 
 - [Petrarch’s Canzoniere and Sequence](PETRARCHS-CANZONIERE-AND-SEQUENCE.md)
+
+## Related Italian literature
+
+- [Leopardi's Canti and philosophical lyric](LEOPARDIS-CANTI-AND-PHILOSOPHICAL-LYRIC.md)

@@ -42,3 +42,7 @@ A museum can give a volunteer authority to record a loan’s condition without g
 - [Preventive Conservation](01-PREVENTIVE-CONSERVATION.md) describes how institutions manage risks to their collections.
 
 See also [Community Museums and Local History](09-COMMUNITY-MUSEUMS-AND-LOCAL-HISTORY.md).
+
+## Related reading
+
+- [Museum acquisitions committees](MUSEUM-ACQUISITIONS-COMMITTEES.md)

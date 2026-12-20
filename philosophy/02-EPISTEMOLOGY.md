@@ -525,3 +525,17 @@ See also [Feminist epistemology](FEMINIST-EPISTEMOLOGY.md).
 - [Knowing How and Knowing That](KNOWING-HOW-AND-KNOWING-THAT.md)
 - [Epistemic Norms for Belief](EPISTEMIC-NORMS-FOR-BELIEF.md)
 - [Testimonial Injustice and Credibility](TESTIMONIAL-INJUSTICE-AND-CREDIBILITY.md)
+
+## Related readings in modern philosophy
+
+- [Descartes and methodic doubt](DESCARTES-AND-METHODIC-DOUBT.md)
+- [Kant's synthetic a priori](KANTS-SYNTHETIC-A-PRIORI.md)
+
+## Related readings in ancient philosophy
+
+- [Socratic inquiry and refutation](SOCRATIC-INQUIRY-AND-REFUTATION.md)
+
+## Related questions in epistemology
+
+- [Foundationalism and coherentism](FOUNDATIONALISM-AND-COHERENTISM.md)
+- [Perceptual disjunctivism and indistinguishable experiences](PERCEPTUAL-DISJUNCTIVISM-AND-INDISTINGUISHABLE-EXPERIENCES.md)

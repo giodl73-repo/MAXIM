@@ -11,3 +11,7 @@ The name *agiary* explains the institution in Gujarati, while the evidence for a
 ## See also
 
 - [Zoroastrianism](16-ZOROASTRIANISM.md)
+
+## Related practices and institutions
+
+- [Tending sacred fires in Zoroastrian worship](TENDING-SACRED-FIRES-IN-ZOROASTRIAN-WORSHIP.md)
