@@ -23,3 +23,8 @@ Start with a basin, identify its approaches, and trace a possible crossing towar
 A traveler’s itinerary, a modern road, and a route reconstructed from archaeological sites can share a segment yet diverge elsewhere. Before treating any proposed line as continuous, compare terrain with dated evidence for stops along its length. [@r35Tianshan]
 
 See also [Central Asian oasis settlements](36-CENTRAL-ASIAN-OASES.md).
+
+## Settlement and government in Central Asia
+
+- [Kyrgyz return to Semirech’e after the revolt of 1916](KYRGYZ-RETURN-TO-SEMIRECHE-AFTER-THE-REVOLT-OF-1916.md)
+- [The Ferghana Valley as a Russian imperial province in 1876](THE-FERGHANA-VALLEY-AS-A-RUSSIAN-IMPERIAL-PROVINCE-IN-1876.md)

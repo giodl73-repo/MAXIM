@@ -23,3 +23,7 @@ Compare the account of expeditions with the letter. The former selects episodes 
 The tomb records a particular official and moment in the late Old Kingdom. Compare its titles, location, and genre with other sources before treating its picture of administration as representative of every province. A public account designed to commemorate accomplishment will preserve different details from a day-to-day administrative record. [@r35Harkhuf]
 
 See also [Tarkhan Cemetery and Early Dynastic Egypt](TARKHAN-CEMETERY-AND-EARLY-DYNASTIC-EGYPT.md).
+
+## Royal centers and provincial government in Egypt
+
+- [The governor of the Oryx nome and his accounts](THE-GOVERNOR-OF-THE-ORYX-NOME-AND-HIS-ACCOUNTS.md)

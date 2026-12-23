@@ -14,3 +14,7 @@ The exponent is an empirical correction for a particular film under the conditio
 
 - [Camera technology](05-CAMERA-TECHNOLOGY.md)
 - [Film chemistry](02-FILM-CHEMISTRY.md)
+
+## Focusing and framing with a view camera
+
+- [Bellows extension and exposure compensation](BELLOWS-EXTENSION-AND-EXPOSURE-COMPENSATION.md)

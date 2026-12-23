@@ -563,3 +563,17 @@ See also [Draughts](DRAUGHTS.md).
 See also [Abstract strategy games](ABSTRACT-STRATEGY-GAMES.md).
 
 See also [Tabletop role-playing games](TABLETOP-ROLE-PLAYING-GAMES.md).
+
+## Party games and word puzzles
+
+- [Forfeits in Cassell’s Victorian parlor game manual](FORFEITS-IN-CASSELLS-VICTORIAN-PARLOR-GAME-MANUAL.md)
+- [Scoring a virtual crossword tournament](SCORING-A-VIRTUAL-CROSSWORD-TOURNAMENT.md)
+- [Silent clues in a charades relay](SILENT-CLUES-IN-A-CHARADES-RELAY.md)
+
+## Collaborative play and competition formats
+
+- [Folded paper and collaborative storytelling in Consequences](FOLDED-PAPER-AND-COLLABORATIVE-STORYTELLING-IN-CONSEQUENCES.md)
+- [Qualifying alone and in teams at the World Jigsaw Puzzle Championship](QUALIFYING-ALONE-AND-IN-TEAMS-AT-THE-WORLD-JIGSAW-PUZZLE-CHAMPIONSHIP.md)
+- [Improvising a riddle from two unrelated words](IMPROVISING-A-RIDDLE-FROM-TWO-UNRELATED-WORDS.md)
+- [Selecting teams for a Texas 4-H quiz bowl](SELECTING-TEAMS-FOR-A-TEXAS-4-H-QUIZ-BOWL.md)
+- [Spectators at a Texas 4-H quiz bowl final](SPECTATORS-AT-A-TEXAS-4-H-QUIZ-BOWL-FINAL.md)

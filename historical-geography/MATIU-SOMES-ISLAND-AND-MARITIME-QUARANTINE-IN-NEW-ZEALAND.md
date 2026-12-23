@@ -13,3 +13,7 @@ The initial isolation used makeshift accommodation. Later use required more dura
 ## See also
 
 - [Historical Geography & the Feudal World — Overview](00-OVERVIEW.md)
+
+## Comparisons across ocean routes
+
+- [Quarantine stations on the approaches to Quebec and Sydney](QUARANTINE-STATIONS-ON-THE-APPROACHES-TO-QUEBEC-AND-SYDNEY.md)

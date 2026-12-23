@@ -41,3 +41,13 @@ For a Central High Atlas valley case, see [Berber-speaking Mountain Communities 
 - Combine the physical plan with records of commerce and government.
 
 See also [The Maghreb](THE-MAGHREB.md).
+
+## Government and institutions in Tunis and Tripoli
+
+- [The Shamma’iya madrasa in Hafsid Tunis](THE-SHAMMAIYA-MADRASA-IN-HAFSID-TUNIS.md)
+- [The opening of the commercial port of Tunis in 1893](THE-OPENING-OF-THE-COMMERCIAL-PORT-OF-TUNIS-IN-1893.md)
+
+## Local authority and colonial settlement in Algeria
+
+- [Markets and craft officers in Ottoman Algiers](MARKETS-AND-CRAFT-OFFICERS-IN-OTTOMAN-ALGIERS.md)
+- [Coastal supply ports and the French conquest of inland Algeria](COASTAL-SUPPLY-PORTS-AND-THE-FRENCH-CONQUEST-OF-INLAND-ALGERIA.md)

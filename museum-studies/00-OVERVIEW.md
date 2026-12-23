@@ -109,3 +109,8 @@ See also [How museums build exhibitions around objects](HOW-MUSEUMS-BUILD-EXHIBI
 
 - [Museum accession numbers and object identification](MUSEUM-ACCESSION-NUMBERS-AND-OBJECT-IDENTIFICATION.md)
 - [Collections storage inventories](COLLECTIONS-STORAGE-INVENTORIES.md)
+
+## Art collections and their histories
+
+- [Civic collecting at Manchester Art Gallery](CIVIC-COLLECTING-AT-MANCHESTER-ART-GALLERY.md)
+- [How Gustave Moreau’s studio became a public museum](HOW-GUSTAVE-MOREAUS-STUDIO-BECAME-A-PUBLIC-MUSEUM.md)

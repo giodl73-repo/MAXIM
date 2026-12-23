@@ -350,3 +350,11 @@ See also [Political boundaries](POLITICAL-BOUNDARIES.md).
 See also [The Åland Islands and maritime boundaries](../historical-geography/THE-ALAND-ISLANDS-AND-MARITIME-BOUNDARIES.md).
 
 See also [Geography of tourism](GEOGRAPHY-OF-TOURISM.md).
+
+## European settlement and transport
+
+- [The Neum corridor and road access to Dubrovnik](THE-NEUM-CORRIDOR-AND-ROAD-ACCESS-TO-DUBROVNIK.md)
+
+## African landscapes and regional connections
+
+- [The Sahel as a regional transition zone](THE-SAHEL-AS-A-REGIONAL-TRANSITION-ZONE.md)

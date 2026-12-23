@@ -13,3 +13,11 @@ Camera movement changes where the building sits in the image. The position of th
 ## See also
 
 - [Optics and Lenses](01-OPTICS-LENSES.md)
+
+## Focusing and framing with a view camera
+
+- [The image circle as a limit on view camera rise and shift](THE-IMAGE-CIRCLE-AS-A-LIMIT-ON-VIEW-CAMERA-RISE-AND-SHIFT.md)
+
+## Photographs as records
+
+- [Front and oblique views in architectural documentation](FRONT-AND-OBLIQUE-VIEWS-IN-ARCHITECTURAL-DOCUMENTATION.md)

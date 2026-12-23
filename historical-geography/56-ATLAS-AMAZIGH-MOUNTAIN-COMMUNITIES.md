@@ -41,3 +41,7 @@ See also [the Maghreb’s coastal medinas and hinterlands](55-MAGHREB-COASTAL-ME
 - Specify the valley, communities, and study dates.
 - Map seasonal land use as well as permanent settlements.
 - Identify the resource governed by each access rule.
+
+## Local authority and colonial settlement in Algeria
+
+- [Village assemblies in Kabylia after the changes of 1858](VILLAGE-ASSEMBLIES-IN-KABYLIA-AFTER-THE-CHANGES-OF-1858.md)

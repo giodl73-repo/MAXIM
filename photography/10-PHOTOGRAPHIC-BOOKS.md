@@ -64,3 +64,7 @@ See also [Street Photography and the Public Realm](11-STREET-PHOTOGRAPHY-PUBLIC-
 - [Words and photographs in An American Exodus](WORDS-AND-PHOTOGRAPHS-IN-AN-AMERICAN-EXODUS.md)
 - [Sequencing photographs in The Family of Man](SEQUENCING-PHOTOGRAPHS-IN-THE-FAMILY-OF-MAN.md)
 - [Francis Frith’s photographs in Egypt and Palestine](FRANCIS-FRITHS-PHOTOGRAPHS-IN-EGYPT-AND-PALESTINE.md)
+
+## Landscape, still life and photographic essays
+
+- [One city block in Dave Anderson’s New Orleans photo essay](ONE-CITY-BLOCK-IN-DAVE-ANDERSONS-NEW-ORLEANS-PHOTO-ESSAY.md)

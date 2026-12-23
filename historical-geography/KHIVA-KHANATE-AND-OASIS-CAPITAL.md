@@ -11,3 +11,7 @@ A map of the surviving buildings establishes their positions. Their dates help d
 ## See also
 
 - [Central Asian Oasis Settlements](36-CENTRAL-ASIAN-OASES.md)
+
+## Central Asian towns and regional power
+
+- [Canal building and land grants in the Khiva Khanate](CANAL-BUILDING-AND-LAND-GRANTS-IN-THE-KHIVA-KHANATE.md)

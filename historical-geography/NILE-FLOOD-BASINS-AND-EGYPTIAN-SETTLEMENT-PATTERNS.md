@@ -9,3 +9,7 @@ Around Hierakonpolis, the desert terrace rises near the edge of the floodplain. 
 ## See also
 
 - [Ancient Egypt’s kingdoms and intermediate periods](184-ANCIENT-EGYPTS-KINGDOMS-AND-INTERMEDIATE-PERIODS.md)
+
+## Royal centers and provincial government in Egypt
+
+- [Riverbank grain collection in Ramesside Egypt](RIVERBANK-GRAIN-COLLECTION-IN-RAMESSIDE-EGYPT.md)

@@ -14,3 +14,7 @@ August Sander's *Young Farmers* (1914) presents three men together outdoors, wit
 
 - [Photography](00-OVERVIEW.md)
 - [Cabinet cards and studio portraiture](CABINET-CARDS-AND-STUDIO-PORTRAITURE.md)
+
+## Photographs as records
+
+- [The family caption in Gordon Parks’s portrait of Ella Watson](THE-FAMILY-CAPTION-IN-GORDON-PARKSS-PORTRAIT-OF-ELLA-WATSON.md)

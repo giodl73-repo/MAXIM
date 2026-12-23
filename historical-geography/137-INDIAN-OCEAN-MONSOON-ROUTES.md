@@ -11,3 +11,7 @@ A seasonal stay can give traders reasons to use warehouses, seek credit and main
 ## See also
 
 - [historical geography](00-OVERVIEW.md)
+
+## Comparisons across ocean routes
+
+- [Port Louis and the routes of indentured migration](PORT-LOUIS-AND-THE-ROUTES-OF-INDENTURED-MIGRATION.md)

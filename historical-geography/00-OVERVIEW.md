@@ -711,3 +711,7 @@ See also [The End of the British Mandate in Iraq](276-END-OF-THE-BRITISH-MANDATE
 - [The Leonidas and the beginning of Indian indenture in Fiji](THE-LEONIDAS-AND-THE-BEGINNING-OF-INDIAN-INDENTURE-IN-FIJI.md)
 - [Tonga and the end of British protection in 1970](TONGA-AND-THE-END-OF-BRITISH-PROTECTION-IN-1970.md)
 - [The United States naval station at Pago Pago](THE-UNITED-STATES-NAVAL-STATION-AT-PAGO-PAGO.md)
+
+## Comparisons across ocean routes
+
+- [Mail routes across the Atlantic and Pacific in the steamship era](MAIL-ROUTES-ACROSS-THE-ATLANTIC-AND-PACIFIC-IN-THE-STEAMSHIP-ERA.md)

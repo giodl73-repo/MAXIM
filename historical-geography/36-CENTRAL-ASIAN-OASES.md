@@ -59,3 +59,13 @@ See also [Central Asian Independence after the Soviet Union](270-CENTRAL-ASIAN-I
 ## Related reading
 
 - [Dunhuang and the oasis towns of China's Silk Roads](DUNHUANG-AND-THE-OASIS-TOWNS-OF-CHINAS-SILK-ROADS.md)
+
+## Central Asian towns and regional power
+
+- [Panjikent’s walls and the changing limits of Sogdian settlement](PANJIKENTS-WALLS-AND-THE-CHANGING-LIMITS-OF-SOGDIAN-SETTLEMENT.md)
+- [Brokers, bazaars and revenue in the Kokand Khanate](BROKERS-BAZAARS-AND-REVENUE-IN-THE-KOKAND-KHANATE.md)
+- [The rise of Manghit authority in Bukhara](THE-RISE-OF-MANGHIT-AUTHORITY-IN-BUKHARA.md)
+
+## Settlement and government in Central Asia
+
+- [Caravan traffic outside the walls of Poykent](CARAVAN-TRAFFIC-OUTSIDE-THE-WALLS-OF-POYKENT.md)

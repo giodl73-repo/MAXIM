@@ -11,3 +11,11 @@ Containerization made it easier to move many goods between ships, trains, and tr
 ## See also
 
 - [The Erie Canal and New York’s hinterland](../historical-geography/201-THE-ERIE-CANAL-AND-NEW-YORKS-HINTERLAND.md)
+
+## European settlement and transport
+
+- [Ferry gateways to Lewis and Harris](FERRY-GATEWAYS-TO-LEWIS-AND-HARRIS.md)
+
+## African landscapes and regional connections
+
+- [Mombasa’s inland container depots and the Northern Corridor](MOMBASAS-INLAND-CONTAINER-DEPOTS-AND-THE-NORTHERN-CORRIDOR.md)

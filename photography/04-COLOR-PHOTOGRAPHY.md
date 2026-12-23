@@ -408,3 +408,7 @@ sRGB uses an approximate gamma 2.2 curve; Rec.709 (HDTV) uses a different gamma 
 
 **Slide scanning requires a very different workflow than negative scanning**
 Slides are positives with very limited latitude — what you see in the scan is roughly what you have; there is very little shadow recovery possible. Negatives have enormous latitude encoded in a compressed positive-Orange format — and the scanner (or software like Lightroom's "Dehaze" profile models for negative film) must decompress this into a viewable image. Profiling scanners correctly matters enormously for negatives.
+
+## Landscape, still life and photographic essays
+
+- [Underwater photography and the loss of red light](UNDERWATER-PHOTOGRAPHY-AND-THE-LOSS-OF-RED-LIGHT.md)

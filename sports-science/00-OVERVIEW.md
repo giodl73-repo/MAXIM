@@ -431,3 +431,11 @@ WHEN EACH METRIC IS THE LIMITING FACTOR
 **Correlation between metrics and performance does not imply causation**: GPS load data predicts injury risk probabilistically but does not cause injury. High VO2max correlates with endurance performance but building VO2max alone does not guarantee elite performance (lactate threshold and economy matter equally).
 
 **"No pain, no gain" has a specific domain of validity**: some training adaptations require sufficient stimulus (progressive overload). But chronic pain indicates tissue damage, not adaptation. Confusing training stimulus with tissue damage is the source of most overuse injuries.
+
+## Aquatic sports and race formats
+
+- [Head races and side-by-side rowing regattas](HEAD-RACES-AND-SIDE-BY-SIDE-ROWING-REGATTAS.md)
+- [Sprint lanes and slalom gates in canoe racing](SPRINT-LANES-AND-SLALOM-GATES-IN-CANOE-RACING.md)
+- [Measuring a swimming course in a pool and in open water](MEASURING-A-SWIMMING-COURSE-IN-A-POOL-AND-IN-OPEN-WATER.md)
+- [Course marks and low-point scoring in sailing](COURSE-MARKS-AND-LOW-POINT-SCORING-IN-SAILING.md)
+- [Seven-judge scoring in individual diving](SEVEN-JUDGE-SCORING-IN-INDIVIDUAL-DIVING.md)

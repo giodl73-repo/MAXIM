@@ -15,3 +15,7 @@ Jalalabad lies beside the Kabul River and connects the pass route with other roa
 ## See also
 
 - [The Liaoxi corridor and coastal passes](../historical-geography/119-LIAOXI-CORRIDOR-COASTAL-PASSES.md)
+
+## African landscapes and regional connections
+
+- [Two passes south from Marrakech across the High Atlas](TWO-PASSES-SOUTH-FROM-MARRAKECH-ACROSS-THE-HIGH-ATLAS.md)

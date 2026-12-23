@@ -30,8 +30,9 @@ The plan would move section coverage from 443 to 465 if all proposed assignments
 | 1 | [Questions and sources](BATCH-01-COMMISSIONING.tsv) · [Routes](BATCH-01-DELIVERY.tsv) | 6,600 | 448 | 242 |
 | 2 | [Questions and sources](BATCH-02-COMMISSIONING.tsv) · [Routes](BATCH-02-DELIVERY.tsv) | 6,700 | 453 | 428 |
 | 3 | [Questions and sources](BATCH-03-COMMISSIONING.tsv) · [Routes](BATCH-03-DELIVERY.tsv) | 6,800 | 462 | 579 |
+| 4 | [Questions and sources](BATCH-04-COMMISSIONING.tsv) · [Routes](BATCH-04-DELIVERY.tsv) | 6,900 | 463 | 729 |
 
-A focused MkDocs build verified the first 300 additions, their inbound and browse links, citation targets and MAXIM search entries. The publication build and source-corpus integration are pending.
+A focused MkDocs build verified the first 400 additions, their inbound and browse links, citation targets and MAXIM search entries. The publication build and source-corpus integration are pending.
 
 ## Class projection
 

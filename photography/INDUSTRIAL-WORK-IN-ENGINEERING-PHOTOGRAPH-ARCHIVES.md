@@ -13,3 +13,7 @@ An index and captions can connect a detail to its place in the site and to the e
 ## See also
 
 - [Archives & Preservation — Keeping the Record Authentic](../library-information-science/06-ARCHIVES-AND-PRESERVATION.md)
+
+## Photographs as records
+
+- [Industrial typology in the Bechers’ Water Towers](INDUSTRIAL-TYPOLOGY-IN-THE-BECHERS-WATER-TOWERS.md)

@@ -11,3 +11,7 @@ The catalogue record identifies the creator, subject, and format of a print. The
 ## See also
 
 - [Panoramic Photography and Urban Representation](13-PANORAMIC-PHOTOGRAPHY-URBAN-REPRESENTATION.md)
+
+## Photographs as records
+
+- [Repeat photography at Walker Lake in Alaska](REPEAT-PHOTOGRAPHY-AT-WALKER-LAKE-IN-ALASKA.md)
