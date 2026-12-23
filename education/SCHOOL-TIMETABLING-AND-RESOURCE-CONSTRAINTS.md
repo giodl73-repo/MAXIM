@@ -13,3 +13,8 @@ Consider two courses that draw pupils from the same group. Moving one may remove
 ## See also
 
 - [23 — Curricular Tracking and Course Placement](23-CURRICULAR-TRACKING-COURSE-PLACEMENT.md)
+
+## Routes through secondary school
+
+- [Sharing a secondary school on Ghana’s double track](SHARING-A-SECONDARY-SCHOOL-ON-GHANAS-DOUBLE-TRACK.md) · How could a shared campus offer fewer school days and more scheduled teaching hours?
+- [When two sixth-form choices share a column](WHEN-TWO-SIXTH-FORM-CHOICES-SHARE-A-COLUMN.md) · How can a Welsh school offer both chemistry and history yet rule out taking them together?

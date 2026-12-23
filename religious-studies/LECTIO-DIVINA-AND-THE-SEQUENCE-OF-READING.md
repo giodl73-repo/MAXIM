@@ -11,3 +11,7 @@ Benedict XVI’s *Verbum Domini* presents the sequence in a modern Catholic sett
 ## See also
 
 - [Christian Monastic Rules in Comparative Reading](33-CHRISTIAN-MONASTIC-RULES-COMPARISON.md)
+
+## Private Christian reading
+
+- [An imagined conversation in a devotional book](AN-IMAGINED-CONVERSATION-IN-A-DEVOTIONAL-BOOK.md) · Why does The Imitation of Christ alternate between a questioning disciple and an answering voice?

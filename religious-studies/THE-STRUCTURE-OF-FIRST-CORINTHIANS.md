@@ -13,3 +13,7 @@ Read 8:1 and 12:1 for how a new subject is introduced. Then ask how Paul links p
 ## See also
 
 - [Paul’s Letters as Occasional Writing](135-PAULS-LETTERS-AS-OCCASIONAL-WRITING.md)
+
+## Human identity and mortality
+
+- [The church as a body of mutually needed members](THE-CHURCH-AS-A-BODY-OF-MUTUALLY-NEEDED-MEMBERS.md) · What changes when a theory begins with human reliance on other people instead of a self-sufficient adult?

@@ -371,3 +371,10 @@ Aristotle's best constitution is a mixed regime where the middle class dominates
 **The Third Man Argument** (Plato, Parmenides) — If all F-things are F because they participate in Form-F, and Form-F is itself F, then Form-F and all F-things need a further Form to explain what they share — infinite regress. Plato raises this himself and doesn't solve it. Aristotle uses this as a reason to abandon separate Forms entirely.
 
 **Eudaimonia ≠ subjective happiness** — Aristotle's eudaimonia is an objective condition: a life of virtuous activity. A person can believe they are happy while living badly (Plato's tyrant who is enslaved to his appetites). This is prescriptive, not descriptive. Modern "well-being" theories (preference satisfaction, hedonism) are the empiricist's response to this.
+
+## Related encyclopedia entries
+
+- [Parmenides and the Problem of Change](../philosophy/16-PARMENIDES-PROBLEM-OF-CHANGE.md)
+- [Aristotle on Form and Substance](../philosophy/17-ARISTOTLE-FORM-SUBSTANCE.md)
+- [Stoic Accounts of Emotion](../philosophy/18-STOIC-ACCOUNTS-OF-EMOTION.md)
+- [Epicurean Arguments About Death](../philosophy/19-EPICUREAN-ARGUMENTS-ABOUT-DEATH.md)

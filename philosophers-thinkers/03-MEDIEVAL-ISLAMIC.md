@@ -357,3 +357,10 @@ His major philosophical work addresses a crisis: educated Jews who know Aristotl
 - [Al-Farabi on the Virtuous City](../philosophy/21-AL-FARABI-VIRTUOUS-CITY.md)
 
 See also [Ibn Rushd on Demonstrative Reasoning](../philosophy/46-IBN-RUSHD-DEMONSTRATIVE-REASONING.md).
+
+## Medieval arguments in context
+
+- [Abelard on what universal words name](../philosophy/ABELARD-ON-WHAT-UNIVERSAL-WORDS-NAME.md) · What do two different horses share if a universal is no additional thing in the field?
+- [Hildegard on the world in miniature](../philosophy/HILDEGARD-ON-THE-WORLD-IN-MINIATURE.md) · What kind of knowledge about a human being does a diagram of the cosmos claim to give?
+- [Ockham and a term that stands for itself](../philosophy/OCKHAM-AND-A-TERM-THAT-STANDS-FOR-ITSELF.md) · How can the same word refer to people in one sentence and to a word in another?
+- [Scotus on what makes this stone this one](../philosophy/SCOTUS-ON-WHAT-MAKES-THIS-STONE-THIS-ONE.md) · What makes a particular stone indivisible into several instances when its describable nature is shared by others?

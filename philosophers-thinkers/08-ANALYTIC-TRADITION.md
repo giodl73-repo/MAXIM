@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: philosophers-thinkers/08-ANALYTIC-TRADITION.md
 canonical_path: philosophers-thinkers/08-ANALYTIC-TRADITION.md
-backsource_ids: [proof-backfill:philosophers-thinkers:08-analytic-tradition, git-history:philosophers-thinkers:08-analytic-tradition]
+backsource_ids: [proof-backfill:philosophers-thinkers:08-08-analytic-tradition, git-history:philosophers-thinkers:08-08-analytic-tradition]
 concepts: [analytic, tradition]
 root_concepts: [analytic, tradition]
 index_roles: [guide, root-concept]

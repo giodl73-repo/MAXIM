@@ -13,3 +13,8 @@ A question asking pupils to read the value of one bar checks one skill. Asking t
 ## See also
 
 - [Curriculum design](04-CURRICULUM.md)
+
+## What a curriculum promises
+
+- [One river in three school subjects](ONE-RIVER-IN-THREE-SCHOOL-SUBJECTS.md) · What does a curriculum map reveal when geography, history and science all teach the same river?
+- [A local history unit inside a national framework](A-LOCAL-HISTORY-UNIT-INSIDE-A-NATIONAL-FRAMEWORK.md) · How much freedom does a teacher have to choose a neighborhood story for a required topic?

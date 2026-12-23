@@ -1,3 +1,22 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:religious-studies:image-of-god-in-genesis
+kind: guide
+module: religious-studies
+section: religious-studies
+title: The Image of God in Genesis
+status: source-custody
+source_custody: partial
+current_path: religious-studies/136-IMAGE-OF-GOD-IN-GENESIS.md
+canonical_path: religious-studies/136-IMAGE-OF-GOD-IN-GENESIS.md
+backsource_ids: [proof-backfill:religious-studies:136-image-of-god-in-genesis, git-history:religious-studies:136-image-of-god-in-genesis]
+concepts: [image, of, god, in, genesis]
+root_concepts: [image, of]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
+---
 # The Image of God in Genesis
 
 Genesis links the image of God to human life in two different settings. In the creation account, God makes humans in the divine image and gives them authority over other living things. In the account after the flood, the image of God is invoked in connection with the taking of human life. Reading both passages shows why the phrase has mattered to theological accounts of human responsibility and worth. [@r40GenesisImage, Genesis 1:26–28 and 9:6]
@@ -11,3 +30,7 @@ In Genesis 9:6, the image supplies the reason given for a pronouncement about sh
 ## See also
 
 - [Christianity](09-CHRISTIANITY.md)
+
+## Human identity and mortality
+
+- [The image of God and a child’s ability to recite](THE-IMAGE-OF-GOD-AND-A-CHILDS-ABILITY-TO-RECITE.md) · What can a child’s ability to recite a catechism tell a church about that child’s standing?

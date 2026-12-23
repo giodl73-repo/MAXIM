@@ -9,3 +9,7 @@ Paley’s watch example directs attention to the coordination of parts toward an
 ## See also
 
 - [Philosophy of Religion](05-PHILOSOPHY-RELIGION.md)
+
+## What an argument for God can establish
+
+- [Aquinas asks who directs natural things toward ends](AQUINAS-ASKS-WHO-DIRECTS-NATURAL-THINGS-TOWARD-ENDS.md) · What step would take a reader from regular laws to a lawgiver, and why might that step be disputed?

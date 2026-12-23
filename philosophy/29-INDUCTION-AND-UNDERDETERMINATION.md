@@ -9,6 +9,13 @@ status: in-review
 source_custody: partial
 current_path: philosophy/29-INDUCTION-AND-UNDERDETERMINATION.md
 canonical_path: philosophy/29-INDUCTION-AND-UNDERDETERMINATION.md
+backsource_ids: [proof-backfill:philosophy:29-induction-and-underdetermination, git-history:philosophy:29-induction-and-underdetermination]
+concepts: [induction, and, underdetermination]
+root_concepts: [induction, and]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
 ---
 # 29 — Induction and Underdetermination
 
@@ -41,3 +48,7 @@ See also [philosophy of science](06-PHILOSOPHY-OF-SCIENCE.md).
 See also [Goodman’s new riddle of induction](84-GOODMANS-NEW-RIDDLE-OF-INDUCTION.md).
 
 See also [Inductive confirmation](INDUCTIVE-CONFIRMATION.md).
+
+## What makes an analogy work
+
+- [The missing comparison in a design analogy](../logic/THE-MISSING-COMPARISON-IN-A-DESIGN-ANALOGY.md) · How would a comparison with a growing plant change an inference drawn from a watch?

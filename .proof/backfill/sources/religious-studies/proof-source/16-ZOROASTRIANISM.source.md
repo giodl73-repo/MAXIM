@@ -68,3 +68,8 @@ See also [Zoroastrian Fire Temples in Iran and India](ZOROASTRIAN-FIRE-TEMPLES-I
 ## Related practices and institutions
 
 - [Zoroastrian calendars across communities](ZOROASTRIAN-CALENDARS-ACROSS-COMMUNITIES.md)
+
+## Zoroastrian community life
+
+- [The kusti in everyday Zoroastrian observance](THE-KUSTI-IN-EVERYDAY-ZOROASTRIAN-OBSERVANCE.md) · How do public accounts connect a worn cord with the rhythm of a day?
+- [The navjote in a Parsi household](THE-NAVJOTE-IN-A-PARSI-HOUSEHOLD.md) · What responsibilities do participants describe as beginning with a child’s initiation?

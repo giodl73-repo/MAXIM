@@ -13,3 +13,7 @@ The dialogue belongs to the *Chāndogya*, one text within the wider Upanishadic 
 ## See also
 
 - [Hindu traditions](12-HINDU-TRADITIONS.md)
+
+## Different accounts of the divine
+
+- [Listener and ground in two Hindu texts](LISTENER-AND-GROUND-IN-TWO-HINDU-TEXTS.md) · What do writers commit themselves to when they describe an ultimate reality as a listener?

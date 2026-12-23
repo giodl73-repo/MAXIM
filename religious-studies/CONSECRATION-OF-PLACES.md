@@ -13,3 +13,7 @@ The Maha Ganapati Temple of Arizona describes *kumbhabhishekam* as a rite used t
 ## See also
 
 - [Sacred space and ordinary place](121-SACRED-SPACE-ORDINARY-PLACE.md)
+
+## Sacred times and places
+
+- [The parish feast of dedication](THE-PARISH-FEAST-OF-DEDICATION.md) · Why can two neighboring churches keep different anniversaries even when they share a calendar?

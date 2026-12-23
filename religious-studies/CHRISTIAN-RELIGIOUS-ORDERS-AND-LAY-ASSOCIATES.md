@@ -9,3 +9,9 @@ A Benedictine oblate may relate practices of prayer and stability to a particula
 ## See also
 
 - [Christian Monastic Rules in Comparative Reading](33-CHRISTIAN-MONASTIC-RULES-COMPARISON.md)
+
+## Life in religious communities
+
+- [The shared silence of a Carthusian charterhouse](THE-SHARED-SILENCE-OF-A-CARTHUSIAN-CHARTERHOUSE.md) · Which features of the daily schedule joined solitary members into a community?
+- [A Dominican house of study](A-DOMINICAN-HOUSE-OF-STUDY.md) · Why did the organization of preaching depend on books, teachers and movement between houses?
+- [Electing an abbess and appointing a prioress at Fontevraud](ELECTING-AN-ABBESS-AND-APPOINTING-A-PRIORESS-AT-FONTEVRAUD.md) · Why could an elected abbess face a challenge when she named a prioress?

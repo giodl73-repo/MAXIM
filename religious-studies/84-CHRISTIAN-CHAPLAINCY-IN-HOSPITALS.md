@@ -9,6 +9,13 @@ status: in-review
 source_custody: partial
 current_path: religious-studies/84-CHRISTIAN-CHAPLAINCY-IN-HOSPITALS.md
 canonical_path: religious-studies/84-CHRISTIAN-CHAPLAINCY-IN-HOSPITALS.md
+backsource_ids: [proof-backfill:religious-studies:84-christian-chaplaincy-in-hospitals, git-history:religious-studies:84-christian-chaplaincy-in-hospitals]
+concepts: [christian, chaplaincy, in, hospitals]
+root_concepts: [christian, chaplaincy]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
 ---
 # 84 — Christian Chaplaincy in Hospitals
 
@@ -29,3 +36,7 @@ See also [Referrals in Interfaith Hospital Chaplaincy](REFERRALS-IN-INTERFAITH-H
 ## Related parish life and ministry
 
 - [Christian hospital visiting before professional chaplaincy](CHRISTIAN-HOSPITAL-VISITING-BEFORE-PROFESSIONAL-CHAPLAINCY.md)
+
+## The work of a minister
+
+- [A seaport chaplain among visiting crews](A-SEAPORT-CHAPLAIN-AMONG-VISITING-CREWS.md) · What changed about pastoral work when the people a minister served sailed away within days?

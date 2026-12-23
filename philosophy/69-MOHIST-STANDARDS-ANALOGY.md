@@ -1,3 +1,22 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:philosophy:mohist-standards-analogy
+kind: guide
+module: philosophy
+section: philosophy
+title: Mohist Standards and Analogical Argument
+status: source-custody
+source_custody: partial
+current_path: philosophy/69-MOHIST-STANDARDS-ANALOGY.md
+canonical_path: philosophy/69-MOHIST-STANDARDS-ANALOGY.md
+backsource_ids: [proof-backfill:philosophy:69-mohist-standards-analogy, git-history:philosophy:69-mohist-standards-analogy]
+concepts: [mohist, standards, analogy]
+root_concepts: [mohist, standards]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
+---
 # Mohist Standards and Analogical Argument
 
 Mohist texts use standards or models, often called *fa*, to guide judgments about actions and distinctions. Later Mohist writings also examine how names apply and how comparisons support inferences. Both involve asking whether the feature used to classify a case is relevant to the judgment being made. [@r35SEPMohist]
@@ -15,3 +34,8 @@ Mohist discussions of parallel expressions examine when an inference that works 
 ## Related readings in ancient philosophy
 
 - [Mohist impartial concern](MOHIST-IMPARTIAL-CONCERN.md)
+
+## What makes an analogy work
+
+- [The analogy between a pump and a heart](../logic/THE-ANALOGY-BETWEEN-A-PUMP-AND-A-HEART.md) · Which relation licenses an inference about flow, and where does the comparison fail?
+- [A city compared to a living body](../logic/A-CITY-COMPARED-TO-A-LIVING-BODY.md) · When does a useful resemblance slip into a claim about what citizens owe the whole?

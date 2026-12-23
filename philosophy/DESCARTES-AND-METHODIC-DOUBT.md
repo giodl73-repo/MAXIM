@@ -9,3 +9,9 @@ A person looking at a fire may be confident about its warmth and brightness. The
 ## See also
 
 - [Epistemology](02-EPISTEMOLOGY.md)
+
+## Philosophy in France
+
+- [Pascal on diversion](PASCAL-ON-DIVERSION.md) · What is the attraction of a difficult hunt when the hunter could buy the prize?
+- [Diderot and the blind mathematician](DIDEROT-AND-THE-BLIND-MATHEMATICIAN.md) · What can a geometer know about shape without ever seeing the objects being described?
+- [Rousseau and the glance of a rival](ROUSSEAU-AND-THE-GLANCE-OF-A-RIVAL.md) · Why might the wish to be admired change what a person wants from others?

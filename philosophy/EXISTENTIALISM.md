@@ -13,3 +13,8 @@ Consider someone deciding whether to stay in a profession they entered to meet f
 ## See also
 
 - [Existentialism and bad faith](EXISTENTIALISM-AND-BAD-FAITH.md)
+
+## Philosophy beyond the usual centers
+
+- [Ortega y Gasset and circumstance](ORTEGA-Y-GASSET-AND-CIRCUMSTANCE.md) · Why does explaining a choice require an account of the world in which it was made?
+- [Zambrano imagines exile as survival after shipwreck](ZAMBRANO-IMAGINES-EXILE-AS-SURVIVAL-AFTER-SHIPWRECK.md) · What can the image of a castaway communicate about exile that an argument over blame may leave out?

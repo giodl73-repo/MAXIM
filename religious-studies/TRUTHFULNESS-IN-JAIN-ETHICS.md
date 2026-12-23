@@ -14,3 +14,7 @@ The Jain distinction between a mendicant’s **great vow** and a householder’s
 
 - [Jainism](13-JAINISM.md)
 - [Jain fasting and lay observance](120-JAIN-FASTING-LAY-OBSERVANCE.md)
+
+## Ethical choices in religious life
+
+- [Truthful speech and confidential harm](TRUTHFUL-SPEECH-AND-CONFIDENTIAL-HARM.md) · When does a true statement become wrongful speech in these Jain sources?

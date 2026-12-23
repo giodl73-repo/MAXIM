@@ -9,3 +9,7 @@ The Roman Catholic catechism discusses almsgiving among works of mercy and descr
 ## See also
 
 - [Christianity](09-CHRISTIANITY.md)
+
+## Ethical choices in religious life
+
+- [The dignity of receiving a gift](THE-DIGNITY-OF-RECEIVING-A-GIFT.md) · How do two accounts of religious giving protect a recipient from public embarrassment?

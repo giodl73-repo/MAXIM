@@ -9,3 +9,7 @@ In a letter to Schuller, Spinoza imagines a stone that continues moving after an
 ## See also
 
 - [Metaphysics](03-METAPHYSICS.md)
+
+## Philosophy beyond the usual centers
+
+- [Spinoza on the freedom to philosophize](SPINOZA-ON-THE-FREEDOM-TO-PHILOSOPHIZE.md) · Why might a ruler who suppresses public disagreement make political stability harder to achieve?

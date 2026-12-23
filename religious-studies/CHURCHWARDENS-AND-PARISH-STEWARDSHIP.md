@@ -9,3 +9,7 @@ An outgoing churchwarden hands over funds, property, and documents held by virtu
 ## See also
 
 - [Parish Patronage and Clergy Appointments](115-PARISH-PATRONAGE-APPOINTMENTS.md)
+
+## Running a parish
+
+- [A roof repair in the parish accounts](A-ROOF-REPAIR-IN-THE-PARISH-ACCOUNTS.md) · How far can a parish bill take us from work on the roof to proof of payment?
