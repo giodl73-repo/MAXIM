@@ -11,3 +11,7 @@ When comparing this essay with the title essay of *Notes of a Native Son*, mark 
 ## See also
 
 - [The essay](THE-ESSAY.md)
+
+## The American essay
+
+- [The reader and the restaurant scene in Baldwin’s Notes of a Native Son](THE-READER-AND-THE-RESTAURANT-SCENE-IN-BALDWINS-NOTES-OF-A-NATIVE-SON.md)

@@ -16,3 +16,7 @@ Representations can be inaccurate. Someone might remember a footbridge in the wr
 - [Externalism about mental content](EXTERNALISM-ABOUT-MENTAL-CONTENT.md)
 
 See also [Propositional attitudes](PROPOSITIONAL-ATTITUDES.md).
+
+## Naturalism and empirical inquiry
+
+- [The frog example in naturalistic theories of mental content](../philosophy/THE-FROG-EXAMPLE-IN-NATURALISTIC-THEORIES-OF-MENTAL-CONTENT.md)

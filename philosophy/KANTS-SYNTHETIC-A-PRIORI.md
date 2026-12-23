@@ -9,3 +9,11 @@ Kant treats the judgment that seven plus five equals twelve as an example. In hi
 ## See also
 
 - [Epistemology](02-EPISTEMOLOGY.md)
+
+## Kant’s critical philosophy
+
+- [The structure of Kant’s transcendental arguments](THE-STRUCTURE-OF-KANTS-TRANSCENDENTAL-ARGUMENTS.md)
+- [Kant’s first antinomy and the limits of speculative reason](KANTS-FIRST-ANTINOMY-AND-THE-LIMITS-OF-SPECULATIVE-REASON.md)
+- [Kant on appearances and things in themselves](KANT-ON-APPEARANCES-AND-THINGS-IN-THEMSELVES.md)
+- [Schemata in Kant’s account of causation](SCHEMATA-IN-KANTS-ACCOUNT-OF-CAUSATION.md)
+- [Shared validity in Kant’s judgments of taste](SHARED-VALIDITY-IN-KANTS-JUDGMENTS-OF-TASTE.md)

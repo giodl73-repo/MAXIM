@@ -16,3 +16,11 @@ The manifesto treats free access as a principle and places responsibility for pu
 - [Information Literacy](09-INFORMATION-LITERACY.md)
 
 See also [Bookmobile services](BOOKMOBILE-SERVICES.md).
+
+## Reading together
+
+- [Shared reading groups in public libraries](SHARED-READING-GROUPS-IN-PUBLIC-LIBRARIES.md)
+
+## Reading and readers’ services
+
+- [Shared reading in public library early literacy programmes](SHARED-READING-IN-PUBLIC-LIBRARY-EARLY-LITERACY-PROGRAMMES.md)

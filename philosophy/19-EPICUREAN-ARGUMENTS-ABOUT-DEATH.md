@@ -55,3 +55,9 @@ See also [Honey and Wormwood in Lucretius](../literature/HONEY-AND-WORMWOOD-IN-L
 ## Related readings in ancient philosophy
 
 - [Epicurean friendship](EPICUREAN-FRIENDSHIP.md)
+
+## Epicurean and Stoic arguments
+
+- [Lucretius and the symmetry of past and future nonexistence](LUCRETIUS-AND-THE-SYMMETRY-OF-PAST-AND-FUTURE-NONEXISTENCE.md)
+- [Sensation and mistaken judgment in Epicurus](SENSATION-AND-MISTAKEN-JUDGMENT-IN-EPICURUS.md)
+- [Thunder and the fear of divine anger in Lucretius](THUNDER-AND-THE-FEAR-OF-DIVINE-ANGER-IN-LUCRETIUS.md)

@@ -615,3 +615,18 @@ See also [Knowledge-first epistemology](KNOWLEDGE-FIRST-EPISTEMOLOGY.md).
 ## Related readings in modern philosophy
 
 - [Kierkegaard on faith and commitment](KIERKEGAARD-ON-FAITH-AND-COMMITMENT.md)
+
+## Renaissance and modern humanisms
+
+- [Human capacities in Pico’s Oration](HUMAN-CAPACITIES-IN-PICOS-ORATION.md)
+- [History and civic education in Leonardo Bruni](HISTORY-AND-CIVIC-EDUCATION-IN-LEONARDO-BRUNI.md)
+- [Ethical obligation in the Amsterdam Declaration](ETHICAL-OBLIGATION-IN-THE-AMSTERDAM-DECLARATION.md)
+- [Philological criticism in Lorenzo Valla’s Donation of Constantine](PHILOLOGICAL-CRITICISM-IN-LORENZO-VALLAS-DONATION-OF-CONSTANTINE.md)
+- [Empathy and judgment in humanist ethics](EMPATHY-AND-JUDGMENT-IN-HUMANIST-ETHICS.md)
+
+## Naturalism and empirical inquiry
+
+- [Quine’s proposal for naturalized epistemology](QUINES-PROPOSAL-FOR-NATURALIZED-EPISTEMOLOGY.md)
+- [Ethical naturalism and the open question argument](ETHICAL-NATURALISM-AND-THE-OPEN-QUESTION-ARGUMENT.md)
+- [Methodological and ontological naturalism](METHODOLOGICAL-AND-ONTOLOGICAL-NATURALISM.md)
+- [Experimental philosophy and judgments of intention](EXPERIMENTAL-PHILOSOPHY-AND-JUDGMENTS-OF-INTENTION.md)

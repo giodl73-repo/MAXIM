@@ -25,11 +25,13 @@ The plan would move section coverage from 443 to 465 if all proposed assignments
 
 ## Local delivery progress
 
-Batches 1 and 2 have **200 articles verified locally**. The first batch added 55 language and 45 literature articles ([commissioning](BATCH-01-COMMISSIONING.tsv), [delivery](BATCH-01-DELIVERY.tsv)). The second added 50 religion and 50 social science articles ([commissioning](BATCH-02-COMMISSIONING.tsv), [delivery](BATCH-02-DELIVERY.tsv)). They bring the local catalog to **6,700 articles and 453 occupied Dewey sections**, occupying ten sections that had zero entries in the baseline.
+| Batch | Commissioning and delivery | Articles | Occupied sections | Cumulative citation calls |
+| --- | --- | ---: | ---: | ---: |
+| 1 | [Questions and sources](BATCH-01-COMMISSIONING.tsv) · [Routes](BATCH-01-DELIVERY.tsv) | 6,600 | 448 | 242 |
+| 2 | [Questions and sources](BATCH-02-COMMISSIONING.tsv) · [Routes](BATCH-02-DELIVERY.tsv) | 6,700 | 453 | 428 |
+| 3 | [Questions and sources](BATCH-03-COMMISSIONING.tsv) · [Routes](BATCH-03-DELIVERY.tsv) | 6,800 | 462 | 579 |
 
-Batch 3 has **15 of 100 articles verified locally** ([commissioning](BATCH-03-COMMISSIONING.tsv), [delivery](BATCH-03-DELIVERY.tsv)). The local catalog now totals **6,715 articles and 456 occupied Dewey sections**. The remaining 285 articles are listed in the candidate ledger.
-
-A focused MkDocs build verified all 215 added article pages, their inbound and browse links, the MAXIM search export, and 443 rendered citation calls. The publication build and integration of regenerated source-corpus artifacts are pending. The World Languages source-corpus workflow passed in an isolated checkout of the earlier, 35-article state.
+A focused MkDocs build verified the first 300 additions, their inbound and browse links, citation targets and MAXIM search entries. The publication build and source-corpus integration are pending.
 
 ## Class projection
 

@@ -9,3 +9,11 @@ A colleague passes without greeting you, and the encounter seems insulting. The 
 ## See also
 
 - [Stoic Accounts of Emotion](18-STOIC-ACCOUNTS-OF-EMOTION.md)
+
+## Epicurean and Stoic arguments
+
+- [Moral progress in Epictetus](MORAL-PROGRESS-IN-EPICTETUS.md)
+- [Preferred indifferents in Stoic choice](PREFERRED-INDIFFERENTS-IN-STOIC-CHOICE.md)
+- [Appropriate action in Stoic deliberation](APPROPRIATE-ACTION-IN-STOIC-DELIBERATION.md)
+- [Oikeiosis and the expansion of concern](OIKEIOSIS-AND-THE-EXPANSION-OF-CONCERN.md)
+- [Chrysippus’s rolling cylinder and responsibility under fate](CHRYSIPPUSS-ROLLING-CYLINDER-AND-RESPONSIBILITY-UNDER-FATE.md)

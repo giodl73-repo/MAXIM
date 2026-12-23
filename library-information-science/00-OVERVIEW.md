@@ -320,3 +320,17 @@ See also [Library of Congress Classification](37-LIBRARY-OF-CONGRESS-CLASSIFICAT
 - [Professional Responsibilities at a Library Archives Desk](PROFESSIONAL-RESPONSIBILITIES-AT-A-LIBRARY-ARCHIVES-DESK.md)
 - [Knowledge Transfer for Specialist Library Positions](KNOWLEDGE-TRANSFER-FOR-SPECIALIST-LIBRARY-POSITIONS.md)
 - [Cross-Training for Library Service Coverage](CROSS-TRAINING-FOR-LIBRARY-SERVICE-COVERAGE.md)
+
+## Reading and readers’ services
+
+- [Readers’ advisory conversations and appeal terms](READERS-ADVISORY-CONVERSATIONS-AND-APPEAL-TERMS.md)
+- [Book selection in bilingual reading groups](BOOK-SELECTION-IN-BILINGUAL-READING-GROUPS.md)
+- [Audiobook controls and reading accessibility](AUDIOBOOK-CONTROLS-AND-READING-ACCESSIBILITY.md)
+
+## Reading manuscript evidence
+
+- [Reconstructing manuscript leaves from fragments](RECONSTRUCTING-MANUSCRIPT-LEAVES-FROM-FRAGMENTS.md)
+- [Dating a manuscript from later inscriptions](DATING-A-MANUSCRIPT-FROM-LATER-INSCRIPTIONS.md)
+- [Ownership notes and gaps in manuscript provenance](OWNERSHIP-NOTES-AND-GAPS-IN-MANUSCRIPT-PROVENANCE.md)
+- [Multiple hands in a single manuscript record](MULTIPLE-HANDS-IN-A-SINGLE-MANUSCRIPT-RECORD.md)
+- [Describing manuscript fragments reused as bindings](DESCRIBING-MANUSCRIPT-FRAGMENTS-REUSED-AS-BINDINGS.md)
