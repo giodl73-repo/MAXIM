@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: clinical-medicine/07-CARE-TRANSITIONS.md
 canonical_path: clinical-medicine/07-CARE-TRANSITIONS.md
-backsource_ids: [proof-backfill:clinical-medicine:07-care-transitions]
+backsource_ids: [proof-backfill:clinical-medicine:07-care-transitions, git-history:clinical-medicine:07-care-transitions]
 concepts: [care-transitions, handoff, medication-reconciliation, problem-list, continuity-of-care]
 root_concepts: [care-architecture]
 index_roles: [guide, root-concept]

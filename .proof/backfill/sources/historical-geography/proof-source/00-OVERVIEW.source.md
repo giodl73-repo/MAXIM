@@ -317,3 +317,410 @@ See also [Mexican Revolution and Regional Land Reform](45-MEXICAN-REVOLUTION-LAN
 See also [North Atlantic Fishing Settlements](46-NORTH-ATLANTIC-FISHING-SETTLEMENTS.md).
 
 See also [Island Capitals and Centralization](47-ISLAND-CAPITALS-CENTRALIZATION.md).
+
+See also [Historical Periodization and Dynastic Chronologies](100-DYNASTIC-CHRONOLOGIES.md).
+
+See also [Central Asian Mountain Corridors and Intermontane Basins](101-CENTRAL-ASIAN-MOUNTAIN-CORRIDORS.md).
+
+See also [West African Savanna Routes and Seasonal Water](102-WEST-AFRICAN-SEASONAL-ROUTES.md).
+
+See also [Using National Biographical Dictionaries in Historical Research](103-NATIONAL-BIOGRAPHIES-HISTORICAL-RESEARCH.md).
+
+See also [Old Kingdom Egypt and Provincial Administration](104-OLD-KINGDOM-EGYPT-PROVINCIAL-ADMIN.md).
+
+See also [Achaemenid Imperial Routes and Provincial Centers](105-ACHAEMENID-ROUTES-CENTERS.md).
+
+See also [Medieval Iberia and Shifting Frontier Zones](106-MEDIEVAL-IBERIAN-FRONTIERS.md).
+
+See also [Napoleonic Administrative Reform in the German States](107-NAPOLEONIC-GERMAN-ADMINISTRATION.md).
+
+See also [Goryeo Korea and Regional Elites](108-GORYEO-REGIONAL-ELITES.md).
+
+See also [Southern Song China and Maritime Trade](109-SOUTHERN-SONG-MARITIME-TRADE.md).
+
+See also [The Timurid Realms and Urban Patronage](110-TIMURID-REALMS-URBAN-PATRONAGE.md).
+
+See also [Oyo and Regional Political Authority](111-OYO-REGIONAL-AUTHORITY.md).
+
+See also [Asante and Provincial Authority](112-ASANTE-PROVINCIAL-AUTHORITY.md).
+
+See also [Mississippian Polities and Regional Centers](113-MISSISSIPPIAN-POLITIES-CENTERS.md).
+
+See also [Upper Canada and Township Surveying](114-UPPER-CANADA-TOWNSHIP-SURVEYING.md).
+
+See also [Colonial Quito and Textile Districts](115-COLONIAL-QUITO-TEXTILE-DISTRICTS.md).
+
+See also [Lapita Settlement and the Western Pacific](116-LAPITA-SETTLEMENT-WESTERN-PACIFIC.md).
+
+See also [Border Changes and Historical Atlas Conventions](117-HISTORICAL-ATLAS-BORDER-CONVENTIONS.md).
+
+See also [Eastern Mediterranean Islands and Shipping Regions](118-EASTERN-MEDITERRANEAN-ISLAND-SHIPPING.md).
+
+See also [The Liaoxi Corridor and Northeast China’s Coastal Passes](119-LIAOXI-CORRIDOR-COASTAL-PASSES.md).
+
+See also [Merchant Careers and Apprenticeship in Early Modern Antwerp](120-ANTWERP-MERCHANT-APPRENTICESHIP.md).
+
+See also [Middle Kingdom Egypt and Nile Frontier Forts](121-MIDDLE-KINGDOM-NILE-FORTS.md).
+
+See also [Greek Colonies in the Western Mediterranean](122-GREEK-COLONIES-WESTERN-MEDITERRANEAN.md).
+
+See also [Baltic Crusades and Settlement Institutions](123-BALTIC-CRUSADES-SETTLEMENT.md).
+
+See also [The Nineteenth-Century Irish Land Question](124-IRISH-LAND-QUESTION-NINETEENTH-CENTURY.md).
+
+See also [Chosŏn Korea and Provincial Administration](125-CHOSON-PROVINCIAL-ADMINISTRATION.md).
+
+See also [The Delhi Sultanate and Regional States](126-DELHI-SULTANATE-REGIONAL-STATES.md).
+
+See also [Tibetan Polities and Mongol Patronage](127-TIBETAN-POLITIES-MONGOL-PATRONAGE.md).
+
+See also [Aksumite Ports, Coinage, and Red Sea Exchange](128-AKSUM-PORTS-COINAGE-RED-SEA.md).
+
+See also [Dahomey and the Abomey Court](129-DAHOMEY-ABOMEY-COURT.md).
+
+See also [Cape Colony Frontier Districts](130-CAPE-COLONY-FRONTIER-DISTRICTS.md).
+
+See also [Pueblo Communities Before Spanish Colonization](131-PUEBLO-COMMUNITIES-BEFORE-COLONIZATION.md).
+
+See also [U.S. Reconstruction and Local Government](132-RECONSTRUCTION-LOCAL-GOVERNMENT.md).
+
+See also [Tiwanaku Settlements Around Lake Titicaca](133-TIWANAKU-TITICACA-SETTLEMENTS.md).
+
+See also [The Brazilian Mining Captaincies](134-BRAZILIAN-MINING-CAPTAINCIES.md).
+
+See also [Tongan Maritime Influence and Island Networks](135-TONGAN-MARITIME-ISLAND-NETWORKS.md).
+
+See also [Historical Regions and Present-Day Place Names](100-HISTORICAL-REGIONS-PLACE-NAMES.md).
+
+See also [River Mouths and Harbor Networks on the Upper Guinea Coast](101-UPPER-GUINEA-RIVER-HARBORS.md).
+
+See also [Andean Altitudinal Zones and Travel Routes](102-ANDEAN-ALTITUDINAL-TRAVEL.md).
+
+See also [Hellenistic Kingdoms after Alexander](103-HELLENISTIC-SUCCESSOR-KINGDOMS.md).
+
+See also [Regional Assemblies in the Polish-Lithuanian Commonwealth](104-COMMONWEALTH-REGIONAL-ASSEMBLIES.md).
+
+See also [Finland under Russian Imperial Rule](105-FINLAND-RUSSIAN-EMPIRE.md).
+
+See also [Japan’s Kamakura Period and Warrior Government](106-KAMAKURA-WARRIOR-GOVERNMENT.md).
+
+See also [The Deccan Sultanates and Fortress Capitals](107-DECCAN-FORTRESS-CAPITALS.md).
+
+See also [Konbaung Rule and Frontier Administration](108-KONBAUNG-FRONTIER-ADMINISTRATION.md).
+
+See also [Medieval Mali and Its Regional Centers](109-MEDIEVAL-MALI-REGIONAL-CENTERS.md).
+
+See also [The Sokoto Caliphate and Its Emirates](110-SOKOTO-CALIPHATE-EMIRATES.md).
+
+See also [Zambezi Prazos and Local Power](111-ZAMBEZI-PRAZOS.md).
+
+See also [The Spanish Mission System in Alta California](112-ALTA-CALIFORNIA-MISSION-SYSTEM.md).
+
+See also [Great Plains Homesteading and Land Offices](113-GREAT-PLAINS-HOMESTEAD-LAND-OFFICES.md).
+
+See also [Inca Imperial Provinces and Administrative Centers](114-INCA-PROVINCES-ADMINISTRATIVE-CENTERS.md).
+
+See also [Provincial Government in the Empire of Brazil](115-EMPIRE-BRAZIL-PROVINCIAL-GOVERNMENT.md).
+
+See also [The Hawaiian Kingdom and District Administration](116-HAWAIIAN-KINGDOM-DISTRICTS.md).
+
+See also [Polder Geography in the Low Countries](136-LOW-COUNTRIES-POLDERS.md).
+
+See also [Indian Ocean Monsoon Routes and Sailing Seasons](137-INDIAN-OCEAN-MONSOON-ROUTES.md).
+
+See also [Old Babylonian Kingdoms and City Networks](138-OLD-BABYLONIAN-CITY-NETWORKS.md).
+
+See also [Roman Municipal Settlement in North Africa](139-ROMAN-NORTH-AFRICAN-TIMGAD.md).
+
+See also [The Habsburg Military Frontier](140-HABSBURG-MILITARY-FRONTIER.md).
+
+See also [Postwar Housing Reconstruction in Western Europe](141-POSTWAR-HOUSING-WESTERN-EUROPE.md).
+
+See also [Ryukyu Kingdom and Maritime Diplomacy](142-RYUKYU-MARITIME-DIPLOMACY.md).
+
+See also [Abbasid Provincial Tax Administration](143-ABBASID-PROVINCIAL-TAXATION.md).
+
+See also [Nguyễn Provincial Administration and Territorial Integration](144-NGUYEN-PROVINCIAL-ADMINISTRATION.md).
+
+See also [Gao as a Songhai River Capital](145-GAO-SONGHAI-RIVER-CAPITAL.md).
+
+See also [Buganda and Nineteenth-Century Diplomacy](146-BUGANDA-DIPLOMACY-NINETEENTH-CENTURY.md).
+
+See also [The Central African Federation and Territorial Politics](147-CENTRAL-AFRICAN-FEDERATION.md).
+
+See also [Grand Portage and Great Lakes Fur Trade Posts](148-GRAND-PORTAGE-FUR-TRADE-POST.md).
+
+See also [The Chicago Defender and the Great Migration](149-CHICAGO-DEFENDER-GREAT-MIGRATION.md).
+
+See also [New Granada and Regional Jurisdictions](150-NEW-GRANADA-REGIONAL-JURISDICTIONS.md).
+
+See also [Patagonian Frontier Settlement in Magallanes](151-MAGALLANES-FRONTIER-SETTLEMENT.md).
+
+See also [Māori Land Court and Settlement Records](152-MAORI-LAND-COURT-RECORDS.md).
+
+See also [North Sea Fishing Grounds and Coastal Ports](153-NORTH-SEA-FISHING-PORTS.md).
+
+See also [North American Portages and Inland Navigation](154-NORTH-AMERICAN-PORTAGES.md).
+
+See also [Neo-Assyrian Provincial Organization](155-NEO-ASSYRIAN-PROVINCES.md).
+
+See also [Urban Change in Late Antique Jerash](156-LATE-ANTIQUE-JERASH.md).
+
+See also [Ottoman Hungary and Border Administration](157-OTTOMAN-HUNGARY-BORDERS.md).
+
+See also [Postwar Population Transfers in Central Europe](158-CENTRAL-EUROPE-POPULATION-TRANSFERS.md).
+
+See also [The Qing Empire and Inner Asian Frontiers](159-QING-INNER-ASIAN-FRONTIERS.md).
+
+See also [Safavid Iran and Provincial Power](160-SAFAVID-PROVINCIAL-POWER.md).
+
+See also [The Sulu Sultanate and Maritime Trading Settlements](161-SULU-TRADING-SETTLEMENTS.md).
+
+See also [Kanem-Bornu and Its Changing Capitals](162-KANEM-BORNU-CAPITALS.md).
+
+See also [Merina Highland Administration and Royal Authority](163-MERINA-HIGHLAND-ADMINISTRATION.md).
+
+See also [Thiès and West African Colonial Railway Towns](164-THIES-COLONIAL-RAILWAY-TOWN.md).
+
+See also [Newfoundland Outports and Seasonal Settlement](165-NEWFOUNDLAND-OUTPORT-SEASONS.md).
+
+See also [Municipal Administration in Puerto Rico after 1898](166-PUERTO-RICO-MUNICIPAL-ADMINISTRATION-1898.md).
+
+See also [The Viceroyalty of the Río de la Plata](167-RIO-DE-LA-PLATA-VICEROYALTY.md).
+
+See also [Chilean Nitrate Districts and Company Towns](168-CHILEAN-NITRATE-COMPANY-TOWNS.md).
+
+See also [Australian Pastoral Districts and Land Tenure](169-AUSTRALIAN-PASTORAL-LAND-TENURE.md).
+
+See also [Caravan Stages from Sijilmasa to Taghaza](170-SIJILMASA-TAGHAZA-CARAVAN-STAGES.md).
+
+See also [Transhumance Between Pindus and Thessaly](171-TRANSHUMANCE-BETWEEN-PINDUS-AND-THESSALY.md).
+
+See also [Rome’s Latin Colonies and the Levies of 209 BCE](173-LATIN-COLONIES-AND-LEVIES-IN-209-BCE.md).
+
+See also [Refugee Settlement in Greek Macedonia in the 1920s](175-REFUGEE-SETTLEMENT-IN-GREEK-MACEDONIA.md).
+
+See also [Ayutthaya and River Commerce](176-AYUTTHAYA-AND-RIVER-COMMERCE.md).
+
+See also [Apalachee and Mission San Luis](178-APALACHEE-AND-MISSION-SAN-LUIS.md).
+
+See also [Manaus, Belém, and Amazonian Rubber](179-MANAUS-BELEM-AND-AMAZONIAN-RUBBER.md).
+
+See also [Uyuni and the Antofagasta Railway](180-UYUNI-AND-THE-ANTOFAGASTA-RAILWAY.md).
+
+See also [Māori Urban Migration and Housing](181-MAORI-URBAN-MIGRATION-AND-HOUSING.md).
+
+See also [St Helena and South Atlantic Provisioning](ST-HELENA-AND-SOUTH-ATLANTIC-PROVISIONING.md).
+
+See also [Kutná Hora and Bohemian Mining Law](KUTNA-HORA-AND-BOHEMIAN-MINING-LAW.md).
+
+See also [Montevideo and Uruguayan Customs Revenue](MONTEVIDEO-AND-URUGUAYAN-CUSTOMS-REVENUE.md).
+
+See also [Provincial Councils in Colonial Fiji](PROVINCIAL-COUNCILS-IN-COLONIAL-FIJI.md).
+
+See also [Papuan Patrol Posts and District Government](PAPUAN-PATROL-POSTS-AND-DISTRICT-GOVERNMENT.md) and [Decolonization in the Pacific Islands](224-DECOLONIZATION-IN-THE-PACIFIC-ISLANDS.md).
+
+See also [Reconstructing Council Decisions from Municipal Minutes](RECONSTRUCTING-COUNCIL-DECISIONS-FROM-MINUTES.md).
+
+See also [Dutch Water Boards in Early Modern Holland](DUTCH-WATER-BOARDS-IN-EARLY-MODERN-HOLLAND.md).
+
+See also [Senegambian Peanut-Growing Districts](SENEGAMBIAN-PEANUT-GROWING-DISTRICTS.md).
+
+See also [Guano Islands and Peruvian Export Administration](GUANO-ISLANDS-AND-PERUVIAN-EXPORT-ADMINISTRATION.md).
+
+See also [Samoan Plantation Districts](SAMOAN-PLANTATION-DISTRICTS.md).
+
+See also [Ancient Egypt’s kingdoms and intermediate periods](184-ANCIENT-EGYPTS-KINGDOMS-AND-INTERMEDIATE-PERIODS.md).
+
+See also [Cities of the Indus civilization](186-CITIES-OF-THE-INDUS-CIVILIZATION.md).
+
+See also [Indigenous North American societies before European colonization](199-INDIGENOUS-NORTH-AMERICAN-SOCIETIES-BEFORE-EUROPEAN-COLONIZATION.md).
+
+See also [Cities and states in ancient Mesopotamia](185-CITIES-AND-STATES-IN-ANCIENT-MESOPOTAMIA.md).
+
+See also [The Maurya Empire](190-THE-MAURYA-EMPIRE.md).
+
+See also [Ancient Mesoamerica](197-ANCIENT-MESOAMERICA.md).
+
+See also [The Greek polis](188-THE-GREEK-POLIS.md).
+
+See also [The Gupta Empire](189-THE-GUPTA-EMPIRE.md).
+
+See also [Cities and rulers in the Classic Maya world](198-CITIES-AND-RULERS-IN-THE-CLASSIC-MAYA-WORLD.md).
+
+See also [Rome from Republic to Principate](187-ROME-FROM-REPUBLIC-TO-PRINCIPATE.md).
+
+See also [Delhi Sultanate patronage at the Qutb complex](193-DELHI-SULTANATE-PATRONAGE-AT-THE-QUTB-COMPLEX.md).
+
+See also [Tribute in the Aztec Empire](202-TRIBUTE-IN-THE-AZTEC-EMPIRE.md).
+
+See also [Coalfields and industrial regions in Europe](191-COALFIELDS-AND-INDUSTRIAL-REGIONS-IN-EUROPE.md).
+
+See also [Trading ports of the Strait of Malacca](195-TRADING-PORTS-OF-THE-STRAIT-OF-MALACCA.md).
+
+See also [Railroad land grants and US westward expansion](200-RAILROAD-LAND-GRANTS-AND-US-WESTWARD-EXPANSION.md).
+
+See also [Urban corridors](183-URBAN-CORRIDORS.md).
+
+See also [The Berlin Conference of 1884–1885](196-THE-BERLIN-CONFERENCE-OF-1884-1885.md).
+
+See also [Printing and examinations in Song China](194-PRINTING-AND-EXAMINATIONS-IN-SONG-CHINA.md).
+
+See also [The Erie Canal and New York’s hinterland](201-THE-ERIE-CANAL-AND-NEW-YORKS-HINTERLAND.md).
+
+See also [The Rhine–Meuse–Scheldt delta as a port region](182-THE-RHINE-MEUSE-SCHELDT-DELTA-AS-A-PORT-REGION.md).
+
+See also [Venetian trade with Alexandria](192-VENETIAN-TRADE-WITH-ALEXANDRIA.md).
+
+See also [Byzantine court diplomacy](203-BYZANTINE-COURT-DIPLOMACY.md).
+
+See also [The Mughal Empire](204-MUGHAL-EMPIRE.md).
+
+See also [The Inca road system and its landscapes](205-INCA-ROAD-SYSTEM-AND-ITS-LANDSCAPES.md).
+
+See also [The Crusades](206-CRUSADES.md).
+
+See also [British rule in India](207-BRITISH-RULE-IN-INDIA.md).
+
+See also [Spanish America](208-SPANISH-AMERICA.md).
+
+See also [Free and imperial cities of the Holy Roman Empire](209-FREE-AND-IMPERIAL-CITIES-OF-THE-HOLY-ROMAN-EMPIRE.md).
+
+See also [Independent India and partition](210-INDEPENDENT-INDIA-AND-PARTITION.md).
+
+See also [Portuguese America](211-PORTUGUESE-AMERICA.md).
+
+See also [Medieval European cities](212-MEDIEVAL-EUROPEAN-CITIES.md).
+
+See also [Imperial China](213-IMPERIAL-CHINA.md).
+
+See also [The Thirteen Colonies](214-THIRTEEN-COLONIES.md).
+
+See also [Mediterranean grain routes](215-MEDITERRANEAN-GRAIN-ROUTES.md).
+
+See also [Tributary diplomacy in East Asia](216-TRIBUTARY-DIPLOMACY-IN-EAST-ASIA.md).
+
+See also [Abolition in the Americas](217-ABOLITION-IN-THE-AMERICAS.md).
+
+See also [West African empires](218-WEST-AFRICAN-EMPIRES.md).
+
+See also [The arrival of the Black Ships in Japan](219-ARRIVAL-OF-BLACK-SHIPS-IN-JAPAN.md).
+
+See also [The Louisiana Purchase and territorial government](220-LOUISIANA-PURCHASE-AND-TERRITORIAL-GOVERNMENT.md).
+
+See also [The Strait of Gibraltar and nearby port cities](221-STRAIT-OF-GIBRALTAR-AND-NEARBY-PORT-CITIES.md).
+
+See also [The 1848 revolutions in Vienna](222-1848-REVOLUTIONS-IN-VIENNA.md).
+
+See also [The transfer of power in the Dutch East Indies](223-TRANSFER-OF-POWER-IN-THE-DUTCH-EAST-INDIES.md).
+
+See also [The Tang dynasty](THE-TANG-DYNASTY.md).
+
+See also [The American Revolution](THE-AMERICAN-REVOLUTION.md).
+
+See also [The Italian Renaissance and its states](THE-ITALIAN-RENAISSANCE-AND-ITS-STATES.md).
+
+See also [The Northern and Southern Song dynasties](THE-NORTHERN-AND-SOUTHERN-SONG-DYNASTIES.md).
+
+See also [The United States Civil War](THE-UNITED-STATES-CIVIL-WAR.md).
+
+See also [The French Revolution](THE-FRENCH-REVOLUTION.md).
+
+See also [The Yuan dynasty](THE-YUAN-DYNASTY.md).
+
+See also [Reconstruction in the United States](RECONSTRUCTION-IN-THE-UNITED-STATES.md).
+
+See also [The Napoleonic Wars and European coalitions](THE-NAPOLEONIC-WARS-AND-EUROPEAN-COALITIONS.md).
+
+See also [The Ming dynasty](THE-MING-DYNASTY.md).
+
+See also [Canadian Confederation](CANADIAN-CONFEDERATION.md).
+
+See also [European imperialism in Africa](EUROPEAN-IMPERIALISM-IN-AFRICA.md).
+
+See also [Colonial rule in Southeast Asia](COLONIAL-RULE-IN-SOUTHEAST-ASIA.md).
+
+See also [Atlantic port cities and forced migration](ATLANTIC-PORT-CITIES-AND-FORCED-MIGRATION.md).
+
+See also [Independence movements in Africa](INDEPENDENCE-MOVEMENTS-IN-AFRICA.md).
+
+See also [Pacific labor migration to New Zealand](PACIFIC-LABOR-MIGRATION-TO-NEW-ZEALAND.md).
+
+See also [The War of the Pacific and coastal borders](THE-WAR-OF-THE-PACIFIC-AND-COASTAL-BORDERS.md).
+
+See also [Emancipation and apprenticeship in the British Caribbean](EMANCIPATION-AND-APPRENTICESHIP-IN-THE-BRITISH-CARIBBEAN.md).
+
+See also [The history of the Waitangi Tribunal](THE-HISTORY-OF-THE-WAITANGI-TRIBUNAL.md).
+
+See also [The Great Fire of 1892 in St. John's](THE-GREAT-FIRE-OF-1892-IN-ST-JOHNS.md).
+
+See also [Independence movements in Spanish America](INDEPENDENCE-MOVEMENTS-IN-SPANISH-AMERICA.md).
+
+See also [The Korean peninsula in the twentieth century](THE-KOREAN-PENINSULA-IN-THE-TWENTIETH-CENTURY.md).
+
+See also [Interwar Europe](INTERWAR-EUROPE.md).
+
+See also [Australian federation](AUSTRALIAN-FEDERATION.md).
+
+See also [The capture of Rome and Italian unification](THE-CAPTURE-OF-ROME-AND-ITALIAN-UNIFICATION.md).
+
+See also [The history of the Andes](THE-HISTORY-OF-THE-ANDES.md).
+
+See also [The Atlantic slave trade](THE-ATLANTIC-SLAVE-TRADE.md).
+
+See also [United States industrialization](UNITED-STATES-INDUSTRIALIZATION.md).
+
+See also [The 1947–1948 partition of Palestine](THE-1947-1948-PARTITION-OF-PALESTINE.md).
+
+See also [Nauru and the phosphate economy](NAURU-AND-THE-PHOSPHATE-ECONOMY.md).
+
+See also [The making of Bolívar’s Gran Colombia](THE-MAKING-OF-BOLIVARS-GRAN-COLOMBIA.md).
+
+See also [The physical geography of the Okavango Delta](THE-PHYSICAL-GEOGRAPHY-OF-THE-OKAVANGO-DELTA.md).
+
+See also [The referendum on Algerian independence](THE-REFERENDUM-ON-ALGERIAN-INDEPENDENCE.md).
+
+See also [Decolonization in Africa](242-DECOLONIZATION-IN-AFRICA.md).
+
+See also [Malayan Independence](262-MALAYAN-INDEPENDENCE.md).
+
+See also [Burmese Independence](264-BURMESE-INDEPENDENCE.md).
+
+See also [Vietnamese Independence and the First Indochina War](269-VIETNAMESE-INDEPENDENCE-AND-THE-FIRST-INDOCHINA-WAR.md).
+
+See also [Bangladeshi Independence](271-BANGLADESHI-INDEPENDENCE.md).
+
+See also [Bhutan's Transition to Constitutional Monarchy](273-BHUTANS-TRANSITION-TO-CONSTITUTIONAL-MONARCHY.md).
+
+See also [Iran's Constitutional Revolution](275-IRANS-CONSTITUTIONAL-REVOLUTION.md).
+
+See also [The End of the British Mandate in Iraq](276-END-OF-THE-BRITISH-MANDATE-IN-IRAQ.md).
+
+## Related articles
+
+- [From Fuerte Bulnes to Punta Arenas](FROM-FUERTE-BULNES-TO-PUNTA-ARENAS.md)
+- [Veracruz and regional alliances in the Mexican Reform War](VERACRUZ-AND-REGIONAL-ALLIANCES-IN-THE-MEXICAN-REFORM-WAR.md)
+- [Cane growers and sugar mills in Cuba](CANE-GROWERS-AND-SUGAR-MILLS-IN-CUBA.md)
+- [Inquilinaje and landholding in Chile’s Central Valley](INQUILINAJE-AND-LANDHOLDING-IN-CHILES-CENTRAL-VALLEY.md)
+- [Mapuche land titles after Chile’s occupation of Araucanía](MAPUCHE-LAND-TITLES-AFTER-CHILES-OCCUPATION-OF-ARAUCANIA.md)
+- [Dalcas and maritime connections in Chiloé](DALCAS-AND-MARITIME-CONNECTIONS-IN-CHILOE.md)
+- [Valparaíso and Pacific routes in early republican Chile](VALPARAISO-AND-PACIFIC-ROUTES-IN-EARLY-REPUBLICAN-CHILE.md)
+- [Mission settlements in Bolivia’s Chiquitos region](MISSION-SETTLEMENTS-IN-BOLIVIAS-CHIQUITOS-REGION.md)
+- [Bolivian tin towns and labor at Catavi and Siglo XX](BOLIVIAN-TIN-TOWNS-AND-LABOR-AT-CATAVI-AND-SIGLO-XX.md)
+- [Sucre and La Paz in Bolivia’s division of capital functions](SUCRE-AND-LA-PAZ-IN-BOLIVIAS-DIVISION-OF-CAPITAL-FUNCTIONS.md)
+- [Indentured labor on coastal sugar estates in Peru](INDENTURED-LABOR-ON-COASTAL-SUGAR-ESTATES-IN-PERU.md)
+- [From Tinta to Lake Titicaca in the Túpac Amaru rebellion](FROM-TINTA-TO-LAKE-TITICACA-IN-THE-TUPAC-AMARU-REBELLION.md)
+- [Coastal irrigation around Chan Chan in Peru](COASTAL-IRRIGATION-AROUND-CHAN-CHAN-IN-PERU.md)
+- [Break-bulk shipping between California and Hawaiʻi](BREAK-BULK-SHIPPING-BETWEEN-CALIFORNIA-AND-HAWAII.md)
+- [Colonial survey plans and land parcels in New Zealand](COLONIAL-SURVEY-PLANS-AND-LAND-PARCELS-IN-NEW-ZEALAND.md)
+- [Matiu/Somes Island and maritime quarantine in New Zealand](MATIU-SOMES-ISLAND-AND-MARITIME-QUARANTINE-IN-NEW-ZEALAND.md)
+- [Vogel railways and settler expansion in New Zealand](VOGEL-RAILWAYS-AND-SETTLER-EXPANSION-IN-NEW-ZEALAND.md)
+- [Provincial land revenue and settlement in New Zealand](PROVINCIAL-LAND-REVENUE-AND-SETTLEMENT-IN-NEW-ZEALAND.md)
+- [Coastal freight in nineteenth-century New Zealand](COASTAL-FREIGHT-IN-NINETEENTH-CENTURY-NEW-ZEALAND.md)
+- [The Leonidas and the beginning of Indian indenture in Fiji](THE-LEONIDAS-AND-THE-BEGINNING-OF-INDIAN-INDENTURE-IN-FIJI.md)
+- [Tonga and the end of British protection in 1970](TONGA-AND-THE-END-OF-BRITISH-PROTECTION-IN-1970.md)
+- [The United States naval station at Pago Pago](THE-UNITED-STATES-NAVAL-STATION-AT-PAGO-PAGO.md)
+
+## Comparisons across ocean routes
+
+- [Mail routes across the Atlantic and Pacific in the steamship era](MAIL-ROUTES-ACROSS-THE-ATLANTIC-AND-PACIFIC-IN-THE-STEAMSHIP-ERA.md)

@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: .proof/backfill/sources/finance/05-insurance-risk-pooling.source-record.md
 canonical_path: .proof/backfill/sources/finance/05-insurance-risk-pooling.source-record.md
-backsource_ids: []
+backsource_ids: [git-history:finance:05-insurance-risk-pooling]
 concepts: [insurance, risk, pooling]
 root_concepts: [insurance, risk]
 index_roles: [source-map]
@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `1` markdown tables, `0` visual/block candidates |
-| Git provenance | pending |
+| Git provenance | `a403f6c18`, `316cb84fe` |
 
 ## Custody note
 

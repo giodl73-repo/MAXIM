@@ -199,3 +199,57 @@ Agriculture = leading driver of deforestation, wetland loss, biodiversity loss
 **Calorie availability ≠ food security** — Global calorie production exceeds global need, yet 700+ million are hungry. The problem is access (poverty), distribution, conflict, and waste — not aggregate production failure. This distinction matters enormously for policy.
 
 **Organic farming ≠ sustainable farming** — "Organic" means no synthetic fertilizers or pesticides, but organic farms may still monocrop, cause erosion, use intensive tillage, and have lower yields (requiring more land for same output). Sustainability is multidimensional; organic is one dimension.
+
+See also [Grazing Rotations and Pasture Recovery](13-GRAZING-ROTATIONS-PASTURE-RECOVERY.md).
+
+See also [Crop Wild Relatives in Breeding Collections](14-CROP-WILD-RELATIVES-COLLECTIONS.md).
+
+See also [Seed Certification and Varietal Identity](15-SEED-CERTIFICATION-IDENTITY.md).
+
+See also [Field Drainage and Crop Root Zones](16-FIELD-DRAINAGE-AND-CROP-ROOT-ZONES.md).
+
+See also [Root Cellar Conditions and Produce Storage](17-ROOT-CELLAR-CONDITIONS.md).
+
+See also [Crop Rotations and Nutrient Accounting](18-CROP-ROTATIONS-AND-NUTRIENT-ACCOUNTING.md).
+
+See also [Seed Storage Moisture and Viability](SEED-STORAGE-MOISTURE-AND-VIABILITY.md).
+
+See also [Orchard Pollination Planning](ORCHARD-POLLINATION-PLANNING.md).
+
+See also [Farming systems](20-FARMING-SYSTEMS.md).
+
+See also [Crop rotation and pest cycles](19-CROP-ROTATION-AND-PEST-CYCLES.md).
+
+See also [Nutrient flows in integrated crop-livestock farming](21-NUTRIENT-FLOWS-IN-INTEGRATED-CROP-LIVESTOCK-FARMING.md).
+
+See also [Soil conservation](22-SOIL-CONSERVATION.md).
+
+See also [Irrigated agriculture](23-IRRIGATED-AGRICULTURE.md).
+
+See also [Rain-fed agriculture](24-RAIN-FED-AGRICULTURE.md).
+
+See also [The rice terraces of the Philippine Cordilleras](25-RICE-TERRACES-OF-THE-PHILIPPINE-CORDILLERAS.md).
+See also [Pastoralism and seasonal herd mobility](PASTORALISM-AND-SEASONAL-HERD-MOBILITY.md).
+
+See also [Agroforestry](AGROFORESTRY.md).
+
+See also [Control plots in seed variety verification](CONTROL-PLOTS-IN-SEED-VARIETY-VERIFICATION.md).
+
+See also [Agricultural extension](AGRICULTURAL-EXTENSION.md).
+
+See also [Urban agriculture](URBAN-AGRICULTURE.md).
+
+See also [Food cold chains](FOOD-COLD-CHAINS.md).
+
+See also [Agricultural geography](../geography/AGRICULTURAL-GEOGRAPHY.md).
+
+## Related crop and soil stewardship
+
+- [How field windbreaks shelter crops and soil](HOW-FIELD-WINDBREAKS-SHELTER-CROPS-AND-SOIL.md)
+- [Rootstock, scion and graft compatibility](ROOTSTOCK-SCION-AND-GRAFT-COMPATIBILITY.md)
+- [Olive alternate bearing in Mediterranean orchards](OLIVE-ALTERNATE-BEARING-IN-MEDITERRANEAN-ORCHARDS.md)
+
+## Insects as sources of materials and pollination
+
+- [Beeswax cappings in a Victorian honey harvest](BEESWAX-CAPPINGS-IN-A-VICTORIAN-HONEY-HARVEST.md)
+- [Log and clay hives for stingless bees in Mexico](LOG-AND-CLAY-HIVES-FOR-STINGLESS-BEES-IN-MEXICO.md)

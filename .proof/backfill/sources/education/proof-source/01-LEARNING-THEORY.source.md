@@ -451,3 +451,7 @@ The 7 +/- 2 items limit (Miller) is probably too generous for meaningful learnin
 
 **Transfer Is the Hard Problem**
 Learning something is not the same as being able to use it in new contexts. Near transfer (same domain, slightly different surface) is moderate. Far transfer (different domain) is rare and hard to predict. "Teaching for transfer" is one of the hardest problems in instructional design.
+
+## Related articles
+
+- [Homework in primary education](HOMEWORK-IN-PRIMARY-EDUCATION.md)

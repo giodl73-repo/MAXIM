@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: literature/26-EASTERN-EUROPEAN-TRANSLATION-NETWORKS.md
 canonical_path: literature/26-EASTERN-EUROPEAN-TRANSLATION-NETWORKS.md
-backsource_ids: [proof-backfill:literature:26-eastern-european-translation-networks]
+backsource_ids: [proof-backfill:literature:26-eastern-european-translation-networks, git-history:literature:26-eastern-european-translation-networks]
 concepts: [eastern, european, translation, networks]
 root_concepts: [eastern, european]
 index_roles: [guide, root-concept]

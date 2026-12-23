@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: .proof/backfill/sources/photography/10-photographic-books.source-record.md
 canonical_path: .proof/backfill/sources/photography/10-photographic-books.source-record.md
-backsource_ids: []
+backsource_ids: [git-history:photography:10-photographic-books]
 concepts: [photographic, books]
 root_concepts: [photographic, books]
 index_roles: [source-map]
@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `1` markdown tables, `0` visual/block candidates |
-| Git provenance | pending |
+| Git provenance | `71211d628`, `219268fb0`, `adb6a448e`, `316cb84fe` |
 
 ## Custody note
 

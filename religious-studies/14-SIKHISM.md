@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: religious-studies/14-SIKHISM.md
 canonical_path: religious-studies/14-SIKHISM.md
-backsource_ids: [proof-backfill:religious-studies:14-sikhism]
+backsource_ids: [proof-backfill:religious-studies:14-sikhism, git-history:religious-studies:14-sikhism]
 concepts: [sikhism]
 root_concepts: [sikhism]
 index_roles: [guide, root-concept]

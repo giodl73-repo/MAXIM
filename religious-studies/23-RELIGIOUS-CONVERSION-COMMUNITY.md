@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: religious-studies/23-RELIGIOUS-CONVERSION-COMMUNITY.md
 canonical_path: religious-studies/23-RELIGIOUS-CONVERSION-COMMUNITY.md
-backsource_ids: [proof-backfill:religious-studies:23-religious-conversion-community]
+backsource_ids: [proof-backfill:religious-studies:23-religious-conversion-community, git-history:religious-studies:23-religious-conversion-community]
 concepts: [religious, conversion, community]
 root_concepts: [religious, conversion]
 index_roles: [guide, root-concept]

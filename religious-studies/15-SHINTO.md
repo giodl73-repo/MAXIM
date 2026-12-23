@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: religious-studies/15-SHINTO.md
 canonical_path: religious-studies/15-SHINTO.md
-backsource_ids: [proof-backfill:religious-studies:15-shinto]
+backsource_ids: [proof-backfill:religious-studies:15-shinto, git-history:religious-studies:15-shinto]
 concepts: [shinto]
 root_concepts: [shinto]
 index_roles: [guide, root-concept]

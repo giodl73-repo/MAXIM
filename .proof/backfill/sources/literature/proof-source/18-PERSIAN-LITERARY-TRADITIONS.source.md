@@ -18,7 +18,7 @@ status: in-review
 source_custody: partial
 current_path: literature/18-PERSIAN-LITERARY-TRADITIONS.md
 canonical_path: literature/18-PERSIAN-LITERARY-TRADITIONS.md
-backsource_ids: [proof-backfill:literature:18-persian-literary-traditions]
+backsource_ids: [proof-backfill:literature:18-persian-literary-traditions, git-history:literature:18-persian-literary-traditions]
 concepts: [persian, literary, traditions]
 root_concepts: [persian, literary]
 index_roles: [guide, root-concept]
@@ -64,3 +64,10 @@ See also [world literature](06-WORLD-LITERATURE.md).
 See also [Reading the Shahnameh](21-READING-THE-SHAHNAMEH.md).
 
 See also [Ottoman Turkish Literary Traditions](24-OTTOMAN-TURKISH-LITERARY-TRADITIONS.md).
+
+See also [Couplet Sequence in Hafez’s First Ghazal](179-COUPLET-SEQUENCE-IN-HAFEZS-FIRST-GHAZAL.md).
+
+## Related language reference articles
+
+- [The prisoner and the two ministers in Sa’di’s Gulistan](THE-PRISONER-AND-THE-TWO-MINISTERS-IN-SADIS-GULISTAN.md)
+- [Prison and address in Mas’ud Sa’d Salman’s poetry](PRISON-AND-ADDRESS-IN-MASUD-SAD-SALMANS-POETRY.md)

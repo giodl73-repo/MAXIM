@@ -9,6 +9,13 @@ status: in-review
 source_custody: partial
 current_path: historical-geography/56-ATLAS-AMAZIGH-MOUNTAIN-COMMUNITIES.md
 canonical_path: historical-geography/56-ATLAS-AMAZIGH-MOUNTAIN-COMMUNITIES.md
+backsource_ids: [proof-backfill:historical-geography:56-atlas-amazigh-mountain-communities, git-history:historical-geography:56-atlas-amazigh-mountain-communities]
+concepts: [atlas, amazigh, mountain, communities]
+root_concepts: [atlas, amazigh]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
 ---
 # 56 — Berber-speaking Mountain Communities of the Atlas
 

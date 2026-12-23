@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: .proof/backfill/sources/philosophy/10-comparative-philosophical-traditions.source-record.md
 canonical_path: .proof/backfill/sources/philosophy/10-comparative-philosophical-traditions.source-record.md
-backsource_ids: []
+backsource_ids: [git-history:philosophy:10-comparative-philosophical-traditions]
 concepts: [comparative, philosophical, traditions]
 root_concepts: [comparative, philosophical]
 index_roles: [source-map]
@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `1` markdown tables, `1` visual/block candidates |
-| Git provenance | pending |
+| Git provenance | `219268fb0`, `d214b9929`, `9de3aa6c2`, `d9f631c15`, `1231d111b`, `316cb84fe` |
 
 ## Custody note
 

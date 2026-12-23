@@ -384,3 +384,5 @@ The natural-sciences/ modules integrate chemistry ↔ biology connections.
 **"Junk DNA" is a misnomer**: ~50% of the genome is transposable elements (not junk — they drive genomic innovation). ~8% is regulatory elements (ENCODE). Only ~1.5% is protein-coding. The rest is complex, not random noise.
 
 **mRNA is not a 1:1 copy of a gene**: Pre-mRNA is processed (5' cap, poly-A tail, intron splicing). Alternative splicing means one gene can produce multiple distinct proteins. The mRNA reaching the ribosome may represent only some exons of the original locus.
+
+See also [Biological classification and ancestry](BIOLOGICAL-CLASSIFICATION-AND-ANCESTRY.md).

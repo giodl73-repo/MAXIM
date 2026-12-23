@@ -18,7 +18,7 @@ status: in-review
 source_custody: partial
 current_path: literature/31-TRANSLATION-RECEPTION-POETRY.md
 canonical_path: literature/31-TRANSLATION-RECEPTION-POETRY.md
-backsource_ids: [proof-backfill:literature:31-translation-reception-poetry]
+backsource_ids: [proof-backfill:literature:31-translation-reception-poetry, git-history:literature:31-translation-reception-poetry]
 concepts: [translation, reception, poetry]
 root_concepts: [translation, reception]
 index_roles: [guide, root-concept]
@@ -60,3 +60,7 @@ See also [translation](08-TRANSLATION.md) and [Persian literary traditions](18-P
 - Identify the translator, edition, and sequence you read.
 - Compare placement and form as well as dictionary meaning.
 - Trace which version reviews, reprints, or later authors actually cite.
+
+## Related encyclopedia entries
+
+- [Classical Sanskrit Court Poetry](46-CLASSICAL-SANSKRIT-COURT-POETRY.md)

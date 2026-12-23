@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: literature/18-PERSIAN-LITERARY-TRADITIONS.md
 canonical_path: literature/18-PERSIAN-LITERARY-TRADITIONS.md
-backsource_ids: [proof-backfill:literature:18-persian-literary-traditions]
+backsource_ids: [proof-backfill:literature:18-persian-literary-traditions, git-history:literature:18-persian-literary-traditions]
 concepts: [persian, literary, traditions]
 root_concepts: [persian, literary]
 index_roles: [guide, root-concept]

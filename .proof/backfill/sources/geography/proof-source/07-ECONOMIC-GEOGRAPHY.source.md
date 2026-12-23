@@ -589,3 +589,5 @@ moving up from manufacturing into R&D and branding. BYD (design + manufacture
 + sell EVs), Huawei (chip design + manufacturing + network systems), DJI (design
 + consumer brand) are deliberate moves up the smile curve. The question is how
 fast and in which sectors.
+
+[Food Supply Chains and Wholesale Markets](08-FOOD-SUPPLY-CHAINS-WHOLESALE-MARKETS.md) follows produce from assembly and grading through wholesale distribution.

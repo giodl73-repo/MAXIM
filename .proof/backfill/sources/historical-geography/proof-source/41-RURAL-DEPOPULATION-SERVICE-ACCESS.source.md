@@ -18,7 +18,7 @@ status: in-review
 source_custody: partial
 current_path: historical-geography/41-RURAL-DEPOPULATION-SERVICE-ACCESS.md
 canonical_path: historical-geography/41-RURAL-DEPOPULATION-SERVICE-ACCESS.md
-backsource_ids: [proof-backfill:historical-geography:41-rural-depopulation-service-access]
+backsource_ids: [proof-backfill:historical-geography:41-rural-depopulation-service-access, git-history:historical-geography:41-rural-depopulation-service-access]
 concepts: [rural, depopulation, service, access]
 root_concepts: [rural, depopulation]
 index_roles: [guide, root-concept]
@@ -62,3 +62,5 @@ See also [the rural–urban fringe](32-RURAL-URBAN-FRINGE.md).
 - Report whose access changed and by how much.
 
 See also [Island Capitals and Centralization](47-ISLAND-CAPITALS-CENTRALIZATION.md).
+
+See also [Natural population decrease](../demography/NATURAL-POPULATION-DECREASE.md).

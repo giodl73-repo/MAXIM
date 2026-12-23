@@ -9,6 +9,13 @@ status: in-review
 source_custody: partial
 current_path: philosophy/43-NEOPLATONISM-PROCESSION.md
 canonical_path: philosophy/43-NEOPLATONISM-PROCESSION.md
+backsource_ids: [proof-backfill:philosophy:43-neoplatonism-procession, git-history:philosophy:43-neoplatonism-procession]
+concepts: [neoplatonism, procession]
+root_concepts: [neoplatonism, procession]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
 ---
 # 43 — Neoplatonism and Procession in Plotinus
 

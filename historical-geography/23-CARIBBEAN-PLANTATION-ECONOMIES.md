@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: historical-geography/23-CARIBBEAN-PLANTATION-ECONOMIES.md
 canonical_path: historical-geography/23-CARIBBEAN-PLANTATION-ECONOMIES.md
-backsource_ids: [proof-backfill:historical-geography:23-caribbean-plantation-economies]
+backsource_ids: [proof-backfill:historical-geography:23-caribbean-plantation-economies, git-history:historical-geography:23-caribbean-plantation-economies]
 concepts: [caribbean, plantation, economies]
 root_concepts: [caribbean, plantation]
 index_roles: [guide, root-concept]

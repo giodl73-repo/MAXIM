@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: historical-geography/38-URBAN-HEAT-NEIGHBORHOODS.md
 canonical_path: historical-geography/38-URBAN-HEAT-NEIGHBORHOODS.md
-backsource_ids: [proof-backfill:historical-geography:38-urban-heat-neighborhoods]
+backsource_ids: [proof-backfill:historical-geography:38-urban-heat-neighborhoods, git-history:historical-geography:38-urban-heat-neighborhoods]
 concepts: [urban, heat, neighborhoods]
 root_concepts: [urban, heat]
 index_roles: [guide, root-concept]

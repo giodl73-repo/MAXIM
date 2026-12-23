@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: .proof/backfill/sources/literature/27-serialized-fiction-periodicals.source-record.md
 canonical_path: .proof/backfill/sources/literature/27-serialized-fiction-periodicals.source-record.md
-backsource_ids: []
+backsource_ids: [git-history:literature:27-serialized-fiction-periodicals]
 concepts: [serialized, fiction, periodicals]
 root_concepts: [serialized, fiction]
 index_roles: [source-map]
@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `1` markdown tables, `0` visual/block candidates |
-| Git provenance | pending |
+| Git provenance | `d9f631c15`, `316cb84fe` |
 
 ## Custody note
 

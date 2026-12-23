@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: religious-studies/12-HINDU-TRADITIONS.md
 canonical_path: religious-studies/12-HINDU-TRADITIONS.md
-backsource_ids: [proof-backfill:religious-studies:12-hindu-traditions]
+backsource_ids: [proof-backfill:religious-studies:12-hindu-traditions, git-history:religious-studies:12-hindu-traditions]
 concepts: [hindu, traditions]
 root_concepts: [hindu, traditions]
 index_roles: [guide, root-concept]

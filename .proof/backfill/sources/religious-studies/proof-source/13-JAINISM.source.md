@@ -18,7 +18,7 @@ status: in-review
 source_custody: partial
 current_path: religious-studies/13-JAINISM.md
 canonical_path: religious-studies/13-JAINISM.md
-backsource_ids: [proof-backfill:religious-studies:13-jainism]
+backsource_ids: [proof-backfill:religious-studies:13-jainism, git-history:religious-studies:13-jainism]
 concepts: [jainism]
 root_concepts: [jainism]
 index_roles: [guide, root-concept]
@@ -64,3 +64,13 @@ See also [the Dharmic traditions survey](02-DHARMIC.md).
 - For a claim about liberation, trace the relation between soul, karma, and conduct.
 - For a claim about a vow, identify the role of the person taking it.
 - For a description of ritual or ascetic life, identify the community and setting.
+
+[Jain Manuscript Libraries and Patronage](65-JAIN-MANUSCRIPT-LIBRARIES-PATRONAGE.md) follows a book from commission and copying to repository and catalog.
+
+See also [Jain Fasting and Lay Observance](120-JAIN-FASTING-LAY-OBSERVANCE.md).
+
+See also [Truthfulness in Jain ethics](TRUTHFULNESS-IN-JAIN-ETHICS.md).
+
+## Related practices and observances
+
+- [Jain lay vows](JAIN-LAY-VOWS.md)

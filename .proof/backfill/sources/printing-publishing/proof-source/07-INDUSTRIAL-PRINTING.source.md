@@ -453,3 +453,9 @@ DESKTOP PUBLISHING ERA (1985+):
 **"The Wapping dispute was about printing technology."** It was about union power, not technology. Murdoch's new Wapping plant had been secretly equipped and staffed while negotiations continued. The technology (ATEX computerized composition) was already in use elsewhere. The dispute was about whether the printing unions could maintain exclusive control over the new technology's operation.
 
 **"CMYK mixing produces all colors."** CMYK is a subtractive color model that approximates a large but not complete color gamut. Rich blacks require all four colors. Spot colors (Pantone) are pre-mixed inks for colors outside CMYK gamut. High-end printing adds 5th and 6th color stations. The CMYK approximation is why printed color never exactly matches screen color (which is additive RGB).
+
+## From printed sheet to bound book
+
+- [Imposition and the order of printed gatherings](IMPOSITION-AND-THE-ORDER-OF-PRINTED-GATHERINGS.md)
+- [Sewn sections and adhesive bookbindings](SEWN-SECTIONS-AND-ADHESIVE-BOOKBINDINGS.md)
+- [How folding a sheet determines a book’s format](HOW-FOLDING-A-SHEET-DETERMINES-A-BOOKS-FORMAT.md)

@@ -18,7 +18,7 @@ status: in-review
 source_custody: partial
 current_path: economics/10-COOPERATIVES-MUTUALS.md
 canonical_path: economics/10-COOPERATIVES-MUTUALS.md
-backsource_ids: [proof-backfill:economics:10-cooperatives-mutuals]
+backsource_ids: [proof-backfill:economics:10-cooperatives-mutuals, git-history:economics:10-cooperatives-mutuals]
 concepts: [cooperatives, mutuals]
 root_concepts: [cooperatives, mutuals]
 index_roles: [guide, root-concept]
@@ -60,3 +60,7 @@ See also [insurance and risk pooling](../finance/05-INSURANCE-RISK-POOLING.md).
 - Identify the member class and its voting rights.
 - Trace the service that the organization supplies to members.
 - Compare how reserves, surpluses, and losses are handled under its actual rules.
+
+## Further reading in MAXIM
+
+- [Mutual Credit and Community Lending Institutions](14-MUTUAL-CREDIT-COMMUNITY-LENDING.md)

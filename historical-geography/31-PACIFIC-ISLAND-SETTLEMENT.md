@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: historical-geography/31-PACIFIC-ISLAND-SETTLEMENT.md
 canonical_path: historical-geography/31-PACIFIC-ISLAND-SETTLEMENT.md
-backsource_ids: [proof-backfill:historical-geography:31-pacific-island-settlement]
+backsource_ids: [proof-backfill:historical-geography:31-pacific-island-settlement, git-history:historical-geography:31-pacific-island-settlement]
 concepts: [pacific, island, settlement]
 root_concepts: [pacific, island]
 index_roles: [guide, root-concept]

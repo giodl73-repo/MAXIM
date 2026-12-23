@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: literature/24-OTTOMAN-TURKISH-LITERARY-TRADITIONS.md
 canonical_path: literature/24-OTTOMAN-TURKISH-LITERARY-TRADITIONS.md
-backsource_ids: [proof-backfill:literature:24-ottoman-turkish-literary-traditions]
+backsource_ids: [proof-backfill:literature:24-ottoman-turkish-literary-traditions, git-history:literature:24-ottoman-turkish-literary-traditions]
 concepts: [ottoman, turkish, literary, traditions]
 root_concepts: [ottoman, turkish]
 index_roles: [guide, root-concept]

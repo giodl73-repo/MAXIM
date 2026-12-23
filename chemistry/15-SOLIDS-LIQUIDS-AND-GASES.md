@@ -1,3 +1,22 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:chemistry:solids-liquids-and-gases
+kind: guide
+module: chemistry
+section: chemistry
+title: Solids, liquids, and gases
+status: source-custody
+source_custody: partial
+current_path: chemistry/15-SOLIDS-LIQUIDS-AND-GASES.md
+canonical_path: chemistry/15-SOLIDS-LIQUIDS-AND-GASES.md
+backsource_ids: [proof-backfill:chemistry:15-solids-liquids-and-gases, git-history:chemistry:15-solids-liquids-and-gases]
+concepts: [solids, liquids, and, gases]
+root_concepts: [solids, liquids]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
+---
 # Solids, liquids, and gases
 
 Ice, liquid water, and water vapour contain the same kind of molecule. Their shapes and volumes differ because the molecules are arranged differently and have different freedom to move. [@r42MatterPhases] [@r42Compressibility]

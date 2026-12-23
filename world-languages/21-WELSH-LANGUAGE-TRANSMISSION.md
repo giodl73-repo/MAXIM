@@ -9,6 +9,13 @@ status: in-review
 source_custody: partial
 current_path: world-languages/21-WELSH-LANGUAGE-TRANSMISSION.md
 canonical_path: world-languages/21-WELSH-LANGUAGE-TRANSMISSION.md
+backsource_ids: [proof-backfill:world-languages:21-welsh-language-transmission, git-history:world-languages:21-welsh-language-transmission]
+concepts: [welsh, language, transmission]
+root_concepts: [welsh, language]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
 ---
 # 21 — Welsh Language Transmission in Schools and Homes
 

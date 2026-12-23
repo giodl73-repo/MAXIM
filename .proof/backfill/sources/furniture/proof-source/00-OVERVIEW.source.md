@@ -318,3 +318,7 @@ The best furniture designers are systems thinkers: hold material constraints, bo
 **Modernism is not "modern"**: In furniture, "Modern" (capital M) means the Bauhaus/Le Corbusier/Eames tradition of machine aesthetics and truth-to-materials, roughly 1920–1970. A piece made last year in classical style is contemporary but not Modern.
 
 **Mid-Century Modern is a retronym**: The designers of the 1950s–60s didn't call it that. The label became popular in the 1980s–90s as collectors and antique dealers needed a handle for the period's pieces.
+
+## Identifying furniture in collections
+
+- [Furnishing the Powel House period room](FURNISHING-THE-POWEL-HOUSE-PERIOD-ROOM.md)

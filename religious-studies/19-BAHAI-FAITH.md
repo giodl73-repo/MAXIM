@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: religious-studies/19-BAHAI-FAITH.md
 canonical_path: religious-studies/19-BAHAI-FAITH.md
-backsource_ids: [proof-backfill:religious-studies:19-bahai-faith]
+backsource_ids: [proof-backfill:religious-studies:19-bahai-faith, git-history:religious-studies:19-bahai-faith]
 concepts: [bahai, faith]
 root_concepts: [bahai, faith]
 index_roles: [guide, root-concept]

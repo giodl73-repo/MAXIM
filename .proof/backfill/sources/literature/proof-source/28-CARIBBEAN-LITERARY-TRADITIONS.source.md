@@ -18,7 +18,7 @@ status: in-review
 source_custody: partial
 current_path: literature/28-CARIBBEAN-LITERARY-TRADITIONS.md
 canonical_path: literature/28-CARIBBEAN-LITERARY-TRADITIONS.md
-backsource_ids: [proof-backfill:literature:28-caribbean-literary-traditions]
+backsource_ids: [proof-backfill:literature:28-caribbean-literary-traditions, git-history:literature:28-caribbean-literary-traditions]
 concepts: [caribbean, literary, traditions]
 root_concepts: [caribbean, literary]
 index_roles: [guide, root-concept]
@@ -59,3 +59,7 @@ See also [Spanish American literary traditions](15-SPANISH-AMERICAN-LITERARY-TRA
 - Identify the voice, language, and geographic reference in the passage.
 - Compare the roles of migration, return, and place across texts.
 - Check how performance and translation alter access to the work.
+
+## Related language reference articles
+
+- [A shared boat in Ana Lydia Vega’s Encancaranublado](A-SHARED-BOAT-IN-ANA-LYDIA-VEGAS-ENCANCARANUBLADO.md)

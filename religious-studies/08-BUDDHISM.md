@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: religious-studies/08-BUDDHISM.md
 canonical_path: religious-studies/08-BUDDHISM.md
-backsource_ids: [proof-backfill:religious-studies:08-buddhism]
+backsource_ids: [proof-backfill:religious-studies:08-buddhism, git-history:religious-studies:08-buddhism]
 concepts: [buddhism]
 root_concepts: [buddhism]
 index_roles: [guide, root-concept]

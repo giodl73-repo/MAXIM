@@ -9,6 +9,13 @@ status: in-review
 source_custody: partial
 current_path: world-languages/52-SINHALA-DIGLOSSIA-WRITTEN-CONVENTIONS.md
 canonical_path: world-languages/52-SINHALA-DIGLOSSIA-WRITTEN-CONVENTIONS.md
+backsource_ids: [proof-backfill:world-languages:52-sinhala-diglossia-written-conventions, git-history:world-languages:52-sinhala-diglossia-written-conventions]
+concepts: [sinhala, diglossia, written, conventions]
+root_concepts: [sinhala, diglossia]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
 ---
 # 52 — Sinhala Diglossia and Written Conventions
 

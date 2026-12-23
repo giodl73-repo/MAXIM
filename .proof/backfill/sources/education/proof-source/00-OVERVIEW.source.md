@@ -247,3 +247,98 @@ Constructivism (Piaget, Vygotsky) says learners build knowledge through active e
 
 **Assessment Drives Learning (Goodhart's Law)**
 What gets measured gets managed. High-stakes standardized testing creates incentives to teach to the test, narrow the curriculum, and exclude difficult-to-test competencies (creativity, collaboration, civic participation). Assessment design is not neutral -- it shapes what education produces.
+
+
+## Further reading in MAXIM
+
+- [Apprenticeship Systems and Qualifications](11-APPRENTICESHIP-SYSTEMS-QUALIFICATIONS.md)
+
+See also [Teacher Induction and Mentorship](19-TEACHER-INDUCTION-MENTORSHIP.md).
+
+See also [Prior Learning Assessment in Higher Education](20-PRIOR-LEARNING-ASSESSMENT.md).
+
+See also [School Attendance Registers as Historical Evidence](22-SCHOOL-ATTENDANCE-REGISTERS-EVIDENCE.md).
+
+See also [Curricular Tracking and Course Placement](23-CURRICULAR-TRACKING-COURSE-PLACEMENT.md).
+
+See also [Trade Schools and Apprenticeship Articulation](24-TRADE-SCHOOLS-APPRENTICESHIP.md).
+
+See also [School Inspection and Improvement Plans](25-SCHOOL-INSPECTION-IMPROVEMENT.md).
+
+See also [Adult Literacy Instruction and Placement](26-ADULT-LITERACY-PLACEMENT.md).
+
+See also [Special Education Eligibility and Placement](27-SPECIAL-EDUCATION-ELIGIBILITY-PLACEMENT.md).
+
+See also [Community College Transfer Agreements](30-COMMUNITY-COLLEGE-TRANSFER-AGREEMENTS.md).
+
+See also [Rural Multigrade Schools and Escuela Nueva](RURAL-MULTIGRADE-SCHOOLS-AND-ESCUELA-NUEVA.md).
+
+See also [School Textbook Adoption](SCHOOL-TEXTBOOK-ADOPTION.md).
+
+See also [Adult Education Evening Institutes](ADULT-EDUCATION-EVENING-INSTITUTES.md).
+
+See also [Education systems and pathways](34-EDUCATION-SYSTEMS-AND-PATHWAYS.md).
+
+See also [Compulsory schooling](33-COMPULSORY-SCHOOLING.md).
+
+See also [School funding sources](37-SCHOOL-FUNDING-SOURCES.md).
+
+See also [Higher education qualification levels](35-HIGHER-EDUCATION-QUALIFICATION-LEVELS.md).
+
+See also [Noncredit workforce education at community colleges](36-NONCREDIT-WORKFORCE-EDUCATION-AT-COMMUNITY-COLLEGES.md).
+
+See also [Apprenticeship agreements](32-APPRENTICESHIP-AGREEMENTS.md).
+
+See also [Vocational education](38-VOCATIONAL-EDUCATION.md).
+
+See also [Adult education](39-ADULT-EDUCATION.md).
+
+See also [Early childhood education](40-EARLY-CHILDHOOD-EDUCATION.md).
+
+See also [Special education](41-SPECIAL-EDUCATION.md).
+
+See also [Educational acceleration](42-EDUCATIONAL-ACCELERATION.md).
+
+See also [School accountability](43-SCHOOL-ACCOUNTABILITY.md).
+
+See also [Inclusive education](INCLUSIVE-EDUCATION.md).
+
+See also [Literacy and schooling](LITERACY-AND-SCHOOLING.md).
+
+See also [Curriculum in policy and practice](CURRICULUM-IN-POLICY-AND-PRACTICE.md).
+
+See also [Evidence and inference in educational assessment](EVIDENCE-AND-INFERENCE-IN-EDUCATIONAL-ASSESSMENT.md).
+
+See also [Educational attainment](EDUCATIONAL-ATTAINMENT.md).
+
+See also [Finland's comprehensive school reform](FINLANDS-COMPREHENSIVE-SCHOOL-REFORM.md).
+
+See also [School health services](../public-health/SCHOOL-HEALTH-SERVICES.md).
+
+See also [Educational credentials and labor markets](EDUCATIONAL-CREDENTIALS-AND-LABOR-MARKETS.md).
+
+## Related education policies and practices
+
+- [School admissions lotteries](SCHOOL-ADMISSIONS-LOTTERIES.md)
+- [Student mobility across districts](STUDENT-MOBILITY-ACROSS-DISTRICTS.md)
+- [School library collection policies](SCHOOL-LIBRARY-COLLECTION-POLICIES.md)
+- [Multilingual report cards](MULTILINGUAL-REPORT-CARDS.md)
+- [Dual enrollment between schools and colleges](DUAL-ENROLLMENT-BETWEEN-SCHOOLS-AND-COLLEGES.md)
+
+## Related readings
+
+- [Adult Literacy Classes and Local Language Choice](ADULT-LITERACY-CLASSES-AND-LOCAL-LANGUAGE-CHOICE.md)
+- [Community Learning Centers and Program Access](COMMUNITY-LEARNING-CENTERS-AND-PROGRAM-ACCESS.md)
+- [Recognizing Skills in Nonformal Adult Education](RECOGNIZING-SKILLS-IN-NONFORMAL-ADULT-EDUCATION.md)
+- [Paid Educational Leave and Adult Basic Education](PAID-EDUCATIONAL-LEAVE-AND-ADULT-BASIC-EDUCATION.md)
+- [Library Partnerships in Adult Literacy Delivery](LIBRARY-PARTNERSHIPS-IN-ADULT-LITERACY-DELIVERY.md)
+- [Articulation Agreements and Credit Transfer](ARTICULATION-AGREEMENTS-AND-CREDIT-TRANSFER.md)
+- [Institutional and Programmatic Accreditation](INSTITUTIONAL-AND-PROGRAMMATIC-ACCREDITATION.md)
+- [CUNY Placement into Introductory College Courses](CUNY-PLACEMENT-INTO-INTRODUCTORY-COLLEGE-COURSES.md)
+- [Stackable Credentials in Community Colleges](STACKABLE-CREDENTIALS-IN-COMMUNITY-COLLEGES.md)
+- [Academic Advising Before Major Declaration](ACADEMIC-ADVISING-BEFORE-MAJOR-DECLARATION.md)
+- [ACE Recommendations and Credit for Prior Learning](ACE-RECOMMENDATIONS-AND-CREDIT-FOR-PRIOR-LEARNING.md)
+- [Student Course Load and Degree Progress](STUDENT-COURSE-LOAD-AND-DEGREE-PROGRESS.md)
+- [Institutional Research and Cohort Retention](INSTITUTIONAL-RESEARCH-AND-COHORT-RETENTION.md)
+- [California General Education Transfer Certification](CALIFORNIA-GENERAL-EDUCATION-TRANSFER-CERTIFICATION.md)
+- [Competency-Based Assessment in Degree Programs](COMPETENCY-BASED-ASSESSMENT-IN-DEGREE-PROGRAMS.md)

@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: philosophy/19-EPICUREAN-ARGUMENTS-ABOUT-DEATH.md
 canonical_path: philosophy/19-EPICUREAN-ARGUMENTS-ABOUT-DEATH.md
-backsource_ids: [proof-backfill:philosophy:19-epicurean-arguments-about-death]
+backsource_ids: [proof-backfill:philosophy:19-epicurean-arguments-about-death, git-history:philosophy:19-epicurean-arguments-about-death]
 concepts: [epicurean, arguments, about, death]
 root_concepts: [epicurean, arguments]
 index_roles: [guide, root-concept]

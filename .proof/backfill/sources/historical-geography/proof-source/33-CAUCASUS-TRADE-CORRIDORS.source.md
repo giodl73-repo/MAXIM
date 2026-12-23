@@ -18,7 +18,7 @@ status: in-review
 source_custody: partial
 current_path: historical-geography/33-CAUCASUS-TRADE-CORRIDORS.md
 canonical_path: historical-geography/33-CAUCASUS-TRADE-CORRIDORS.md
-backsource_ids: [proof-backfill:historical-geography:33-caucasus-trade-corridors]
+backsource_ids: [proof-backfill:historical-geography:33-caucasus-trade-corridors, git-history:historical-geography:33-caucasus-trade-corridors]
 concepts: [caucasus, trade, corridors]
 root_concepts: [caucasus, trade]
 index_roles: [guide, root-concept]
@@ -62,3 +62,10 @@ See also [maritime commercial networks](28-MARITIME-SOUTHEAST-ASIAN-TRADE.md) fo
 - Look for separate evidence before naming major markets or trade goods.
 
 See also [Central Asian Oasis Settlements](36-CENTRAL-ASIAN-OASES.md).
+
+
+## Further reading in MAXIM
+
+- [Armenian Diaspora Settlements and Merchant Colonies](75-ARMENIAN-DIASPORA-MERCHANT-COLONIES.md)
+
+See also [Road Stations on the Georgian Military Road](ROAD-STATIONS-ON-THE-GEORGIAN-MILITARY-ROAD.md).

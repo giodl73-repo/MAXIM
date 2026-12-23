@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: .proof/backfill/sources/historical-geography/22-philippine-archipelago.source-record.md
 canonical_path: .proof/backfill/sources/historical-geography/22-philippine-archipelago.source-record.md
-backsource_ids: []
+backsource_ids: [git-history:historical-geography:22-philippine-archipelago]
 concepts: [philippine, archipelago]
 root_concepts: [philippine, archipelago]
 index_roles: [source-map]
@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `1` markdown tables, `0` visual/block candidates |
-| Git provenance | pending |
+| Git provenance | `b9bf5489c`, `316cb84fe` |
 
 ## Custody note
 

@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: historical-geography/41-RURAL-DEPOPULATION-SERVICE-ACCESS.md
 canonical_path: historical-geography/41-RURAL-DEPOPULATION-SERVICE-ACCESS.md
-backsource_ids: [proof-backfill:historical-geography:41-rural-depopulation-service-access]
+backsource_ids: [proof-backfill:historical-geography:41-rural-depopulation-service-access, git-history:historical-geography:41-rural-depopulation-service-access]
 concepts: [rural, depopulation, service, access]
 root_concepts: [rural, depopulation]
 index_roles: [guide, root-concept]

@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: philosophy/08-POLITICAL-PHILOSOPHY.md
 canonical_path: philosophy/08-POLITICAL-PHILOSOPHY.md
-backsource_ids: [proof-backfill:philosophy:08-political-philosophy]
+backsource_ids: [proof-backfill:philosophy:08-political-philosophy, git-history:philosophy:08-political-philosophy]
 concepts: [political, philosophy]
 root_concepts: [political, philosophy]
 index_roles: [guide, root-concept]

@@ -18,7 +18,7 @@ status: in-review
 source_custody: partial
 current_path: religious-studies/12-HINDU-TRADITIONS.md
 canonical_path: religious-studies/12-HINDU-TRADITIONS.md
-backsource_ids: [proof-backfill:religious-studies:12-hindu-traditions]
+backsource_ids: [proof-backfill:religious-studies:12-hindu-traditions, git-history:religious-studies:12-hindu-traditions]
 concepts: [hindu, traditions]
 root_concepts: [hindu, traditions]
 index_roles: [guide, root-concept]
@@ -65,3 +65,25 @@ Consider a diaspora temple used by families with different regional languages an
 | Which textual argument is at issue? | Text, commentary, and the school interpreting it |
 | How is devotion practiced? | A named community’s songs, festivals, and worship |
 | How did a temple’s arrangements develop? | Its membership, founding records, and local setting |
+
+
+## Further reading in MAXIM
+
+- [Hindu Temple Endowments and Worship in South India](60-SOUTH-INDIAN-TEMPLE-ENDOWMENTS.md)
+
+- [Vaishnava Traditions and the Practice of Devotion](61-VAISHNAVA-DEVOTIONAL-PRACTICE.md)
+
+- [Shaiva Traditions and Temple Ritual](62-SHAIVA-TEMPLE-RITUAL.md)
+
+- [Shakta Traditions and Goddess Festivals](63-SHAKTA-TRADITIONS-GODDESS-FESTIVALS.md)
+
+[The Bhagavad Gita and Its Commentarial Traditions](64-BHAGAVAD-GITA-COMMENTARIAL-TRADITIONS.md) compares readings of Krishna’s instruction on action and its fruits.
+
+See also [Bhakti](BHAKTI.md).
+
+## Related practices and observances
+
+- [Hindu household worship](HINDU-HOUSEHOLD-WORSHIP.md)
+- [Hindu life-cycle rites](HINDU-LIFE-CYCLE-RITES.md)
+- [Hindu festival calendars across regions](HINDU-FESTIVAL-CALENDARS-ACROSS-REGIONS.md)
+- [Hindu temple processions](HINDU-TEMPLE-PROCESSIONS.md)

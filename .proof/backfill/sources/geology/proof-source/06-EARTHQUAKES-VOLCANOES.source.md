@@ -289,3 +289,7 @@ tsunamis
 **Lahar vs lava flow** — Lahars are cold mudflows (rainwater + ash). They travel far, fast, and can happen long after eruption ends (rain remobilizes ash deposits). Lava is molten rock. Lahars historically kill more people (Nevado del Ruiz 1985: 23,000 dead from lahar, not lava).
 
 **Tsunami from earthquake** — Not all earthquakes cause tsunamis. Tsunamis require: large Mw (≥7.5 typically), shallow focal depth (<50 km), significant seafloor displacement (vertical), ocean above. Strike-slip faults produce little vertical displacement → minimal tsunami. Reverse/thrust faults (Sumatra 2004, M9.1) → catastrophic tsunamis.
+
+## Related field evidence and processes
+
+- [Fault scarps and landform interpretation](FAULT-SCARPS-AND-LANDFORM-INTERPRETATION.md)

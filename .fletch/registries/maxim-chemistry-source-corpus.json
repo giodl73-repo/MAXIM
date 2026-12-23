@@ -132,6 +132,46 @@
             "guide": "chemistry/11-MEASUREMENT-AND-SAFETY.md",
             "custody": "partial"
           }
+        },
+        {
+          "to": "maxim.chemistry.chemical-activity-solutions.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "chemistry",
+            "guide": "chemistry/12-CHEMICAL-ACTIVITY-SOLUTIONS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.chemistry.solids-liquids-and-gases.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "chemistry",
+            "guide": "chemistry/15-SOLIDS-LIQUIDS-AND-GASES.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.chemistry.chemical-equilibrium.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "chemistry",
+            "guide": "chemistry/17-CHEMICAL-EQUILIBRIUM.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.chemistry.laboratory-blanks-in-water-analysis.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "chemistry",
+            "guide": "chemistry/20-LABORATORY-BLANKS-IN-WATER-ANALYSIS.md",
+            "custody": "partial"
+          }
         }
       ],
       "format": {
@@ -2806,6 +2846,890 @@
         "source_repo": "MAXIM",
         "module": "chemistry",
         "guide": "chemistry/11-MEASUREMENT-AND-SAFETY.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.chemistry.chemical-activity-solutions.view",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".mdcrop/views/maxim-chemistry-chemical-activity-solutions.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.chemistry.chemical-activity-solutions.proof-source",
+          "kind": "derived-from",
+          "label": "View over canonical guide source",
+          "metadata": {
+            "module": "chemistry",
+            "guide": "chemistry/12-CHEMICAL-ACTIVITY-SOLUTIONS.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "mdcrop.view.v1",
+        "record_shape": "view-recipe",
+        "preferred_local": ".mdcrop/views/maxim-chemistry-chemical-activity-solutions.json"
+      },
+      "tags": [
+        "source-corpus",
+        "mdcrop",
+        "view",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "chemistry",
+        "guide": "chemistry/12-CHEMICAL-ACTIVITY-SOLUTIONS.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.chemistry.chemical-activity-solutions.mdport",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".mdport/packs/maxim-chemistry-chemical-activity-solutions.mdport.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.chemistry.chemical-activity-solutions.proof-source",
+          "kind": "derived-from",
+          "label": "Full guide PROOF publication",
+          "metadata": {
+            "module": "chemistry",
+            "guide": "chemistry/12-CHEMICAL-ACTIVITY-SOLUTIONS.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "mdport.v1",
+        "record_shape": "document",
+        "preferred_local": ".mdport/packs/maxim-chemistry-chemical-activity-solutions.mdport.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "mdport",
+        "full-guide",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "chemistry",
+        "guide": "chemistry/12-CHEMICAL-ACTIVITY-SOLUTIONS.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.chemistry.chemical-activity-solutions.proof-source",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/chemistry/proof-source/12-CHEMICAL-ACTIVITY-SOLUTIONS.source.md"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.chemistry.chemical-activity-solutions.view",
+          "kind": "derived-from",
+          "label": "Literal PROOF source for guide view",
+          "metadata": {
+            "module": "chemistry",
+            "guide": "chemistry/12-CHEMICAL-ACTIVITY-SOLUTIONS.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "text/markdown",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.source.literal_markdown.v1",
+        "record_shape": "literal-source",
+        "preferred_local": ".proof/backfill/sources/chemistry/proof-source/12-CHEMICAL-ACTIVITY-SOLUTIONS.source.md"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "source",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "chemistry",
+        "guide": "chemistry/12-CHEMICAL-ACTIVITY-SOLUTIONS.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.chemistry.chemical-activity-solutions.tables",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/chemistry/proof-source/12-CHEMICAL-ACTIVITY-SOLUTIONS.tables.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.chemistry.chemical-activity-solutions.proof-source",
+          "kind": "derived-from",
+          "label": "PROOF markdown table sidecar",
+          "metadata": {
+            "module": "chemistry",
+            "guide": "chemistry/12-CHEMICAL-ACTIVITY-SOLUTIONS.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.backfill.tables.v1",
+        "record_shape": "table-sidecar",
+        "preferred_local": ".proof/backfill/sources/chemistry/proof-source/12-CHEMICAL-ACTIVITY-SOLUTIONS.tables.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "tables",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "chemistry",
+        "guide": "chemistry/12-CHEMICAL-ACTIVITY-SOLUTIONS.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.chemistry.chemical-activity-solutions.blocks",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/chemistry/proof-source/12-CHEMICAL-ACTIVITY-SOLUTIONS.blocks.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.chemistry.chemical-activity-solutions.proof-source",
+          "kind": "derived-from",
+          "label": "PROOF structured block sidecar",
+          "metadata": {
+            "module": "chemistry",
+            "guide": "chemistry/12-CHEMICAL-ACTIVITY-SOLUTIONS.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.backfill.blocks.v1",
+        "record_shape": "structured-block-sidecar",
+        "preferred_local": ".proof/backfill/sources/chemistry/proof-source/12-CHEMICAL-ACTIVITY-SOLUTIONS.blocks.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "blocks",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "chemistry",
+        "guide": "chemistry/12-CHEMICAL-ACTIVITY-SOLUTIONS.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.chemistry.solids-liquids-and-gases.view",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".mdcrop/views/maxim-chemistry-solids-liquids-and-gases.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.chemistry.solids-liquids-and-gases.proof-source",
+          "kind": "derived-from",
+          "label": "View over canonical guide source",
+          "metadata": {
+            "module": "chemistry",
+            "guide": "chemistry/15-SOLIDS-LIQUIDS-AND-GASES.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "mdcrop.view.v1",
+        "record_shape": "view-recipe",
+        "preferred_local": ".mdcrop/views/maxim-chemistry-solids-liquids-and-gases.json"
+      },
+      "tags": [
+        "source-corpus",
+        "mdcrop",
+        "view",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "chemistry",
+        "guide": "chemistry/15-SOLIDS-LIQUIDS-AND-GASES.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.chemistry.solids-liquids-and-gases.mdport",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".mdport/packs/maxim-chemistry-solids-liquids-and-gases.mdport.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.chemistry.solids-liquids-and-gases.proof-source",
+          "kind": "derived-from",
+          "label": "Full guide PROOF publication",
+          "metadata": {
+            "module": "chemistry",
+            "guide": "chemistry/15-SOLIDS-LIQUIDS-AND-GASES.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "mdport.v1",
+        "record_shape": "document",
+        "preferred_local": ".mdport/packs/maxim-chemistry-solids-liquids-and-gases.mdport.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "mdport",
+        "full-guide",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "chemistry",
+        "guide": "chemistry/15-SOLIDS-LIQUIDS-AND-GASES.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.chemistry.solids-liquids-and-gases.proof-source",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/chemistry/proof-source/15-SOLIDS-LIQUIDS-AND-GASES.source.md"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.chemistry.solids-liquids-and-gases.view",
+          "kind": "derived-from",
+          "label": "Literal PROOF source for guide view",
+          "metadata": {
+            "module": "chemistry",
+            "guide": "chemistry/15-SOLIDS-LIQUIDS-AND-GASES.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "text/markdown",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.source.literal_markdown.v1",
+        "record_shape": "literal-source",
+        "preferred_local": ".proof/backfill/sources/chemistry/proof-source/15-SOLIDS-LIQUIDS-AND-GASES.source.md"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "source",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "chemistry",
+        "guide": "chemistry/15-SOLIDS-LIQUIDS-AND-GASES.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.chemistry.solids-liquids-and-gases.tables",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/chemistry/proof-source/15-SOLIDS-LIQUIDS-AND-GASES.tables.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.chemistry.solids-liquids-and-gases.proof-source",
+          "kind": "derived-from",
+          "label": "PROOF markdown table sidecar",
+          "metadata": {
+            "module": "chemistry",
+            "guide": "chemistry/15-SOLIDS-LIQUIDS-AND-GASES.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.backfill.tables.v1",
+        "record_shape": "table-sidecar",
+        "preferred_local": ".proof/backfill/sources/chemistry/proof-source/15-SOLIDS-LIQUIDS-AND-GASES.tables.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "tables",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "chemistry",
+        "guide": "chemistry/15-SOLIDS-LIQUIDS-AND-GASES.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.chemistry.solids-liquids-and-gases.blocks",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/chemistry/proof-source/15-SOLIDS-LIQUIDS-AND-GASES.blocks.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.chemistry.solids-liquids-and-gases.proof-source",
+          "kind": "derived-from",
+          "label": "PROOF structured block sidecar",
+          "metadata": {
+            "module": "chemistry",
+            "guide": "chemistry/15-SOLIDS-LIQUIDS-AND-GASES.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.backfill.blocks.v1",
+        "record_shape": "structured-block-sidecar",
+        "preferred_local": ".proof/backfill/sources/chemistry/proof-source/15-SOLIDS-LIQUIDS-AND-GASES.blocks.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "blocks",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "chemistry",
+        "guide": "chemistry/15-SOLIDS-LIQUIDS-AND-GASES.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.chemistry.chemical-equilibrium.view",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".mdcrop/views/maxim-chemistry-chemical-equilibrium.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.chemistry.chemical-equilibrium.proof-source",
+          "kind": "derived-from",
+          "label": "View over canonical guide source",
+          "metadata": {
+            "module": "chemistry",
+            "guide": "chemistry/17-CHEMICAL-EQUILIBRIUM.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "mdcrop.view.v1",
+        "record_shape": "view-recipe",
+        "preferred_local": ".mdcrop/views/maxim-chemistry-chemical-equilibrium.json"
+      },
+      "tags": [
+        "source-corpus",
+        "mdcrop",
+        "view",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "chemistry",
+        "guide": "chemistry/17-CHEMICAL-EQUILIBRIUM.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.chemistry.chemical-equilibrium.mdport",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".mdport/packs/maxim-chemistry-chemical-equilibrium.mdport.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.chemistry.chemical-equilibrium.proof-source",
+          "kind": "derived-from",
+          "label": "Full guide PROOF publication",
+          "metadata": {
+            "module": "chemistry",
+            "guide": "chemistry/17-CHEMICAL-EQUILIBRIUM.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "mdport.v1",
+        "record_shape": "document",
+        "preferred_local": ".mdport/packs/maxim-chemistry-chemical-equilibrium.mdport.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "mdport",
+        "full-guide",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "chemistry",
+        "guide": "chemistry/17-CHEMICAL-EQUILIBRIUM.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.chemistry.chemical-equilibrium.proof-source",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/chemistry/proof-source/17-CHEMICAL-EQUILIBRIUM.source.md"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.chemistry.chemical-equilibrium.view",
+          "kind": "derived-from",
+          "label": "Literal PROOF source for guide view",
+          "metadata": {
+            "module": "chemistry",
+            "guide": "chemistry/17-CHEMICAL-EQUILIBRIUM.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "text/markdown",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.source.literal_markdown.v1",
+        "record_shape": "literal-source",
+        "preferred_local": ".proof/backfill/sources/chemistry/proof-source/17-CHEMICAL-EQUILIBRIUM.source.md"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "source",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "chemistry",
+        "guide": "chemistry/17-CHEMICAL-EQUILIBRIUM.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.chemistry.chemical-equilibrium.tables",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/chemistry/proof-source/17-CHEMICAL-EQUILIBRIUM.tables.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.chemistry.chemical-equilibrium.proof-source",
+          "kind": "derived-from",
+          "label": "PROOF markdown table sidecar",
+          "metadata": {
+            "module": "chemistry",
+            "guide": "chemistry/17-CHEMICAL-EQUILIBRIUM.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.backfill.tables.v1",
+        "record_shape": "table-sidecar",
+        "preferred_local": ".proof/backfill/sources/chemistry/proof-source/17-CHEMICAL-EQUILIBRIUM.tables.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "tables",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "chemistry",
+        "guide": "chemistry/17-CHEMICAL-EQUILIBRIUM.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.chemistry.chemical-equilibrium.blocks",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/chemistry/proof-source/17-CHEMICAL-EQUILIBRIUM.blocks.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.chemistry.chemical-equilibrium.proof-source",
+          "kind": "derived-from",
+          "label": "PROOF structured block sidecar",
+          "metadata": {
+            "module": "chemistry",
+            "guide": "chemistry/17-CHEMICAL-EQUILIBRIUM.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.backfill.blocks.v1",
+        "record_shape": "structured-block-sidecar",
+        "preferred_local": ".proof/backfill/sources/chemistry/proof-source/17-CHEMICAL-EQUILIBRIUM.blocks.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "blocks",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "chemistry",
+        "guide": "chemistry/17-CHEMICAL-EQUILIBRIUM.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.chemistry.laboratory-blanks-in-water-analysis.view",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".mdcrop/views/maxim-chemistry-laboratory-blanks-in-water-analysis.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.chemistry.laboratory-blanks-in-water-analysis.proof-source",
+          "kind": "derived-from",
+          "label": "View over canonical guide source",
+          "metadata": {
+            "module": "chemistry",
+            "guide": "chemistry/20-LABORATORY-BLANKS-IN-WATER-ANALYSIS.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "mdcrop.view.v1",
+        "record_shape": "view-recipe",
+        "preferred_local": ".mdcrop/views/maxim-chemistry-laboratory-blanks-in-water-analysis.json"
+      },
+      "tags": [
+        "source-corpus",
+        "mdcrop",
+        "view",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "chemistry",
+        "guide": "chemistry/20-LABORATORY-BLANKS-IN-WATER-ANALYSIS.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.chemistry.laboratory-blanks-in-water-analysis.mdport",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".mdport/packs/maxim-chemistry-laboratory-blanks-in-water-analysis.mdport.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.chemistry.laboratory-blanks-in-water-analysis.proof-source",
+          "kind": "derived-from",
+          "label": "Full guide PROOF publication",
+          "metadata": {
+            "module": "chemistry",
+            "guide": "chemistry/20-LABORATORY-BLANKS-IN-WATER-ANALYSIS.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "mdport.v1",
+        "record_shape": "document",
+        "preferred_local": ".mdport/packs/maxim-chemistry-laboratory-blanks-in-water-analysis.mdport.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "mdport",
+        "full-guide",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "chemistry",
+        "guide": "chemistry/20-LABORATORY-BLANKS-IN-WATER-ANALYSIS.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.chemistry.laboratory-blanks-in-water-analysis.proof-source",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/chemistry/proof-source/20-LABORATORY-BLANKS-IN-WATER-ANALYSIS.source.md"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.chemistry.laboratory-blanks-in-water-analysis.view",
+          "kind": "derived-from",
+          "label": "Literal PROOF source for guide view",
+          "metadata": {
+            "module": "chemistry",
+            "guide": "chemistry/20-LABORATORY-BLANKS-IN-WATER-ANALYSIS.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "text/markdown",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.source.literal_markdown.v1",
+        "record_shape": "literal-source",
+        "preferred_local": ".proof/backfill/sources/chemistry/proof-source/20-LABORATORY-BLANKS-IN-WATER-ANALYSIS.source.md"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "source",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "chemistry",
+        "guide": "chemistry/20-LABORATORY-BLANKS-IN-WATER-ANALYSIS.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.chemistry.laboratory-blanks-in-water-analysis.tables",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/chemistry/proof-source/20-LABORATORY-BLANKS-IN-WATER-ANALYSIS.tables.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.chemistry.laboratory-blanks-in-water-analysis.proof-source",
+          "kind": "derived-from",
+          "label": "PROOF markdown table sidecar",
+          "metadata": {
+            "module": "chemistry",
+            "guide": "chemistry/20-LABORATORY-BLANKS-IN-WATER-ANALYSIS.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.backfill.tables.v1",
+        "record_shape": "table-sidecar",
+        "preferred_local": ".proof/backfill/sources/chemistry/proof-source/20-LABORATORY-BLANKS-IN-WATER-ANALYSIS.tables.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "tables",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "chemistry",
+        "guide": "chemistry/20-LABORATORY-BLANKS-IN-WATER-ANALYSIS.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.chemistry.laboratory-blanks-in-water-analysis.blocks",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/chemistry/proof-source/20-LABORATORY-BLANKS-IN-WATER-ANALYSIS.blocks.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.chemistry.laboratory-blanks-in-water-analysis.proof-source",
+          "kind": "derived-from",
+          "label": "PROOF structured block sidecar",
+          "metadata": {
+            "module": "chemistry",
+            "guide": "chemistry/20-LABORATORY-BLANKS-IN-WATER-ANALYSIS.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.backfill.blocks.v1",
+        "record_shape": "structured-block-sidecar",
+        "preferred_local": ".proof/backfill/sources/chemistry/proof-source/20-LABORATORY-BLANKS-IN-WATER-ANALYSIS.blocks.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "blocks",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "chemistry",
+        "guide": "chemistry/20-LABORATORY-BLANKS-IN-WATER-ANALYSIS.md",
         "publication_state": "partial-source-custody"
       }
     }

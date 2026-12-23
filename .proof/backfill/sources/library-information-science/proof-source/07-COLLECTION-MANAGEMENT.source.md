@@ -283,3 +283,9 @@ Related but weightier. Weeding removes re-acquirable published copies from a lib
 routine. Deaccessioning removes items from an *archive* or special collection, where
 records are unique and often irreplaceable (file 06) — a far more constrained, heavily
 governed decision, because there is no second copy to buy back.
+
+## See also
+
+- [Natural history specimen catalogues](NATURAL-HISTORY-SPECIMEN-CATALOGUES.md)
+- [Museum object numbering](MUSEUM-OBJECT-NUMBERING.md)
+- [Museum condition reports](MUSEUM-CONDITION-REPORTS.md)

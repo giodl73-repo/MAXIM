@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: religious-studies/10-ISLAM.md
 canonical_path: religious-studies/10-ISLAM.md
-backsource_ids: [proof-backfill:religious-studies:10-islam]
+backsource_ids: [proof-backfill:religious-studies:10-islam, git-history:religious-studies:10-islam]
 concepts: [islam]
 root_concepts: [islam]
 index_roles: [guide, root-concept]

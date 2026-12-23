@@ -433,3 +433,13 @@ Unadjusted gap (~20%): women earn ~80 cents per dollar earned by men. Controlled
 
 **Social mobility data can show high mobility AND persistent inequality simultaneously**
 High absolute mobility (everyone does better than their parents in absolute terms) does not imply low inequality or high relative mobility. The US from 1950–1980 had high absolute mobility because the economy grew; relative mobility (reshuffling of rank order) was not higher than Europe.
+
+See also [Occupational prestige](OCCUPATIONAL-PRESTIGE.md).
+
+See also [Ethnic identity and classification](ETHNIC-IDENTITY-AND-CLASSIFICATION.md).
+
+See also [Absolute and relative social mobility](ABSOLUTE-AND-RELATIVE-SOCIAL-MOBILITY.md).
+
+## Related sociological questions
+
+- [Status groups and social closure](STATUS-GROUPS-AND-SOCIAL-CLOSURE.md)

@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: photography/11-STREET-PHOTOGRAPHY-PUBLIC-REALM.md
 canonical_path: photography/11-STREET-PHOTOGRAPHY-PUBLIC-REALM.md
-backsource_ids: [proof-backfill:photography:11-street-photography-public-realm]
+backsource_ids: [proof-backfill:photography:11-street-photography-public-realm, git-history:photography:11-street-photography-public-realm]
 concepts: [street, photography, public, realm]
 root_concepts: [street, photography]
 index_roles: [guide, root-concept]

@@ -9,6 +9,13 @@ status: in-review
 source_custody: partial
 current_path: historical-geography/55-MAGHREB-COASTAL-MEDINAS.md
 canonical_path: historical-geography/55-MAGHREB-COASTAL-MEDINAS.md
+backsource_ids: [proof-backfill:historical-geography:55-maghreb-coastal-medinas, git-history:historical-geography:55-maghreb-coastal-medinas]
+concepts: [maghreb, coastal, medinas]
+root_concepts: [maghreb, coastal]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
 ---
 # 55 — The Maghreb's Coastal Medinas and Hinterlands
 

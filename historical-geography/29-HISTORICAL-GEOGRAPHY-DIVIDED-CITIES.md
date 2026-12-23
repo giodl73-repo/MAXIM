@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: historical-geography/29-HISTORICAL-GEOGRAPHY-DIVIDED-CITIES.md
 canonical_path: historical-geography/29-HISTORICAL-GEOGRAPHY-DIVIDED-CITIES.md
-backsource_ids: [proof-backfill:historical-geography:29-historical-geography-divided-cities]
+backsource_ids: [proof-backfill:historical-geography:29-historical-geography-divided-cities, git-history:historical-geography:29-historical-geography-divided-cities]
 concepts: [historical, geography, divided, cities]
 root_concepts: [historical, geography]
 index_roles: [guide, root-concept]

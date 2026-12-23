@@ -492,3 +492,16 @@ Backward design starts with desired outcomes to avoid teaching toward unclear go
 
 **Hidden Curriculum Is Not Optional**
 Every school transmits values through its structure and culture -- the hidden curriculum. Students learn that: punctuality matters, authority should be deferred to, competition is natural, some bodies of knowledge are more valued than others. Ignoring the hidden curriculum doesn't make it go away; it makes it unexamined.
+
+
+## Further reading in MAXIM
+
+- [Language-of-Instruction Policy in Multilingual Schools](15-LANGUAGE-INSTRUCTION-MULTILINGUAL-SCHOOLS.md)
+
+## Related articles
+
+- [Teaching measurement in primary school](TEACHING-MEASUREMENT-IN-PRIMARY-SCHOOL.md)
+
+## Related education policies and practices
+
+- [Curriculum sequencing across grades](CURRICULUM-SEQUENCING-ACROSS-GRADES.md)

@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: finance/05-INSURANCE-RISK-POOLING.md
 canonical_path: finance/05-INSURANCE-RISK-POOLING.md
-backsource_ids: [proof-backfill:finance:05-insurance-risk-pooling]
+backsource_ids: [proof-backfill:finance:05-insurance-risk-pooling, git-history:finance:05-insurance-risk-pooling]
 concepts: [insurance, risk, pooling]
 root_concepts: [insurance, risk]
 index_roles: [guide, root-concept]

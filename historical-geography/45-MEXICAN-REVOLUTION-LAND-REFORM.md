@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: historical-geography/45-MEXICAN-REVOLUTION-LAND-REFORM.md
 canonical_path: historical-geography/45-MEXICAN-REVOLUTION-LAND-REFORM.md
-backsource_ids: [proof-backfill:historical-geography:45-mexican-revolution-land-reform]
+backsource_ids: [proof-backfill:historical-geography:45-mexican-revolution-land-reform, git-history:historical-geography:45-mexican-revolution-land-reform]
 concepts: [mexican, revolution, land, reform]
 root_concepts: [mexican, revolution]
 index_roles: [guide, root-concept]

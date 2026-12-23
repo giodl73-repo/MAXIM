@@ -18,7 +18,7 @@ status: in-review
 source_custody: partial
 current_path: historical-geography/27-GREAT-LAKES-KINGDOMS.md
 canonical_path: historical-geography/27-GREAT-LAKES-KINGDOMS.md
-backsource_ids: [proof-backfill:historical-geography:27-great-lakes-kingdoms]
+backsource_ids: [proof-backfill:historical-geography:27-great-lakes-kingdoms, git-history:historical-geography:27-great-lakes-kingdoms]
 concepts: [great, lakes, kingdoms]
 root_concepts: [great, lakes]
 index_roles: [guide, root-concept]
@@ -60,3 +60,7 @@ See also [African kingdoms and trade](13-AFRICA-KINGDOMS.md).
 - Put each court and settlement in its lake and river setting.
 - Give each claim about authority a time period.
 - Compare material, linguistic, and oral evidence before extending a claim beyond a single site.
+
+See also [Dunga Beach and Lake Victoria Fish Markets](DUNGA-BEACH-AND-LAKE-VICTORIA-FISH-MARKETS.md).
+
+See also [Africa’s Great Lakes region](AFRICAS-GREAT-LAKES-REGION.md).

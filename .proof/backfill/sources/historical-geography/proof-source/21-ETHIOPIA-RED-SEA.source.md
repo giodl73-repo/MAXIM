@@ -18,7 +18,7 @@ status: in-review
 source_custody: partial
 current_path: historical-geography/21-ETHIOPIA-RED-SEA.md
 canonical_path: historical-geography/21-ETHIOPIA-RED-SEA.md
-backsource_ids: [proof-backfill:historical-geography:21-ethiopia-red-sea]
+backsource_ids: [proof-backfill:historical-geography:21-ethiopia-red-sea, git-history:historical-geography:21-ethiopia-red-sea]
 concepts: [ethiopia, red, sea]
 root_concepts: [ethiopia, red]
 index_roles: [guide, root-concept]

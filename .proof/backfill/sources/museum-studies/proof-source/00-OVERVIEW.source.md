@@ -18,7 +18,7 @@ status: "in-review"
 source_custody: "partial"
 current_path: "museum-studies/00-OVERVIEW.md"
 canonical_path: "museum-studies/00-OVERVIEW.md"
-backsource_ids: [proof-backfill:museum-studies:00-overview]
+backsource_ids: [proof-backfill:museum-studies:00-overview, git-history:museum-studies:00-overview]
 concepts: ["accessioning", "provenance", "collections-care"]
 root_concepts: ["accessioning", "provenance", "collections-care"]
 index_roles: [guide, root-concept]
@@ -96,3 +96,30 @@ remain visible in the provenance record.
 | Can the institution acquire it? | Acquisition policy and ownership evidence |
 | What can the label claim? | Sourced observations and documented attributions |
 | Should display wait? | Condition assessment and handling requirements |
+
+
+## Further reading in MAXIM
+
+- [Small Museum Governance and Public Trust](02-SMALL-MUSEUM-GOVERNANCE-PUBLIC-TRUST.md)
+
+See also [Exhibition Labels and Object Interpretation](04-EXHIBITION-LABELS-OBJECT-INTERPRETATION.md).
+
+See also [Artist-Run Spaces and Gallery Governance](05-ARTIST-RUN-SPACE-GOVERNANCE.md).
+
+See also [Installation Art and Site Documentation](06-INSTALLATION-ART-DOCUMENTATION.md).
+
+See also [Community Archives of Performance](07-COMMUNITY-PERFORMANCE-ARCHIVES.md).
+
+See also [Museum Exhibition Loan Registers](08-MUSEUM-EXHIBITION-LOAN-REGISTERS.md).
+
+See also [How museums build exhibitions around objects](HOW-MUSEUMS-BUILD-EXHIBITIONS-AROUND-OBJECTS.md).
+
+## Related reading
+
+- [Museum accession numbers and object identification](MUSEUM-ACCESSION-NUMBERS-AND-OBJECT-IDENTIFICATION.md)
+- [Collections storage inventories](COLLECTIONS-STORAGE-INVENTORIES.md)
+
+## Art collections and their histories
+
+- [Civic collecting at Manchester Art Gallery](CIVIC-COLLECTING-AT-MANCHESTER-ART-GALLERY.md)
+- [How Gustave Moreau’s studio became a public museum](HOW-GUSTAVE-MOREAUS-STUDIO-BECAME-A-PUBLIC-MUSEUM.md)

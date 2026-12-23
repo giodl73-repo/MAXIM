@@ -18,7 +18,7 @@ status: in-review
 source_custody: partial
 current_path: philosophy/12-PHILOSOPHY-OF-TESTIMONY.md
 canonical_path: philosophy/12-PHILOSOPHY-OF-TESTIMONY.md
-backsource_ids: [proof-backfill:philosophy:12-philosophy-of-testimony]
+backsource_ids: [proof-backfill:philosophy:12-philosophy-of-testimony, git-history:philosophy:12-philosophy-of-testimony]
 concepts: [philosophy, of, testimony]
 root_concepts: [philosophy, of]
 index_roles: [guide, root-concept]
@@ -60,3 +60,11 @@ See also [epistemology](02-EPISTEMOLOGY.md).
 - Identify what the speaker asserts and how they learned it.
 - Ask which grounds the theory requires from the listener.
 - Check what would defeat the belief and whether further reports are independent.
+
+## Related encyclopedia entries
+
+- [William James and Pragmatic Belief](22-WILLIAM-JAMES-PRAGMATIC-BELIEF.md)
+
+See also [Transmission of Testimonial Knowledge](TRANSMISSION-OF-TESTIMONIAL-KNOWLEDGE.md).
+
+See also [Rebutting and Undercutting Defeat](REBUTTING-AND-UNDERCUTTING-DEFEAT.md).

@@ -9,7 +9,7 @@ status: "in-review"
 source_custody: "partial"
 current_path: "museum-studies/00-OVERVIEW.md"
 canonical_path: "museum-studies/00-OVERVIEW.md"
-backsource_ids: [proof-backfill:museum-studies:00-overview]
+backsource_ids: [proof-backfill:museum-studies:00-overview, git-history:museum-studies:00-overview]
 concepts: ["accessioning", "provenance", "collections-care"]
 root_concepts: ["accessioning", "provenance", "collections-care"]
 index_roles: [guide, root-concept]

@@ -18,7 +18,7 @@ status: in-review
 source_custody: partial
 current_path: economics/08-INFORMAL-LABOR-MARKETS.md
 canonical_path: economics/08-INFORMAL-LABOR-MARKETS.md
-backsource_ids: [proof-backfill:economics:08-informal-labor-markets]
+backsource_ids: [proof-backfill:economics:08-informal-labor-markets, git-history:economics:08-informal-labor-markets]
 concepts: [informal, labor, markets]
 root_concepts: [informal, labor]
 index_roles: [guide, root-concept]
@@ -62,3 +62,5 @@ See also [labor migration and recruitment](07-LABOR-MIGRATION-RECRUITMENT.md).
 - Compare definitions and denominators before comparing rates.
 
 See also [Unemployment Insurance](11-UNEMPLOYMENT-INSURANCE.md).
+
+[Seasonal Farm Labor Markets](17-SEASONAL-FARM-LABOR-MARKETS.md) examines how hiring responds to short peaks in demand.

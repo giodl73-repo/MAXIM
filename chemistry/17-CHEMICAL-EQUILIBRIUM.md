@@ -1,3 +1,22 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:chemistry:chemical-equilibrium
+kind: guide
+module: chemistry
+section: chemistry
+title: Chemical equilibrium
+status: source-custody
+source_custody: partial
+current_path: chemistry/17-CHEMICAL-EQUILIBRIUM.md
+canonical_path: chemistry/17-CHEMICAL-EQUILIBRIUM.md
+backsource_ids: [proof-backfill:chemistry:17-chemical-equilibrium, git-history:chemistry:17-chemical-equilibrium]
+concepts: [chemical, equilibrium]
+root_concepts: [chemical, equilibrium]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
+---
 # Chemical equilibrium
 
 A reversible reaction is at chemical equilibrium when its forward and reverse processes occur at equal rates. In a closed system under fixed conditions, those opposing processes leave the amounts of reactants and products constant even though molecules continue to react. The rates are equal at equilibrium, while the amounts of reactants and products can differ. [@r42ChemicalEquilibria]

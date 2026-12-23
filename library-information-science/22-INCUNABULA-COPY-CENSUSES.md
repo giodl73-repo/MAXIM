@@ -1,3 +1,22 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:library-information-science:incunabula-copy-censuses
+kind: guide
+module: library-information-science
+section: library-information-science
+title: Incunabula Copy Censuses
+status: source-custody
+source_custody: partial
+current_path: library-information-science/22-INCUNABULA-COPY-CENSUSES.md
+canonical_path: library-information-science/22-INCUNABULA-COPY-CENSUSES.md
+backsource_ids: [proof-backfill:library-information-science:22-incunabula-copy-censuses, git-history:library-information-science:22-incunabula-copy-censuses]
+concepts: [incunabula, copy, censuses]
+root_concepts: [incunabula, copy]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
+---
 # Incunabula Copy Censuses
 
 A census of incunabula records surviving copies of books and other items printed in fifteenth-century Europe. To identify copies, a cataloguer first establishes which edition each belongs to. The Incunabula Short Title Catalogue (ISTC) brings together bibliographic descriptions and holdings from multiple institutions. One edition record can therefore lead to copies in several libraries. [@r40CerlIstc]

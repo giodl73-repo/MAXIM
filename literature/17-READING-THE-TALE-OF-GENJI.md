@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: literature/17-READING-THE-TALE-OF-GENJI.md
 canonical_path: literature/17-READING-THE-TALE-OF-GENJI.md
-backsource_ids: [proof-backfill:literature:17-reading-the-tale-of-genji]
+backsource_ids: [proof-backfill:literature:17-reading-the-tale-of-genji, git-history:literature:17-reading-the-tale-of-genji]
 concepts: [reading, the, tale, of, genji]
 root_concepts: [reading, the]
 index_roles: [guide, root-concept]

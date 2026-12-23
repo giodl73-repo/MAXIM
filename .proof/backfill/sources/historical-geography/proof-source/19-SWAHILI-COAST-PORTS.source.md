@@ -18,7 +18,7 @@ status: in-review
 source_custody: partial
 current_path: historical-geography/19-SWAHILI-COAST-PORTS.md
 canonical_path: historical-geography/19-SWAHILI-COAST-PORTS.md
-backsource_ids: [proof-backfill:historical-geography:19-swahili-coast-ports]
+backsource_ids: [proof-backfill:historical-geography:19-swahili-coast-ports, git-history:historical-geography:19-swahili-coast-ports]
 concepts: [swahili, coast, ports]
 root_concepts: [swahili, coast]
 index_roles: [guide, root-concept]
@@ -63,3 +63,12 @@ See also [African kingdoms and trade networks](13-AFRICA-KINGDOMS.md).
 - Compare sites by period and evidence type before generalizing about coastal life.
 
 See also [Madagascar and Western Indian Ocean Networks](39-MADAGASCAR-INDIAN-OCEAN.md).
+
+See also [Omani Rule and Zanzibar’s Stone Town](OMANI-RULE-AND-ZANZIBAR-STONE-TOWN.md).
+
+See also [Zanzibar’s nineteenth-century clove economy](ZANZIBARS-NINETEENTH-CENTURY-CLOVE-ECONOMY.md).
+
+## See also
+
+- [Carved Swahili doors in Lamu](../art-history/CARVED-SWAHILI-DOORS-IN-LAMU.md)
+- [Kilwa after Portuguese intervention](KILWA-AFTER-PORTUGUESE-INTERVENTION.md)

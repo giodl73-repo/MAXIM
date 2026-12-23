@@ -407,3 +407,9 @@ growing importance. Debate ongoing to extend Convention.
 East Asian urbanization was driven by manufacturing jobs pulling people from farms.
 African urbanization is increasingly driven by rural poverty pushing people out
 without matching urban job creation — a different dynamic with different outcomes.
+
+See also [Mapping population distribution](MAPPING-POPULATION-DISTRIBUTION.md).
+
+See also [Mapping international migration corridors](MAPPING-INTERNATIONAL-MIGRATION-CORRIDORS.md).
+
+See also [Settlement patterns](SETTLEMENT-PATTERNS.md).

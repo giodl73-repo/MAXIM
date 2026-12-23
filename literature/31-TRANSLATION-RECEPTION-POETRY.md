@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: literature/31-TRANSLATION-RECEPTION-POETRY.md
 canonical_path: literature/31-TRANSLATION-RECEPTION-POETRY.md
-backsource_ids: [proof-backfill:literature:31-translation-reception-poetry]
+backsource_ids: [proof-backfill:literature:31-translation-reception-poetry, git-history:literature:31-translation-reception-poetry]
 concepts: [translation, reception, poetry]
 root_concepts: [translation, reception]
 index_roles: [guide, root-concept]

@@ -18,7 +18,7 @@ status: in-review
 source_custody: partial
 current_path: religious-studies/18-SUFISM-DEVOTIONAL-ORDERS.md
 canonical_path: religious-studies/18-SUFISM-DEVOTIONAL-ORDERS.md
-backsource_ids: [proof-backfill:religious-studies:18-sufism-devotional-orders]
+backsource_ids: [proof-backfill:religious-studies:18-sufism-devotional-orders, git-history:religious-studies:18-sufism-devotional-orders]
 concepts: [sufism, devotional, orders]
 root_concepts: [sufism, devotional]
 index_roles: [guide, root-concept]
@@ -60,3 +60,9 @@ See also [Islam](10-ISLAM.md).
 - Identify the order, lineage, and historical setting.
 - Trace the practice as a sequence involving participants, training, and space.
 - Record when the setting is a devotional gathering, a public presentation, or both.
+
+See also [Islamic devotional poetry](ISLAMIC-DEVOTIONAL-POETRY.md).
+
+## See also
+
+- [Sufi litanies and collective remembrance](SUFI-LITANIES-AND-COLLECTIVE-REMEMBRANCE.md)

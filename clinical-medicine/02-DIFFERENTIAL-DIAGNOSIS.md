@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: clinical-medicine/02-DIFFERENTIAL-DIAGNOSIS.md
 canonical_path: clinical-medicine/02-DIFFERENTIAL-DIAGNOSIS.md
-backsource_ids: [proof-backfill:clinical-medicine:02-differential-diagnosis]
+backsource_ids: [proof-backfill:clinical-medicine:02-differential-diagnosis, git-history:clinical-medicine:02-differential-diagnosis]
 concepts: [differential-diagnosis, dual-process-reasoning, diagnostic-schema, cognitive-bias, calibration]
 root_concepts: [clinical-reasoning]
 index_roles: [guide, root-concept]

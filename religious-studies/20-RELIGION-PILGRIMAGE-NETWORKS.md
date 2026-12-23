@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: religious-studies/20-RELIGION-PILGRIMAGE-NETWORKS.md
 canonical_path: religious-studies/20-RELIGION-PILGRIMAGE-NETWORKS.md
-backsource_ids: [proof-backfill:religious-studies:20-religion-pilgrimage-networks]
+backsource_ids: [proof-backfill:religious-studies:20-religion-pilgrimage-networks, git-history:religious-studies:20-religion-pilgrimage-networks]
 concepts: [religion, pilgrimage, networks]
 root_concepts: [religion, pilgrimage]
 index_roles: [guide, root-concept]

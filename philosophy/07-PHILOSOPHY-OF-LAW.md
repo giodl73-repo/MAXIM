@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: philosophy/07-PHILOSOPHY-OF-LAW.md
 canonical_path: philosophy/07-PHILOSOPHY-OF-LAW.md
-backsource_ids: [proof-backfill:philosophy:07-philosophy-of-law]
+backsource_ids: [proof-backfill:philosophy:07-philosophy-of-law, git-history:philosophy:07-philosophy-of-law]
 concepts: [philosophy, of, law]
 root_concepts: [philosophy, of]
 index_roles: [guide, root-concept]

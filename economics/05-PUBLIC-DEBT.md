@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: economics/05-PUBLIC-DEBT.md
 canonical_path: economics/05-PUBLIC-DEBT.md
-backsource_ids: [proof-backfill:economics:05-public-debt]
+backsource_ids: [proof-backfill:economics:05-public-debt, git-history:economics:05-public-debt]
 concepts: [public, debt]
 root_concepts: [public, debt]
 index_roles: [guide, root-concept]

@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: literature/12-AFRICAN-LITERARY-TRADITIONS.md
 canonical_path: literature/12-AFRICAN-LITERARY-TRADITIONS.md
-backsource_ids: [proof-backfill:literature:12-african-literary-traditions]
+backsource_ids: [proof-backfill:literature:12-african-literary-traditions, git-history:literature:12-african-literary-traditions]
 concepts: [african, literary, traditions]
 root_concepts: [african, literary]
 index_roles: [guide, root-concept]

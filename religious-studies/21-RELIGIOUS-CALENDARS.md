@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: religious-studies/21-RELIGIOUS-CALENDARS.md
 canonical_path: religious-studies/21-RELIGIOUS-CALENDARS.md
-backsource_ids: [proof-backfill:religious-studies:21-religious-calendars]
+backsource_ids: [proof-backfill:religious-studies:21-religious-calendars, git-history:religious-studies:21-religious-calendars]
 concepts: [religious, calendars]
 root_concepts: [religious, calendars]
 index_roles: [guide, root-concept]

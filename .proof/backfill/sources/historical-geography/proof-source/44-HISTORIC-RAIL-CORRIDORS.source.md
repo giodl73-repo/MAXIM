@@ -18,7 +18,7 @@ status: in-review
 source_custody: partial
 current_path: historical-geography/44-HISTORIC-RAIL-CORRIDORS.md
 canonical_path: historical-geography/44-HISTORIC-RAIL-CORRIDORS.md
-backsource_ids: [proof-backfill:historical-geography:44-historic-rail-corridors]
+backsource_ids: [proof-backfill:historical-geography:44-historic-rail-corridors, git-history:historical-geography:44-historic-rail-corridors]
 concepts: [historic, rail, corridors]
 root_concepts: [historic, rail]
 index_roles: [guide, root-concept]
@@ -60,3 +60,9 @@ See also [border river communities](35-BORDER-RIVER-COMMUNITIES.md) for another 
 - Match the station openings and carriage rules to the period.
 - Compare settlement and local routes before and after construction.
 - Trace the movement of people or goods through a named station.
+
+[The Pampas and Railway Colonization](87-PAMPAS-RAILWAY-COLONIZATION.md) applies these comparisons to the Rosario–Córdoba corridor.
+
+[Canal Towns and Industrial Decline in Northern France](96-CANAL-TOWNS-INDUSTRIAL-DECLINE-NORTHERN-FRANCE.md) applies a similar comparison to factory sites on the Canal de Roubaix.
+
+See also [Peterborough as a South Australian Railway Town](PETERBOROUGH-SOUTH-AUSTRALIAN-RAILWAY-TOWN.md).

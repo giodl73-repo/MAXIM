@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: clinical-medicine/03-DIAGNOSTIC-TEST-INTERPRETATION.md
 canonical_path: clinical-medicine/03-DIAGNOSTIC-TEST-INTERPRETATION.md
-backsource_ids: [proof-backfill:clinical-medicine:03-diagnostic-test-interpretation]
+backsource_ids: [proof-backfill:clinical-medicine:03-diagnostic-test-interpretation, git-history:clinical-medicine:03-diagnostic-test-interpretation]
 concepts: [diagnostic-decision-theory, likelihood-ratio, bayesian-updating, predictive-value, test-treatment-threshold, value-of-information]
 root_concepts: [diagnostic-reasoning]
 index_roles: [guide, root-concept]

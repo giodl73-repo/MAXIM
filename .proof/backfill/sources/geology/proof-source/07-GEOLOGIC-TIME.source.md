@@ -294,3 +294,8 @@ Pt, Os anomalies        Same as Ir                    Impact + LIP volcanism
 **"Carbon dating" ≠ all radiometric dating** — ¹⁴C dates *organic* material *younger* than ~50,000 years. It cannot date rocks, fossils (unless organic), or anything in the millions-of-years range. Journalists (and some textbooks) conflate all radiometric dating with "carbon dating."
 
 **Geologic column ≠ any single real section** — The standard geologic column is a composite constructed from hundreds of sections worldwide where particular periods have the best exposures. No single place on Earth shows all periods continuously.
+
+## Related field evidence and processes
+
+- [Unconformities and missing geological time](UNCONFORMITIES-AND-MISSING-GEOLOGICAL-TIME.md)
+- [Lacustrine varves and annual sediment layers](LACUSTRINE-VARVES-AND-ANNUAL-SEDIMENT-LAYERS.md)

@@ -18,7 +18,7 @@ status: in-review
 source_custody: partial
 current_path: philosophy/11-PHILOSOPHY-MATHEMATICAL-PROOF.md
 canonical_path: philosophy/11-PHILOSOPHY-MATHEMATICAL-PROOF.md
-backsource_ids: [proof-backfill:philosophy:11-philosophy-mathematical-proof]
+backsource_ids: [proof-backfill:philosophy:11-philosophy-mathematical-proof, git-history:philosophy:11-philosophy-mathematical-proof]
 concepts: [philosophy, mathematical, proof]
 root_concepts: [philosophy, mathematical]
 index_roles: [guide, root-concept]

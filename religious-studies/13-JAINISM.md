@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: religious-studies/13-JAINISM.md
 canonical_path: religious-studies/13-JAINISM.md
-backsource_ids: [proof-backfill:religious-studies:13-jainism]
+backsource_ids: [proof-backfill:religious-studies:13-jainism, git-history:religious-studies:13-jainism]
 concepts: [jainism]
 root_concepts: [jainism]
 index_roles: [guide, root-concept]

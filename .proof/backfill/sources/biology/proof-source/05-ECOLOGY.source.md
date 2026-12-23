@@ -358,3 +358,10 @@ ECOSYSTEM-BASED CONSERVATION:
 **Biodiversity ≠ biomass**: Tropical rainforests have highest species diversity but are NOT the most productive per area for all groups. Estuaries and coral reefs are highly productive but have less total diversity than tropical forests.
 
 **Eutrophication is not just "too many nutrients"**: N + P → algal bloom → algal death → bacterial decomposition → O₂ consumption → hypoxia → dead zone. The damage is anoxia, not nutrients per se. P is often the limiting nutrient in freshwater; removing P reverses eutrophication.
+
+## Reading natural history records
+
+- [Overlapping seasonal events in a plant record](OVERLAPPING-SEASONAL-EVENTS-IN-A-PLANT-RECORD.md)
+- [Dated herbarium sheets as historical flowering records](DATED-HERBARIUM-SHEETS-AS-HISTORICAL-FLOWERING-RECORDS.md)
+- [Missing species in a field notebook and a complete bird checklist](MISSING-SPECIES-IN-A-FIELD-NOTEBOOK-AND-A-COMPLETE-BIRD-CHECKLIST.md)
+- [First-year observer effects in the Breeding Bird Survey](FIRST-YEAR-OBSERVER-EFFECTS-IN-THE-BREEDING-BIRD-SURVEY.md)

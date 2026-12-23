@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: literature/13-SOUTH-ASIAN-LITERARY-TRADITIONS.md
 canonical_path: literature/13-SOUTH-ASIAN-LITERARY-TRADITIONS.md
-backsource_ids: [proof-backfill:literature:13-south-asian-literary-traditions]
+backsource_ids: [proof-backfill:literature:13-south-asian-literary-traditions, git-history:literature:13-south-asian-literary-traditions]
 concepts: [south, asian, literary, traditions]
 root_concepts: [south, asian]
 index_roles: [guide, root-concept]

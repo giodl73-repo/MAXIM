@@ -779,3 +779,7 @@ PAYMENT FOR ECOSYSTEM SERVICES (PES):
 **Genetic rescue doesn't always work**: Introducing individuals from a different population can increase heterozygosity and reduce inbreeding depression. But it can also introduce maladapted alleles (outbreeding depression) if the donor population is ecologically very different. Risk of outbreeding depression increases with genetic distance and ecological divergence. The Florida panther case worked because the donor population (Texas cougar) was the closest relative and divergence was limited.
 
 **"Sustainable use" is empirically contested**: The argument that wildlife has higher value when exploited sustainably (hunting, wildlife tourism) than when protected for existence alone is often true in practice — it aligns conservation with local economic incentive. But "sustainable" is difficult to define and enforce; many "sustainable use" programs have not prevented population decline. The debate between protectionist and sustainable-use approaches runs through all major conservation policy disputes (trophy hunting, bushmeat regulation, shark finning).
+
+## Related reading
+
+- [Dispersal in flightless arthropods](DISPERSAL-IN-FLIGHTLESS-ARTHROPODS.md)

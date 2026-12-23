@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: historical-geography/18-HAITIAN-REVOLUTION.md
 canonical_path: historical-geography/18-HAITIAN-REVOLUTION.md
-backsource_ids: [proof-backfill:historical-geography:18-haitian-revolution]
+backsource_ids: [proof-backfill:historical-geography:18-haitian-revolution, git-history:historical-geography:18-haitian-revolution]
 concepts: [haitian, revolution]
 root_concepts: [haitian, revolution]
 index_roles: [guide, root-concept]

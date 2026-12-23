@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: literature/25-READING-BELOVED.md
 canonical_path: literature/25-READING-BELOVED.md
-backsource_ids: [proof-backfill:literature:25-reading-beloved]
+backsource_ids: [proof-backfill:literature:25-reading-beloved, git-history:literature:25-reading-beloved]
 concepts: [reading, beloved]
 root_concepts: [reading, beloved]
 index_roles: [guide, root-concept]

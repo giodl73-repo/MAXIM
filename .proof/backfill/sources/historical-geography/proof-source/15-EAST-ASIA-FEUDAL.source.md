@@ -498,3 +498,7 @@ Song is often characterized as weak because it couldn't hold the north against J
 The Tokugawa "closed country" policy allowed controlled trade with: the Dutch East India Company (at Dejima), Chinese merchants, and Koreans. Japan wasn't hermetically sealed — it was selectively engaged. Dutch books (Rangaku = "Dutch learning") kept Japan informed about European scientific developments.
 
 See also [The Philippine Archipelago Before Spanish Rule](22-PHILIPPINE-ARCHIPELAGO.md).
+
+See also [The Tokugawa shogunate](THE-TOKUGAWA-SHOGUNATE.md).
+
+See also [The Meiji era](THE-MEIJI-ERA.md).

@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: literature/20-VIETNAMESE-LITERARY-TRADITIONS.md
 canonical_path: literature/20-VIETNAMESE-LITERARY-TRADITIONS.md
-backsource_ids: [proof-backfill:literature:20-vietnamese-literary-traditions]
+backsource_ids: [proof-backfill:literature:20-vietnamese-literary-traditions, git-history:literature:20-vietnamese-literary-traditions]
 concepts: [vietnamese, literary, traditions]
 root_concepts: [vietnamese, literary]
 index_roles: [guide, root-concept]

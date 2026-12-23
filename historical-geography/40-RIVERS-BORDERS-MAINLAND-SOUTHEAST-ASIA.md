@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: historical-geography/40-RIVERS-BORDERS-MAINLAND-SOUTHEAST-ASIA.md
 canonical_path: historical-geography/40-RIVERS-BORDERS-MAINLAND-SOUTHEAST-ASIA.md
-backsource_ids: [proof-backfill:historical-geography:40-rivers-borders-mainland-southeast-asia]
+backsource_ids: [proof-backfill:historical-geography:40-rivers-borders-mainland-southeast-asia, git-history:historical-geography:40-rivers-borders-mainland-southeast-asia]
 concepts: [rivers, borders, mainland, southeast, asia]
 root_concepts: [rivers, borders]
 index_roles: [guide, root-concept]

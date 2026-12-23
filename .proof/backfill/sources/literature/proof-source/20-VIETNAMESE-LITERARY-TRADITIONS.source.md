@@ -18,7 +18,7 @@ status: in-review
 source_custody: partial
 current_path: literature/20-VIETNAMESE-LITERARY-TRADITIONS.md
 canonical_path: literature/20-VIETNAMESE-LITERARY-TRADITIONS.md
-backsource_ids: [proof-backfill:literature:20-vietnamese-literary-traditions]
+backsource_ids: [proof-backfill:literature:20-vietnamese-literary-traditions, git-history:literature:20-vietnamese-literary-traditions]
 concepts: [vietnamese, literary, traditions]
 root_concepts: [vietnamese, literary]
 index_roles: [guide, root-concept]
@@ -60,3 +60,11 @@ See also [translation](08-TRANSLATION.md).
 - Identify the language, script, and edition separately.
 - Read for line length and rhyme before comparing translations.
 - Look for how a new medium changes pacing, address, or circulation.
+
+## Related Literary Traditions
+
+- [Vietnamese Poetry in chữ Nôm](VIETNAMESE-POETRY-IN-CHU-NOM.md)
+
+## Related language reference articles
+
+- [Line and stanza in Vietnamese New Poetry](LINE-AND-STANZA-IN-VIETNAMESE-NEW-POETRY.md)

@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: literature/16-KOREAN-LITERARY-TRADITIONS.md
 canonical_path: literature/16-KOREAN-LITERARY-TRADITIONS.md
-backsource_ids: [proof-backfill:literature:16-korean-literary-traditions]
+backsource_ids: [proof-backfill:literature:16-korean-literary-traditions, git-history:literature:16-korean-literary-traditions]
 concepts: [korean, literary, traditions]
 root_concepts: [korean, literary]
 index_roles: [guide, root-concept]

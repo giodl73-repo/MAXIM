@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: .proof/backfill/sources/religious-studies/20-religion-pilgrimage-networks.source-record.md
 canonical_path: .proof/backfill/sources/religious-studies/20-religion-pilgrimage-networks.source-record.md
-backsource_ids: []
+backsource_ids: [git-history:religious-studies:20-religion-pilgrimage-networks]
 concepts: [religion, pilgrimage, networks]
 root_concepts: [religion, pilgrimage]
 index_roles: [source-map]
@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `1` markdown tables, `0` visual/block candidates |
-| Git provenance | pending |
+| Git provenance | `3d2e6eff1`, `9eb9e8414`, `1231d111b`, `316cb84fe` |
 
 ## Custody note
 

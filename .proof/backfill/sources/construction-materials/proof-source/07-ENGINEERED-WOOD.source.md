@@ -529,3 +529,7 @@ The effective bending stiffness in the span direction (EI_eff,1) and perpendicul
 k-method accounts for the shear deformation in the cross layers. For a 5-ply CLT
 panel, the effective EI in the strong direction is ~70–80% of what you'd calculate
 ignoring the cross layer compliance.
+
+## Further reading in MAXIM
+
+- [Timber Grading and Structural Service Conditions](10-TIMBER-GRADING-SERVICE-CONDITIONS.md)

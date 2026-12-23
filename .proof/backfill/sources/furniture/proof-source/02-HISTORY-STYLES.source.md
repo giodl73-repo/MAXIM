@@ -485,3 +485,10 @@ See 03-BAUHAUS-MODERNISM.md for the continuation.
 **"Victorian" covers 64 years and dozens of sub-styles**: a mid-Victorian piece (1860s) looks completely different from late Victorian (1890s). Always narrow down the decade within the period.
 
 **Arts & Crafts was a commercial failure as a movement**: the hand-production ethos produced furniture too expensive for the working class it theoretically served. The irony drove Morris to socialism (the political system must change; craft alone cannot solve the problem) and informed later Bauhaus thinking (use machines, but design for them intentionally).
+
+## Identifying furniture in collections
+
+- [The two sections of a high chest of drawers](THE-TWO-SECTIONS-OF-A-HIGH-CHEST-OF-DRAWERS.md)
+- [Regional clues in a small Pennsylvania high chest](REGIONAL-CLUES-IN-A-SMALL-PENNSYLVANIA-HIGH-CHEST.md)
+- [Workshop marks on New York furniture by Phyfe and Lannuier](WORKSHOP-MARKS-ON-NEW-YORK-FURNITURE-BY-PHYFE-AND-LANNUIER.md)
+- [Inventory marks and a dispersed suite of French chairs](INVENTORY-MARKS-AND-A-DISPERSED-SUITE-OF-FRENCH-CHAIRS.md)

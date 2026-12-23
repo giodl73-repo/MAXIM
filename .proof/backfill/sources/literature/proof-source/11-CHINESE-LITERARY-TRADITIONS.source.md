@@ -18,7 +18,7 @@ status: in-review
 source_custody: partial
 current_path: literature/11-CHINESE-LITERARY-TRADITIONS.md
 canonical_path: literature/11-CHINESE-LITERARY-TRADITIONS.md
-backsource_ids: [proof-backfill:literature:11-chinese-literary-traditions]
+backsource_ids: [proof-backfill:literature:11-chinese-literary-traditions, git-history:literature:11-chinese-literary-traditions]
 concepts: [chinese, literary, traditions]
 root_concepts: [chinese, literary]
 index_roles: [guide, root-concept]
@@ -59,3 +59,5 @@ Put the reunion in “My Old Home” beside an early exchange in *The Story of t
 | Household relations in vernacular fiction | Cao Xueqin, *The Golden Days* |
 | Memory and rural social distance | Lu Xun, “My Old Home” |
 | Life narrative in contemporary fiction | Yu Hua, *To Live* |
+
+See also [Reading Dream of the Red Chamber Through Family Space](93-READING-RED-CHAMBER-FAMILY-SPACE.md).

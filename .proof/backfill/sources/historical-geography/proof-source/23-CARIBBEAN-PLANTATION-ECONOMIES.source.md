@@ -18,7 +18,7 @@ status: in-review
 source_custody: partial
 current_path: historical-geography/23-CARIBBEAN-PLANTATION-ECONOMIES.md
 canonical_path: historical-geography/23-CARIBBEAN-PLANTATION-ECONOMIES.md
-backsource_ids: [proof-backfill:historical-geography:23-caribbean-plantation-economies]
+backsource_ids: [proof-backfill:historical-geography:23-caribbean-plantation-economies, git-history:historical-geography:23-caribbean-plantation-economies]
 concepts: [caribbean, plantation, economies]
 root_concepts: [caribbean, plantation]
 index_roles: [guide, root-concept]
@@ -62,3 +62,5 @@ See also [the Haitian Revolution](18-HAITIAN-REVOLUTION.md).
 - Use several record series to recover people and work that commercial totals obscure.
 
 See also [Mexican Revolution and Regional Land Reform](45-MEXICAN-REVOLUTION-LAND-REFORM.md).
+
+See also [Caribbean history](CARIBBEAN-HISTORY.md).

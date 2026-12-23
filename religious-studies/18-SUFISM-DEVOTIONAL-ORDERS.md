@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: religious-studies/18-SUFISM-DEVOTIONAL-ORDERS.md
 canonical_path: religious-studies/18-SUFISM-DEVOTIONAL-ORDERS.md
-backsource_ids: [proof-backfill:religious-studies:18-sufism-devotional-orders]
+backsource_ids: [proof-backfill:religious-studies:18-sufism-devotional-orders, git-history:religious-studies:18-sufism-devotional-orders]
 concepts: [sufism, devotional, orders]
 root_concepts: [sufism, devotional]
 index_roles: [guide, root-concept]

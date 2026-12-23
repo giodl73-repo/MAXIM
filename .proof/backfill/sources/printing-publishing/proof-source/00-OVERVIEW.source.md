@@ -262,3 +262,25 @@ Modern analogy:
 **"PDF is just a document format."** PDF is based on PostScript, a Turing-complete stack-based programming language. PDF files can contain executable code (JavaScript), embedded fonts, 3D models, and digital signatures. It is a document-as-program format, not just a static image.
 
 See also [Woodblock Printmaking](../art-history/12-WOODBLOCK-PRINTMAKING.md).
+
+See also [Wood Engraving in Illustrated Newspapers](10-NEWSPAPER-WOOD-ENGRAVING.md).
+
+See also [Linocut Workshops and Collective Publishing](11-LINOCUT-COLLECTIVE-PUBLISHING.md).
+
+See also [Screen Printing and Political Poster Circulation](12-SCREENPRINT-POLITICAL-POSTERS.md).
+
+## Evidence in rare printed books
+
+- [Edition and issue in rare printed books](EDITION-AND-ISSUE-IN-RARE-PRINTED-BOOKS.md)
+- [Owners’ marks in rare printed books](OWNERS-MARKS-IN-RARE-PRINTED-BOOKS.md)
+- [Cancel leaves in early printed books](CANCEL-LEAVES-IN-EARLY-PRINTED-BOOKS.md)
+- [Dedication copies and presentation bindings](DEDICATION-COPIES-AND-PRESENTATION-BINDINGS.md)
+- [Correction slips and changes during a print run](CORRECTION-SLIPS-AND-CHANGES-DURING-A-PRINT-RUN.md)
+
+## Censorship, attribution and withdrawal
+
+- [False imprints and the name Pierre Marteau](FALSE-IMPRINTS-AND-THE-NAME-PIERRE-MARTEAU.md)
+- [Paper and type in the forged Reading Sonnets](PAPER-AND-TYPE-IN-THE-FORGED-READING-SONNETS.md)
+- [Expurgation in the Valladolid Second Folio](EXPURGATION-IN-THE-VALLADOLID-SECOND-FOLIO.md)
+- [The withdrawal of the 1865 Alice’s Adventures in Wonderland](THE-WITHDRAWAL-OF-THE-1865-ALICES-ADVENTURES-IN-WONDERLAND.md)
+- [Cataloguing the literary hoax behind I, Libertine](CATALOGUING-THE-LITERARY-HOAX-BEHIND-I-LIBERTINE.md)

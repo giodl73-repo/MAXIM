@@ -337,3 +337,33 @@ geographic features as convenient lines. Geography creates friction, not destiny
 residents for a city under its harmonized definition. To compare income or
 service provision across cities, use separate measures and check the
 boundaries used [@unWup2025, Key message 2].
+
+See also [Parcel Delivery and Address Systems](12-PARCEL-DELIVERY-ADDRESS-SYSTEMS.md).
+
+See also [The Melaka River and Port Settlement](16-THE-MELAKA-RIVER-AND-PORT-SETTLEMENT.md).
+
+See also [Mapping wetlands](MAPPING-WETLANDS.md).
+
+See also [Savanna landscapes](SAVANNA-LANDSCAPES.md).
+
+See also [Mediterranean-climate regions](MEDITERRANEAN-CLIMATE-REGIONS.md).
+
+See also [Functional regions and commuting](FUNCTIONAL-REGIONS-AND-COMMUTING.md).
+
+See also [Alpine passes and settlement at the Gotthard](ALPINE-PASSES-AND-SETTLEMENT-AT-THE-GOTTHARD.md).
+
+See also [The Khyber Pass and routes between valleys](THE-KHYBER-PASS-AND-ROUTES-BETWEEN-VALLEYS.md).
+
+See also [Political boundaries](POLITICAL-BOUNDARIES.md).
+
+See also [The Åland Islands and maritime boundaries](../historical-geography/THE-ALAND-ISLANDS-AND-MARITIME-BOUNDARIES.md).
+
+See also [Geography of tourism](GEOGRAPHY-OF-TOURISM.md).
+
+## European settlement and transport
+
+- [The Neum corridor and road access to Dubrovnik](THE-NEUM-CORRIDOR-AND-ROAD-ACCESS-TO-DUBROVNIK.md)
+
+## African landscapes and regional connections
+
+- [The Sahel as a regional transition zone](THE-SAHEL-AS-A-REGIONAL-TRANSITION-ZONE.md)

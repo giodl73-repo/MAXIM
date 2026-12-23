@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: historical-geography/43-BALTIC-PORTS-COMMERCIAL-LAW.md
 canonical_path: historical-geography/43-BALTIC-PORTS-COMMERCIAL-LAW.md
-backsource_ids: [proof-backfill:historical-geography:43-baltic-ports-commercial-law]
+backsource_ids: [proof-backfill:historical-geography:43-baltic-ports-commercial-law, git-history:historical-geography:43-baltic-ports-commercial-law]
 concepts: [baltic, ports, commercial, law]
 root_concepts: [baltic, ports]
 index_roles: [guide, root-concept]

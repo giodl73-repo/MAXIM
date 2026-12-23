@@ -470,3 +470,19 @@ Adding Toni Morrison, Zora Neale Hurston, and Octavia Butler to a syllabus next 
 
 **Self-publishing is not democratizing the canon**
 Self-publishing democratizes production. It does not democratize the canon. Canonical status requires institutional uptake (university adoption, critical apparatus, prize consideration, translation). Self-published books rarely achieve this regardless of quality. The bottleneck moved from production to recognition.
+
+See [Quechua Poetry and Bilingual Editions](77-QUECHUA-POETRY-BILINGUAL-EDITIONS.md) and [Nahuatl Song Collections and Editorial Transmission](78-NAHUATL-SONG-COLLECTIONS-EDITORIAL-TRANSMISSION.md) for how editions shape access to particular works.
+
+[Literary Prizes and Translation Circulation](88-LITERARY-PRIZES-TRANSLATION-CIRCULATION.md) follows one English translation through award and publisher records.
+
+## Related Literary History
+
+- [Publication by Subscription in Literary History](PUBLICATION-BY-SUBSCRIPTION-IN-LITERARY-HISTORY.md)
+- [Literary Censorship and Circulation](LITERARY-CENSORSHIP-AND-CIRCULATION.md)
+- [Literary Reviews and Public Criticism](LITERARY-REVIEWS-AND-PUBLIC-CRITICISM.md)
+- [Literary Commonplace Books](LITERARY-COMMONPLACE-BOOKS.md)
+- [Literary Biography](LITERARY-BIOGRAPHY.md)
+
+## Related Public Life Entry
+
+- [Literary Festivals and Community Participation](LITERARY-FESTIVALS-AND-COMMUNITY-PARTICIPATION.md)

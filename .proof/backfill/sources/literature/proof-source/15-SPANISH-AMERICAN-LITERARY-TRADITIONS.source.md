@@ -18,7 +18,7 @@ status: in-review
 source_custody: partial
 current_path: literature/15-SPANISH-AMERICAN-LITERARY-TRADITIONS.md
 canonical_path: literature/15-SPANISH-AMERICAN-LITERARY-TRADITIONS.md
-backsource_ids: [proof-backfill:literature:15-spanish-american-literary-traditions]
+backsource_ids: [proof-backfill:literature:15-spanish-american-literary-traditions, git-history:literature:15-spanish-american-literary-traditions]
 concepts: [spanish, american, literary, traditions]
 root_concepts: [spanish, american]
 index_roles: [guide, root-concept]

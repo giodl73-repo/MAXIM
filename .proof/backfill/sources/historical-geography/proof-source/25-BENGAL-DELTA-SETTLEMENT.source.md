@@ -18,7 +18,7 @@ status: in-review
 source_custody: partial
 current_path: historical-geography/25-BENGAL-DELTA-SETTLEMENT.md
 canonical_path: historical-geography/25-BENGAL-DELTA-SETTLEMENT.md
-backsource_ids: [proof-backfill:historical-geography:25-bengal-delta-settlement]
+backsource_ids: [proof-backfill:historical-geography:25-bengal-delta-settlement, git-history:historical-geography:25-bengal-delta-settlement]
 concepts: [bengal, delta, settlement]
 root_concepts: [bengal, delta]
 index_roles: [guide, root-concept]

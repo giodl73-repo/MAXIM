@@ -413,3 +413,24 @@ DISTRIBUTED INTELLIGENCE (Octopus example):
 **Urea cycle is ATP-expensive**: Converting ammonia to urea uses ~3 ATP per urea molecule. But this is small compared to the benefit: urea can be concentrated up to ~1,400 mOsm/kg in the kidney (vs ammonia that must be diluted). The osmoregulatory savings from urea concentration in arid environments exceed the biosynthetic cost.
 
 **The nerve net of Cnidaria doesn't mean they're "simple"**: Box jellyfish (Cubozoa) have 24 complex eyes (4 types including camera eyes with cornea, lens, retina), navigate obstacles, and show conditioned learning — all with a diffuse nerve net (no centralized brain). Neural architecture does not map simply onto behavioral complexity.
+
+## Related animal physiology
+
+- [How fish adjust to changing salinity](HOW-FISH-ADJUST-TO-CHANGING-SALINITY.md)
+- [Hemocyanin and oxygen transport](HEMOCYANIN-AND-OXYGEN-TRANSPORT.md)
+- [Why octopuses have three hearts](WHY-OCTOPUSES-HAVE-THREE-HEARTS.md)
+- [How ecologists measure behavioral thermoregulation](HOW-ECOLOGISTS-MEASURE-BEHAVIORAL-THERMOREGULATION.md)
+- [Countercurrent heat exchange in penguin flippers](COUNTERCURRENT-HEAT-EXCHANGE-IN-PENGUIN-FLIPPERS.md)
+- [Passive and active electroreception in fish](PASSIVE-AND-ACTIVE-ELECTRORECEPTION-IN-FISH.md)
+
+## Related invertebrate diversity
+
+- [How insect tracheae deliver oxygen to tissues](HOW-INSECT-TRACHEAE-DELIVER-OXYGEN-TO-TISSUES.md)
+
+## Related fish physiology and behavior
+
+- [How a weatherloach breathes air through its intestine](HOW-A-WEATHERLOACH-BREATHES-AIR-THROUGH-ITS-INTESTINE.md)
+
+## Related bird biology
+
+- [How air sacs ventilate a bird’s lungs](HOW-AIR-SACS-VENTILATE-A-BIRDS-LUNGS.md)

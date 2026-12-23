@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: .proof/backfill/sources/historical-geography/26-trans-saharan-caravan-towns.source-record.md
 canonical_path: .proof/backfill/sources/historical-geography/26-trans-saharan-caravan-towns.source-record.md
-backsource_ids: []
+backsource_ids: [git-history:historical-geography:26-trans-saharan-caravan-towns]
 concepts: [trans, saharan, caravan, towns]
 root_concepts: [trans, saharan]
 index_roles: [source-map]
@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `1` markdown tables, `0` visual/block candidates |
-| Git provenance | pending |
+| Git provenance | `71211d628`, `316cb84fe` |
 
 ## Custody note
 

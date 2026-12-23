@@ -9,6 +9,13 @@ status: in-review
 source_custody: partial
 current_path: world-languages/37-PASHTO-DIALECTS-WRITING-CONVENTIONS.md
 canonical_path: world-languages/37-PASHTO-DIALECTS-WRITING-CONVENTIONS.md
+backsource_ids: [proof-backfill:world-languages:37-pashto-dialects-writing-conventions, git-history:world-languages:37-pashto-dialects-writing-conventions]
+concepts: [pashto, dialects, writing, conventions]
+root_concepts: [pashto, dialects]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
 ---
 # 37 — Pashto Dialects and Writing Conventions
 

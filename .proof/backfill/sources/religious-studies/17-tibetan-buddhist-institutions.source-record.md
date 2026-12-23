@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: .proof/backfill/sources/religious-studies/17-tibetan-buddhist-institutions.source-record.md
 canonical_path: .proof/backfill/sources/religious-studies/17-tibetan-buddhist-institutions.source-record.md
-backsource_ids: []
+backsource_ids: [git-history:religious-studies:17-tibetan-buddhist-institutions]
 concepts: [tibetan, buddhist, institutions]
 root_concepts: [tibetan, buddhist]
 index_roles: [source-map]
@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `1` markdown tables, `0` visual/block candidates |
-| Git provenance | pending |
+| Git provenance | `6c2ee8fc5`, `316cb84fe` |
 
 ## Custody note
 

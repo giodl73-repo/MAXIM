@@ -18,7 +18,7 @@ status: in-review
 source_custody: partial
 current_path: religious-studies/15-SHINTO.md
 canonical_path: religious-studies/15-SHINTO.md
-backsource_ids: [proof-backfill:religious-studies:15-shinto]
+backsource_ids: [proof-backfill:religious-studies:15-shinto, git-history:religious-studies:15-shinto]
 concepts: [shinto]
 root_concepts: [shinto]
 index_roles: [guide, root-concept]
@@ -60,3 +60,9 @@ See also [East Asian religions](03-EAST-ASIAN.md).
 - For a visit or description, start with the site and its kami.
 - For a festival, trace its route, timing, and participants.
 - For historical interpretation, identify which institutional arrangements belong to the period under discussion.
+
+See also [Shinto Shrine Parishioners and Local Ritual](126-SHINTO-SHRINE-PARISHIONERS.md).
+
+## See also
+
+- [Temizu at Shinto shrines](TEMIZU-AT-SHINTO-SHRINES.md)

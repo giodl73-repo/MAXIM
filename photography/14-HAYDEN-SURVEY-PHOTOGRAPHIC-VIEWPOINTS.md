@@ -1,3 +1,22 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:photography:hayden-survey-photographic-viewpoints
+kind: guide
+module: photography
+section: photography
+title: Photographic Viewpoints in the Hayden Survey
+status: source-custody
+source_custody: partial
+current_path: photography/14-HAYDEN-SURVEY-PHOTOGRAPHIC-VIEWPOINTS.md
+canonical_path: photography/14-HAYDEN-SURVEY-PHOTOGRAPHIC-VIEWPOINTS.md
+backsource_ids: [proof-backfill:photography:14-hayden-survey-photographic-viewpoints, git-history:photography:14-hayden-survey-photographic-viewpoints]
+concepts: [hayden, survey, photographic, viewpoints]
+root_concepts: [hayden, survey]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
+---
 # Photographic Viewpoints in the Hayden Survey
 
 William Henry Jackson photographed Yellowstone and other parts of the American West for Ferdinand V. Hayden’s territorial survey. His photographs recorded places visited by the survey and showed those places to people who could not see them in person. The viewpoint determines which features appear together and which lie outside the image. [@r40JacksonChronology]

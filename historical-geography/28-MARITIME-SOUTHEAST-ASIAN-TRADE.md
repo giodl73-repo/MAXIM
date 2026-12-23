@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: historical-geography/28-MARITIME-SOUTHEAST-ASIAN-TRADE.md
 canonical_path: historical-geography/28-MARITIME-SOUTHEAST-ASIAN-TRADE.md
-backsource_ids: [proof-backfill:historical-geography:28-maritime-southeast-asian-trade]
+backsource_ids: [proof-backfill:historical-geography:28-maritime-southeast-asian-trade, git-history:historical-geography:28-maritime-southeast-asian-trade]
 concepts: [maritime, southeast, asian, trade]
 root_concepts: [maritime, southeast]
 index_roles: [guide, root-concept]

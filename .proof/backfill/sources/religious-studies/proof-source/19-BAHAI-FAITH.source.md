@@ -18,7 +18,7 @@ status: in-review
 source_custody: partial
 current_path: religious-studies/19-BAHAI-FAITH.md
 canonical_path: religious-studies/19-BAHAI-FAITH.md
-backsource_ids: [proof-backfill:religious-studies:19-bahai-faith]
+backsource_ids: [proof-backfill:religious-studies:19-bahai-faith, git-history:religious-studies:19-bahai-faith]
 concepts: [bahai, faith]
 root_concepts: [bahai, faith]
 index_roles: [guide, root-concept]
@@ -60,3 +60,7 @@ See also [religion and society](06-SOCIOLOGY-RELIGION.md).
 - Place the institution within the tradition's historical development.
 - Read responsibilities at the local, national, or international level.
 - Distinguish a practice in community life from a decision made by an elected body.
+
+## Related practices and institutions
+
+- [Baháʼí local spiritual assemblies](BAHAI-LOCAL-SPIRITUAL-ASSEMBLIES.md)

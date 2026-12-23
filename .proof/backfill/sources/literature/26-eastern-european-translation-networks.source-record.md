@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: .proof/backfill/sources/literature/26-eastern-european-translation-networks.source-record.md
 canonical_path: .proof/backfill/sources/literature/26-eastern-european-translation-networks.source-record.md
-backsource_ids: []
+backsource_ids: [git-history:literature:26-eastern-european-translation-networks]
 concepts: [eastern, european, translation, networks]
 root_concepts: [eastern, european]
 index_roles: [source-map]
@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `1` markdown tables, `0` visual/block candidates |
-| Git provenance | pending |
+| Git provenance | `316cb84fe` |
 
 ## Custody note
 

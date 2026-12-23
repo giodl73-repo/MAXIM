@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: museum-studies/01-PREVENTIVE-CONSERVATION.md
 canonical_path: museum-studies/01-PREVENTIVE-CONSERVATION.md
-backsource_ids: [proof-backfill:museum-studies:01-preventive-conservation]
+backsource_ids: [proof-backfill:museum-studies:01-preventive-conservation, git-history:museum-studies:01-preventive-conservation]
 concepts: [preventive, conservation]
 root_concepts: [preventive, conservation]
 index_roles: [guide, root-concept]

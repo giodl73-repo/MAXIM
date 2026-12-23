@@ -1,3 +1,22 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:chemistry:chemical-activity-solutions
+kind: guide
+module: chemistry
+section: chemistry
+title: Chemical Activity in Nonideal Solutions
+status: source-custody
+source_custody: partial
+current_path: chemistry/12-CHEMICAL-ACTIVITY-SOLUTIONS.md
+canonical_path: chemistry/12-CHEMICAL-ACTIVITY-SOLUTIONS.md
+backsource_ids: [proof-backfill:chemistry:12-chemical-activity-solutions, git-history:chemistry:12-chemical-activity-solutions]
+concepts: [chemical, activity, solutions]
+root_concepts: [chemical, activity]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
+---
 # Chemical Activity in Nonideal Solutions
 
 Two solutions can have the same concentration of a solute while giving it different thermodynamic tendencies to participate in a process. Chemical activity expresses that tendency relative to a specified standard state. It enters relations for the chemical potential and for equilibrium. [@r35IUPACActivity] [@r35IUPACCoeff]

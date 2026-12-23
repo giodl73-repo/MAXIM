@@ -564,3 +564,25 @@ The class associations shift over time — chess was once aristocratic, now full
 **"Zero-sum games have a unique Nash equilibrium"**: Von Neumann's minimax theorem says they have a value (unique in payoffs), but multiple strategy profiles can achieve that value. In chess, many lines may be objectively equal draws at perfect play.
 
 **"Minimax requires full game tree"**: Alpha-beta pruning and forward pruning cut this drastically. AlphaZero's policy network provides even more aggressive pruning — it only explores moves the policy network considers plausible. The full game tree for chess is never built.
+
+See also [Handicap stones in competitive Go](HANDICAP-STONES-IN-COMPETITIVE-GO.md).
+
+See also [Draughts](DRAUGHTS.md).
+
+See also [Abstract strategy games](ABSTRACT-STRATEGY-GAMES.md).
+
+See also [Tabletop role-playing games](TABLETOP-ROLE-PLAYING-GAMES.md).
+
+## Party games and word puzzles
+
+- [Forfeits in Cassell’s Victorian parlor game manual](FORFEITS-IN-CASSELLS-VICTORIAN-PARLOR-GAME-MANUAL.md)
+- [Scoring a virtual crossword tournament](SCORING-A-VIRTUAL-CROSSWORD-TOURNAMENT.md)
+- [Silent clues in a charades relay](SILENT-CLUES-IN-A-CHARADES-RELAY.md)
+
+## Collaborative play and competition formats
+
+- [Folded paper and collaborative storytelling in Consequences](FOLDED-PAPER-AND-COLLABORATIVE-STORYTELLING-IN-CONSEQUENCES.md)
+- [Qualifying alone and in teams at the World Jigsaw Puzzle Championship](QUALIFYING-ALONE-AND-IN-TEAMS-AT-THE-WORLD-JIGSAW-PUZZLE-CHAMPIONSHIP.md)
+- [Improvising a riddle from two unrelated words](IMPROVISING-A-RIDDLE-FROM-TWO-UNRELATED-WORDS.md)
+- [Selecting teams for a Texas 4-H quiz bowl](SELECTING-TEAMS-FOR-A-TEXAS-4-H-QUIZ-BOWL.md)
+- [Spectators at a Texas 4-H quiz bowl final](SPECTATORS-AT-A-TEXAS-4-H-QUIZ-BOWL-FINAL.md)

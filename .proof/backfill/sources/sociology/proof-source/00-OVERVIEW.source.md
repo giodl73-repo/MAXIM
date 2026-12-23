@@ -332,3 +332,32 @@ Race is socially constructed — the categories are human-made, shift historical
 
 **Weber's bureaucracy is an ideal type, not a real organization**
 Weber's bureaucracy is an analytical construct — a pure form against which real organizations can be compared. No real organization is a perfect bureaucracy. Weber used ideal types as heuristic tools for comparison, not descriptions of actual institutions. Real bureaucracies always have informal networks, personality-based authority, and rule-bending that the ideal type excludes.
+
+See also [Social Network Analysis of Neighborhoods](11-NEIGHBORHOOD-SOCIAL-NETWORKS.md).
+
+See also [Snowball Sampling in Social Research](12-SNOWBALL-SAMPLING.md).
+
+See also [Choosing Cases for Comparative Research](13-CHOOSING-COMPARATIVE-CASES.md).
+
+See also [Life-Course Transitions and Institutions](LIFE-COURSE-TRANSITIONS-AND-INSTITUTIONS.md).
+
+See also [Community organization](COMMUNITY-ORGANIZATION.md).
+
+See also [Social capital](SOCIAL-CAPITAL.md).
+
+See also [Comparative welfare states](COMPARATIVE-WELFARE-STATES.md).
+
+See also [Social integration after migration](SOCIAL-INTEGRATION-AFTER-MIGRATION.md).
+
+## Related readings
+
+- [Information cascades in social diffusion](INFORMATION-CASCADES-IN-SOCIAL-DIFFUSION.md)
+- [Collective behavior and emergent norms](COLLECTIVE-BEHAVIOR-AND-EMERGENT-NORMS.md)
+- [Threshold models of public participation](THRESHOLD-MODELS-OF-PUBLIC-PARTICIPATION.md)
+- [Network bridges in institutional diffusion](NETWORK-BRIDGES-IN-INSTITUTIONAL-DIFFUSION.md)
+- [How routines become social institutions](HOW-ROUTINES-BECOME-SOCIAL-INSTITUTIONS.md)
+- [Hours of service and municipal service access](HOURS-OF-SERVICE-AND-MUNICIPAL-SERVICE-ACCESS.md)
+- [Household waste collection frequency and service design](HOUSEHOLD-WASTE-COLLECTION-FREQUENCY-AND-SERVICE-DESIGN.md)
+- [Accessibility in public warning messages](ACCESSIBILITY-IN-PUBLIC-WARNING-MESSAGES.md)
+- [Public shelter intake and service eligibility](PUBLIC-SHELTER-INTAKE-AND-SERVICE-ELIGIBILITY.md)
+- [Complaint tracking in municipal service delivery](COMPLAINT-TRACKING-IN-MUNICIPAL-SERVICE-DELIVERY.md)

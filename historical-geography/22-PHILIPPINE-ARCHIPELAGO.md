@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: historical-geography/22-PHILIPPINE-ARCHIPELAGO.md
 canonical_path: historical-geography/22-PHILIPPINE-ARCHIPELAGO.md
-backsource_ids: [proof-backfill:historical-geography:22-philippine-archipelago]
+backsource_ids: [proof-backfill:historical-geography:22-philippine-archipelago, git-history:historical-geography:22-philippine-archipelago]
 concepts: [philippine, archipelago]
 root_concepts: [philippine, archipelago]
 index_roles: [guide, root-concept]

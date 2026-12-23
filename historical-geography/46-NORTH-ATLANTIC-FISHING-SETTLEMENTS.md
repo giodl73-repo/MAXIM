@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: historical-geography/46-NORTH-ATLANTIC-FISHING-SETTLEMENTS.md
 canonical_path: historical-geography/46-NORTH-ATLANTIC-FISHING-SETTLEMENTS.md
-backsource_ids: [proof-backfill:historical-geography:46-north-atlantic-fishing-settlements]
+backsource_ids: [proof-backfill:historical-geography:46-north-atlantic-fishing-settlements, git-history:historical-geography:46-north-atlantic-fishing-settlements]
 concepts: [north, atlantic, fishing, settlements]
 root_concepts: [north, atlantic]
 index_roles: [guide, root-concept]

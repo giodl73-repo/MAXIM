@@ -9,6 +9,13 @@ status: in-review
 source_custody: partial
 current_path: historical-geography/87-PAMPAS-RAILWAY-COLONIZATION.md
 canonical_path: historical-geography/87-PAMPAS-RAILWAY-COLONIZATION.md
+backsource_ids: [proof-backfill:historical-geography:87-pampas-railway-colonization, git-history:historical-geography:87-pampas-railway-colonization]
+concepts: [pampas, railway, colonization]
+root_concepts: [pampas, railway]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
 ---
 # 87 — The Pampas and Railway Colonization
 

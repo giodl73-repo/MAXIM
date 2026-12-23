@@ -18,7 +18,7 @@ status: in-review
 source_custody: partial
 current_path: historical-geography/40-RIVERS-BORDERS-MAINLAND-SOUTHEAST-ASIA.md
 canonical_path: historical-geography/40-RIVERS-BORDERS-MAINLAND-SOUTHEAST-ASIA.md
-backsource_ids: [proof-backfill:historical-geography:40-rivers-borders-mainland-southeast-asia]
+backsource_ids: [proof-backfill:historical-geography:40-rivers-borders-mainland-southeast-asia, git-history:historical-geography:40-rivers-borders-mainland-southeast-asia]
 concepts: [rivers, borders, mainland, southeast, asia]
 root_concepts: [rivers, borders]
 index_roles: [guide, root-concept]
@@ -61,3 +61,7 @@ See also [border river communities](35-BORDER-RIVER-COMMUNITIES.md), which exami
 - Identify whether the river forms or crosses the boundary at the place in question.
 - Draw the upstream and seasonal relationships around that reach.
 - Read the geographic map and the agreement for their respective coverage.
+
+[The Danube Delta’s Fishing Villages and Border Changes](91-DANUBE-DELTA-FISHING-VILLAGES-BORDER-CHANGES.md) follows this relationship through the fishing grounds used by Vylkove.
+
+See also [Mainland Southeast Asia](MAINLAND-SOUTHEAST-ASIA.md).

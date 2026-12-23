@@ -9,6 +9,13 @@ status: in-review
 source_custody: partial
 current_path: religious-studies/77-GREEK-TORAH-LETTER-OF-ARISTEAS.md
 canonical_path: religious-studies/77-GREEK-TORAH-LETTER-OF-ARISTEAS.md
+backsource_ids: [proof-backfill:religious-studies:77-greek-torah-letter-of-aristeas, git-history:religious-studies:77-greek-torah-letter-of-aristeas]
+concepts: [greek, torah, letter, of, aristeas]
+root_concepts: [greek, torah]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
 ---
 # 77 — The Greek Torah and the Letter of Aristeas
 

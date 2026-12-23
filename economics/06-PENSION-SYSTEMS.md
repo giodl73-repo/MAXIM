@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: economics/06-PENSION-SYSTEMS.md
 canonical_path: economics/06-PENSION-SYSTEMS.md
-backsource_ids: [proof-backfill:economics:06-pension-systems]
+backsource_ids: [proof-backfill:economics:06-pension-systems, git-history:economics:06-pension-systems]
 concepts: [pension, systems]
 root_concepts: [pension, systems]
 index_roles: [guide, root-concept]

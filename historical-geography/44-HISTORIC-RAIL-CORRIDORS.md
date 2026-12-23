@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: historical-geography/44-HISTORIC-RAIL-CORRIDORS.md
 canonical_path: historical-geography/44-HISTORIC-RAIL-CORRIDORS.md
-backsource_ids: [proof-backfill:historical-geography:44-historic-rail-corridors]
+backsource_ids: [proof-backfill:historical-geography:44-historic-rail-corridors, git-history:historical-geography:44-historic-rail-corridors]
 concepts: [historic, rail, corridors]
 root_concepts: [historic, rail]
 index_roles: [guide, root-concept]

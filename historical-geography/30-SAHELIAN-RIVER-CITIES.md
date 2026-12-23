@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: historical-geography/30-SAHELIAN-RIVER-CITIES.md
 canonical_path: historical-geography/30-SAHELIAN-RIVER-CITIES.md
-backsource_ids: [proof-backfill:historical-geography:30-sahelian-river-cities]
+backsource_ids: [proof-backfill:historical-geography:30-sahelian-river-cities, git-history:historical-geography:30-sahelian-river-cities]
 concepts: [sahelian, river, cities]
 root_concepts: [sahelian, river]
 index_roles: [guide, root-concept]

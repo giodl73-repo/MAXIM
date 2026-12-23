@@ -9,6 +9,13 @@ status: in-review
 source_custody: partial
 current_path: world-languages/36-PERSIAN-IRAN-DARI-TAJIK.md
 canonical_path: world-languages/36-PERSIAN-IRAN-DARI-TAJIK.md
+backsource_ids: [proof-backfill:world-languages:36-persian-iran-dari-tajik, git-history:world-languages:36-persian-iran-dari-tajik]
+concepts: [persian, iran, dari, tajik]
+root_concepts: [persian, iran]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
 ---
 # 36 — Persian Varieties in Iran Afghanistan and Tajikistan
 

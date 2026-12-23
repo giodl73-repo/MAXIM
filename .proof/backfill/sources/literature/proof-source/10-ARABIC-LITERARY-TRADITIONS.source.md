@@ -18,7 +18,7 @@ status: in-review
 source_custody: partial
 current_path: literature/10-ARABIC-LITERARY-TRADITIONS.md
 canonical_path: literature/10-ARABIC-LITERARY-TRADITIONS.md
-backsource_ids: [proof-backfill:literature:10-arabic-literary-traditions]
+backsource_ids: [proof-backfill:literature:10-arabic-literary-traditions, git-history:literature:10-arabic-literary-traditions]
 concepts: [arabic, literary, traditions]
 root_concepts: [arabic, literary]
 index_roles: [guide, root-concept]
@@ -66,3 +66,7 @@ The ode makes a place meaningful through a speaker’s recollection and direct a
 | Trace address and memory | Imru’ al-Qays, opening of the ode |
 | Identify how voice changes the action | Al-Hariri, opening encounter, translated by Cooperson |
 | Follow family life across historical time | Mahfouz, opening of *Palace Walk* and the later trilogy volumes |
+
+## Related language reference articles
+
+- [May Ziadeh’s Cairo literary salon](MAY-ZIADEHS-CAIRO-LITERARY-SALON.md)

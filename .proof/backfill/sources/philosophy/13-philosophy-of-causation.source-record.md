@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: .proof/backfill/sources/philosophy/13-philosophy-of-causation.source-record.md
 canonical_path: .proof/backfill/sources/philosophy/13-philosophy-of-causation.source-record.md
-backsource_ids: []
+backsource_ids: [git-history:philosophy:13-philosophy-of-causation]
 concepts: [philosophy, of, causation]
 root_concepts: [philosophy, of]
 index_roles: [source-map]
@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `1` markdown tables, `0` visual/block candidates |
-| Git provenance | pending |
+| Git provenance | `89e9d8233`, `264f92b30`, `9de3aa6c2`, `316cb84fe` |
 
 ## Custody note
 

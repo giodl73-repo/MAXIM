@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: religious-studies/16-ZOROASTRIANISM.md
 canonical_path: religious-studies/16-ZOROASTRIANISM.md
-backsource_ids: [proof-backfill:religious-studies:16-zoroastrianism]
+backsource_ids: [proof-backfill:religious-studies:16-zoroastrianism, git-history:religious-studies:16-zoroastrianism]
 concepts: [zoroastrianism]
 root_concepts: [zoroastrianism]
 index_roles: [guide, root-concept]

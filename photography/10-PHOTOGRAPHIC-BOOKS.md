@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: photography/10-PHOTOGRAPHIC-BOOKS.md
 canonical_path: photography/10-PHOTOGRAPHIC-BOOKS.md
-backsource_ids: [proof-backfill:photography:10-photographic-books]
+backsource_ids: [proof-backfill:photography:10-photographic-books, git-history:photography:10-photographic-books]
 concepts: [photographic, books]
 root_concepts: [photographic, books]
 index_roles: [guide, root-concept]

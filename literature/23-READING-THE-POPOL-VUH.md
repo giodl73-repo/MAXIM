@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: literature/23-READING-THE-POPOL-VUH.md
 canonical_path: literature/23-READING-THE-POPOL-VUH.md
-backsource_ids: [proof-backfill:literature:23-reading-the-popol-vuh]
+backsource_ids: [proof-backfill:literature:23-reading-the-popol-vuh, git-history:literature:23-reading-the-popol-vuh]
 concepts: [reading, the, popol, vuh]
 root_concepts: [reading, the]
 index_roles: [guide, root-concept]

@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: philosophy/13-PHILOSOPHY-OF-CAUSATION.md
 canonical_path: philosophy/13-PHILOSOPHY-OF-CAUSATION.md
-backsource_ids: [proof-backfill:philosophy:13-philosophy-of-causation]
+backsource_ids: [proof-backfill:philosophy:13-philosophy-of-causation, git-history:philosophy:13-philosophy-of-causation]
 concepts: [philosophy, of, causation]
 root_concepts: [philosophy, of]
 index_roles: [guide, root-concept]

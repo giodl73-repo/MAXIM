@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: .proof/backfill/sources/literature/13-south-asian-literary-traditions.source-record.md
 canonical_path: .proof/backfill/sources/literature/13-south-asian-literary-traditions.source-record.md
-backsource_ids: []
+backsource_ids: [git-history:literature:13-south-asian-literary-traditions]
 concepts: [south, asian, literary, traditions]
 root_concepts: [south, asian]
 index_roles: [source-map]
@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `2` markdown tables, `0` visual/block candidates |
-| Git provenance | pending |
+| Git provenance | `3ce72a0a7`, `264f92b30`, `316cb84fe` |
 
 ## Custody note
 

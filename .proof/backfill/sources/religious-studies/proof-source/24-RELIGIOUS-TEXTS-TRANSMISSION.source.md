@@ -18,7 +18,7 @@ status: in-review
 source_custody: partial
 current_path: religious-studies/24-RELIGIOUS-TEXTS-TRANSMISSION.md
 canonical_path: religious-studies/24-RELIGIOUS-TEXTS-TRANSMISSION.md
-backsource_ids: [proof-backfill:religious-studies:24-religious-texts-transmission]
+backsource_ids: [proof-backfill:religious-studies:24-religious-texts-transmission, git-history:religious-studies:24-religious-texts-transmission]
 concepts: [religious, texts, transmission]
 root_concepts: [religious, texts]
 index_roles: [guide, root-concept]
@@ -60,3 +60,19 @@ See also [Islam](10-ISLAM.md).
 - Identify whether evidence concerns an object, text, or practice.
 - Match a dating technique to the material it examined.
 - Compare manuscript and recitation evidence before making broader claims about transmission.
+
+[Yazidi Sacred Geography and Oral Traditions](72-YAZIDI-SACRED-GEOGRAPHY-ORAL-TRADITIONS.md) examines hymn variants and settings of performance. [Druze Religious Communities and Textual Authority](73-DRUZE-COMMUNITIES-TEXTUAL-AUTHORITY.md) examines the relationship between access, initiation, and guided study.
+
+See also [The Greek Torah and the Letter of Aristeas](77-GREEK-TORAH-LETTER-OF-ARISTEAS.md).
+
+See also [Masoretic Reading Traditions](89-MASORETIC-READING-TRADITIONS.md).
+
+See also [The Formation of the New Testament Canon](100-FORMATION-NEW-TESTAMENT-CANON.md).
+
+## Related New Testament studies
+
+- [How textual critics evaluate the ending of Mark](HOW-TEXTUAL-CRITICS-EVALUATE-THE-ENDING-OF-MARK.md)
+
+## Related Christian history
+
+- [The 1593 Manila catechism in Spanish, Tagalog and Baybayin](THE-1593-MANILA-CATECHISM-IN-SPANISH-TAGALOG-AND-BAYBAYIN.md)

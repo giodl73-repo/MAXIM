@@ -454,3 +454,44 @@ The ghazal has precise formal requirements: monorhyme (all second lines of each 
 The repeated arming scene, feast scene, supplication scene in Homer are type scenes — deliberate formal units. Their repetition is compositionally functional. When Homer varies the type scene, the variation is meaningful against the standard pattern.
 
 See also [Reading the Popol Vuh](23-READING-THE-POPOL-VUH.md).
+
+
+## Further reading in MAXIM
+
+- [Mongolian Epic and the Secret History](63-MONGOLIAN-EPIC-SECRET-HISTORY.md)
+
+- [Georgian Poetry and the Courtly Epic](65-GEORGIAN-POETRY-COURTLY-EPIC.md)
+
+- [Modern Hebrew Poetry and Literary Hebrew](68-MODERN-HEBREW-POETRY-LITERARY-HEBREW.md)
+
+[Reading The Odyssey Across Two Translations](82-READING-ODYSSEY-TWO-TRANSLATIONS.md) compares the opening invocation in Samuel Butler’s prose and Emily Wilson’s verse.
+
+See also [Epic similes in the Iliad’s battle scenes](EPIC-SIMILES-IN-THE-ILIADS-BATTLE-SCENES.md).
+
+## Related Latin literature
+
+- [Ennius and the beginnings of Roman historical epic](ENNIUS-AND-THE-BEGINNINGS-OF-ROMAN-HISTORICAL-EPIC.md)
+
+## Related Greek literature
+
+- [The Homeric Hymns](THE-HOMERIC-HYMNS.md)
+- [The Argonautica and Hellenistic epic](THE-ARGONAUTICA-AND-HELLENISTIC-EPIC.md)
+
+## Related Italian literature
+
+- [Ariosto's Orlando Furioso and interlaced plots](ARIOSTOS-ORLANDO-FURIOSO-AND-INTERLACED-PLOTS.md)
+- [Tasso's Jerusalem Delivered and epic unity](TASSOS-JERUSALEM-DELIVERED-AND-EPIC-UNITY.md)
+
+## Related American literature
+
+- [Emily Dickinson and manuscript variants](EMILY-DICKINSON-AND-MANUSCRIPT-VARIANTS.md)
+- [Walt Whitman's revisions to Leaves of Grass](WALT-WHITMANS-REVISIONS-TO-LEAVES-OF-GRASS.md)
+- [The American long poem after modernism](THE-AMERICAN-LONG-POEM-AFTER-MODERNISM.md)
+
+## Related French-language literature
+
+- [Césaire's Notebook of a Return to the Native Land](CESAIRES-NOTEBOOK-OF-A-RETURN-TO-THE-NATIVE-LAND.md)
+
+## Related Spanish-language literature
+
+- [Machado's Campos de Castilla](MACHADOS-CAMPOS-DE-CASTILLA.md)

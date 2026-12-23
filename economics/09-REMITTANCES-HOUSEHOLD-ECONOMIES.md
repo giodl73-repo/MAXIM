@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: economics/09-REMITTANCES-HOUSEHOLD-ECONOMIES.md
 canonical_path: economics/09-REMITTANCES-HOUSEHOLD-ECONOMIES.md
-backsource_ids: [proof-backfill:economics:09-remittances-household-economies]
+backsource_ids: [proof-backfill:economics:09-remittances-household-economies, git-history:economics:09-remittances-household-economies]
 concepts: [remittances, household, economies]
 root_concepts: [remittances, household]
 index_roles: [guide, root-concept]

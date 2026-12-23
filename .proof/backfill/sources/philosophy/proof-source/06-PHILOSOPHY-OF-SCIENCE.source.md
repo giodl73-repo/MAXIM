@@ -683,3 +683,7 @@ theory).                            efficiency, interpretability,
 | Scientific realism in live research practice | [Philosophy of Mind](04-PHILOSOPHY-OF-MIND.md) |
 
 See also [Philosophy of Technology](14-PHILOSOPHY-OF-TECHNOLOGY.md).
+
+## Further reading in MAXIM
+
+- [Induction and Underdetermination](29-INDUCTION-AND-UNDERDETERMINATION.md)

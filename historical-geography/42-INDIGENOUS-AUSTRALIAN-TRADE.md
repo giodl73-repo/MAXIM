@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: historical-geography/42-INDIGENOUS-AUSTRALIAN-TRADE.md
 canonical_path: historical-geography/42-INDIGENOUS-AUSTRALIAN-TRADE.md
-backsource_ids: [proof-backfill:historical-geography:42-indigenous-australian-trade]
+backsource_ids: [proof-backfill:historical-geography:42-indigenous-australian-trade, git-history:historical-geography:42-indigenous-australian-trade]
 concepts: [indigenous, australian, trade]
 root_concepts: [indigenous, australian]
 index_roles: [guide, root-concept]

@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: .proof/backfill/sources/literature/20-vietnamese-literary-traditions.source-record.md
 canonical_path: .proof/backfill/sources/literature/20-vietnamese-literary-traditions.source-record.md
-backsource_ids: []
+backsource_ids: [git-history:literature:20-vietnamese-literary-traditions]
 concepts: [vietnamese, literary, traditions]
 root_concepts: [vietnamese, literary]
 index_roles: [source-map]
@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `1` markdown tables, `0` visual/block candidates |
-| Git provenance | pending |
+| Git provenance | `219268fb0`, `f39049811`, `316cb84fe` |
 
 ## Custody note
 

@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: historical-geography/26-TRANS-SAHARAN-CARAVAN-TOWNS.md
 canonical_path: historical-geography/26-TRANS-SAHARAN-CARAVAN-TOWNS.md
-backsource_ids: [proof-backfill:historical-geography:26-trans-saharan-caravan-towns]
+backsource_ids: [proof-backfill:historical-geography:26-trans-saharan-caravan-towns, git-history:historical-geography:26-trans-saharan-caravan-towns]
 concepts: [trans, saharan, caravan, towns]
 root_concepts: [trans, saharan]
 index_roles: [guide, root-concept]

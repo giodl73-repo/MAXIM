@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: .proof/backfill/sources/historical-geography/33-caucasus-trade-corridors.source-record.md
 canonical_path: .proof/backfill/sources/historical-geography/33-caucasus-trade-corridors.source-record.md
-backsource_ids: []
+backsource_ids: [git-history:historical-geography:33-caucasus-trade-corridors]
 concepts: [caucasus, trade, corridors]
 root_concepts: [caucasus, trade]
 index_roles: [source-map]
@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `1` markdown tables, `0` visual/block candidates |
-| Git provenance | pending |
+| Git provenance | `da3cf18a2`, `adb6a448e`, `316cb84fe` |
 
 ## Custody note
 

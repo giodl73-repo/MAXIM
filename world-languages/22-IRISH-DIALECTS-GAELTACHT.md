@@ -9,6 +9,13 @@ status: in-review
 source_custody: partial
 current_path: world-languages/22-IRISH-DIALECTS-GAELTACHT.md
 canonical_path: world-languages/22-IRISH-DIALECTS-GAELTACHT.md
+backsource_ids: [proof-backfill:world-languages:22-irish-dialects-gaeltacht, git-history:world-languages:22-irish-dialects-gaeltacht]
+concepts: [irish, dialects, gaeltacht]
+root_concepts: [irish, dialects]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
 ---
 # 22 — Irish Dialects and Gaeltacht Language Use
 

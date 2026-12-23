@@ -18,7 +18,7 @@ status: in-review
 source_custody: partial
 current_path: museum-studies/01-PREVENTIVE-CONSERVATION.md
 canonical_path: museum-studies/01-PREVENTIVE-CONSERVATION.md
-backsource_ids: [proof-backfill:museum-studies:01-preventive-conservation]
+backsource_ids: [proof-backfill:museum-studies:01-preventive-conservation, git-history:museum-studies:01-preventive-conservation]
 concepts: [preventive, conservation]
 root_concepts: [preventive, conservation]
 index_roles: [guide, root-concept]
@@ -66,3 +66,9 @@ With an active leak, protect exposed holdings before fine-tuning exhibition cond
 | Where can exposure change? | Review storage, transit, display, and handling separately |
 | Did the control work? | Repeat observations and compare with the recorded baseline |
 | Does custody itself need review? | Consult [Repatriation Debates](../art-history/11-ART-MARKET.md#repatriation-debates) and the object’s ownership and provenance evidence |
+
+[Board Game Collections and Rules Conservation](03-BOARD-GAME-COLLECTIONS-RULES-CONSERVATION.md) examines how museums connect physical game components with instructions.
+
+## Related reading
+
+- [Exhibition rotation and light exposure](EXHIBITION-ROTATION-AND-LIGHT-EXPOSURE.md)

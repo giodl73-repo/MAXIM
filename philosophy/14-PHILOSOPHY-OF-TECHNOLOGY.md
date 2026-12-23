@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: philosophy/14-PHILOSOPHY-OF-TECHNOLOGY.md
 canonical_path: philosophy/14-PHILOSOPHY-OF-TECHNOLOGY.md
-backsource_ids: [proof-backfill:philosophy:14-philosophy-of-technology]
+backsource_ids: [proof-backfill:philosophy:14-philosophy-of-technology, git-history:philosophy:14-philosophy-of-technology]
 concepts: [philosophy, of, technology]
 root_concepts: [philosophy, of]
 index_roles: [guide, root-concept]

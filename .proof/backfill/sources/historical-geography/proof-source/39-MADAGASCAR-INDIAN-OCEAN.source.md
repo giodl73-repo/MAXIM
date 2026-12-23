@@ -18,7 +18,7 @@ status: in-review
 source_custody: partial
 current_path: historical-geography/39-MADAGASCAR-INDIAN-OCEAN.md
 canonical_path: historical-geography/39-MADAGASCAR-INDIAN-OCEAN.md
-backsource_ids: [proof-backfill:historical-geography:39-madagascar-indian-ocean]
+backsource_ids: [proof-backfill:historical-geography:39-madagascar-indian-ocean, git-history:historical-geography:39-madagascar-indian-ocean]
 concepts: [madagascar, indian, ocean]
 root_concepts: [madagascar, indian]
 index_roles: [guide, root-concept]

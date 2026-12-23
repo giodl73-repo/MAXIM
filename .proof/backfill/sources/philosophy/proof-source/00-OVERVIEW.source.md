@@ -498,3 +498,144 @@ See also [Philosophy of Causation](13-PHILOSOPHY-OF-CAUSATION.md).
 See also [Philosophy of Technology](14-PHILOSOPHY-OF-TECHNOLOGY.md).
 
 See also [Philosophy of Historical Explanation](15-PHILOSOPHY-OF-HISTORICAL-EXPLANATION.md).
+
+See also [Defeasible Reasoning and Exceptions](44-DEFEASIBLE-REASONING.md).
+
+See also [Punishment and Moral Desert](51-PUNISHMENT-MORAL-DESERT.md).
+
+See also [Mary Astell on Education and Freedom](53-MARY-ASTELL-EDUCATION-FREEDOM.md).
+
+See also [Marburg Neo-Kantianism](56-MARBURG-NEO-KANTIANISM.md).
+
+See also [Social Kinds and Classification](61-SOCIAL-KINDS-CLASSIFICATION.md).
+
+See also [The Epistemology of Photographs](62-EPISTEMOLOGY-OF-PHOTOGRAPHS.md).
+
+See also [Logical Empiricism and Protocol Sentences](63-LOGICAL-EMPIRICISM-PROTOCOL-SENTENCES.md).
+
+See also [Buddhist Debates about Momentariness](64-BUDDHIST-MOMENTARINESS.md).
+
+See also [W. E. B. Du Bois on Double Consciousness](65-DU-BOIS-DOUBLE-CONSCIOUSNESS.md).
+
+See also [Laws of Nature and Necessity](66-LAWS-OF-NATURE-NECESSITY.md).
+
+See also [Understanding and Explanation](67-UNDERSTANDING-EXPLANATION.md).
+
+See also [Personalism and the Concept of the Person](68-PERSONALISM.md).
+
+See also [Mohist Standards and Analogical Argument](69-MOHIST-STANDARDS-ANALOGY.md).
+
+See also [Simone Weil on Attention and Obligation](70-SIMONE-WEIL-ATTENTION-OBLIGATION.md).
+
+See also [Philosophical Thought Experiments](71-PHILOSOPHICAL-THOUGHT-EXPERIMENTS.md).
+
+See also [Dispositions and Their Manifestations](72-DISPOSITIONS-MANIFESTATIONS.md).
+
+See also [Fichte’s Self-Positing I](75-FICHTE-SELF-POSITING.md).
+
+See also [Ordinary Language Philosophy](76-ORDINARY-LANGUAGE-PHILOSOPHY.md).
+
+See also [Abstract Objects in Mathematics](78-ABSTRACT-OBJECTS-IN-MATHEMATICS.md).
+
+See also [Evidence from Absence](80-EVIDENCE-FROM-ABSENCE.md).
+
+See also [Thomas Hill Green and the Common Good](81-THOMAS-HILL-GREEN-AND-THE-COMMON-GOOD.md).
+
+See also [Immanent Critique in Critical Theory](82-IMMANENT-CRITIQUE-IN-CRITICAL-THEORY.md).
+
+See also [Possible Worlds and Nonactual Individuals](POSSIBLE-WORLDS-AND-NONACTUAL-INDIVIDUALS.md).
+
+See also [Temporal Precedence in Evidence Diagrams](TEMPORAL-PRECEDENCE-IN-EVIDENCE-DIAGRAMS.md).
+
+See also [When Parts Compose a Whole](WHEN-PARTS-COMPOSE-A-WHOLE.md).
+
+See also [Embodiment and Habit in Merleau-Ponty](EMBODIMENT-AND-HABIT-IN-MERLEAU-PONTY.md).
+
+See also [Countermodels and Logical Validity](COUNTERMODELS-AND-LOGICAL-VALIDITY.md).
+
+See also [Mary Wollstonecraft on Education and Independence](WOLLSTONECRAFT-ON-EDUCATION-AND-INDEPENDENCE.md).
+
+See also [Knowledge-How and Practical Skill](KNOWLEDGE-HOW-AND-PRACTICAL-SKILL.md).
+
+See also [Existentialism and Bad Faith](EXISTENTIALISM-AND-BAD-FAITH.md).
+
+See also [Hannah Arendt on Judgment](HANNAH-ARENDT-ON-JUDGMENT.md).
+
+See also [Memory as a source of knowledge](85-MEMORY-AS-A-SOURCE-OF-KNOWLEDGE.md).
+
+See also [Moral standards and decision procedures](92-MORAL-STANDARDS-AND-DECISION-PROCEDURES.md).
+
+See also [Moral disagreement and metaethics](91-MORAL-DISAGREEMENT-AND-METAETHICS.md).
+
+See also [Deductive validity and inductive strength](88-DEDUCTIVE-VALIDITY-AND-INDUCTIVE-STRENGTH.md).
+
+See also [Reflective equilibrium in ethics](94-REFLECTIVE-EQUILIBRIUM-IN-ETHICS.md).
+
+See also [Abduction and explanation](87-ABDUCTION-AND-EXPLANATION.md).
+
+See also [Act and rule consequentialism](89-ACT-AND-RULE-CONSEQUENTIALISM.md).
+
+See also [Correspondence theories of truth](83-CORRESPONDENCE-THEORIES-OF-TRUTH.md).
+
+See also [Perfect and imperfect duties in Kant’s ethics](93-PERFECT-AND-IMPERFECT-DUTIES-IN-KANTS-ETHICS.md).
+
+See also [The doctrine of double effect](95-DOCTRINE-OF-DOUBLE-EFFECT.md).
+
+See also [Philosophical skepticism](96-PHILOSOPHICAL-SKEPTICISM.md).
+
+See also [Moral particularism](97-MORAL-PARTICULARISM.md).
+
+See also [Epistemic infinitism](98-EPISTEMIC-INFINITISM.md).
+
+See also [Moral dilemmas](99-MORAL-DILEMMAS.md).
+
+See also [Epistemic defeaters](100-EPISTEMIC-DEFEATERS.md).
+
+See also [Moral realism](101-MORAL-REALISM.md).
+
+See also [Theories of concepts](102-THEORIES-OF-CONCEPTS.md).
+
+See also [Moral demandingness](103-MORAL-DEMANDINGNESS.md).
+
+See also [The problem of mental causation](104-PROBLEM-OF-MENTAL-CAUSATION.md).
+
+See also [Buddhist philosophy](105-BUDDHIST-PHILOSOPHY.md).
+
+See also [Reliabilism](RELIABILISM.md).
+
+See also [The a priori](THE-A-PRIORI.md).
+
+See also [Practical reason](PRACTICAL-REASON.md).
+
+See also [Rationalism](RATIONALISM.md).
+
+See also [Autonomy](AUTONOMY.md).
+
+See also [Empiricism](EMPIRICISM.md).
+
+See also [Islamic philosophy](ISLAMIC-PHILOSOPHY.md).
+
+See also [African communitarian philosophy](AFRICAN-COMMUNITARIAN-PHILOSOPHY.md).
+
+See also [Pragmatism](PRAGMATISM.md).
+
+See also [Knowledge-first epistemology](KNOWLEDGE-FIRST-EPISTEMOLOGY.md).
+
+## Related readings in modern philosophy
+
+- [Kierkegaard on faith and commitment](KIERKEGAARD-ON-FAITH-AND-COMMITMENT.md)
+
+## Renaissance and modern humanisms
+
+- [Human capacities in Pico’s Oration](HUMAN-CAPACITIES-IN-PICOS-ORATION.md)
+- [History and civic education in Leonardo Bruni](HISTORY-AND-CIVIC-EDUCATION-IN-LEONARDO-BRUNI.md)
+- [Ethical obligation in the Amsterdam Declaration](ETHICAL-OBLIGATION-IN-THE-AMSTERDAM-DECLARATION.md)
+- [Philological criticism in Lorenzo Valla’s Donation of Constantine](PHILOLOGICAL-CRITICISM-IN-LORENZO-VALLAS-DONATION-OF-CONSTANTINE.md)
+- [Empathy and judgment in humanist ethics](EMPATHY-AND-JUDGMENT-IN-HUMANIST-ETHICS.md)
+
+## Naturalism and empirical inquiry
+
+- [Quine’s proposal for naturalized epistemology](QUINES-PROPOSAL-FOR-NATURALIZED-EPISTEMOLOGY.md)
+- [Ethical naturalism and the open question argument](ETHICAL-NATURALISM-AND-THE-OPEN-QUESTION-ARGUMENT.md)
+- [Methodological and ontological naturalism](METHODOLOGICAL-AND-ONTOLOGICAL-NATURALISM.md)
+- [Experimental philosophy and judgments of intention](EXPERIMENTAL-PHILOSOPHY-AND-JUDGMENTS-OF-INTENTION.md)

@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: historical-geography/37-GREAT-MIGRATION-UNITED-STATES.md
 canonical_path: historical-geography/37-GREAT-MIGRATION-UNITED-STATES.md
-backsource_ids: [proof-backfill:historical-geography:37-great-migration-united-states]
+backsource_ids: [proof-backfill:historical-geography:37-great-migration-united-states, git-history:historical-geography:37-great-migration-united-states]
 concepts: [great, migration, united, states]
 root_concepts: [great, migration]
 index_roles: [guide, root-concept]

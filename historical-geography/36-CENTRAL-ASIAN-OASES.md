@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: historical-geography/36-CENTRAL-ASIAN-OASES.md
 canonical_path: historical-geography/36-CENTRAL-ASIAN-OASES.md
-backsource_ids: [proof-backfill:historical-geography:36-central-asian-oases]
+backsource_ids: [proof-backfill:historical-geography:36-central-asian-oases, git-history:historical-geography:36-central-asian-oases]
 concepts: [central, asian, oases]
 root_concepts: [central, asian]
 index_roles: [guide, root-concept]

@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: philosophy/15-PHILOSOPHY-OF-HISTORICAL-EXPLANATION.md
 canonical_path: philosophy/15-PHILOSOPHY-OF-HISTORICAL-EXPLANATION.md
-backsource_ids: [proof-backfill:philosophy:15-philosophy-of-historical-explanation]
+backsource_ids: [proof-backfill:philosophy:15-philosophy-of-historical-explanation, git-history:philosophy:15-philosophy-of-historical-explanation]
 concepts: [philosophy, of, historical, explanation]
 root_concepts: [philosophy, of]
 index_roles: [guide, root-concept]

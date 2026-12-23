@@ -18,7 +18,7 @@ status: in-review
 source_custody: partial
 current_path: historical-geography/43-BALTIC-PORTS-COMMERCIAL-LAW.md
 canonical_path: historical-geography/43-BALTIC-PORTS-COMMERCIAL-LAW.md
-backsource_ids: [proof-backfill:historical-geography:43-baltic-ports-commercial-law]
+backsource_ids: [proof-backfill:historical-geography:43-baltic-ports-commercial-law, git-history:historical-geography:43-baltic-ports-commercial-law]
 concepts: [baltic, ports, commercial, law]
 root_concepts: [baltic, ports]
 index_roles: [guide, root-concept]
@@ -62,3 +62,7 @@ See also [maritime Southeast Asian commercial networks](28-MARITIME-SOUTHEAST-AS
 - Use transactions and court records to check what a general grant meant in practice.
 
 See also [North Atlantic Fishing Settlements](46-NORTH-ATLANTIC-FISHING-SETTLEMENTS.md).
+
+See also [Danish Sound Toll Administration and Its Registers](DANISH-SOUND-TOLL-REGISTERS.md).
+
+See also [Vistula Grain and the Port of Gdańsk](VISTULA-GRAIN-AND-THE-PORT-OF-GDANSK.md).

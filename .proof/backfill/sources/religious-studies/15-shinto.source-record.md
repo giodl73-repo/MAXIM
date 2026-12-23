@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: .proof/backfill/sources/religious-studies/15-shinto.source-record.md
 canonical_path: .proof/backfill/sources/religious-studies/15-shinto.source-record.md
-backsource_ids: []
+backsource_ids: [git-history:religious-studies:15-shinto]
 concepts: [shinto]
 root_concepts: [shinto]
 index_roles: [source-map]
@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `1` markdown tables, `0` visual/block candidates |
-| Git provenance | pending |
+| Git provenance | `543f19fde`, `34cd04730`, `316cb84fe` |
 
 ## Custody note
 

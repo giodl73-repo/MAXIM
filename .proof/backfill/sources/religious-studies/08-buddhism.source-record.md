@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: .proof/backfill/sources/religious-studies/08-buddhism.source-record.md
 canonical_path: .proof/backfill/sources/religious-studies/08-buddhism.source-record.md
-backsource_ids: []
+backsource_ids: [git-history:religious-studies:08-buddhism]
 concepts: [buddhism]
 root_concepts: [buddhism]
 index_roles: [source-map]
@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `2` markdown tables, `0` visual/block candidates |
-| Git provenance | pending |
+| Git provenance | `c22566457`, `3ce72a0a7`, `264f92b30`, `7c03fb893`, `d214b9929`, `adb6a448e`, `316cb84fe` |
 
 ## Custody note
 

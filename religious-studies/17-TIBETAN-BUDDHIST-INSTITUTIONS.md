@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: religious-studies/17-TIBETAN-BUDDHIST-INSTITUTIONS.md
 canonical_path: religious-studies/17-TIBETAN-BUDDHIST-INSTITUTIONS.md
-backsource_ids: [proof-backfill:religious-studies:17-tibetan-buddhist-institutions]
+backsource_ids: [proof-backfill:religious-studies:17-tibetan-buddhist-institutions, git-history:religious-studies:17-tibetan-buddhist-institutions]
 concepts: [tibetan, buddhist, institutions]
 root_concepts: [tibetan, buddhist]
 index_roles: [guide, root-concept]

@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: philosophy/12-PHILOSOPHY-OF-TESTIMONY.md
 canonical_path: philosophy/12-PHILOSOPHY-OF-TESTIMONY.md
-backsource_ids: [proof-backfill:philosophy:12-philosophy-of-testimony]
+backsource_ids: [proof-backfill:philosophy:12-philosophy-of-testimony, git-history:philosophy:12-philosophy-of-testimony]
 concepts: [philosophy, of, testimony]
 root_concepts: [philosophy, of]
 index_roles: [guide, root-concept]

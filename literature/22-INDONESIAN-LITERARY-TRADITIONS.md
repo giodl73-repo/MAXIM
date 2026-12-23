@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: literature/22-INDONESIAN-LITERARY-TRADITIONS.md
 canonical_path: literature/22-INDONESIAN-LITERARY-TRADITIONS.md
-backsource_ids: [proof-backfill:literature:22-indonesian-literary-traditions]
+backsource_ids: [proof-backfill:literature:22-indonesian-literary-traditions, git-history:literature:22-indonesian-literary-traditions]
 concepts: [indonesian, literary, traditions]
 root_concepts: [indonesian, literary]
 index_roles: [guide, root-concept]

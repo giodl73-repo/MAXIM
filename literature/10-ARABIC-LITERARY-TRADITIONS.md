@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: literature/10-ARABIC-LITERARY-TRADITIONS.md
 canonical_path: literature/10-ARABIC-LITERARY-TRADITIONS.md
-backsource_ids: [proof-backfill:literature:10-arabic-literary-traditions]
+backsource_ids: [proof-backfill:literature:10-arabic-literary-traditions, git-history:literature:10-arabic-literary-traditions]
 concepts: [arabic, literary, traditions]
 root_concepts: [arabic, literary]
 index_roles: [guide, root-concept]

@@ -369,3 +369,13 @@ UMAMI COMPOUNDS (see 07-GLOBAL-TRADITIONS.md for full treatment):
 **"Molecular gastronomy" flavors are not artificial.** The food itself is real; the techniques are new delivery mechanisms. Olive oil caviar contains olive oil. Parmesan foam tastes like parmesan. The aesthetic is about texture/presentation surprise, not artificial flavor.
 
 **Food science predates molecular gastronomy by decades.** Industrial food science (starch, emulsifiers, gelling agents) has been in commercial food processing since the 1940s-1960s. Adrià et al. brought these industrial techniques into restaurant kitchens with artistic intent.
+
+## Dairy processing and product names
+
+- [Fermented milk names in the Codex standard](FERMENTED-MILK-NAMES-IN-THE-CODEX-STANDARD.md)
+- [Curd contraction and whey drainage in cheesemaking](CURD-CONTRACTION-AND-WHEY-DRAINAGE-IN-CHEESEMAKING.md)
+
+## Food processing and packaging
+
+- [Reading a two-compression food texture test](READING-A-TWO-COMPRESSION-FOOD-TEXTURE-TEST.md)
+- [Chocolate particles and the perception of grit](CHOCOLATE-PARTICLES-AND-THE-PERCEPTION-OF-GRIT.md)

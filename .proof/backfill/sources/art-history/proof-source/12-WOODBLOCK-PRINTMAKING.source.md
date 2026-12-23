@@ -18,7 +18,7 @@ status: in-review
 source_custody: partial
 current_path: art-history/12-WOODBLOCK-PRINTMAKING.md
 canonical_path: art-history/12-WOODBLOCK-PRINTMAKING.md
-backsource_ids: [proof-backfill:art-history:12-woodblock-printmaking]
+backsource_ids: [proof-backfill:art-history:12-woodblock-printmaking, git-history:art-history:12-woodblock-printmaking]
 concepts: [woodblock, printmaking]
 root_concepts: [woodblock, printmaking]
 index_roles: [guide, root-concept]
@@ -65,3 +65,14 @@ See also [the art history overview](00-OVERVIEW.md).
 - To identify relief printing, ask where the ink sat on the matrix.
 - To explain color boundaries, look at registration and printing order.
 - To compare copies, record the visible features of each impression.
+
+## Further reading in MAXIM
+
+- [Artist Books and Sequence](26-ARTIST-BOOKS-AND-SEQUENCE.md)
+
+See also [Japanese Woodblock Edition States](37-JAPANESE-WOODBLOCK-EDITION-STATES.md).
+
+## Related articles
+
+- [Publishers and workshops in ukiyo-e printmaking](PUBLISHERS-AND-WORKSHOPS-IN-UKIYO-E-PRINTMAKING.md)
+- [Devotional woodcuts pasted into manuscripts](DEVOTIONAL-WOODCUTS-PASTED-INTO-MANUSCRIPTS.md)

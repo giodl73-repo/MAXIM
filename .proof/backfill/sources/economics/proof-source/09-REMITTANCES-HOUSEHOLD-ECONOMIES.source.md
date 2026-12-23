@@ -18,7 +18,7 @@ status: in-review
 source_custody: partial
 current_path: economics/09-REMITTANCES-HOUSEHOLD-ECONOMIES.md
 canonical_path: economics/09-REMITTANCES-HOUSEHOLD-ECONOMIES.md
-backsource_ids: [proof-backfill:economics:09-remittances-household-economies]
+backsource_ids: [proof-backfill:economics:09-remittances-household-economies, git-history:economics:09-remittances-household-economies]
 concepts: [remittances, household, economies]
 root_concepts: [remittances, household]
 index_roles: [guide, root-concept]
@@ -61,3 +61,7 @@ See also [labor migration and recruitment](07-LABOR-MIGRATION-RECRUITMENT.md).
 - Establish what was paid, what arrived, and when.
 - Read household effects alongside other income and obligations.
 - Identify coverage and comparison methods before interpreting aggregate or causal claims.
+
+See also [Household Remittances and Exchange Costs](24-REMITTANCE-EXCHANGE-COSTS.md).
+
+See also [Household Remittance Payout Channels](HOUSEHOLD-REMITTANCE-PAYOUT-CHANNELS.md).
