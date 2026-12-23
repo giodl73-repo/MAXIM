@@ -13,3 +13,8 @@ Banglapedia describes regional varieties with differences in pronunciation, voca
 ## See also
 
 - [49 — Bengali Registers and the Standard Language](49-BENGALI-REGISTERS-STANDARD-LANGUAGE.md)
+
+
+## Related language structure
+
+- [Bengali honorific pronouns](BENGALI-HONORIFIC-PRONOUNS.md)

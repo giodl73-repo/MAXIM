@@ -44,3 +44,9 @@ A change in spoken Amharic can leave more than one traditional consonant family 
 - [Amazigh Language Standardization and Tifinagh](39-AMAZIGH-STANDARDIZATION-TIFINAGH.md) gives another example of the relationship between a script and a digital character set.
 
 See also [Amharic in Addis Zemen](AMHARIC-IN-ADDIS-ZEMEN.md).
+
+
+## Related language structure
+
+- [Amharic relative clauses](AMHARIC-RELATIVE-CLAUSES.md)
+- [Ge’ez verbal stems](GE-EZ-VERBAL-STEMS.md)

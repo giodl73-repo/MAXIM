@@ -46,3 +46,9 @@ For how local use and broadcast reach are measured in Scotland, see [Scottish Ga
 ## Further reading in MAXIM
 
 - [Modern Irish-Language Literary Traditions](../literature/70-MODERN-IRISH-LANGUAGE-LITERATURE.md)
+
+
+## Related language structure
+
+- [Irish initial mutation after numerals](IRISH-INITIAL-MUTATION-AFTER-NUMERALS.md)
+- [Irish verbal nouns in progressive constructions](IRISH-VERBAL-NOUNS-IN-PROGRESSIVE-CONSTRUCTIONS.md)

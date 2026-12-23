@@ -399,3 +399,11 @@ After negation, partitive collapses to "de/d'":
 - [French negation in speech and writing](FRENCH-NEGATION-IN-SPEECH-AND-WRITING.md)
 - [French relative pronouns](FRENCH-RELATIVE-PRONOUNS.md)
 - [French tense choices in narrated events](FRENCH-TENSE-CHOICES-IN-NARRATED-EVENTS.md)
+
+## Usage in conversation and writing
+
+- [Closing a French-language service call](CLOSING-A-FRENCH-LANGUAGE-SERVICE-CALL.md)
+- [On and l’on in edited French prose](ON-AND-L-ON-IN-EDITED-FRENCH-PROSE.md)
+- [Ne omission in two corpora of spoken French from Tours](NE-OMISSION-IN-TWO-CORPORA-OF-SPOKEN-FRENCH-FROM-TOURS.md)
+- [Formal address in French correspondence](FORMAL-ADDRESS-IN-FRENCH-CORRESPONDENCE.md)
+- [Email openings in Québec French](EMAIL-OPENINGS-IN-QUEBEC-FRENCH.md)

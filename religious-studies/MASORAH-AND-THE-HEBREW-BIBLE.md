@@ -13,3 +13,8 @@ Handwritten Bible codices could include vowel points and cantillation marks, whi
 ## See also
 
 - [The Hebrew Bible](177-HEBREW-BIBLE.md)
+
+## Related readings
+
+- [Ketiv and qere in Ruth 3](KETIV-AND-QERE-IN-RUTH-3.md)
+- [Consonants and vowel points in a Masoretic edition](CONSONANTS-AND-VOWEL-POINTS-IN-A-MASORETIC-EDITION.md)

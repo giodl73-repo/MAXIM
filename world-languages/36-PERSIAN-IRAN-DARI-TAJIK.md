@@ -38,3 +38,8 @@ A transliteration makes texts in different scripts easier to compare. To interpr
 See also [Kurdish literary standards and script variation](35-KURDISH-LITERARY-STANDARDS-SCRIPT-VARIATION.md).
 
 [Pashto dialects and writing conventions](37-PASHTO-DIALECTS-WRITING-CONVENTIONS.md) compares how the same written character is pronounced in different regions.
+
+
+## Related language structure
+
+- [Persian ezafe in adjective phrases](PERSIAN-EZAFE-IN-ADJECTIVE-PHRASES.md)

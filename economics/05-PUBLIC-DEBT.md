@@ -52,3 +52,7 @@ See also [macroeconomics](04-MACROECONOMICS.md).
 - Compare the coverage of debt statistics before comparing ratios.
 - Trace interest, the primary balance, and other adjustments separately.
 - Read the maturity and currency composition alongside aggregate debt.
+
+## Related readings
+
+- [Public debt maturity and refinancing in government budgets](PUBLIC-DEBT-MATURITY-AND-REFINANCING-IN-GOVERNMENT-BUDGETS.md)

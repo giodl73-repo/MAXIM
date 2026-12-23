@@ -11,3 +11,9 @@ Line divisions make this relationship visible in many translations. Word choice 
 ## See also
 
 - [The Psalms as a Collected Book](PSALMS-AS-A-COLLECTED-BOOK.md)
+
+## Related readings
+
+- [The acrostic in Proverbs 31](THE-ACROSTIC-IN-PROVERBS-31.md)
+- [Collection headings in the Book of Proverbs](COLLECTION-HEADINGS-IN-THE-BOOK-OF-PROVERBS.md)
+- [Dialogue and voice changes in the Song of Songs](DIALOGUE-AND-VOICE-CHANGES-IN-THE-SONG-OF-SONGS.md)

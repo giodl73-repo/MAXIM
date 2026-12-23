@@ -11,3 +11,8 @@ The Swedish newsroom and the church periodical reached readers through different
 ## See also
 
 - [World Languages](00-OVERVIEW.md)
+
+
+## Related language structure
+
+- [Tigrinya subject pronouns and verbal agreement](TIGRINYA-SUBJECT-PRONOUNS-AND-VERBAL-AGREEMENT.md)

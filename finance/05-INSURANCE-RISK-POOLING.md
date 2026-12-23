@@ -54,3 +54,11 @@ Adverse selection can arise when people who anticipate higher losses are more li
 | Is the enrollment mix changing? | Evidence on who joins or leaves and their expected risks |
 
 See also [Cooperatives and Mutuals](../economics/10-COOPERATIVES-MUTUALS.md).
+
+## Related readings
+
+- [Governance rights in a mutual insurer](GOVERNANCE-RIGHTS-IN-A-MUTUAL-INSURER.md)
+- [Deductibles and reported claim frequency](DEDUCTIBLES-AND-REPORTED-CLAIM-FREQUENCY.md)
+- [Unearned premium reserves and claims reserves](UNEARNED-PREMIUM-RESERVES-AND-CLAIMS-RESERVES.md)
+- [Aggregate limits in insurance contracts](AGGREGATE-LIMITS-IN-INSURANCE-CONTRACTS.md)
+- [Subrogation after an insured loss](SUBROGATION-AFTER-AN-INSURED-LOSS.md)

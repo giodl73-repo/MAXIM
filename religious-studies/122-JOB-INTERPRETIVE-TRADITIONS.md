@@ -11,3 +11,7 @@ Jewish and Christian readers have drawn on the book in discussions of divine jus
 ## See also
 
 - [Judaism](11-JUDAISM.md)
+
+## Related readings
+
+- [Speech cycles in the Book of Job](SPEECH-CYCLES-IN-THE-BOOK-OF-JOB.md)

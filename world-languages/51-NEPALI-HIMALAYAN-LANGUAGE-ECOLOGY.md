@@ -38,3 +38,8 @@ Articles 6 and 7 of Nepal’s constitution give these categories a different con
 
 - [Nepali Poetry and Print Institutions](../literature/53-NEPALI-POETRY-PRINT-INSTITUTIONS.md)
 - [Bengali Registers and the Standard Language](49-BENGALI-REGISTERS-STANDARD-LANGUAGE.md)
+
+
+## Related language structure
+
+- [Unexpected realization with Nepali rahechha](UNEXPECTED-REALIZATION-WITH-NEPALI-RAHECHHA.md)

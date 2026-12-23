@@ -913,3 +913,68 @@ See also [The assembly in Lord of the Flies](THE-ASSEMBLY-IN-LORD-OF-THE-FLIES.m
 ## Related American literature
 
 - [The American slave narrative as a genre](THE-AMERICAN-SLAVE-NARRATIVE-AS-A-GENRE.md)
+
+
+## European Literatures · Selected readings
+
+- [Outlawry and settlement in Grettir’s Saga](OUTLAWRY-AND-SETTLEMENT-IN-GRETTIR-S-SAGA.md)
+- [Witness testimony in Njál’s Saga](WITNESS-TESTIMONY-IN-NJ-L-S-SAGA.md)
+- [Droogstoppel and the papers in Max Havelaar](DROOGSTOPPEL-AND-THE-PAPERS-IN-MAX-HAVELAAR.md)
+- [Narrative interruption in the Saidjah and Adinda episode of Max Havelaar](NARRATIVE-INTERRUPTION-IN-THE-SAIDJAH-AND-ADINDA-EPISODE-OF-MAX-HAVELAAR.md)
+- [An-sky’s Dybbuk and the language of possession](AN-SKY-S-DYBBUK-AND-THE-LANGUAGE-OF-POSSESSION.md)
+- [Domestic speech in Sholem Aleichem’s Tevye stories](DOMESTIC-SPEECH-IN-SHOLEM-ALEICHEM-S-TEVYE-STORIES.md)
+- [Newspaper serialization in Yiddish popular fiction](NEWSPAPER-SERIALIZATION-IN-YIDDISH-POPULAR-FICTION.md)
+- [The Icelandic rímur stanza](THE-ICELANDIC-R-MUR-STANZA.md)
+- [Narrative voice in Iceland’s Independent People](NARRATIVE-VOICE-IN-ICELAND-S-INDEPENDENT-PEOPLE.md)
+- [Generational conflict in Stijn Streuvels’s The Flax Field](GENERATIONAL-CONFLICT-IN-STIJN-STREUVELS-S-THE-FLAX-FIELD.md)
+- [Repetition in Kalevala song meter](REPETITION-IN-KALEVALA-SONG-METER.md)
+- [Grief and the making of song in the Kanteletar](GRIEF-AND-THE-MAKING-OF-SONG-IN-THE-KANTELETAR.md)
+- [First-person address in Eeva-Liisa Manner’s If It’s True That When I Go](FIRST-PERSON-ADDRESS-IN-EEVA-LIISA-MANNER-S-IF-IT-S-TRUE-THAT-WHEN-I-GO.md)
+- [The city in Endre Ady’s Autumn Visited Paris](THE-CITY-IN-ENDRE-ADY-S-AUTUMN-VISITED-PARIS.md)
+- [Land and neighbors in the first volume of Truth and Justice](LAND-AND-NEIGHBORS-IN-THE-FIRST-VOLUME-OF-TRUTH-AND-JUSTICE.md)
+
+
+## Asian and Pacific Literatures · Selected readings
+
+- [Landscape conventions in Kuruntokai](LANDSCAPE-CONVENTIONS-IN-KURUNTOKAI.md)
+- [Public praise and grief in Purananuru 235](PUBLIC-PRAISE-AND-GRIEF-IN-PURANANURU-235.md)
+- [The anklet as evidence in the Cilappatikaram](THE-ANKLET-AS-EVIDENCE-IN-THE-CILAPPATIKARAM.md)
+- [Narration and direct speech in Basheer’s Pathumma’s Goat](NARRATION-AND-DIRECT-SPEECH-IN-BASHEER-S-PATHUMMA-S-GOAT.md)
+- [Domestic space in Lalithambika Antharjanam’s The Goddess of Revenge](DOMESTIC-SPACE-IN-LALITHAMBIKA-ANTHARJANAM-S-THE-GODDESS-OF-REVENGE.md)
+
+
+## Literatures of the Americas · Selected readings
+
+- [The opening claim of history in John Rollin Ridge’s Joaquin Murieta](THE-OPENING-CLAIM-OF-HISTORY-IN-JOHN-ROLLIN-RIDGE-S-JOAQUIN-MURIETA.md)
+- [Repetition and contradiction in Joy Harjo’s She Had Some Horses](REPETITION-AND-CONTRADICTION-IN-JOY-HARJO-S-SHE-HAD-SOME-HORSES.md)
+- [School routines in Zitkála-Šá’s American Indian Stories](SCHOOL-ROUTINES-IN-ZITK-LA-S-AMERICAN-INDIAN-STORIES.md)
+- [Omakayas’s name and opening leap in The Birchbark House](OMAKAYAS-S-NAME-AND-OPENING-LEAP-IN-THE-BIRCHBARK-HOUSE.md)
+- [Illustrations in Edward Benton-Banai’s A Mishomis Book](ILLUSTRATIONS-IN-EDWARD-BENTON-BANAI-S-A-MISHOMIS-BOOK.md)
+- [Community knowledge in Taqralik Partridge’s Annie Says](COMMUNITY-KNOWLEDGE-IN-TAQRALIK-PARTRIDGE-S-ANNIE-SAYS.md)
+- [Text and ink drawing in Alootook Ipellie’s Arctic Dreams and Nightmares](TEXT-AND-INK-DRAWING-IN-ALOOTOOK-IPELLIE-S-ARCTIC-DREAMS-AND-NIGHTMARES.md)
+- [Continuity and return in Leslie Marmon Silko’s Ceremony](CONTINUITY-AND-RETURN-IN-LESLIE-MARMON-SILKO-S-CEREMONY.md)
+- [Audience knowledge and Nanabush in The Rez Sisters](AUDIENCE-KNOWLEDGE-AND-NANABUSH-IN-THE-REZ-SISTERS.md)
+- [Geographic sections in When the Light of the World Was Subdued](GEOGRAPHIC-SECTIONS-IN-WHEN-THE-LIGHT-OF-THE-WORLD-WAS-SUBDUED.md)
+
+
+## Literatures of the Americas · More readings
+
+- [Voice and listening in Susy Delgado’s Ayvu Membyre](VOICE-AND-LISTENING-IN-SUSY-DELGADO-S-AYVU-MEMBYRE.md)
+- [Guaraní and Spanish versions of Susy Delgado’s Tataypýpe](GUARAN-AND-SPANISH-VERSIONS-OF-SUSY-DELGADO-S-TATAYP-PE.md)
+- [Childhood landscape in Elicura Chihuailaf’s Sueño azul](CHILDHOOD-LANDSCAPE-IN-ELICURA-CHIHUAILAF-S-SUE-O-AZUL.md)
+- [Address in Elicura Chihuailaf’s Recado confidencial](ADDRESS-IN-ELICURA-CHIHUAILAF-S-RECADO-CONFIDENCIAL.md)
+- [Mapudungun and Spanish in Leonel Lienlaf’s first book](MAPUDUNGUN-AND-SPANISH-IN-LEONEL-LIENLAF-S-FIRST-BOOK.md)
+- [Justice and recognition in the Quechua play Ollantay](JUSTICE-AND-RECOGNITION-IN-THE-QUECHUA-PLAY-OLLANTAY.md)
+- [Collective address in José María Arguedas’s Katatay](COLLECTIVE-ADDRESS-IN-JOS-MAR-A-ARGUEDAS-S-KATATAY.md)
+- [Narrative framing in Testimonio de un cacique mapuche](NARRATIVE-FRAMING-IN-TESTIMONIO-DE-UN-CACIQUE-MAPUCHE.md)
+- [Authorial collaboration in Davi Kopenawa’s The Falling Sky](AUTHORIAL-COLLABORATION-IN-DAVI-KOPENAWA-S-THE-FALLING-SKY.md)
+- [Displacement and memory in Eliane Potiguara’s Metade cara, metade máscara](DISPLACEMENT-AND-MEMORY-IN-ELIANE-POTIGUARA-S-METADE-CARA-METADE-M-SCARA.md)
+
+
+## English drama · More readings
+
+- [The contract plot in Congreve’s The Way of the World](THE-CONTRACT-PLOT-IN-CONGREVE-S-THE-WAY-OF-THE-WORLD.md)
+- [Masks and misdirection in Aphra Behn’s The Rover](MASKS-AND-MISDIRECTION-IN-APHRA-BEHN-S-THE-ROVER.md)
+- [Listening and overhearing in Sheridan’s The School for Scandal](LISTENING-AND-OVERHEARING-IN-SHERIDAN-S-THE-SCHOOL-FOR-SCANDAL.md)
+- [Chorus and crowd in Murder in the Cathedral](CHORUS-AND-CROWD-IN-MURDER-IN-THE-CATHEDRAL.md)
+- [Opposed petitions in Christopher Fry’s The Lady’s Not for Burning](OPPOSED-PETITIONS-IN-CHRISTOPHER-FRY-S-THE-LADY-S-NOT-FOR-BURNING.md)

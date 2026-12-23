@@ -43,3 +43,8 @@ See also [Irish dialects and Gaeltacht language use](22-IRISH-DIALECTS-GAELTACHT
 - Identify the geography and time period.
 - Separate reported skills, routine use, and media audience.
 - Use accounts of particular settings to explain where people speak Gaelic.
+
+
+## Related language structure
+
+- [Scottish Gaelic definite article forms](SCOTTISH-GAELIC-DEFINITE-ARTICLE-FORMS.md)

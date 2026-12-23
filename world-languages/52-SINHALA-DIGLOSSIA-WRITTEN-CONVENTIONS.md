@@ -38,3 +38,8 @@ When reading a story, record who is speaking before assigning a register to the 
 
 - [Tamil Diglossia Across Speech and Print](48-TAMIL-DIGLOSSIA-SPEECH-PRINT.md)
 - [Sinhala Chronicle and Narrative Traditions](../literature/54-SINHALA-CHRONICLE-NARRATIVE-TRADITIONS.md)
+
+
+## Related language structure
+
+- [Verb agreement in literary and spoken Sinhala](VERB-AGREEMENT-IN-LITERARY-AND-SPOKEN-SINHALA.md)

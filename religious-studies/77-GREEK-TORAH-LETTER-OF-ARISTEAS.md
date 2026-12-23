@@ -27,3 +27,8 @@ A reader can use the Letter to study how an ancient Jewish writer represented th
 See also [study and transmission of religious texts](24-RELIGIOUS-TEXTS-TRANSMISSION.md) and [Judaism](11-JUDAISM.md).
 
 See also [Psalm Numbering in the Septuagint](134-PSALM-NUMBERING-IN-THE-SEPTUAGINT.md).
+
+## Related readings
+
+- [Reading the arrangement of a Septuagint edition](READING-THE-ARRANGEMENT-OF-A-SEPTUAGINT-EDITION.md)
+- [Advice to the king at the Letter of Aristeas banquets](ADVICE-TO-THE-KING-AT-THE-LETTER-OF-ARISTEAS-BANQUETS.md)

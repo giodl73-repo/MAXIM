@@ -33,3 +33,8 @@ The character ښ appears in پښتو, the name of the language. In the descripti
 A transliteration records a chosen way to represent writing or sound in another script. When comparing texts, note whether it is intended to preserve spelling or to describe the speech of a particular region. [@r3LdcPashto] [@r3IranicaPashto]
 
 See also [Persian varieties in Iran, Afghanistan, and Tajikistan](36-PERSIAN-IRAN-DARI-TAJIK.md).
+
+
+## Related language structure
+
+- [Pashto past-tense agreement](PASHTO-PAST-TENSE-AGREEMENT.md)
