@@ -1,6 +1,7 @@
 """Flat routes for two auxiliary documents with case-colliding directory URLs."""
 import os
 from pathlib import Path, PurePosixPath
+import re
 import sys
 from urllib.parse import quote
 
@@ -26,3 +27,23 @@ def on_env(env, config, files):
     env.trim_blocks = True
     env.lstrip_blocks = True
     return env
+
+
+# Only compact Material's list markup. If the theme adds a different element
+# (including preformatted text, a script or an SVG), leave that page alone.
+_OTHER_MARKUP = re.compile(r"<(?!/?(?:a|div|input|label|li|nav|span|ul)[\s>])")
+_LIST_INDENT = re.compile(r"^ +(?=</?(?:li|a|span)[\s>])", re.MULTILINE)
+
+
+def on_post_page(output, page, config):
+    """Keep line breaks and text, trimming repeated indentation before list tags."""
+    sidebar = output.find('<nav class="md-nav md-nav--primary')
+    start = output.find('<ul class="md-nav__list" data-md-scrollfix>', sidebar)
+    end = output.find('<div class="md-content" data-md-component="content">', start)
+    if not 0 <= sidebar < start < end < output.find('<article '):
+        return output
+
+    navigation = output[start:end]
+    if _OTHER_MARKUP.search(navigation):
+        return output
+    return output[:start] + _LIST_INDENT.sub("", navigation) + output[end:]
