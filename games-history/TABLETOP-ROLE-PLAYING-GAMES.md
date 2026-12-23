@@ -11,3 +11,7 @@ The Strong National Museum of Play traces *Dungeons & Dragons* to experiments in
 ## See also
 
 - [Games history](00-OVERVIEW.md)
+
+## Party games and word puzzles
+
+- [Passing the story in Once Upon a Time](PASSING-THE-STORY-IN-ONCE-UPON-A-TIME.md)

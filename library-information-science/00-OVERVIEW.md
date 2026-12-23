@@ -302,3 +302,35 @@ See also [Library of Congress Classification](37-LIBRARY-OF-CONGRESS-CLASSIFICAT
 ## Related cataloging and collection topics
 
 - [Local history collections and selection policy](LOCAL-HISTORY-COLLECTIONS-AND-SELECTION-POLICY.md)
+
+## Related readings
+
+- [Governance Models for Library Consortia](GOVERNANCE-MODELS-FOR-LIBRARY-CONSORTIA.md)
+- [Reciprocal Borrowing Agreements Between Libraries](RECIPROCAL-BORROWING-AGREEMENTS-BETWEEN-LIBRARIES.md)
+- [Shared Print Retention Agreements](SHARED-PRINT-RETENTION-AGREEMENTS.md)
+- [Library Partnerships for Community Oral History Archives](LIBRARY-PARTNERSHIPS-FOR-COMMUNITY-ORAL-HISTORY-ARCHIVES.md)
+- [Joint Licensing in Academic Library Consortia](JOINT-LICENSING-IN-ACADEMIC-LIBRARY-CONSORTIA.md)
+- [Quiet and Collaborative Zones in Library Reading Rooms](QUIET-AND-COLLABORATIVE-ZONES-IN-LIBRARY-READING-ROOMS.md)
+- [Open and Closed Stacks in Research Libraries](OPEN-AND-CLOSED-STACKS-IN-RESEARCH-LIBRARIES.md)
+- [Accessible Circulation Counters at Library Service Points](ACCESSIBLE-CIRCULATION-COUNTERS-AT-LIBRARY-SERVICE-POINTS.md)
+- [Library Collection Moves and Floor Loading](LIBRARY-COLLECTION-MOVES-AND-FLOOR-LOADING.md)
+- [Daylight and Glare in Library Reading Rooms](DAYLIGHT-AND-GLARE-IN-LIBRARY-READING-ROOMS.md)
+- [Staffing a Combined Reference and Circulation Desk](STAFFING-A-COMBINED-REFERENCE-AND-CIRCULATION-DESK.md)
+- [Training Student Employees at a Library Service Point](TRAINING-STUDENT-EMPLOYEES-AT-A-LIBRARY-SERVICE-POINT.md)
+- [Professional Responsibilities at a Library Archives Desk](PROFESSIONAL-RESPONSIBILITIES-AT-A-LIBRARY-ARCHIVES-DESK.md)
+- [Knowledge Transfer for Specialist Library Positions](KNOWLEDGE-TRANSFER-FOR-SPECIALIST-LIBRARY-POSITIONS.md)
+- [Cross-Training for Library Service Coverage](CROSS-TRAINING-FOR-LIBRARY-SERVICE-COVERAGE.md)
+
+## Reading and readers’ services
+
+- [Readers’ advisory conversations and appeal terms](READERS-ADVISORY-CONVERSATIONS-AND-APPEAL-TERMS.md)
+- [Book selection in bilingual reading groups](BOOK-SELECTION-IN-BILINGUAL-READING-GROUPS.md)
+- [Audiobook controls and reading accessibility](AUDIOBOOK-CONTROLS-AND-READING-ACCESSIBILITY.md)
+
+## Reading manuscript evidence
+
+- [Reconstructing manuscript leaves from fragments](RECONSTRUCTING-MANUSCRIPT-LEAVES-FROM-FRAGMENTS.md)
+- [Dating a manuscript from later inscriptions](DATING-A-MANUSCRIPT-FROM-LATER-INSCRIPTIONS.md)
+- [Ownership notes and gaps in manuscript provenance](OWNERSHIP-NOTES-AND-GAPS-IN-MANUSCRIPT-PROVENANCE.md)
+- [Multiple hands in a single manuscript record](MULTIPLE-HANDS-IN-A-SINGLE-MANUSCRIPT-RECORD.md)
+- [Describing manuscript fragments reused as bindings](DESCRIBING-MANUSCRIPT-FRAGMENTS-REUSED-AS-BINDINGS.md)

@@ -13,3 +13,7 @@ An archaeological scene can contain several depths. A scale near a foreground su
 ## See also
 
 - [Repeat photography in field science](../ecology/REPEAT-PHOTOGRAPHY-IN-FIELD-SCIENCE.md)
+
+## Photographs as records
+
+- [Calibrating a photomicrograph with a stage micrometer](CALIBRATING-A-PHOTOMICROGRAPH-WITH-A-STAGE-MICROMETER.md)

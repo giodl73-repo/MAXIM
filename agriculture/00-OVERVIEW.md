@@ -239,3 +239,8 @@ See also [Agricultural geography](../geography/AGRICULTURAL-GEOGRAPHY.md).
 - [How field windbreaks shelter crops and soil](HOW-FIELD-WINDBREAKS-SHELTER-CROPS-AND-SOIL.md)
 - [Rootstock, scion and graft compatibility](ROOTSTOCK-SCION-AND-GRAFT-COMPATIBILITY.md)
 - [Olive alternate bearing in Mediterranean orchards](OLIVE-ALTERNATE-BEARING-IN-MEDITERRANEAN-ORCHARDS.md)
+
+## Insects as sources of materials and pollination
+
+- [Beeswax cappings in a Victorian honey harvest](BEESWAX-CAPPINGS-IN-A-VICTORIAN-HONEY-HARVEST.md)
+- [Log and clay hives for stingless bees in Mexico](LOG-AND-CLAY-HIVES-FOR-STINGLESS-BEES-IN-MEXICO.md)

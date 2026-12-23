@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: literature/19-READING-DON-QUIXOTE.md
 canonical_path: literature/19-READING-DON-QUIXOTE.md
-backsource_ids: [proof-backfill:literature:19-reading-don-quixote]
+backsource_ids: [proof-backfill:literature:19-reading-don-quixote, git-history:literature:19-reading-don-quixote]
 concepts: [reading, don, quixote]
 root_concepts: [reading, don]
 index_roles: [guide, root-concept]

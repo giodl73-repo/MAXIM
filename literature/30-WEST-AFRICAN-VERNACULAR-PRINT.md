@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: literature/30-WEST-AFRICAN-VERNACULAR-PRINT.md
 canonical_path: literature/30-WEST-AFRICAN-VERNACULAR-PRINT.md
-backsource_ids: [proof-backfill:literature:30-west-african-vernacular-print]
+backsource_ids: [proof-backfill:literature:30-west-african-vernacular-print, git-history:literature:30-west-african-vernacular-print]
 concepts: [west, african, vernacular, print]
 root_concepts: [west, african]
 index_roles: [guide, root-concept]

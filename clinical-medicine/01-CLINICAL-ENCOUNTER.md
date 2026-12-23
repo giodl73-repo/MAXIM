@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: clinical-medicine/01-CLINICAL-ENCOUNTER.md
 canonical_path: clinical-medicine/01-CLINICAL-ENCOUNTER.md
-backsource_ids: [proof-backfill:clinical-medicine:01-clinical-encounter]
+backsource_ids: [proof-backfill:clinical-medicine:01-clinical-encounter, git-history:clinical-medicine:01-clinical-encounter]
 concepts: [clinical-encounter, problem-representation, semantic-qualifiers, illness-scripts, hypothesis-driven-gathering]
 root_concepts: [clinical-reasoning]
 index_roles: [guide, root-concept]

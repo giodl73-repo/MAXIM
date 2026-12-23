@@ -13,3 +13,12 @@ By the early nineteenth century, Algiers, Tunis, and Tripoli were nominally conn
 ## See also
 
 - [Maghreb coastal medinas](55-MAGHREB-COASTAL-MEDINAS.md)
+
+## Government and institutions in Tunis and Tripoli
+
+- [Hereditary government in Ottoman Tripolitania](HEREDITARY-GOVERNMENT-IN-OTTOMAN-TRIPOLITANIA.md)
+- [The Fundamental Pact and Tunisia’s constitution of 1861](THE-FUNDAMENTAL-PACT-AND-TUNISIAS-CONSTITUTION-OF-1861.md)
+
+## Local authority and colonial settlement in Algeria
+
+- [Boufarik and the settlement frontier in the Mitidja](BOUFARIK-AND-THE-SETTLEMENT-FRONTIER-IN-THE-MITIDJA.md)

@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: economics/07-LABOR-MIGRATION-RECRUITMENT.md
 canonical_path: economics/07-LABOR-MIGRATION-RECRUITMENT.md
-backsource_ids: [proof-backfill:economics:07-labor-migration-recruitment]
+backsource_ids: [proof-backfill:economics:07-labor-migration-recruitment, git-history:economics:07-labor-migration-recruitment]
 concepts: [labor, migration, recruitment]
 root_concepts: [labor, migration]
 index_roles: [guide, root-concept]

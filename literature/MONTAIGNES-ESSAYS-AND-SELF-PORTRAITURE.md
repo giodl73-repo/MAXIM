@@ -11,3 +11,7 @@ The Bordeaux Copy preserves revisions to a printed text. Reading those revisions
 ## See also
 
 - [Montaigne’s Essays in the Bordeaux Copy](MONTAIGNES-ESSAYS-IN-THE-BORDEAUX-COPY.md)
+
+## French essays and public argument
+
+- [The visitors’ questions in Montaigne’s Of Cannibals](THE-VISITORS-QUESTIONS-IN-MONTAIGNES-OF-CANNIBALS.md)

@@ -18,7 +18,7 @@ status: in-review
 source_custody: partial
 current_path: literature/13-SOUTH-ASIAN-LITERARY-TRADITIONS.md
 canonical_path: literature/13-SOUTH-ASIAN-LITERARY-TRADITIONS.md
-backsource_ids: [proof-backfill:literature:13-south-asian-literary-traditions]
+backsource_ids: [proof-backfill:literature:13-south-asian-literary-traditions, git-history:literature:13-south-asian-literary-traditions]
 concepts: [south, asian, literary, traditions]
 root_concepts: [south, asian]
 index_roles: [guide, root-concept]
@@ -62,3 +62,13 @@ Read the way recognition is staged in Kalidasa. Ask what the audience knows when
 | How does recognition work on stage? | Kalidasa’s play, the encounters where recognition fails or returns |
 | How does self-translation change the collection? | Compare contents of the Bengali and English *Gitanjali* |
 | How does fiction represent household obligations? | Opening chapters of *Godaan* in a named edition |
+
+See also [The Urdu ghazal](THE-URDU-GHAZAL.md).
+
+See also [Kazi Nazrul Islam and Bengali poetry](KAZI-NAZRUL-ISLAM-AND-BENGALI-POETRY.md).
+
+See also [The modern Tamil short story](THE-MODERN-TAMIL-SHORT-STORY.md).
+
+See also [South Asian fiction in English](SOUTH-ASIAN-FICTION-IN-ENGLISH.md).
+
+See also [Modern Dalit literature](MODERN-DALIT-LITERATURE.md).

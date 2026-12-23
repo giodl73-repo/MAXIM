@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: .proof/backfill/sources/literature/16-korean-literary-traditions.source-record.md
 canonical_path: .proof/backfill/sources/literature/16-korean-literary-traditions.source-record.md
-backsource_ids: []
+backsource_ids: [git-history:literature:16-korean-literary-traditions]
 concepts: [korean, literary, traditions]
 root_concepts: [korean, literary]
 index_roles: [source-map]
@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `1` markdown tables, `0` visual/block candidates |
-| Git provenance | pending |
+| Git provenance | `264f92b30`, `316cb84fe` |
 
 ## Custody note
 

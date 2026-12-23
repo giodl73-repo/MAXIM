@@ -18,7 +18,7 @@ status: in-review
 source_custody: partial
 current_path: philosophy/08-POLITICAL-PHILOSOPHY.md
 canonical_path: philosophy/08-POLITICAL-PHILOSOPHY.md
-backsource_ids: [proof-backfill:philosophy:08-political-philosophy]
+backsource_ids: [proof-backfill:philosophy:08-political-philosophy, git-history:philosophy:08-political-philosophy]
 concepts: [political, philosophy]
 root_concepts: [political, philosophy]
 index_roles: [guide, root-concept]
@@ -67,3 +67,17 @@ An evaluation can disagree with the plan on one dimension and support it on anot
 | Who may make the rule? | State a theory of authority and the procedure it evaluates |
 | Whose liberty changes? | Identify the person, activity, restriction, and effective alternatives |
 | Is the distribution fair? | State a principle and trace the benefits and burdens across groups |
+
+See also [Mill’s harm principle in On Liberty](90-MILLS-HARM-PRINCIPLE-IN-ON-LIBERTY.md).
+
+See also [Liberty](LIBERTY.md).
+
+See also [Equality](../ethics/EQUALITY.md).
+
+## Related readings in modern philosophy
+
+- [Hegel on recognition](HEGEL-ON-RECOGNITION.md)
+
+## Related readings in ancient philosophy
+
+- [Han Feizi and the role of standards](HAN-FEIZI-AND-THE-ROLE-OF-STANDARDS.md)

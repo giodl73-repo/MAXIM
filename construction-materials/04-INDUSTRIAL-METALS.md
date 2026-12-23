@@ -534,3 +534,7 @@ ingot casting → segregation of carbon and alloying elements → heterogeneous 
 variable properties. Continuous casting → controlled cooling → uniform composition →
 consistent mechanical properties. Modern structural steel is significantly more
 consistent than pre-1970 material — important for historic building assessment.
+
+## How roofs shed water
+
+- [Standing seams in copper roofs](STANDING-SEAMS-IN-COPPER-ROOFS.md)

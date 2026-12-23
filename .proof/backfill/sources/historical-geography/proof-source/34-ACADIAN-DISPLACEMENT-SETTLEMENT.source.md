@@ -18,7 +18,7 @@ status: in-review
 source_custody: partial
 current_path: historical-geography/34-ACADIAN-DISPLACEMENT-SETTLEMENT.md
 canonical_path: historical-geography/34-ACADIAN-DISPLACEMENT-SETTLEMENT.md
-backsource_ids: [proof-backfill:historical-geography:34-acadian-displacement-settlement]
+backsource_ids: [proof-backfill:historical-geography:34-acadian-displacement-settlement, git-history:historical-geography:34-acadian-displacement-settlement]
 concepts: [acadian, displacement, settlement]
 root_concepts: [acadian, displacement]
 index_roles: [guide, root-concept]
@@ -60,3 +60,5 @@ See also [the historical geography overview](00-OVERVIEW.md).
 - Start with a named settlement and a dated record of removal.
 - Track individual or group movements through documented intermediate places.
 - Read destination histories to understand the conditions for settlement and return.
+
+See also [Acadian Routes from the Chesapeake](ACADIAN-ROUTES-FROM-THE-CHESAPEAKE.md).

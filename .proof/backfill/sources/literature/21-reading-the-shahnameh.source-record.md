@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: .proof/backfill/sources/literature/21-reading-the-shahnameh.source-record.md
 canonical_path: .proof/backfill/sources/literature/21-reading-the-shahnameh.source-record.md
-backsource_ids: []
+backsource_ids: [git-history:literature:21-reading-the-shahnameh]
 concepts: [reading, the, shahnameh]
 root_concepts: [reading, the]
 index_roles: [source-map]
@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `1` markdown tables, `0` visual/block candidates |
-| Git provenance | pending |
+| Git provenance | `c2b38cf16`, `316cb84fe` |
 
 ## Custody note
 

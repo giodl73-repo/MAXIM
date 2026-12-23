@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: historical-geography/24-HAUSA-CITY-STATES.md
 canonical_path: historical-geography/24-HAUSA-CITY-STATES.md
-backsource_ids: [proof-backfill:historical-geography:24-hausa-city-states]
+backsource_ids: [proof-backfill:historical-geography:24-hausa-city-states, git-history:historical-geography:24-hausa-city-states]
 concepts: [hausa, city, states]
 root_concepts: [hausa, city]
 index_roles: [guide, root-concept]

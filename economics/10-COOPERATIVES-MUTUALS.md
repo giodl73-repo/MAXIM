@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: economics/10-COOPERATIVES-MUTUALS.md
 canonical_path: economics/10-COOPERATIVES-MUTUALS.md
-backsource_ids: [proof-backfill:economics:10-cooperatives-mutuals]
+backsource_ids: [proof-backfill:economics:10-cooperatives-mutuals, git-history:economics:10-cooperatives-mutuals]
 concepts: [cooperatives, mutuals]
 root_concepts: [cooperatives, mutuals]
 index_roles: [guide, root-concept]

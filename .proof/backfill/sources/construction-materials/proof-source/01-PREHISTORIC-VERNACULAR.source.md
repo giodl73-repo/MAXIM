@@ -578,3 +578,5 @@ cheap clay tile roof with no maintenance.
 to temperate humid climates (e.g., Spanish missions in California) fail without
 continuous lime render maintenance — rain erosion. The material is correct for its
 origin climate, not universally applicable.
+
+See [Durable Repair of Earthen Buildings](11-DURABLE-REPAIR-EARTHEN-BUILDINGS.md) for how preservation surveys trace moisture and assess compatibility.

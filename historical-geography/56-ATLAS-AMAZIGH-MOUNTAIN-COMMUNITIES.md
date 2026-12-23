@@ -9,6 +9,13 @@ status: in-review
 source_custody: partial
 current_path: historical-geography/56-ATLAS-AMAZIGH-MOUNTAIN-COMMUNITIES.md
 canonical_path: historical-geography/56-ATLAS-AMAZIGH-MOUNTAIN-COMMUNITIES.md
+backsource_ids: [proof-backfill:historical-geography:56-atlas-amazigh-mountain-communities, git-history:historical-geography:56-atlas-amazigh-mountain-communities]
+concepts: [atlas, amazigh, mountain, communities]
+root_concepts: [atlas, amazigh]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
 ---
 # 56 — Berber-speaking Mountain Communities of the Atlas
 
@@ -41,3 +48,7 @@ See also [the Maghreb’s coastal medinas and hinterlands](55-MAGHREB-COASTAL-ME
 - Specify the valley, communities, and study dates.
 - Map seasonal land use as well as permanent settlements.
 - Identify the resource governed by each access rule.
+
+## Local authority and colonial settlement in Algeria
+
+- [Village assemblies in Kabylia after the changes of 1858](VILLAGE-ASSEMBLIES-IN-KABYLIA-AFTER-THE-CHANGES-OF-1858.md)

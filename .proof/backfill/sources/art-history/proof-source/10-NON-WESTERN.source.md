@@ -563,3 +563,28 @@ assistance, and no aerial observation to construct. They required: string, stake
 knowledge of basic geometry, and the labor of a medium-sized organized community.
 The mystery is the deliberate mystification by popular culture, not an inherent
 feature of the lines.
+
+## Related encyclopedia entries
+
+- [Mughal Album Painting and the Imperial Workshop](13-MUGHAL-ALBUM-PAINTING.md)
+- [Safavid Carpet Design and Workshop Practice](14-SAFAVID-CARPET-DESIGN.md)
+- [Benin Court Brass and Display Context](15-BENIN-COURT-BRASS-DISPLAY.md)
+- [Ethiopian Illuminated Manuscripts as Visual Art](16-ETHIOPIAN-ILLUMINATED-MANUSCRIPTS.md)
+- [Mexican Muralism and the Public Wall](17-MEXICAN-MURALISM-PUBLIC-WALL.md)
+- [Caribbean Carnival Masquerade Design](18-CARIBBEAN-CARNIVAL-MASQUERADE-DESIGN.md)
+- [Aboriginal Australian Bark Painting and Collection Context](19-ABORIGINAL-BARK-PAINTING-COLLECTIONS.md)
+
+See also [Japanese ink painting](JAPANESE-INK-PAINTING.md).
+
+## See also
+
+- [Akan goldweights](AKAN-GOLDWEIGHTS.md)
+- [Olowe of Ise’s veranda posts](OLOWE-OF-ISES-VERANDA-POSTS.md)
+- [Bamana ci wara headdresses](BAMANA-CI-WARA-HEADDRESSES.md)
+- [Iatmul suspension hooks](IATMUL-SUSPENSION-HOOKS.md)
+- [Vietnamese lacquer painting](VIETNAMESE-LACQUER-PAINTING.md)
+
+## Related works and painting traditions
+
+- [Qing court painting and workshops](QING-COURT-PAINTING-AND-WORKSHOPS.md)
+- [Mexican retablo painting](MEXICAN-RETABLO-PAINTING.md)

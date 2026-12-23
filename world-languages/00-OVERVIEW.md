@@ -21,6 +21,12 @@ updated: null
 
 Continue with [Fingerspelling and Sign Language](../codes/06-FINGERSPELLING-SIGN.md) for a worked comparison.
 
+## Signed languages
+
+Start by comparing [handshape](HANDSHAPE-CONTRASTS-IN-AMERICAN-SIGN-LANGUAGE.md), [location](LOCATION-CONTRASTS-IN-AMERICAN-SIGN-LANGUAGE.md), and [movement](MOVEMENT-CONTRASTS-IN-AMERICAN-SIGN-LANGUAGE.md) contrasts in American Sign Language (ASL). For grammar, see [polar questions](EYEBROW-POSITION-IN-AMERICAN-SIGN-LANGUAGE-POLAR-QUESTIONS.md), [wh-question order](WORD-ORDER-IN-AMERICAN-SIGN-LANGUAGE-WH-QUESTIONS.md), and [numeral incorporation](NUMERAL-INCORPORATION-IN-AMERICAN-SIGN-LANGUAGE-TIME-EXPRESSIONS.md) in ASL, and [negation](NEGATION-IN-BRITISH-SIGN-LANGUAGE.md) in British Sign Language (BSL).
+
+For connected signing, compare [role shift in ASL dialogue](ROLE-SHIFT-IN-AMERICAN-SIGN-LANGUAGE-DIALOGUE.md), [spatial reference in BSL narratives](SPATIAL-REFERENCE-IN-BRITISH-SIGN-LANGUAGE-NARRATIVES.md), and [turn-taking in Sign Language of the Netherlands](TURN-TAKING-CUES-IN-SIGNED-CONVERSATION.md).
+
 For cases of intergenerational transmission, see [Language Revitalization](../oral-tradition/09-DIGITAL-PRESERVATION.md#language-revitalization-documentation-is-not-enough).
 
 ## The Big Picture: Language Family Tree
@@ -722,3 +728,13 @@ See also [Pama–Nyungan languages](PAMA-NYUNGAN-LANGUAGES.md).
 - [Luganda verbal agreement and subject marking](LUGANDA-VERBAL-AGREEMENT-AND-SUBJECT-MARKING.md)
 - [Shona noun classes and narratives](SHONA-NOUN-CLASSES-AND-NARRATIVES.md)
 - [Sundanese vowel patterns and spelling](SUNDANESE-VOWEL-PATTERNS-AND-SPELLING.md)
+
+
+## Related language structure
+
+- [Hebrew binyanim and argument structure](HEBREW-BINYANIM-AND-ARGUMENT-STRUCTURE.md)
+- [Ugaritic poetic conjunctions](UGARITIC-POETIC-CONJUNCTIONS.md)
+- [Maltese plural patterns in borrowed vocabulary](MALTESE-PLURAL-PATTERNS-IN-BORROWED-VOCABULARY.md)
+- [Akkadian construct phrases](AKKADIAN-CONSTRUCT-PHRASES.md)
+- [Aramaic noun states in Biblical Aramaic](ARAMAIC-NOUN-STATES-IN-BIBLICAL-ARAMAIC.md)
+- [Lateral fricatives in Modern South Arabian](LATERAL-FRICATIVES-IN-MODERN-SOUTH-ARABIAN.md)

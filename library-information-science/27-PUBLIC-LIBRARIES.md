@@ -1,3 +1,22 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:library-information-science:public-libraries
+kind: guide
+module: library-information-science
+section: library-information-science
+title: Public libraries
+status: source-custody
+source_custody: partial
+current_path: library-information-science/27-PUBLIC-LIBRARIES.md
+canonical_path: library-information-science/27-PUBLIC-LIBRARIES.md
+backsource_ids: [proof-backfill:library-information-science:27-public-libraries, git-history:library-information-science:27-public-libraries]
+concepts: [public, libraries]
+root_concepts: [public, libraries]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
+---
 # Public libraries
 
 A public library provides a community with access to information, culture, and opportunities to learn. Its collection is one way it does that. A person may also come to use a computer, get help finding reliable information, attend a reading programme, or consult local records. The 2022 IFLA–UNESCO Public Library Manifesto sets out equitable access and services responsive to local needs as goals for public libraries. [@b7Manifesto, Public Library and Missions sections]
@@ -16,3 +35,11 @@ The manifesto treats free access as a principle and places responsibility for pu
 - [Information Literacy](09-INFORMATION-LITERACY.md)
 
 See also [Bookmobile services](BOOKMOBILE-SERVICES.md).
+
+## Reading together
+
+- [Shared reading groups in public libraries](SHARED-READING-GROUPS-IN-PUBLIC-LIBRARIES.md)
+
+## Reading and readers’ services
+
+- [Shared reading in public library early literacy programmes](SHARED-READING-IN-PUBLIC-LIBRARY-EARLY-LITERACY-PROGRAMMES.md)

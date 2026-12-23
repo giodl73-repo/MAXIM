@@ -18,7 +18,7 @@ status: in-review
 source_custody: partial
 current_path: historical-geography/30-SAHELIAN-RIVER-CITIES.md
 canonical_path: historical-geography/30-SAHELIAN-RIVER-CITIES.md
-backsource_ids: [proof-backfill:historical-geography:30-sahelian-river-cities]
+backsource_ids: [proof-backfill:historical-geography:30-sahelian-river-cities, git-history:historical-geography:30-sahelian-river-cities]
 concepts: [sahelian, river, cities]
 root_concepts: [sahelian, river]
 index_roles: [guide, root-concept]
@@ -61,3 +61,9 @@ See also [trans-Saharan caravan towns](26-TRANS-SAHARAN-CARAVAN-TOWNS.md).
 - Map active channels, floodplain, and settlement sites for the period.
 - Identify where water transport met overland movement.
 - Use monuments for evidence about offices, religion, and authority, and look for separate evidence about subsistence and trade.
+
+See also [The medieval Sahel](THE-MEDIEVAL-SAHEL.md).
+
+## Related reading
+
+- [Djenné-Djeno and early urban growth in the Inland Niger Delta](DJENNE-DJENO-AND-EARLY-URBAN-GROWTH-IN-THE-INLAND-NIGER-DELTA.md)

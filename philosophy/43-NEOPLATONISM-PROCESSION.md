@@ -9,6 +9,13 @@ status: in-review
 source_custody: partial
 current_path: philosophy/43-NEOPLATONISM-PROCESSION.md
 canonical_path: philosophy/43-NEOPLATONISM-PROCESSION.md
+backsource_ids: [proof-backfill:philosophy:43-neoplatonism-procession, git-history:philosophy:43-neoplatonism-procession]
+concepts: [neoplatonism, procession]
+root_concepts: [neoplatonism, procession]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
 ---
 # 43 — Neoplatonism and Procession in Plotinus
 
@@ -31,3 +38,11 @@ See also [comparative philosophical traditions](10-COMPARATIVE-PHILOSOPHICAL-TRA
 - [Beauty and the work of the sculptor in Plotinus](BEAUTY-AND-THE-WORK-OF-THE-SCULPTOR-IN-PLOTINUS.md)
 - [Marsilio Ficino’s Latin Plato](MARSILIO-FICINOS-LATIN-PLATO.md)
 - [Remaining, procession and reversion in Proclus](REMAINING-PROCESSION-AND-REVERSION-IN-PROCLUS.md)
+
+## Ancient skepticism and late Platonism
+
+- [The two activities of fire in Plotinus](THE-TWO-ACTIVITIES-OF-FIRE-IN-PLOTINUS.md)
+- [Why Plotinus locates the Forms within Intellect](WHY-PLOTINUS-LOCATES-THE-FORMS-WITHIN-INTELLECT.md)
+- [Porphyry’s arrangement of the Enneads](PORPHYRYS-ARRANGEMENT-OF-THE-ENNEADS.md)
+- [Theurgy and the limits of human reasoning in Iamblichus](THEURGY-AND-THE-LIMITS-OF-HUMAN-REASONING-IN-IAMBLICHUS.md)
+- [Damascius and the difficulty of naming a first principle](DAMASCIUS-AND-THE-DIFFICULTY-OF-NAMING-A-FIRST-PRINCIPLE.md)

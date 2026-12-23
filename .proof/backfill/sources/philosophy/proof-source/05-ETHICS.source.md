@@ -553,3 +553,21 @@ your position in the system.     whether you are a power user or a
 **Effective altruism ≠ utilitarianism:** EA is a practical movement applying quantitative reasoning to doing good; it's influenced by but not identical to utilitarian theory. Many EA practitioners are moral uncertainty-enjoyers who take multiple moral theories seriously and apply them probabilistically.
 
 **AI alignment is as much a philosophy problem as a technical one:** The technical challenge of aligning AI to human values presupposes knowing what human values are — a question with no single answer due to human diversity, preference formation under constraint, and metaethical uncertainty. The Arrow impossibility theorem applies directly to any claim that AI can be aligned to "human values" as an aggregate.
+
+## Further reading in MAXIM
+
+- [Grief, Fittingness, and the Ethics of Emotion](28-GRIEF-FITTINGNESS-ETHICS-OF-EMOTION.md)
+- [Distributive Justice and the Claims of Priority](34-DISTRIBUTIVE-JUSTICE-PRIORITY.md)
+
+- [Moral Luck and Responsibility for Outcomes](35-MORAL-LUCK-RESPONSIBILITY-OUTCOMES.md)
+
+See also [Moral relativism](MORAL-RELATIVISM.md).
+
+## Related readings in modern philosophy
+
+- [Nietzsche and the genealogy of morality](NIETZSCHE-AND-THE-GENEALOGY-OF-MORALITY.md)
+
+## Related readings in ancient philosophy
+
+- [The Cynics and life according to nature](THE-CYNICS-AND-LIFE-ACCORDING-TO-NATURE.md)
+- [Aristotle on friendship](ARISTOTLE-ON-FRIENDSHIP.md)

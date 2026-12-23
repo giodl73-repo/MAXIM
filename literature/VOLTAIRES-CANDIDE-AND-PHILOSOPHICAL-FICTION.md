@@ -11,3 +11,7 @@ In the last chapter, the group makes a living through work on its own piece of l
 ## See also
 
 - [---](04-THE-NOVEL.md)
+
+## French essays and public argument
+
+- [Questioning the visitor in Voltaire’s first letter on the Quakers](QUESTIONING-THE-VISITOR-IN-VOLTAIRES-FIRST-LETTER-ON-THE-QUAKERS.md)

@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: literature/11-CHINESE-LITERARY-TRADITIONS.md
 canonical_path: literature/11-CHINESE-LITERARY-TRADITIONS.md
-backsource_ids: [proof-backfill:literature:11-chinese-literary-traditions]
+backsource_ids: [proof-backfill:literature:11-chinese-literary-traditions, git-history:literature:11-chinese-literary-traditions]
 concepts: [chinese, literary, traditions]
 root_concepts: [chinese, literary]
 index_roles: [guide, root-concept]

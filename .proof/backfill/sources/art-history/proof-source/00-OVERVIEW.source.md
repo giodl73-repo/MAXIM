@@ -439,3 +439,120 @@ competencies are historically specific. You cannot see a painting the way its or
 audience did — you can only approximate.
 
 See also [Woodblock Printmaking](12-WOODBLOCK-PRINTMAKING.md).
+
+See also [Ethiopian Panel Painting and Devotional Use](31-ETHIOPIAN-PANEL-PAINTING.md).
+
+See also [Lithographic Posters and Color Registration](32-LITHOGRAPHIC-POSTERS-COLOR-REGISTRATION.md).
+
+See also [Art Reproduction and Edition Numbering](33-ART-REPRODUCTION-EDITIONS.md).
+
+See also [Polychromy in Ancient Mediterranean Sculpture](34-POLYCHROMY-ANCIENT-SCULPTURE.md).
+
+See also [Japanese Stencil Dyeing and Pattern Papers](35-JAPANESE-STENCIL-DYEING.md).
+
+See also [Korean Literati Painting and Brushwork](36-KOREAN-LITERATI-PAINTING.md).
+
+See also [Stone Carving in Khmer Temple Reliefs](38-KHMER-TEMPLE-RELIEFS.md).
+
+See also [Wood Carving and House Posts on the Northwest Coast](40-NORTHWEST-COAST-HOUSE-POSTS.md).
+
+See also [Chinese Handscrolls and Narrative Movement](41-CHINESE-HANDSCROLL-VIEWING.md).
+
+See also [Terracotta Portraiture in Ife](42-IFE-TERRACOTTA-PORTRAITURE.md).
+
+See also [Object Grouping in Dutch Still-Life Painting](43-DUTCH-STILL-LIFE-OBJECT-GROUPING.md).
+
+See also [Artists’ Estate Archives](44-ARTIST-ESTATE-ARCHIVES.md).
+
+See also [Polychromy in Wooden Altarpieces](45-POLYCHROMY-IN-WOODEN-ALTARPIECES.md).
+
+See also [Colour and Oil Glazes in Titian’s Bacchus and Ariadne](46-TITIAN-COLOR-AND-OIL-GLAZES.md).
+
+See also [Painting and Narrative in the Shahnama of Shah Tahmasp](47-PAINTING-SEQUENCE-IN-THE-SHAH-TAHMASP-SHAHNAMA.md).
+
+See also [Mezzotint Tonal Printing](48-MEZZOTINT-TONAL-PRINTING.md).
+
+See also [Garden Statuary and Sight Lines at Versailles](49-VERSAILLES-GARDEN-STATUARY-AND-SIGHT-LINES.md).
+
+See also [Predella Panels in Sienese Altarpieces](50-SIENESE-ALTARPIECE-PREDELLA-PANELS.md).
+
+See also [Seasonal Imagery in Rajput Court Painting](51-SEASONAL-IMAGERY-IN-RAJPUT-COURT-PAINTING.md).
+
+See also [Lithographic Shop Proofing](52-LITHOGRAPHIC-SHOP-PROOFING.md).
+
+See also [Beaux-Arts Ateliers and Critique](BEAUX-ARTS-ATELIERS-AND-CRITIQUE.md).
+
+See also [Workshop Patterns in Silk Embroidery](WORKSHOP-PATTERNS-IN-SILK-EMBROIDERY.md).
+
+See also [The High Horizon in Bruegel’s Hunters in the Snow](HIGH-HORIZON-IN-BRUEGELS-HUNTERS-IN-THE-SNOW.md).
+
+See also [Ex Libris Woodcuts](EX-LIBRIS-WOODCUTS.md).
+
+See also [Decorated Japanese Lacquer Writing Boxes](DECORATED-JAPANESE-LACQUER-WRITING-BOXES.md).
+
+See also [George Inness and Tonalist Dusk](GEORGE-INNESS-AND-TONALIST-DUSK.md).
+
+See also [Painting genres](55-PAINTING-GENRES.md).
+
+See also [Landscape painting](54-LANDSCAPE-PAINTING.md).
+
+See also [Portraiture](56-PORTRAITURE.md).
+
+See also [The Dutch painting market in the seventeenth century](57-THE-DUTCH-PAINTING-MARKET-IN-THE-SEVENTEENTH-CENTURY.md).
+
+See also [History painting](53-HISTORY-PAINTING.md).
+
+See also [Still life painting](58-STILL-LIFE-PAINTING.md).
+
+See also [Public sculpture](59-PUBLIC-SCULPTURE.md).
+
+See also [Printmaking](60-PRINTMAKING.md).
+
+See also [Arts and Crafts design](61-ARTS-AND-CRAFTS-DESIGN.md).
+
+See also [Art patronage and commissions](ART-PATRONAGE-AND-COMMISSIONS.md).
+
+See also [Art academies and public exhibitions](ART-ACADEMIES-AND-PUBLIC-EXHIBITIONS.md).
+
+See also [The Bauhaus preliminary course and workshops](../architecture-history/THE-BAUHAUS-PRELIMINARY-COURSE-AND-WORKSHOPS.md).
+
+See also [The Ghent Altarpiece as a hinged polyptych](THE-GHENT-ALTARPIECE-AS-A-HINGED-POLYPTYCH.md).
+
+## Related articles
+
+- [Andrea Pozzo’s painted nave ceiling at Sant’Ignazio](ANDREA-POZZOS-PAINTED-NAVE-CEILING-AT-SANTIGNAZIO.md)
+- [Displaying Rothko’s Seagram paintings](DISPLAYING-ROTHKOS-SEAGRAM-PAINTINGS.md)
+- [Registration in color woodblock printing](REGISTRATION-IN-COLOR-WOODBLOCK-PRINTING.md)
+- [Color through stencils in pochoir prints](COLOR-THROUGH-STENCILS-IN-POCHOIR-PRINTS.md)
+
+## Art education and the studio
+
+- [The structure of a studio critique](THE-STRUCTURE-OF-A-STUDIO-CRITIQUE.md)
+- [Drawing from plaster casts at the Pennsylvania Academy](DRAWING-FROM-PLASTER-CASTS-AT-THE-PENNSYLVANIA-ACADEMY.md)
+- [Copying paintings as a form of art instruction](COPYING-PAINTINGS-AS-A-FORM-OF-ART-INSTRUCTION.md)
+- [Evening life drawing at the Royal Academy](EVENING-LIFE-DRAWING-AT-THE-ROYAL-ACADEMY.md)
+- [Object study in art education](OBJECT-STUDY-IN-ART-EDUCATION.md)
+
+## Reading carved surfaces
+
+- [Shadow in Donatello’s shallow marble relief](SHADOW-IN-DONATELLOS-SHALLOW-MARBLE-RELIEF.md)
+- [Intaglio carving and the impression of a cylinder seal](INTAGLIO-CARVING-AND-THE-IMPRESSION-OF-A-CYLINDER-SEAL.md)
+- [Undercutting in the wood carvings of Grinling Gibbons](UNDERCUTTING-IN-THE-WOOD-CARVINGS-OF-GRINLING-GIBBONS.md)
+- [Diptychs and mirror backs in Gothic ivory carving](DIPTYCHS-AND-MIRROR-BACKS-IN-GOTHIC-IVORY-CARVING.md)
+- [Tooth chisel marks on architectural sculpture](TOOTH-CHISEL-MARKS-ON-ARCHITECTURAL-SCULPTURE.md)
+
+## Preparatory drawings and artists’ materials
+
+- [Raphael’s cartoon drawings for the Sistine tapestries](RAPHAELS-CARTOON-DRAWINGS-FOR-THE-SISTINE-TAPESTRIES.md)
+- [Tracing a border in Carracci’s drawing for the Farnese cup](TRACING-A-BORDER-IN-CARRACCIS-DRAWING-FOR-THE-FARNESE-CUP.md)
+- [The order of drawings on Michelangelo’s Libyan Sibyl sheet](THE-ORDER-OF-DRAWINGS-ON-MICHELANGELOS-LIBYAN-SIBYL-SHEET.md)
+- [Metalpoint and prepared drawing grounds](METALPOINT-AND-PREPARED-DRAWING-GROUNDS.md)
+- [Red chalk in Michelangelo’s studies for the Sistine ceiling](RED-CHALK-IN-MICHELANGELOS-STUDIES-FOR-THE-SISTINE-CEILING.md)
+
+## Line, tone and the drawing sheet
+
+- [Hatching direction and perceived volume](HATCHING-DIRECTION-AND-PERCEIVED-VOLUME.md)
+- [Light and dark in an ink wash sketch](LIGHT-AND-DARK-IN-AN-INK-WASH-SKETCH.md)
+- [Pen and wash in an Italian palace elevation](PEN-AND-WASH-IN-AN-ITALIAN-PALACE-ELEVATION.md)
+- [Reconstructing the order of a dispersed sketchbook](RECONSTRUCTING-THE-ORDER-OF-A-DISPERSED-SKETCHBOOK.md)
+- [White highlights on toned drawing paper](WHITE-HIGHLIGHTS-ON-TONED-DRAWING-PAPER.md)

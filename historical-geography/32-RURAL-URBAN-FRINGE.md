@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: historical-geography/32-RURAL-URBAN-FRINGE.md
 canonical_path: historical-geography/32-RURAL-URBAN-FRINGE.md
-backsource_ids: [proof-backfill:historical-geography:32-rural-urban-fringe]
+backsource_ids: [proof-backfill:historical-geography:32-rural-urban-fringe, git-history:historical-geography:32-rural-urban-fringe]
 concepts: [rural, urban, fringe]
 root_concepts: [rural, urban]
 index_roles: [guide, root-concept]

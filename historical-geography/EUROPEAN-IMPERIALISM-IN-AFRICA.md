@@ -18,3 +18,7 @@ The 1891 map names the Congo Free State, ruled by Leopold II. Its administration
 
 - [African kingdoms](13-AFRICA-KINGDOMS.md)
 - [Independence movements in Africa](INDEPENDENCE-MOVEMENTS-IN-AFRICA.md)
+
+## Local authority and colonial settlement in Algeria
+
+- [Land titles under Algeria’s Warnier law of 1873](LAND-TITLES-UNDER-ALGERIAS-WARNIER-LAW-OF-1873.md)

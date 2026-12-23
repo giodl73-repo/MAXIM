@@ -391,3 +391,10 @@ SUBPHYLA:
 - [Rotifers and their microscopic feeding structures](ROTIFERS-AND-THEIR-MICROSCOPIC-FEEDING-STRUCTURES.md)
 - [Bryozoans and their modular colonies](BRYOZOANS-AND-THEIR-MODULAR-COLONIES.md)
 - [Brachiopod valves, pedicles and feeding](BRACHIOPOD-VALVES-PEDICLES-AND-FEEDING.md)
+
+## Shells and feeding in mollusks
+
+- [Feeding currents in a bivalve](FEEDING-CURRENTS-IN-A-BIVALVE.md)
+- [Growth at the edge of a snail shell](GROWTH-AT-THE-EDGE-OF-A-SNAIL-SHELL.md)
+- [Scraping and drilling with a molluscan radula](SCRAPING-AND-DRILLING-WITH-A-MOLLUSCAN-RADULA.md)
+- [The foot and siphons of a buried soft-shell clam](THE-FOOT-AND-SIPHONS-OF-A-BURIED-SOFT-SHELL-CLAM.md)

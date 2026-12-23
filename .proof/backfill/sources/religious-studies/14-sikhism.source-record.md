@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: .proof/backfill/sources/religious-studies/14-sikhism.source-record.md
 canonical_path: .proof/backfill/sources/religious-studies/14-sikhism.source-record.md
-backsource_ids: []
+backsource_ids: [git-history:religious-studies:14-sikhism]
 concepts: [sikhism]
 root_concepts: [sikhism]
 index_roles: [source-map]
@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `1` markdown tables, `1` visual/block candidates |
-| Git provenance | pending |
+| Git provenance | `543f19fde`, `c22566457`, `3ce72a0a7`, `9de3aa6c2`, `c2b38cf16`, `316cb84fe` |
 
 ## Custody note
 

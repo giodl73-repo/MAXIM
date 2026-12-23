@@ -18,3 +18,15 @@ In “Shooting an Elephant,” published in *New Writing* in 1936, George Orwell
 ## Related American literature
 
 - [James Baldwin's essay collections](JAMES-BALDWINS-ESSAY-COLLECTIONS.md)
+
+## The American essay
+
+- [Books and self-education in Emerson’s The American Scholar](BOOKS-AND-SELF-EDUCATION-IN-EMERSONS-THE-AMERICAN-SCHOLAR.md)
+- [A mistaken bridge in Joan Didion’s Goodbye to All That](A-MISTAKEN-BRIDGE-IN-JOAN-DIDIONS-GOODBYE-TO-ALL-THAT.md)
+- [The conference audience in Audre Lorde’s The Master’s Tools](THE-CONFERENCE-AUDIENCE-IN-AUDRE-LORDES-THE-MASTERS-TOOLS.md)
+- [Generations and repetition in E. B. White’s Once More to the Lake](GENERATIONS-AND-REPETITION-IN-E-B-WHITES-ONCE-MORE-TO-THE-LAKE.md)
+
+## French essays and public argument
+
+- [The traveler’s lodging in Pierre Nicole’s De la grandeur](THE-TRAVELERS-LODGING-IN-PIERRE-NICOLES-DE-LA-GRANDEUR.md)
+- [The public address of Camus’s Neither Victims nor Executioners](THE-PUBLIC-ADDRESS-OF-CAMUSS-NEITHER-VICTIMS-NOR-EXECUTIONERS.md)

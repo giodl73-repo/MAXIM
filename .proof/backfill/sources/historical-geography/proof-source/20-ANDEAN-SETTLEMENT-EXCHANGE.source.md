@@ -18,7 +18,7 @@ status: in-review
 source_custody: partial
 current_path: historical-geography/20-ANDEAN-SETTLEMENT-EXCHANGE.md
 canonical_path: historical-geography/20-ANDEAN-SETTLEMENT-EXCHANGE.md
-backsource_ids: [proof-backfill:historical-geography:20-andean-settlement-exchange]
+backsource_ids: [proof-backfill:historical-geography:20-andean-settlement-exchange, git-history:historical-geography:20-andean-settlement-exchange]
 concepts: [andean, settlement, exchange]
 root_concepts: [andean, settlement]
 index_roles: [guide, root-concept]

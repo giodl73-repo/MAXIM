@@ -18,7 +18,7 @@ status: in-review
 source_custody: partial
 current_path: historical-geography/36-CENTRAL-ASIAN-OASES.md
 canonical_path: historical-geography/36-CENTRAL-ASIAN-OASES.md
-backsource_ids: [proof-backfill:historical-geography:36-central-asian-oases]
+backsource_ids: [proof-backfill:historical-geography:36-central-asian-oases, git-history:historical-geography:36-central-asian-oases]
 concepts: [central, asian, oases]
 root_concepts: [central, asian]
 index_roles: [guide, root-concept]
@@ -60,3 +60,21 @@ See also [Caucasus trade corridors](33-CAUCASUS-TRADE-CORRIDORS.md).
 - Put water, land use, and settlements on the map before tracing trade.
 - Compare urban remains from the same dated phase.
 - Separate archaeological preservation from evidence of past importance.
+
+See also [Khiva and the Oasis Capital of a Khanate](KHIVA-KHANATE-AND-OASIS-CAPITAL.md).
+
+See also [Central Asian Independence after the Soviet Union](270-CENTRAL-ASIAN-INDEPENDENCE-AFTER-THE-SOVIET-UNION.md).
+
+## Related reading
+
+- [Dunhuang and the oasis towns of China's Silk Roads](DUNHUANG-AND-THE-OASIS-TOWNS-OF-CHINAS-SILK-ROADS.md)
+
+## Central Asian towns and regional power
+
+- [Panjikent’s walls and the changing limits of Sogdian settlement](PANJIKENTS-WALLS-AND-THE-CHANGING-LIMITS-OF-SOGDIAN-SETTLEMENT.md)
+- [Brokers, bazaars and revenue in the Kokand Khanate](BROKERS-BAZAARS-AND-REVENUE-IN-THE-KOKAND-KHANATE.md)
+- [The rise of Manghit authority in Bukhara](THE-RISE-OF-MANGHIT-AUTHORITY-IN-BUKHARA.md)
+
+## Settlement and government in Central Asia
+
+- [Caravan traffic outside the walls of Poykent](CARAVAN-TRAFFIC-OUTSIDE-THE-WALLS-OF-POYKENT.md)

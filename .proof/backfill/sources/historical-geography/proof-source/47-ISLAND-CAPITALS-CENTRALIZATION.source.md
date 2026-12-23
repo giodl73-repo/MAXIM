@@ -18,7 +18,7 @@ status: in-review
 source_custody: partial
 current_path: historical-geography/47-ISLAND-CAPITALS-CENTRALIZATION.md
 canonical_path: historical-geography/47-ISLAND-CAPITALS-CENTRALIZATION.md
-backsource_ids: [proof-backfill:historical-geography:47-island-capitals-centralization]
+backsource_ids: [proof-backfill:historical-geography:47-island-capitals-centralization, git-history:historical-geography:47-island-capitals-centralization]
 concepts: [island, capitals, centralization]
 root_concepts: [island, capitals]
 index_roles: [guide, root-concept]
@@ -60,3 +60,9 @@ See also [rural depopulation and service access](41-RURAL-DEPOPULATION-SERVICE-A
 - Define which service or authority is concentrated.
 - Compare major centers with outer-island stops and actual travel routes.
 - Use both population and access measures to interpret centralization.
+
+## Related encyclopedia entries
+
+- [Madagascar's Central Highlands and Political Centers](59-MADAGASCAR-CENTRAL-HIGHLANDS-POLITICAL-CENTERS.md)
+
+See also [Marshall Islands Lagoon Settlements](MARSHALL-ISLANDS-LAGOON-SETTLEMENTS.md).

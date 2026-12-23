@@ -514,3 +514,37 @@ STANDPOINT EPISTEMOLOGY:
 **Relativism is not the same as fallibilism:** Fallibilism: even our most careful beliefs might be wrong; knowledge doesn't require certainty. Relativism: truth is relative to persons/cultures. Fallibilism is widely accepted and correct. Strong relativism is self-undermining and rejected by most epistemologists.
 
 See also [Philosophy of Testimony](12-PHILOSOPHY-OF-TESTIMONY.md).
+
+## Further reading in MAXIM
+
+- [Disagreement Between Epistemic Peers](30-DISAGREEMENT-EPISTEMIC-PEERS.md)
+- [Virtue Epistemology and Intellectual Character](31-VIRTUE-EPISTEMOLOGY-INTELLECTUAL-CHARACTER.md)
+
+See also [The Gettier cases](GETTIER-CASES.md).
+
+See also [Feminist epistemology](FEMINIST-EPISTEMOLOGY.md).
+
+## Related Epistemology Topics
+
+- [Epistemic Permissivism](EPISTEMIC-PERMISSIVISM.md)
+- [Higher-Order Evidence](HIGHER-ORDER-EVIDENCE.md)
+- [Misleading Defeaters and Knowledge](MISLEADING-DEFEATERS-AND-KNOWLEDGE.md)
+- [Epistemic Significance of Expert Disagreement](EPISTEMIC-SIGNIFICANCE-OF-EXPERT-DISAGREEMENT.md)
+- [Idealization and Explanatory Understanding](IDEALIZATION-AND-EXPLANATORY-UNDERSTANDING.md)
+- [Knowing How and Knowing That](KNOWING-HOW-AND-KNOWING-THAT.md)
+- [Epistemic Norms for Belief](EPISTEMIC-NORMS-FOR-BELIEF.md)
+- [Testimonial Injustice and Credibility](TESTIMONIAL-INJUSTICE-AND-CREDIBILITY.md)
+
+## Related readings in modern philosophy
+
+- [Descartes and methodic doubt](DESCARTES-AND-METHODIC-DOUBT.md)
+- [Kant's synthetic a priori](KANTS-SYNTHETIC-A-PRIORI.md)
+
+## Related readings in ancient philosophy
+
+- [Socratic inquiry and refutation](SOCRATIC-INQUIRY-AND-REFUTATION.md)
+
+## Related questions in epistemology
+
+- [Foundationalism and coherentism](FOUNDATIONALISM-AND-COHERENTISM.md)
+- [Perceptual disjunctivism and indistinguishable experiences](PERCEPTUAL-DISJUNCTIVISM-AND-INDISTINGUISHABLE-EXPERIENCES.md)

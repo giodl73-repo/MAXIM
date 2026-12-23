@@ -15,3 +15,7 @@ Location gave both ports access to passing shipping. Their usefulness as places 
 ## See also
 
 - [Indian Ocean Monsoon Routes and Sailing Seasons](137-INDIAN-OCEAN-MONSOON-ROUTES.md)
+
+## Comparisons across ocean routes
+
+- [Fortified ports at Melaka and Mozambique Island](FORTIFIED-PORTS-AT-MELAKA-AND-MOZAMBIQUE-ISLAND.md)

@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: clinical-medicine/09-PREVENTION-AND-SCREENING.md
 canonical_path: clinical-medicine/09-PREVENTION-AND-SCREENING.md
-backsource_ids: [proof-backfill:clinical-medicine:09-prevention-and-screening]
+backsource_ids: [proof-backfill:clinical-medicine:09-prevention-and-screening, git-history:clinical-medicine:09-prevention-and-screening]
 concepts: [prevention, screening, overdiagnosis, lead-time-bias, length-time-bias, natural-frequencies, shared-decision-making]
 root_concepts: [care-architecture]
 index_roles: [guide, root-concept]

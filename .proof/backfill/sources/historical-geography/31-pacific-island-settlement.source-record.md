@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: .proof/backfill/sources/historical-geography/31-pacific-island-settlement.source-record.md
 canonical_path: .proof/backfill/sources/historical-geography/31-pacific-island-settlement.source-record.md
-backsource_ids: []
+backsource_ids: [git-history:historical-geography:31-pacific-island-settlement]
 concepts: [pacific, island, settlement]
 root_concepts: [pacific, island]
 index_roles: [source-map]
@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `1` markdown tables, `0` visual/block candidates |
-| Git provenance | pending |
+| Git provenance | `219268fb0`, `c22566457`, `316cb84fe` |
 
 ## Custody note
 

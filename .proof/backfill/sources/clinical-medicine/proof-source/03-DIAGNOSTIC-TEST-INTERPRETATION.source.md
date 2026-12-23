@@ -746,3 +746,5 @@ this is the *theory of interpretation*, not advice. The catalog of real tests, t
 reference ranges, and imaging physics live in `medicine/10`; whether any test is
 appropriate for a specific person is a clinical decision made by a licensed clinician
 with that person in front of them.
+
+See also [Calibration Plots for Diagnostic Predictions](13-CALIBRATION-PLOTS-FOR-DIAGNOSTIC-PREDICTIONS.md) for reading a calibration curve in external validation.

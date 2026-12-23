@@ -14,3 +14,7 @@ Consolation is a recurring expectation in English elegy. A poem may imagine that
 
 - [Poetry Forms and Prosody](05-POETRY-FORMS.md)
 - [The lyric speaker](185-THE-LYRIC-SPEAKER.md)
+
+## Reading Latin verse
+
+- [Who hears the first elegy of Propertius?](WHO-HEARS-THE-FIRST-ELEGY-OF-PROPERTIUS.md)

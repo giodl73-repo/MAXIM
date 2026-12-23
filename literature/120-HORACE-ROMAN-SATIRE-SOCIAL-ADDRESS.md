@@ -25,3 +25,7 @@ The poem can illuminate tensions around introduction, patronage, and reputation 
 ## Related Latin literature
 
 - [Juvenal and the Roman satiric persona](JUVENAL-AND-THE-ROMAN-SATIRIC-PERSONA.md)
+
+## Reading Latin verse
+
+- [The moneylender’s country estate in Horace’s second Epode](THE-MONEYLENDERS-COUNTRY-ESTATE-IN-HORACES-SECOND-EPODE.md)

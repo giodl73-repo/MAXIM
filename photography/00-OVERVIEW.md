@@ -275,3 +275,8 @@ See also [The Migrant Mother photographs and publication selection](16-MIGRANT-M
 See also [Autochrome and early color photography](AUTOCHROME-AND-EARLY-COLOR-PHOTOGRAPHY.md).
 
 See also [Photographic portraiture](PHOTOGRAPHIC-PORTRAITURE.md).
+
+## Landscape, still life and photographic essays
+
+- [Charles Aubry’s studio still lifes for designers](CHARLES-AUBRYS-STUDIO-STILL-LIFES-FOR-DESIGNERS.md)
+- [Cropmarks in aerial photographs of fields](CROPMARKS-IN-AERIAL-PHOTOGRAPHS-OF-FIELDS.md)

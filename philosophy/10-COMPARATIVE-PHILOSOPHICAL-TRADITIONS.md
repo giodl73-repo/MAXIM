@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: philosophy/10-COMPARATIVE-PHILOSOPHICAL-TRADITIONS.md
 canonical_path: philosophy/10-COMPARATIVE-PHILOSOPHICAL-TRADITIONS.md
-backsource_ids: [proof-backfill:philosophy:10-comparative-philosophical-traditions]
+backsource_ids: [proof-backfill:philosophy:10-comparative-philosophical-traditions, git-history:philosophy:10-comparative-philosophical-traditions]
 concepts: [comparative, philosophical, traditions]
 root_concepts: [comparative, philosophical]
 index_roles: [guide, root-concept]

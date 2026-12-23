@@ -18,7 +18,7 @@ status: in-review
 source_custody: partial
 current_path: photography/11-STREET-PHOTOGRAPHY-PUBLIC-REALM.md
 canonical_path: photography/11-STREET-PHOTOGRAPHY-PUBLIC-REALM.md
-backsource_ids: [proof-backfill:photography:11-street-photography-public-realm]
+backsource_ids: [proof-backfill:photography:11-street-photography-public-realm, git-history:photography:11-street-photography-public-realm]
 concepts: [street, photography, public, realm]
 root_concepts: [street, photography]
 index_roles: [guide, root-concept]
@@ -60,3 +60,12 @@ See also [photographic books](10-PHOTOGRAPHIC-BOOKS.md).
 - Describe what the framing includes and excludes.
 - Compare adjacent frames when they survive.
 - Check the record before attributing an intention or relationship to a person in the image.
+
+
+## Further reading in MAXIM
+
+- [Panoramic Photography and Urban Representation](13-PANORAMIC-PHOTOGRAPHY-URBAN-REPRESENTATION.md)
+
+## Related articles
+
+- [New York City tax photographs and street records](NEW-YORK-CITY-TAX-PHOTOGRAPHS-AND-STREET-RECORDS.md)

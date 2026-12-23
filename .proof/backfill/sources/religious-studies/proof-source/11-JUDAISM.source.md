@@ -18,7 +18,7 @@ status: in-review
 source_custody: partial
 current_path: religious-studies/11-JUDAISM.md
 canonical_path: religious-studies/11-JUDAISM.md
-backsource_ids: [proof-backfill:religious-studies:11-judaism]
+backsource_ids: [proof-backfill:religious-studies:11-judaism, git-history:religious-studies:11-judaism]
 concepts: [judaism]
 root_concepts: [judaism]
 index_roles: [guide, root-concept]
@@ -95,3 +95,42 @@ In a separate comparison, ask how Reform, Conservative, and Orthodox institution
 | What does a community do today? | Its local history, institutions, and firsthand descriptions |
 
 See also [Religious Calendars and Observance](21-RELIGIOUS-CALENDARS.md).
+
+## Further reading in MAXIM
+
+- [Rabbinic Commentary and the Printed Talmud Page](40-RABBINIC-COMMENTARY-PRINTED-TALMUD.md)
+- [Sephardi Liturgical Traditions After Iberia](41-SEPHARDI-LITURGICAL-TRADITIONS-AFTER-IBERIA.md)
+
+See also [Sukkot and Pilgrimage Practices](79-SUKKOT-PILGRIMAGE.md).
+
+See also [Purim and Public Readings of Esther](96-PURIM-READING-ESTHER.md).
+
+See also [Jewish Burial Societies and Communal Care](107-JEWISH-BURIAL-SOCIETIES.md).
+
+See also [Mezuzah Inscriptions and Jewish Household Observance](113-MEZUZAH-INSCRIPTIONS.md).
+
+See also [Mizrahi Synagogue Traditions in Migration](118-MIZRAHI-SYNAGOGUE-TRADITIONS.md).
+
+See also [The Book of Job in Interpretive Traditions](122-JOB-INTERPRETIVE-TRADITIONS.md).
+
+See also [Karaite Jewish Scriptural Interpretation](129-KARAITE-SCRIPTURAL-INTERPRETATION.md).
+
+See also [Burial Accounts in the Cairo Geniza](142-BURIAL-ACCOUNTS-IN-THE-CAIRO-GENIZA.md).
+
+See also [Second Temple Judaism](171-SECOND-TEMPLE-JUDAISM.md).
+
+See also [Jewish religious movements in the United States](168-JEWISH-RELIGIOUS-MOVEMENTS-IN-THE-UNITED-STATES.md).
+
+See also [Jewish diaspora communities and institutions](166-JEWISH-DIASPORA-COMMUNITIES-AND-INSTITUTIONS.md).
+
+See also [The Torah](161-THE-TORAH.md).
+
+See also [Jewish liturgical languages](167-JEWISH-LITURGICAL-LANGUAGES.md).
+
+See also [The eruv and Shabbat carrying](THE-ERUV-AND-SHABBAT-CARRYING.md).
+- [Jewish responsa and legal questions](JEWISH-RESPONSA-AND-LEGAL-QUESTIONS.md)
+
+## Related Jewish practices and institutions
+
+- [The Jewish synagogue as assembly and institution](THE-JEWISH-SYNAGOGUE-AS-ASSEMBLY-AND-INSTITUTION.md)
+- [Jewish marriage contracts and ritual](JEWISH-MARRIAGE-CONTRACTS-AND-RITUAL.md)

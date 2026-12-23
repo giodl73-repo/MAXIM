@@ -515,3 +515,35 @@ See also [The Ghent Altarpiece as a hinged polyptych](THE-GHENT-ALTARPIECE-AS-A-
 - [Displaying Rothko’s Seagram paintings](DISPLAYING-ROTHKOS-SEAGRAM-PAINTINGS.md)
 - [Registration in color woodblock printing](REGISTRATION-IN-COLOR-WOODBLOCK-PRINTING.md)
 - [Color through stencils in pochoir prints](COLOR-THROUGH-STENCILS-IN-POCHOIR-PRINTS.md)
+
+## Art education and the studio
+
+- [The structure of a studio critique](THE-STRUCTURE-OF-A-STUDIO-CRITIQUE.md)
+- [Drawing from plaster casts at the Pennsylvania Academy](DRAWING-FROM-PLASTER-CASTS-AT-THE-PENNSYLVANIA-ACADEMY.md)
+- [Copying paintings as a form of art instruction](COPYING-PAINTINGS-AS-A-FORM-OF-ART-INSTRUCTION.md)
+- [Evening life drawing at the Royal Academy](EVENING-LIFE-DRAWING-AT-THE-ROYAL-ACADEMY.md)
+- [Object study in art education](OBJECT-STUDY-IN-ART-EDUCATION.md)
+
+## Reading carved surfaces
+
+- [Shadow in Donatello’s shallow marble relief](SHADOW-IN-DONATELLOS-SHALLOW-MARBLE-RELIEF.md)
+- [Intaglio carving and the impression of a cylinder seal](INTAGLIO-CARVING-AND-THE-IMPRESSION-OF-A-CYLINDER-SEAL.md)
+- [Undercutting in the wood carvings of Grinling Gibbons](UNDERCUTTING-IN-THE-WOOD-CARVINGS-OF-GRINLING-GIBBONS.md)
+- [Diptychs and mirror backs in Gothic ivory carving](DIPTYCHS-AND-MIRROR-BACKS-IN-GOTHIC-IVORY-CARVING.md)
+- [Tooth chisel marks on architectural sculpture](TOOTH-CHISEL-MARKS-ON-ARCHITECTURAL-SCULPTURE.md)
+
+## Preparatory drawings and artists’ materials
+
+- [Raphael’s cartoon drawings for the Sistine tapestries](RAPHAELS-CARTOON-DRAWINGS-FOR-THE-SISTINE-TAPESTRIES.md)
+- [Tracing a border in Carracci’s drawing for the Farnese cup](TRACING-A-BORDER-IN-CARRACCIS-DRAWING-FOR-THE-FARNESE-CUP.md)
+- [The order of drawings on Michelangelo’s Libyan Sibyl sheet](THE-ORDER-OF-DRAWINGS-ON-MICHELANGELOS-LIBYAN-SIBYL-SHEET.md)
+- [Metalpoint and prepared drawing grounds](METALPOINT-AND-PREPARED-DRAWING-GROUNDS.md)
+- [Red chalk in Michelangelo’s studies for the Sistine ceiling](RED-CHALK-IN-MICHELANGELOS-STUDIES-FOR-THE-SISTINE-CEILING.md)
+
+## Line, tone and the drawing sheet
+
+- [Hatching direction and perceived volume](HATCHING-DIRECTION-AND-PERCEIVED-VOLUME.md)
+- [Light and dark in an ink wash sketch](LIGHT-AND-DARK-IN-AN-INK-WASH-SKETCH.md)
+- [Pen and wash in an Italian palace elevation](PEN-AND-WASH-IN-AN-ITALIAN-PALACE-ELEVATION.md)
+- [Reconstructing the order of a dispersed sketchbook](RECONSTRUCTING-THE-ORDER-OF-A-DISPERSED-SKETCHBOOK.md)
+- [White highlights on toned drawing paper](WHITE-HIGHLIGHTS-ON-TONED-DRAWING-PAPER.md)

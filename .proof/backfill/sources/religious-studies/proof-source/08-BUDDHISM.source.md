@@ -18,7 +18,7 @@ status: in-review
 source_custody: partial
 current_path: religious-studies/08-BUDDHISM.md
 canonical_path: religious-studies/08-BUDDHISM.md
-backsource_ids: [proof-backfill:religious-studies:08-buddhism]
+backsource_ids: [proof-backfill:religious-studies:08-buddhism, git-history:religious-studies:08-buddhism]
 concepts: [buddhism]
 root_concepts: [buddhism]
 index_roles: [guide, root-concept]
@@ -70,3 +70,41 @@ Compare the court with Buddhist prints found near Dunhuang. Those finds support 
 | How did devotional material circulate? | Dated prints, their find sites, and distribution evidence |
 
 See also [Tibetan Buddhist Institutions](17-TIBETAN-BUDDHIST-INSTITUTIONS.md).
+
+
+## Further reading in MAXIM
+
+- [Buddhist Monastic Discipline and Ordination Lineages](53-BUDDHIST-MONASTIC-DISCIPLINE-ORDINATION.md)
+
+- [Tibetan Life Writing and the Namthar](../literature/64-TIBETAN-LIFE-WRITING-NAMTHAR.md)
+
+- [Theravada Lay and Monastic Relations](54-THERAVADA-LAY-MONASTIC-RELATIONS.md)
+
+- [Pure Land Buddhism and Devotional Practice](55-PURE-LAND-BUDDHISM-DEVOTION.md)
+
+- [Chan and Zen Teaching Institutions](56-CHAN-ZEN-TEACHING-INSTITUTIONS.md)
+
+- [Nichiren Traditions and Textual Devotion](57-NICHIREN-TEXTUAL-DEVOTION.md)
+
+- [Buddhist Pilgrimage in Sri Lanka](58-BUDDHIST-PILGRIMAGE-SRI-LANKA.md)
+
+- [Tibetan Buddhist Festivals and Lay Patronage](59-TIBETAN-BUDDHIST-FESTIVALS-LAY-PATRONAGE.md)
+
+See also [Buddhist Funerary Rites in Japan](98-JAPANESE-BUDDHIST-FUNERARY-RITES.md).
+
+See also [Theravāda Buddhism](175-THERAVADA-BUDDHISM.md).
+
+See also [Mahayana Buddhism](169-MAHAYANA-BUDDHISM.md).
+
+See also [Vajrayāna Buddhism](176-VAJRAYANA-BUDDHISM.md).
+## See also
+
+- [The Pāli Canon](174-THE-PALI-CANON.md)
+
+See also [Bodhisattvas in Mahayana](163-BODHISATTVAS-IN-MAHAYANA.md).
+
+See also [The Deer Park sermon in Buddhist collections](DEER-PARK-SERMON-IN-BUDDHIST-COLLECTIONS.md).
+
+See also [The Diamond Sutra in early print](THE-DIAMOND-SUTRA-IN-EARLY-PRINT.md).
+
+See also [The spread of Buddhism to East Asia](THE-SPREAD-OF-BUDDHISM-TO-EAST-ASIA.md).

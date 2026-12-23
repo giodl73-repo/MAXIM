@@ -413,3 +413,11 @@ See also [Spanish in the United States](SPANISH-IN-THE-UNITED-STATES.md).
 - [Spanish relative clauses and prepositions](SPANISH-RELATIVE-CLAUSES-AND-PREPOSITIONS.md)
 - [Spanish accent marks and stress](SPANISH-ACCENT-MARKS-AND-STRESS.md)
 - [Spanish indirect questions](SPANISH-INDIRECT-QUESTIONS.md)
+
+## Using Spanish dictionaries
+
+- [Regional labels in the Diccionario de americanismos](REGIONAL-LABELS-IN-THE-DICCIONARIO-DE-AMERICANISMOS.md)
+- [Historical citations in the Diccionario histórico del español](HISTORICAL-CITATIONS-IN-THE-DICCIONARIO-HISTORICO-DEL-ESPANOL.md)
+- [Finding phraseology in learner dictionaries](FINDING-PHRASEOLOGY-IN-SPANISH-LEARNER-DICTIONARIES.md)
+- [Meaning order in general dictionaries](MEANING-ORDER-IN-SPANISH-GENERAL-DICTIONARIES.md)
+- [Cross-references among dictionary variants](CROSS-REFERENCES-AMONG-SPANISH-DICTIONARY-VARIANTS.md)

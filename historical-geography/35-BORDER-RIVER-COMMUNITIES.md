@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: historical-geography/35-BORDER-RIVER-COMMUNITIES.md
 canonical_path: historical-geography/35-BORDER-RIVER-COMMUNITIES.md
-backsource_ids: [proof-backfill:historical-geography:35-border-river-communities]
+backsource_ids: [proof-backfill:historical-geography:35-border-river-communities, git-history:historical-geography:35-border-river-communities]
 concepts: [border, river, communities]
 root_concepts: [border, river]
 index_roles: [guide, root-concept]

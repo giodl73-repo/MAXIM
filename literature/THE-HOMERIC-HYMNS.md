@@ -14,3 +14,7 @@ The hymn to Hermes presents theft, invention, and a negotiation with Apollo. Its
 
 - [The Argonautica and Hellenistic epic](THE-ARGONAUTICA-AND-HELLENISTIC-EPIC.md)
 - [Epic and Lyric](02-EPIC-AND-LYRIC.md)
+
+## Reading Greek verse
+
+- [Demeter at the well in the Homeric Hymn](DEMETER-AT-THE-WELL-IN-THE-HOMERIC-HYMN.md)

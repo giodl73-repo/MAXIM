@@ -18,7 +18,7 @@ status: in-review
 source_custody: partial
 current_path: historical-geography/26-TRANS-SAHARAN-CARAVAN-TOWNS.md
 canonical_path: historical-geography/26-TRANS-SAHARAN-CARAVAN-TOWNS.md
-backsource_ids: [proof-backfill:historical-geography:26-trans-saharan-caravan-towns]
+backsource_ids: [proof-backfill:historical-geography:26-trans-saharan-caravan-towns, git-history:historical-geography:26-trans-saharan-caravan-towns]
 concepts: [trans, saharan, caravan, towns]
 root_concepts: [trans, saharan]
 index_roles: [guide, root-concept]
@@ -62,3 +62,7 @@ See also [African kingdoms and trade](13-AFRICA-KINGDOMS.md).
 - Read dated records for the people, goods, or texts that actually moved.
 
 See also [Sahelian River Cities](30-SAHELIAN-RIVER-CITIES.md).
+
+## Government and institutions in Tunis and Tripoli
+
+- [Murzuq and caravan administration in the Fezzan](MURZUQ-AND-CARAVAN-ADMINISTRATION-IN-THE-FEZZAN.md)

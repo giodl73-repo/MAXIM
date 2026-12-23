@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: .proof/backfill/sources/museum-studies/00-overview.source-record.md
 canonical_path: .proof/backfill/sources/museum-studies/00-overview.source-record.md
-backsource_ids: []
+backsource_ids: [git-history:museum-studies:00-overview]
 concepts: ["accessioning", "provenance", "collections-care"]
 root_concepts: ["accessioning", "provenance", "collections-care"]
 index_roles: [source-map]
@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `2` markdown tables, `1` visual/block candidates |
-| Git provenance | pending |
+| Git provenance | `71211d628`, `3d2e6eff1`, `264f92b30`, `6c2ee8fc5`, `34cd04730`, `7ee200e90`, `9eb9e8414`, `9de3aa6c2`, `adb6a448e`, `316cb84fe` |
 
 ## Custody note
 

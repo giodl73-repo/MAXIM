@@ -13,3 +13,8 @@ Linguists use terms such as *Formal Spoken Arabic* and *Educated Spoken Arabic* 
 ## See also
 
 - [Arabic — Language Reference](07-ARABIC.md)
+
+
+## Related language structure
+
+- [Arabic broken plurals in noun patterns](ARABIC-BROKEN-PLURALS-IN-NOUN-PATTERNS.md)

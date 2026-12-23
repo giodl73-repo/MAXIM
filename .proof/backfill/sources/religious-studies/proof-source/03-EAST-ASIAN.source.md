@@ -546,3 +546,7 @@ The tradition is not static — Korean Neo-Confucian debates about women's learn
 were lively. But the baseline structure is patriarchal.
 
 See also [Shinto](15-SHINTO.md).
+
+[Daoist Ordination and Ritual Lineages](67-DAOIST-ORDINATION-RITUAL-LINEAGES.md) examines how registers and teachers convey authority. [Confucian Ancestral Rites and the Household](68-CONFUCIAN-ANCESTRAL-RITES-HOUSEHOLD.md) examines the place of the shrine in family ritual.
+
+[Korean Shamanic Ritual and Performance](69-KOREAN-SHAMANIC-RITUAL-PERFORMANCE.md) looks at a coastal shrine ritual on Jeju. [Vietnamese Village Communal Houses and Local Cults](70-VIETNAMESE-COMMUNAL-HOUSES-LOCAL-CULTS.md) examines how village communities organize worship around the communal house.

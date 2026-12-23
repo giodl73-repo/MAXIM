@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: .proof/backfill/sources/literature/22-indonesian-literary-traditions.source-record.md
 canonical_path: .proof/backfill/sources/literature/22-indonesian-literary-traditions.source-record.md
-backsource_ids: []
+backsource_ids: [git-history:literature:22-indonesian-literary-traditions]
 concepts: [indonesian, literary, traditions]
 root_concepts: [indonesian, literary]
 index_roles: [source-map]
@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `1` markdown tables, `0` visual/block candidates |
-| Git provenance | pending |
+| Git provenance | `f39049811`, `3ce72a0a7`, `316cb84fe` |
 
 ## Custody note
 

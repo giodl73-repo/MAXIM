@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: historical-geography/33-CAUCASUS-TRADE-CORRIDORS.md
 canonical_path: historical-geography/33-CAUCASUS-TRADE-CORRIDORS.md
-backsource_ids: [proof-backfill:historical-geography:33-caucasus-trade-corridors]
+backsource_ids: [proof-backfill:historical-geography:33-caucasus-trade-corridors, git-history:historical-geography:33-caucasus-trade-corridors]
 concepts: [caucasus, trade, corridors]
 root_concepts: [caucasus, trade]
 index_roles: [guide, root-concept]

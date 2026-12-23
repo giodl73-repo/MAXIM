@@ -1,0 +1,5 @@
+# Riverbank grain collection in Ramesside Egypt
+
+The Baldwin–Amiens papyrus records stages in the collection of grain in New Kingdom Egypt. In one account grain gathered under local authority at a threshing floor was loaded onto cargo boats belonging to the temple of Amun. The movement from the field to the point of collection had already taken place by the time the cargo was assembled. [@r70EgyPapyri, Discussion of Baldwin–Amiens and note 25]
+
+The reverse side describes grain from cultivators’ households reaching riverbank collection points under local headmen. Boats carried these deliveries toward central storage. The record lets a reader trace the junction between household production and institutional transport. A boat’s loading place need not identify the field where any particular sack was grown. [@r70EgyPapyri, Verso, local headmen and central storage, notes 26–27]

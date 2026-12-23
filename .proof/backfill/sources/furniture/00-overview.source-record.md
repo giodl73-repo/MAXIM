@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `3` markdown tables, `6` visual/block candidates |
-| Git provenance | `c5546ba0`, `578235d5`, `dd67d6d4`, `e704f0be`, `c445c3ea` |
+| Git provenance | `71211d628`, `7f0dedcc7`, `c5546ba05`, `578235d58`, `dd67d6d4b`, `e704f0bea`, `c445c3ea5` |
 
 ## Custody note
 

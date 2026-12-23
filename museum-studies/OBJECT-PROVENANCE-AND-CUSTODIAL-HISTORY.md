@@ -9,3 +9,8 @@ Suppose a catalog lists a painting in a city museum in 1952 and credits a privat
 ## See also
 
 - [27 — Museum Label Writing for Contested Provenance](../art-history/27-MUSEUM-LABELS-CONTESTED-PROVENANCE.md)
+
+## Art collections and their histories
+
+- [Reconstructing an acquisition from the Kress provenance records](RECONSTRUCTING-AN-ACQUISITION-FROM-THE-KRESS-PROVENANCE-RECORDS.md)
+- [A private Vermeer on loan at the Rijksmuseum](A-PRIVATE-VERMEER-ON-LOAN-AT-THE-RIJKSMUSEUM.md)

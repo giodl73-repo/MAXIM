@@ -9,3 +9,8 @@ Neighbors may begin by helping each other with tasks. If their relationship deve
 ## See also
 
 - [Epicurean Arguments About Death](19-EPICUREAN-ARGUMENTS-ABOUT-DEATH.md)
+
+## Epicurean and Stoic arguments
+
+- [Natural and necessary desires in Epicurean ethics](NATURAL-AND-NECESSARY-DESIRES-IN-EPICUREAN-ETHICS.md)
+- [Security and political withdrawal in Epicurean thought](SECURITY-AND-POLITICAL-WITHDRAWAL-IN-EPICUREAN-THOUGHT.md)

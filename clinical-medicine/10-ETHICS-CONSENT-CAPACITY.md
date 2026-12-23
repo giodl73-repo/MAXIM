@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: clinical-medicine/10-ETHICS-CONSENT-CAPACITY.md
 canonical_path: clinical-medicine/10-ETHICS-CONSENT-CAPACITY.md
-backsource_ids: [proof-backfill:clinical-medicine:10-ethics-consent-capacity]
+backsource_ids: [proof-backfill:clinical-medicine:10-ethics-consent-capacity, git-history:clinical-medicine:10-ethics-consent-capacity]
 concepts: [bioethics, informed-consent, decision-making-capacity, surrogate-decision-making, confidentiality, justice]
 root_concepts: [clinical-ethics]
 index_roles: [guide, root-concept]

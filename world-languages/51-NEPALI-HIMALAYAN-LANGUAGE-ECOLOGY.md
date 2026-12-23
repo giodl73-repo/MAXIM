@@ -9,6 +9,13 @@ status: in-review
 source_custody: partial
 current_path: world-languages/51-NEPALI-HIMALAYAN-LANGUAGE-ECOLOGY.md
 canonical_path: world-languages/51-NEPALI-HIMALAYAN-LANGUAGE-ECOLOGY.md
+backsource_ids: [proof-backfill:world-languages:51-nepali-himalayan-language-ecology, git-history:world-languages:51-nepali-himalayan-language-ecology]
+concepts: [nepali, himalayan, language, ecology]
+root_concepts: [nepali, himalayan]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
 ---
 # 51 — Nepali in the Himalayan Language Ecology
 
@@ -38,3 +45,8 @@ Articles 6 and 7 of Nepal’s constitution give these categories a different con
 
 - [Nepali Poetry and Print Institutions](../literature/53-NEPALI-POETRY-PRINT-INSTITUTIONS.md)
 - [Bengali Registers and the Standard Language](49-BENGALI-REGISTERS-STANDARD-LANGUAGE.md)
+
+
+## Related language structure
+
+- [Unexpected realization with Nepali rahechha](UNEXPECTED-REALIZATION-WITH-NEPALI-RAHECHHA.md)

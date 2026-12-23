@@ -13,3 +13,8 @@ The institutions formed in Paraguay were its own rather than an extension of the
 ## See also
 
 - [Argentine Independence](282-ARGENTINE-INDEPENDENCE.md)
+
+## Government and land in the Río de la Plata region
+
+- [Who could call a congress under Francia in Paraguay?](WHO-COULD-CALL-A-CONGRESS-UNDER-FRANCIA-IN-PARAGUAY.md)
+- [Paraguay’s public land sales after the War of the Triple Alliance](PARAGUAYS-PUBLIC-LAND-SALES-AFTER-THE-WAR-OF-THE-TRIPLE-ALLIANCE.md)

@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: art-history/12-WOODBLOCK-PRINTMAKING.md
 canonical_path: art-history/12-WOODBLOCK-PRINTMAKING.md
-backsource_ids: [proof-backfill:art-history:12-woodblock-printmaking]
+backsource_ids: [proof-backfill:art-history:12-woodblock-printmaking, git-history:art-history:12-woodblock-printmaking]
 concepts: [woodblock, printmaking]
 root_concepts: [woodblock, printmaking]
 index_roles: [guide, root-concept]

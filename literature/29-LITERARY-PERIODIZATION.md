@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: literature/29-LITERARY-PERIODIZATION.md
 canonical_path: literature/29-LITERARY-PERIODIZATION.md
-backsource_ids: [proof-backfill:literature:29-literary-periodization]
+backsource_ids: [proof-backfill:literature:29-literary-periodization, git-history:literature:29-literary-periodization]
 concepts: [literary, periodization]
 root_concepts: [literary, periodization]
 index_roles: [guide, root-concept]

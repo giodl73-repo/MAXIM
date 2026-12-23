@@ -9,6 +9,13 @@ status: in-review
 source_custody: partial
 current_path: historical-geography/55-MAGHREB-COASTAL-MEDINAS.md
 canonical_path: historical-geography/55-MAGHREB-COASTAL-MEDINAS.md
+backsource_ids: [proof-backfill:historical-geography:55-maghreb-coastal-medinas, git-history:historical-geography:55-maghreb-coastal-medinas]
+concepts: [maghreb, coastal, medinas]
+root_concepts: [maghreb, coastal]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
 ---
 # 55 — The Maghreb's Coastal Medinas and Hinterlands
 
@@ -41,3 +48,13 @@ For a Central High Atlas valley case, see [Berber-speaking Mountain Communities 
 - Combine the physical plan with records of commerce and government.
 
 See also [The Maghreb](THE-MAGHREB.md).
+
+## Government and institutions in Tunis and Tripoli
+
+- [The Shamma’iya madrasa in Hafsid Tunis](THE-SHAMMAIYA-MADRASA-IN-HAFSID-TUNIS.md)
+- [The opening of the commercial port of Tunis in 1893](THE-OPENING-OF-THE-COMMERCIAL-PORT-OF-TUNIS-IN-1893.md)
+
+## Local authority and colonial settlement in Algeria
+
+- [Markets and craft officers in Ottoman Algiers](MARKETS-AND-CRAFT-OFFICERS-IN-OTTOMAN-ALGIERS.md)
+- [Coastal supply ports and the French conquest of inland Algeria](COASTAL-SUPPLY-PORTS-AND-THE-FRENCH-CONQUEST-OF-INLAND-ALGERIA.md)

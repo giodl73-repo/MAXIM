@@ -18,7 +18,7 @@ status: in-review
 source_custody: partial
 current_path: literature/30-WEST-AFRICAN-VERNACULAR-PRINT.md
 canonical_path: literature/30-WEST-AFRICAN-VERNACULAR-PRINT.md
-backsource_ids: [proof-backfill:literature:30-west-african-vernacular-print]
+backsource_ids: [proof-backfill:literature:30-west-african-vernacular-print, git-history:literature:30-west-african-vernacular-print]
 concepts: [west, african, vernacular, print]
 root_concepts: [west, african]
 index_roles: [guide, root-concept]
@@ -60,3 +60,5 @@ See also [African literary traditions](12-AFRICAN-LITERARY-TRADITIONS.md).
 - Identify language, script, title, place, and date.
 - Read the masthead and layout alongside particular features.
 - Compare editorial institutions and readerships before assigning a common trajectory.
+
+See also [West African literature in English](WEST-AFRICAN-LITERATURE-IN-ENGLISH.md).

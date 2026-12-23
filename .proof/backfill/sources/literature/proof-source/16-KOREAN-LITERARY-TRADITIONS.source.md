@@ -18,7 +18,7 @@ status: in-review
 source_custody: partial
 current_path: literature/16-KOREAN-LITERARY-TRADITIONS.md
 canonical_path: literature/16-KOREAN-LITERARY-TRADITIONS.md
-backsource_ids: [proof-backfill:literature:16-korean-literary-traditions]
+backsource_ids: [proof-backfill:literature:16-korean-literary-traditions, git-history:literature:16-korean-literary-traditions]
 concepts: [korean, literary, traditions]
 root_concepts: [korean, literary]
 index_roles: [guide, root-concept]
@@ -60,3 +60,5 @@ See also [world literature](06-WORLD-LITERATURE.md).
 - Record the language, source, and transmission history of the text.
 - Compare how a work signals shifts in speaker, audience, or tone.
 - Identify the adaptation, performer, or translator when attributing a particular detail.
+
+See also [Yi Sang and modernist Korean fiction](YI-SANG-AND-MODERNIST-KOREAN-FICTION.md).

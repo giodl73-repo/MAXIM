@@ -1,3 +1,22 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:clinical-medicine:patient-reported-outcome-measures
+kind: guide
+module: clinical-medicine
+section: clinical-medicine
+title: Patient-Reported Outcome Measures in Clinical Practice
+status: source-custody
+source_custody: partial
+current_path: clinical-medicine/47-PATIENT-REPORTED-OUTCOME-MEASURES.md
+canonical_path: clinical-medicine/47-PATIENT-REPORTED-OUTCOME-MEASURES.md
+backsource_ids: [proof-backfill:clinical-medicine:47-patient-reported-outcome-measures, git-history:clinical-medicine:47-patient-reported-outcome-measures]
+concepts: [patient, reported, outcome, measures]
+root_concepts: [patient, reported]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
+---
 # Patient-Reported Outcome Measures in Clinical Practice
 
 Patient-reported outcome measures collect a person's own account of symptoms, function or quality of life using a defined instrument. In clinical practice a measure can show how someone is doing before or after an intervention, or between appointments. It records a different kind of evidence from a laboratory result or a survey about the person's experience of accessing a service. [@r52AhrqProms]
@@ -14,3 +33,8 @@ If the scores are meant to support a clinical discussion, the care team needs to
 
 - [Shared Decision-Making in Clinical Care](46-SHARED-DECISION-MAKING-IN-CLINICAL-CARE.md)
 - [Symptom Assessment in Palliative Care](39-SYMPTOM-ASSESSMENT-IN-PALLIATIVE-CARE.md)
+
+## Surgical facilities and outcome records
+
+- [Common diagnoses in Codman’s Bone Sarcoma Registry](COMMON-DIAGNOSES-IN-CODMANS-BONE-SARCOMA-REGISTRY.md)
+- [Which operations enter a surgical outcomes cohort](WHICH-OPERATIONS-ENTER-A-SURGICAL-OUTCOMES-COHORT.md)

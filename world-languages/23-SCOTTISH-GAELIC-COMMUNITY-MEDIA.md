@@ -9,6 +9,13 @@ status: in-review
 source_custody: partial
 current_path: world-languages/23-SCOTTISH-GAELIC-COMMUNITY-MEDIA.md
 canonical_path: world-languages/23-SCOTTISH-GAELIC-COMMUNITY-MEDIA.md
+backsource_ids: [proof-backfill:world-languages:23-scottish-gaelic-community-media, git-history:world-languages:23-scottish-gaelic-community-media]
+concepts: [scottish, gaelic, community, media]
+root_concepts: [scottish, gaelic]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
 ---
 # 23 — Scottish Gaelic in Community and Media
 
@@ -43,3 +50,8 @@ See also [Irish dialects and Gaeltacht language use](22-IRISH-DIALECTS-GAELTACHT
 - Identify the geography and time period.
 - Separate reported skills, routine use, and media audience.
 - Use accounts of particular settings to explain where people speak Gaelic.
+
+
+## Related language structure
+
+- [Scottish Gaelic definite article forms](SCOTTISH-GAELIC-DEFINITE-ARTICLE-FORMS.md)

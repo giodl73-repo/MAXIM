@@ -9,6 +9,13 @@ status: in-review
 source_custody: partial
 current_path: world-languages/37-PASHTO-DIALECTS-WRITING-CONVENTIONS.md
 canonical_path: world-languages/37-PASHTO-DIALECTS-WRITING-CONVENTIONS.md
+backsource_ids: [proof-backfill:world-languages:37-pashto-dialects-writing-conventions, git-history:world-languages:37-pashto-dialects-writing-conventions]
+concepts: [pashto, dialects, writing, conventions]
+root_concepts: [pashto, dialects]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
 ---
 # 37 — Pashto Dialects and Writing Conventions
 
@@ -33,3 +40,8 @@ The character ښ appears in پښتو, the name of the language. In the descripti
 A transliteration records a chosen way to represent writing or sound in another script. When comparing texts, note whether it is intended to preserve spelling or to describe the speech of a particular region. [@r3LdcPashto] [@r3IranicaPashto]
 
 See also [Persian varieties in Iran, Afghanistan, and Tajikistan](36-PERSIAN-IRAN-DARI-TAJIK.md).
+
+
+## Related language structure
+
+- [Pashto past-tense agreement](PASHTO-PAST-TENSE-AGREEMENT.md)

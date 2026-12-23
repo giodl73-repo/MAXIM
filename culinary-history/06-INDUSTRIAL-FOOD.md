@@ -305,3 +305,15 @@ Ultra-processed food characteristics:
 **Margarine is not healthier than butter.** The trans-fat margarine (1950s-2000s) was significantly worse. Modern margarine (post-trans-fat-ban, made from fully hydrogenated + interesterified oils or non-hydrogenated oils) is a different product. Neither is "healthier" across all contexts.
 
 **Refrigeration is not the same as preservation.** Refrigeration slows microbial growth (a few days to weeks) but does not stop it. Canning/pasteurization/fermentation actively kill or exclude microorganisms for months to years. Refrigerated food spoils; just more slowly.
+
+## Dairy processing and product names
+
+- [How a cream separator divides milk into two streams](HOW-A-CREAM-SEPARATOR-DIVIDES-MILK-INTO-TWO-STREAMS.md)
+- [Standardizing the fat content of milk](STANDARDIZING-THE-FAT-CONTENT-OF-MILK.md)
+- [From vats to continuous milk pasteurization](FROM-VATS-TO-CONTINUOUS-MILK-PASTEURIZATION.md)
+
+## Food processing and packaging
+
+- [How a retort pouch protects its contents](HOW-A-RETORT-POUCH-PROTECTS-ITS-CONTENTS.md)
+- [Why apple grading cameras can mistake stems for defects](WHY-APPLE-GRADING-CAMERAS-CAN-MISTAKE-STEMS-FOR-DEFECTS.md)
+- [Following a packaged food lot through its records](FOLLOWING-A-PACKAGED-FOOD-LOT-THROUGH-ITS-RECORDS.md)

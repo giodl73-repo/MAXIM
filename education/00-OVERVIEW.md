@@ -315,3 +315,21 @@ See also [Educational credentials and labor markets](EDUCATIONAL-CREDENTIALS-AND
 - [School library collection policies](SCHOOL-LIBRARY-COLLECTION-POLICIES.md)
 - [Multilingual report cards](MULTILINGUAL-REPORT-CARDS.md)
 - [Dual enrollment between schools and colleges](DUAL-ENROLLMENT-BETWEEN-SCHOOLS-AND-COLLEGES.md)
+
+## Related readings
+
+- [Adult Literacy Classes and Local Language Choice](ADULT-LITERACY-CLASSES-AND-LOCAL-LANGUAGE-CHOICE.md)
+- [Community Learning Centers and Program Access](COMMUNITY-LEARNING-CENTERS-AND-PROGRAM-ACCESS.md)
+- [Recognizing Skills in Nonformal Adult Education](RECOGNIZING-SKILLS-IN-NONFORMAL-ADULT-EDUCATION.md)
+- [Paid Educational Leave and Adult Basic Education](PAID-EDUCATIONAL-LEAVE-AND-ADULT-BASIC-EDUCATION.md)
+- [Library Partnerships in Adult Literacy Delivery](LIBRARY-PARTNERSHIPS-IN-ADULT-LITERACY-DELIVERY.md)
+- [Articulation Agreements and Credit Transfer](ARTICULATION-AGREEMENTS-AND-CREDIT-TRANSFER.md)
+- [Institutional and Programmatic Accreditation](INSTITUTIONAL-AND-PROGRAMMATIC-ACCREDITATION.md)
+- [CUNY Placement into Introductory College Courses](CUNY-PLACEMENT-INTO-INTRODUCTORY-COLLEGE-COURSES.md)
+- [Stackable Credentials in Community Colleges](STACKABLE-CREDENTIALS-IN-COMMUNITY-COLLEGES.md)
+- [Academic Advising Before Major Declaration](ACADEMIC-ADVISING-BEFORE-MAJOR-DECLARATION.md)
+- [ACE Recommendations and Credit for Prior Learning](ACE-RECOMMENDATIONS-AND-CREDIT-FOR-PRIOR-LEARNING.md)
+- [Student Course Load and Degree Progress](STUDENT-COURSE-LOAD-AND-DEGREE-PROGRESS.md)
+- [Institutional Research and Cohort Retention](INSTITUTIONAL-RESEARCH-AND-COHORT-RETENTION.md)
+- [California General Education Transfer Certification](CALIFORNIA-GENERAL-EDUCATION-TRANSFER-CERTIFICATION.md)
+- [Competency-Based Assessment in Degree Programs](COMPETENCY-BASED-ASSESSMENT-IN-DEGREE-PROGRAMS.md)

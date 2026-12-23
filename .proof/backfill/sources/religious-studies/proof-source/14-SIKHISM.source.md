@@ -18,7 +18,7 @@ status: in-review
 source_custody: partial
 current_path: religious-studies/14-SIKHISM.md
 canonical_path: religious-studies/14-SIKHISM.md
-backsource_ids: [proof-backfill:religious-studies:14-sikhism]
+backsource_ids: [proof-backfill:religious-studies:14-sikhism, git-history:religious-studies:14-sikhism]
 concepts: [sikhism]
 root_concepts: [sikhism]
 index_roles: [guide, root-concept]
@@ -65,3 +65,12 @@ See also [the Dharmic traditions survey](02-DHARMIC.md).
 - For spiritual authority, start with the Gurus and the Guru Granth Sahib.
 - For ritual practice, identify the role of the scripture, congregation, and music.
 - For service, follow the work that makes the langar possible.
+
+[Sikh Scripture and the Practice of Kirtan](66-SIKH-SCRIPTURE-KIRTAN.md) follows a hymn from scriptural text into congregational singing.
+
+See also [Sikh Gurdwara Management and Langar](87-GURDWARA-MANAGEMENT-LANGAR.md).
+
+See also [Anand Karaj](ANAND-KARAJ.md).
+
+See also [Sikh religious institutions](SIKH-RELIGIOUS-INSTITUTIONS.md).
+- [Religious names and naming ceremonies](RELIGIOUS-NAMES-AND-NAMING-CEREMONIES.md)

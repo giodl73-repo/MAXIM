@@ -9,6 +9,13 @@ status: in-review
 source_custody: partial
 current_path: world-languages/22-IRISH-DIALECTS-GAELTACHT.md
 canonical_path: world-languages/22-IRISH-DIALECTS-GAELTACHT.md
+backsource_ids: [proof-backfill:world-languages:22-irish-dialects-gaeltacht, git-history:world-languages:22-irish-dialects-gaeltacht]
+concepts: [irish, dialects, gaeltacht]
+root_concepts: [irish, dialects]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
 ---
 # 22 — Irish Dialects and Gaeltacht Language Use
 
@@ -46,3 +53,9 @@ For how local use and broadcast reach are measured in Scotland, see [Scottish Ga
 ## Further reading in MAXIM
 
 - [Modern Irish-Language Literary Traditions](../literature/70-MODERN-IRISH-LANGUAGE-LITERATURE.md)
+
+
+## Related language structure
+
+- [Irish initial mutation after numerals](IRISH-INITIAL-MUTATION-AFTER-NUMERALS.md)
+- [Irish verbal nouns in progressive constructions](IRISH-VERBAL-NOUNS-IN-PROGRESSIVE-CONSTRUCTIONS.md)

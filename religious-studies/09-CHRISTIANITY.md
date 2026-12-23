@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: religious-studies/09-CHRISTIANITY.md
 canonical_path: religious-studies/09-CHRISTIANITY.md
-backsource_ids: [proof-backfill:religious-studies:09-christianity]
+backsource_ids: [proof-backfill:religious-studies:09-christianity, git-history:religious-studies:09-christianity]
 concepts: [christianity]
 root_concepts: [christianity]
 index_roles: [guide, root-concept]

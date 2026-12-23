@@ -471,3 +471,24 @@ TRILEMMA (Mundell-Fleming):
 **Money multiplier in practice vs theory**: Textbook: M = H × (1/reserve ratio), implying banks lend out a fixed multiple of reserves. Reality: money creation is demand-driven (banks create deposits when making loans; reserves are obtained after the fact from the central bank). The multiplier does not mechanically govern money supply. Post-2008 QE injected massive reserves but M2 grew slowly because loan demand was weak — the multiplier is endogenous, not a mechanical lever.
 
 See also [Public Debt](05-PUBLIC-DEBT.md).
+
+See also [Inflation](INFLATION.md).
+
+See also [Dating recessions and recoveries](DATING-RECESSIONS-AND-RECOVERIES.md).
+
+See also [Fiscal policy](FISCAL-POLICY.md).
+
+See also [Exchange-rate regimes](EXCHANGE-RATE-REGIMES.md).
+
+## Related readings
+
+- [The expenditure identity in national accounts](THE-EXPENDITURE-IDENTITY-IN-NATIONAL-ACCOUNTS.md)
+- [The cyclical component of a government budget balance](THE-CYCLICAL-COMPONENT-OF-A-GOVERNMENT-BUDGET-BALANCE.md)
+- [Survey measures of household inflation expectations](SURVEY-MEASURES-OF-HOUSEHOLD-INFLATION-EXPECTATIONS.md)
+- [Potential output and the output gap](POTENTIAL-OUTPUT-AND-THE-OUTPUT-GAP.md)
+- [Distinguishing stocks and flows in national accounts](DISTINGUISHING-STOCKS-AND-FLOWS-IN-NATIONAL-ACCOUNTS.md)
+- [How deflators separate price and quantity changes](HOW-DEFLATORS-SEPARATE-PRICE-AND-QUANTITY-CHANGES.md)
+- [Inventory investment over the business cycle](INVENTORY-INVESTMENT-OVER-THE-BUSINESS-CYCLE.md)
+- [National saving, investment and the current account](NATIONAL-SAVING-INVESTMENT-AND-THE-CURRENT-ACCOUNT.md)
+- [Labor share and the distribution of income by factor](LABOR-SHARE-AND-THE-DISTRIBUTION-OF-INCOME-BY-FACTOR.md)
+- [Revision vintages for quarterly national accounts](REVISION-VINTAGES-FOR-QUARTERLY-NATIONAL-ACCOUNTS.md)

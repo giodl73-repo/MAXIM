@@ -349,3 +349,38 @@ Because without it, all knowledge that ten editions and three translations are
 "the same thing" is duplicated across ten records and stays uncomputable. The Work
 entity is the normalized parent that lets a search collapse them, recommend across
 them, and reason about them as one creation. It is the join key MARC never had.
+
+## Further reading in MAXIM
+
+- [Authority Files for Personal Names](12-AUTHORITY-FILES-PERSONAL-NAMES.md)
+
+[Union Catalogs and Interlibrary Discovery](14-UNION-CATALOGS-INTERLIBRARY-DISCOVERY.md) follows an edition from its bibliographic description to reported holdings and a loan request.
+
+See also [Bibliographic editions](BIBLIOGRAPHIC-EDITIONS.md).
+
+See also [Descriptive metadata](DESCRIPTIVE-METADATA.md).
+
+## Health Information and Research Data
+
+- [Research Data Access Committees](RESEARCH-DATA-ACCESS-COMMITTEES.md)
+- [Clinical Data Dictionaries](CLINICAL-DATA-DICTIONARIES.md)
+- [Patient Record Linkage in Health Statistics](PATIENT-RECORD-LINKAGE-IN-HEALTH-STATISTICS.md)
+- [Evidence Synthesis Clearinghouses](EVIDENCE-SYNTHESIS-CLEARINGHOUSES.md)
+- [Hospital Libraries and Clinical Information Services](HOSPITAL-LIBRARIES-AND-CLINICAL-INFORMATION-SERVICES.md)
+
+## Multilingual Cataloguing
+
+- [Language Codes in Library Catalogues](LANGUAGE-CODES-IN-LIBRARY-CATALOGUES.md)
+- [Cataloguing Multilingual Editions](CATALOGUING-MULTILINGUAL-EDITIONS.md)
+- [Parallel Text Collections](PARALLEL-TEXT-COLLECTIONS.md)
+- [Cataloguing Oral Literature Recordings](CATALOGUING-ORAL-LITERATURE-RECORDINGS.md)
+
+## See also
+
+- [Provenance of scientific datasets](PROVENANCE-OF-SCIENTIFIC-DATASETS.md)
+
+## Related cataloging and collection topics
+
+- [Series statements in library catalogs](SERIES-STATEMENTS-IN-LIBRARY-CATALOGS.md)
+- [Analytic cataloging for parts of works](ANALYTIC-CATALOGING-FOR-PARTS-OF-WORKS.md)
+- [Library holdings records and item records](LIBRARY-HOLDINGS-RECORDS-AND-ITEM-RECORDS.md)

@@ -268,3 +268,7 @@ See also [Bird Molt and Plumage Sequence](BIRD-MOLT-AND-PLUMAGE-SEQUENCE.md).
 See also [Mammalian Dentition and Diet](MAMMALIAN-DENTITION-AND-DIET.md).
 
 See also [Sampling animal behavior](SAMPLING-ANIMAL-BEHAVIOR.md).
+
+## Mammalian development and anatomy
+
+- [The tail membrane in bats](THE-TAIL-MEMBRANE-IN-BATS.md)

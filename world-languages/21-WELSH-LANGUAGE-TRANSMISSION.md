@@ -9,6 +9,13 @@ status: in-review
 source_custody: partial
 current_path: world-languages/21-WELSH-LANGUAGE-TRANSMISSION.md
 canonical_path: world-languages/21-WELSH-LANGUAGE-TRANSMISSION.md
+backsource_ids: [proof-backfill:world-languages:21-welsh-language-transmission, git-history:world-languages:21-welsh-language-transmission]
+concepts: [welsh, language, transmission]
+root_concepts: [welsh, language]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
 ---
 # 21 — Welsh Language Transmission in Schools and Homes
 
@@ -49,3 +56,8 @@ For another comparison of evidence about a Celtic language, see [Irish Dialects 
 - [Sámi Languages and Cross-Border Education](29-SAMI-LANGUAGES-CROSS-BORDER-EDUCATION.md)
 
 - [Modern Welsh Fiction and Literary Institutions](../literature/71-MODERN-WELSH-FICTION-INSTITUTIONS.md)
+
+
+## Related language structure
+
+- [Welsh soft mutation after possessives](WELSH-SOFT-MUTATION-AFTER-POSSESSIVES.md)

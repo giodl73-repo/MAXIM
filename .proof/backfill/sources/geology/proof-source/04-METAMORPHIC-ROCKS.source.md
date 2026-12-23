@@ -268,3 +268,12 @@ Preserved retrograde minerals (e.g., chlorite replacing garnet) record the cooli
 **Metamorphic grade vs metamorphic facies** — "Grade" is a relative term (low to high). "Facies" is a specific P-T field defined by mineral assemblages. Both describe the same P-T space but from different angles.
 
 **Eclogite density** — Eclogite (~3.5 g/cm³) is much denser than continental crust (~2.7–2.8). When subducted oceanic crust transforms to eclogite at depth, this is a key driver of slab pull — the high-density slab pulls the rest of the plate down. Eclogite brought to surface in outcrops records former deep (>50 km) subduction.
+
+## Related field evidence and processes
+
+- [Fold geometry in outcrop](FOLD-GEOMETRY-IN-OUTCROP.md)
+
+## Interpreting textures in a rock sample
+
+- [Distinguishing metamorphic facies in a basaltic rock](DISTINGUISHING-METAMORPHIC-FACIES-IN-A-BASALTIC-ROCK.md)
+- [A plagioclase reaction rim around kyanite in Nevada](A-PLAGIOCLASE-REACTION-RIM-AROUND-KYANITE-IN-NEVADA.md)

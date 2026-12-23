@@ -370,3 +370,21 @@ Strongylocentrotus purpuratus (sea urchin):
 **The Spemann organizer was the first major transplant demonstration**: Spemann and Mangold (1924, Nobel 1935): transplant dorsal blastopore lip to ventral side -> second embryo forms on ventral side. Shows organizer secretes diffusible signals. The signals turned out to be BMP inhibitors (not activators of dorsal fate — just blockers of ventral default).
 
 **Neoteny as human evolution**: Gould's argument that humans are neotenous relative to great apes (retaining juvenile skull proportions into adulthood) is interesting but contested. Some features fit (retention of juvenile face); others don't (brain continues growing; humans have much longer developmental delay than predicted by simple neoteny). "Developmental life history evolution" is more nuanced than simple neoteny.
+
+## Related invertebrate diversity
+
+- [From zoea to megalopa in blue crabs](FROM-ZOEA-TO-MEGALOPA-IN-BLUE-CRABS.md)
+- [The three-host life cycle of a hard tick](THE-THREE-HOST-LIFE-CYCLE-OF-A-HARD-TICK.md)
+
+## Related fish physiology and behavior
+
+- [Egg laying and live birth in sharks and rays](EGG-LAYING-AND-LIVE-BIRTH-IN-SHARKS-AND-RAYS.md)
+
+## Related reading
+
+- [Metamorphosis in amphibian life cycles](METAMORPHOSIS-IN-AMPHIBIAN-LIFE-CYCLES.md)
+
+## Mammalian development and anatomy
+
+- [Forelimb development in newborn marsupials](FORELIMB-DEVELOPMENT-IN-NEWBORN-MARSUPIALS.md)
+- [Eggs and milk in the life of a platypus](EGGS-AND-MILK-IN-THE-LIFE-OF-A-PLATYPUS.md)

@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: literature/14-JAPANESE-LITERARY-TRADITIONS.md
 canonical_path: literature/14-JAPANESE-LITERARY-TRADITIONS.md
-backsource_ids: [proof-backfill:literature:14-japanese-literary-traditions]
+backsource_ids: [proof-backfill:literature:14-japanese-literary-traditions, git-history:literature:14-japanese-literary-traditions]
 concepts: [japanese, literary, traditions]
 root_concepts: [japanese, literary]
 index_roles: [guide, root-concept]

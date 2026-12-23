@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: .proof/backfill/sources/religious-studies/11-judaism.source-record.md
 canonical_path: .proof/backfill/sources/religious-studies/11-judaism.source-record.md
-backsource_ids: []
+backsource_ids: [git-history:religious-studies:11-judaism]
 concepts: [judaism]
 root_concepts: [judaism]
 index_roles: [source-map]
@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `2` markdown tables, `1` visual/block candidates |
-| Git provenance | pending |
+| Git provenance | `3d2e6eff1`, `543f19fde`, `3ce72a0a7`, `7c03fb893`, `3606a6b71`, `34cd04730`, `7ee200e90`, `9eb9e8414`, `d214b9929`, `9de3aa6c2`, `d9f631c15`, `316cb84fe` |
 
 ## Custody note
 

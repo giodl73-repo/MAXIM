@@ -7,3 +7,7 @@ The Allegheny and Monongahela meet at Pittsburgh to form the Ohio River. The Bri
 ## See also
 
 - [The mississippi ohio confluence at cairo](../historical-geography/THE-MISSISSIPPI-OHIO-CONFLUENCE-AT-CAIRO.md)
+
+## European settlement and transport
+
+- [Water routes and settlement in the Danube delta](WATER-ROUTES-AND-SETTLEMENT-IN-THE-DANUBE-DELTA.md)

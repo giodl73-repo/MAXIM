@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: .proof/backfill/sources/historical-geography/30-sahelian-river-cities.source-record.md
 canonical_path: .proof/backfill/sources/historical-geography/30-sahelian-river-cities.source-record.md
-backsource_ids: []
+backsource_ids: [git-history:historical-geography:30-sahelian-river-cities]
 concepts: [sahelian, river, cities]
 root_concepts: [sahelian, river]
 index_roles: [source-map]
@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `1` markdown tables, `0` visual/block candidates |
-| Git provenance | pending |
+| Git provenance | `3d2e6eff1`, `3ce72a0a7`, `316cb84fe` |
 
 ## Custody note
 

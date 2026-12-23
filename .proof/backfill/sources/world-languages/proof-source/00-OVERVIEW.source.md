@@ -30,6 +30,12 @@ updated: null
 
 Continue with [Fingerspelling and Sign Language](../codes/06-FINGERSPELLING-SIGN.md) for a worked comparison.
 
+## Signed languages
+
+Start by comparing [handshape](HANDSHAPE-CONTRASTS-IN-AMERICAN-SIGN-LANGUAGE.md), [location](LOCATION-CONTRASTS-IN-AMERICAN-SIGN-LANGUAGE.md), and [movement](MOVEMENT-CONTRASTS-IN-AMERICAN-SIGN-LANGUAGE.md) contrasts in American Sign Language (ASL). For grammar, see [polar questions](EYEBROW-POSITION-IN-AMERICAN-SIGN-LANGUAGE-POLAR-QUESTIONS.md), [wh-question order](WORD-ORDER-IN-AMERICAN-SIGN-LANGUAGE-WH-QUESTIONS.md), and [numeral incorporation](NUMERAL-INCORPORATION-IN-AMERICAN-SIGN-LANGUAGE-TIME-EXPRESSIONS.md) in ASL, and [negation](NEGATION-IN-BRITISH-SIGN-LANGUAGE.md) in British Sign Language (BSL).
+
+For connected signing, compare [role shift in ASL dialogue](ROLE-SHIFT-IN-AMERICAN-SIGN-LANGUAGE-DIALOGUE.md), [spatial reference in BSL narratives](SPATIAL-REFERENCE-IN-BRITISH-SIGN-LANGUAGE-NARRATIVES.md), and [turn-taking in Sign Language of the Netherlands](TURN-TAKING-CUES-IN-SIGNED-CONVERSATION.md).
+
 For cases of intergenerational transmission, see [Language Revitalization](../oral-tradition/09-DIGITAL-PRESERVATION.md#language-revitalization-documentation-is-not-enough).
 
 ## The Big Picture: Language Family Tree
@@ -508,3 +514,236 @@ The linguist's joke: "A language is a dialect with an army and a navy."
 Norwegian/Danish/Swedish are mutually intelligible but counted as separate languages.
 Cantonese/Mandarin are not mutually intelligible but often called "Chinese dialects."
 This library uses the politically recognized standard counts.
+
+
+## Further reading in MAXIM
+
+- [Amazigh Language Standardization and Tifinagh](39-AMAZIGH-STANDARDIZATION-TIFINAGH.md)
+
+- [Hausa Tone and Writing Conventions](40-HAUSA-TONE-WRITING-CONVENTIONS.md)
+
+- [Yorùbá Tone in Speech and Writing](41-YORUBA-TONE-SPEECH-WRITING.md)
+
+- [Amharic and the Ethiopic Syllabary](42-AMHARIC-ETHIOPIC-SYLLABARY.md)
+
+- [Somali Orthography and Literacy Campaigns](43-SOMALI-ORTHOGRAPHY-LITERACY-CAMPAIGNS.md)
+
+- [Wolof in Multilingual Senegal](44-WOLOF-MULTILINGUAL-SENEGAL.md)
+
+- [Lingala and Urban Language Contact](45-LINGALA-URBAN-LANGUAGE-CONTACT.md)
+
+- [isiZulu Noun Classes in Discourse](46-ISIZULU-NOUN-CLASSES-DISCOURSE.md)
+
+- [Malagasy Dialects and Historical Connections](47-MALAGASY-DIALECTS-HISTORICAL-CONNECTIONS.md)
+
+- [Tamil Diglossia in Speech and Print](48-TAMIL-DIGLOSSIA-SPEECH-PRINT.md)
+
+- [Bengali Registers and the Standard Language](49-BENGALI-REGISTERS-STANDARD-LANGUAGE.md)
+
+- [Urdu and Hindi Across Speech and Script](50-URDU-HINDI-SPEECH-SCRIPT.md)
+
+[Māori Language Transmission and Immersion](60-MAORI-LANGUAGE-TRANSMISSION-IMMERSION.md) follows language use across early childhood settings, families, and schools.
+
+See also [World Englishes and Local Standards](64-WORLD-ENGLISHES-LOCAL-STANDARDS.md).
+
+See also [Québécois French and Language Planning](65-QUEBECOIS-FRENCH-LANGUAGE-PLANNING.md).
+
+See also [Italian Regional Standards and Dialect Continua](66-REGIONAL-ITALIAN-AND-DIALECTS.md).
+
+See also [Spanish Voseo Across Regions](67-SPANISH-VOSEO.md).
+
+See also [Everyday Latin in Inscriptions and Letters](68-EVERYDAY-LATIN-INSCRIPTIONS-LETTERS.md).
+
+See also [Koine Greek and Documentary Papyri](69-KOINE-GREEK-DOCUMENTARY-PAPYRI.md).
+
+See also [Nahuatl Varieties and Community Education](70-NAHUATL-VARIETIES-COMMUNITY-EDUCATION.md).
+
+See also [Endonyms and Exonyms in Language Names](72-LANGUAGE-ENDONYMS-EXONYMS.md).
+
+See also [Low German and Regional Schooling](74-LOW-GERMAN-REGIONAL-SCHOOLING.md).
+
+See also [French and Nouchi in Abidjan’s Urban Registers](75-ABIDJAN-FRENCH-NOUCHI-REGISTERS.md).
+
+See also [Aymara Evidential Marking in Narratives](80-AYMARA-EVIDENTIALITY-NARRATIVES.md).
+
+See also [Northern and Southern Swedish Pronunciation](84-NORTHERN-SOUTHERN-SWEDISH-PRONUNCIATION.md).
+
+See also [Haitian Creole Orthography and Education](85-HAITIAN-CREOLE-ORTHOGRAPHY-EDUCATION.md).
+
+See also [Mapudungun Orthographic Standards](90-MAPUDUNGUN-ORTHOGRAPHIC-STANDARDS.md).
+
+See also [Cebuano in the Visayas and Mindanao](91-CEBUANO-VISAYAS-MINDANAO.md).
+
+See also [Nigerian English in Broadcast Speech](92-NIGERIAN-ENGLISH-BROADCASTS.md).
+
+See also [Bokmål and Nynorsk in Norwegian Public Institutions](93-BOKMAL-NYNORSK-PUBLIC.md).
+
+See also [Louisiana French across Generations](94-LOUISIANA-FRENCH-GENERATIONS.md).
+
+See also [Friulian in Regional Media](95-FRIULIAN-REGIONAL-MEDIA.md).
+
+See also [Equatoguinean Spanish and Multilingual Use](96-EQUATOGUINEAN-SPANISH.md).
+
+See also [Latin Geographical Names on Early Printed Maps](97-LATIN-NAMES-EARLY-MAPS.md).
+
+See also [Tsakonian and the Classification of Greek Dialects](98-TSAKONIAN-CLASSIFICATION.md).
+
+See also [Inuktitut Syllabics and Roman Orthography](99-INUKTITUT-SYLLABICS-ROMAN.md).
+
+See also [Tok Pisin in Papua New Guinea’s Public Institutions](100-TOK-PISIN-PUBLIC-INSTITUTIONS.md).
+
+See also [English-Medium Schooling in Multilingual Settings](101-ENGLISH-MEDIUM-MULTILINGUAL-SCHOOLS.md).
+
+See also [Faroese Orthography and Literacy](102-FAROESE-ORTHOGRAPHY-LITERACY.md).
+
+See also [Picard Literary and Spoken Varieties](103-PICARD-LITERARY-SPOKEN-VARIETIES.md).
+
+See also [Romansh Written Standards and Rumantsch Grischun](104-ROMANSH-RUMANTSCH-GRISCHUN.md).
+
+See also [Canarian Spanish across Atlantic Networks](105-CANARIAN-SPANISH-ATLANTIC.md).
+
+See also [Neo-Latin Correspondence and Learned Societies](106-NEO-LATIN-LEARNED-CORRESPONDENCE.md).
+
+See also [Cypriot Greek and Register Switching](107-CYPRIOT-GREEK-REGISTER-SWITCHING.md).
+
+See also [Kalaallisut and Grammatical Word Structure](108-KALAALLISUT-WORD-STRUCTURE.md).
+
+See also [Bislama and Multilingual Schooling in Vanuatu](109-BISLAMA-MULTILINGUAL-SCHOOLS.md).
+
+See also [English and isiZulu in a South African Science Classroom](110-ENGLISH-ISIZULU-IN-SCIENCE-CLASSROOMS.md).
+
+See also [Luxembourgish in Parliamentary Speech](111-LUXEMBOURGISH-IN-PARLIAMENT.md).
+
+See also [Norman French in the Channel Islands](112-NORMAN-FRENCH-IN-THE-CHANNEL-ISLANDS.md).
+
+See also [Sicilian in Migration Letters](113-SICILIAN-IN-MIGRATION-LETTERS.md).
+
+See also [Medieval Latin Charter Formulas](115-MEDIEVAL-LATIN-CHARTER-FORMULAS.md).
+
+See also [Latin in University Disputations](116-LATIN-IN-UNIVERSITY-DISPUTATIONS.md).
+
+See also [Tigrinya in Diaspora Publishing](118-TIGRINYA-IN-DIASPORA-PUBLISHING.md).
+
+See also [Kichwa in Ecuadorian Schooling](119-KICHWA-IN-ECUADORIAN-SCHOOLING.md).
+
+See also [Pennsylvania German in Newspapers](PENNSYLVANIA-GERMAN-IN-NEWSPAPERS.md).
+
+See also [Akan Tone and Grammatical Marking](AKAN-TONE-AND-GRAMMATICAL-MARKING.md).
+
+See also [Chickasaw Language Immersion and Reclamation](CHICKASAW-LANGUAGE-IMMERSION-AND-RECLAMATION.md).
+
+See also [CHamoru in Public Signage](CHAMORU-IN-PUBLIC-SIGNAGE.md).
+
+See also [Clause-Final Particles in Conversational Japanese](CLAUSE-FINAL-PARTICLES-IN-CONVERSATIONAL-JAPANESE.md).
+
+See also [Brazilian Portuguese Regional Address Forms](BRAZILIAN-PORTUGUESE-REGIONAL-ADDRESS-FORMS.md).
+
+See also [Cherokee Syllabary Newspaper Printing](CHEROKEE-SYLLABARY-NEWSPAPER-PRINTING.md).
+
+See also [Marshallese Orthographic Conventions](MARSHALLESE-ORTHOGRAPHIC-CONVENTIONS.md).
+
+See also [K’iche’ in Bilingual Municipal Communication](KICHE-IN-BILINGUAL-MUNICIPAL-COMMUNICATION.md).
+
+See also [Rotuman Word Forms and Phrase Position](ROTUMAN-WORD-FORMS-AND-PHRASE-POSITION.md).
+
+See also [English as a lingua franca](132-ENGLISH-AS-A-LINGUA-FRANCA.md).
+
+See also [Syllabaries](131-SYLLABARIES.md).
+
+See also [Modern Standard Arabic](134-MODERN-STANDARD-ARABIC.md).
+
+See also [Arabic dialect geography](133-ARABIC-DIALECT-GEOGRAPHY.md).
+
+See also [Standard Chinese and regional varieties](135-STANDARD-CHINESE-AND-REGIONAL-VARIETIES.md).
+
+See also [The Latin alphabet reform in Turkey](136-THE-LATIN-ALPHABET-REFORM-IN-TURKEY.md).
+
+See also [The Bengali language](137-BENGALI-LANGUAGE.md).
+
+See also [Cantonese](138-CANTONESE.md).
+
+See also [National varieties of Standard German](139-NATIONAL-VARIETIES-OF-STANDARD-GERMAN.md).
+
+See also [Francophone language institutions](140-FRANCOPHONE-LANGUAGE-INSTITUTIONS.md).
+
+See also [Hong Kong written Cantonese in public signage](141-HONG-KONG-WRITTEN-CANTONESE-PUBLIC-SIGNAGE.md).
+
+See also [Portuguese in multilingual Luxembourg](PORTUGUESE-IN-MULTILINGUAL-LUXEMBOURG.md).
+
+See also [The branches of Indo-European](BRANCHES-OF-INDO-EUROPEAN.md).
+
+See also [French as a school subject and a medium of instruction](FRENCH-AS-A-SCHOOL-SUBJECT-AND-MEDIUM-OF-INSTRUCTION.md).
+
+See also [Afroasiatic languages](AFROASIATIC-LANGUAGES.md).
+
+See also [Russian in United Nations proceedings](RUSSIAN-IN-UNITED-NATIONS-PROCEEDINGS.md).
+
+See also [Niger-Congo and Atlantic-Congo languages](NIGER-CONGO-AND-ATLANTIC-CONGO-LANGUAGES.md).
+
+See also [Arabic in multilingual Morocco](ARABIC-IN-MULTILINGUAL-MOROCCO.md).
+
+See also [Austroasiatic languages](AUSTROASIATIC-LANGUAGES.md).
+
+See also [English in India's Union government](ENGLISH-IN-INDIAS-UNION-GOVERNMENT.md).
+
+See also [Austronesian languages](AUSTRONESIAN-LANGUAGES.md).
+
+See also [Dravidian languages](DRAVIDIAN-LANGUAGES.md).
+
+See also [Uralic languages](URALIC-LANGUAGES.md).
+
+See also [Quechuan languages](QUECHUAN-LANGUAGES.md).
+
+See also [Korean speech levels](KOREAN-SPEECH-LEVELS.md).
+
+See also [Pama–Nyungan languages](PAMA-NYUNGAN-LANGUAGES.md).
+
+## Caucasian Language Families
+
+- [Northeast Caucasian Languages](NORTHEAST-CAUCASIAN-LANGUAGES.md)
+- [Northwest Caucasian Languages](NORTHWEST-CAUCASIAN-LANGUAGES.md)
+- [Kartvelian Languages](KARTVELIAN-LANGUAGES.md)
+
+## Indigenous Language Families of the Americas
+
+- [Tupian Languages](TUPIAN-LANGUAGES.md)
+- [Arawakan Languages](ARAWAKAN-LANGUAGES.md)
+
+## Related Asian Language Coverage
+
+- [Hmong–Mien Languages](HMONG-MIEN-LANGUAGES.md)
+- [Mongolic Languages](MONGOLIC-LANGUAGES.md)
+- [Tungusic Languages](TUNGUSIC-LANGUAGES.md)
+- [Kra–Dai Languages](KRA-DAI-LANGUAGES.md)
+
+## Related language reference articles
+
+- [Itelmen within Chukotko-Kamchatkan](ITELMEN-WITHIN-CHUKOTKO-KAMCHATKAN.md)
+
+## English grammar and usage articles
+
+- [English auxiliary verbs](ENGLISH-AUXILIARY-VERBS.md)
+- [English articles and generic reference](ENGLISH-ARTICLES-AND-GENERIC-REFERENCE.md)
+- [English tag questions](ENGLISH-TAG-QUESTIONS.md)
+- [English relative clauses](ENGLISH-RELATIVE-CLAUSES.md)
+- [English tense and aspect](ENGLISH-TENSE-AND-ASPECT.md)
+- [English phrasal verbs](ENGLISH-PHRASAL-VERBS.md)
+- [English counterfactual conditionals](ENGLISH-COUNTERFACTUAL-CONDITIONALS.md)
+- [English cleft sentences](ENGLISH-CLEFT-SENTENCES.md)
+
+## Related language structures
+
+- [Kinyarwanda noun phrases and agreement](KINYARWANDA-NOUN-PHRASES-AND-AGREEMENT.md)
+- [Luganda verbal agreement and subject marking](LUGANDA-VERBAL-AGREEMENT-AND-SUBJECT-MARKING.md)
+- [Shona noun classes and narratives](SHONA-NOUN-CLASSES-AND-NARRATIVES.md)
+- [Sundanese vowel patterns and spelling](SUNDANESE-VOWEL-PATTERNS-AND-SPELLING.md)
+
+
+## Related language structure
+
+- [Hebrew binyanim and argument structure](HEBREW-BINYANIM-AND-ARGUMENT-STRUCTURE.md)
+- [Ugaritic poetic conjunctions](UGARITIC-POETIC-CONJUNCTIONS.md)
+- [Maltese plural patterns in borrowed vocabulary](MALTESE-PLURAL-PATTERNS-IN-BORROWED-VOCABULARY.md)
+- [Akkadian construct phrases](AKKADIAN-CONSTRUCT-PHRASES.md)
+- [Aramaic noun states in Biblical Aramaic](ARAMAIC-NOUN-STATES-IN-BIBLICAL-ARAMAIC.md)
+- [Lateral fricatives in Modern South Arabian](LATERAL-FRICATIVES-IN-MODERN-SOUTH-ARABIAN.md)

@@ -13,3 +13,11 @@ At Alma-Ata the participating governments supported continuity of the Soviet Uni
 ## See also
 
 - [Central Asian Oases](36-CENTRAL-ASIAN-OASES.md)
+
+## Central Asian towns and regional power
+
+- [Tajikistan in the Soviet delimitation of Central Asia](TAJIKISTAN-IN-THE-SOVIET-DELIMITATION-OF-CENTRAL-ASIA.md)
+
+## Settlement and government in Central Asia
+
+- [The provisional council of the Alash autonomy in 1917](THE-PROVISIONAL-COUNCIL-OF-THE-ALASH-AUTONOMY-IN-1917.md)

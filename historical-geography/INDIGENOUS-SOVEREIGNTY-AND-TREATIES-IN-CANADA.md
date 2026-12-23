@@ -17,3 +17,7 @@ The federal government's principles describe an inherent right of self-governmen
 ## See also
 
 - [Canadian Confederation](CANADIAN-CONFEDERATION.md)
+
+## Assemblies and government in Canada
+
+- [Famine relief in the negotiation of Treaty 6](FAMINE-RELIEF-IN-THE-NEGOTIATION-OF-TREATY-6.md)

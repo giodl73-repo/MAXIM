@@ -387,3 +387,12 @@ Everything is flipped from English:
 **"Aspirated/retroflex contrasts"**
 काम kām (work) vs खाम khām (envelope) vs घाम ghām (sweat) — all different.
 These are phonemic — changing aspiration changes the word.
+
+See also [Hindi in public life](HINDI-IN-PUBLIC-LIFE.md).
+
+See also [Urdu in public life](URDU-IN-PUBLIC-LIFE.md).
+
+
+## Related language structure
+
+- [Punjabi tone and historical consonants](PUNJABI-TONE-AND-HISTORICAL-CONSONANTS.md)

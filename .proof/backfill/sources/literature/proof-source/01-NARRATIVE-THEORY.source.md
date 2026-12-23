@@ -439,3 +439,15 @@ It is not just that there are 31 function types. The claim is that they appear i
 One character can fill multiple actant slots; one actant slot can be filled by multiple characters or by abstractions (Hamlet's own conscience as an opponent). The actantial model is a semantic role structure, not a character taxonomy.
 
 See also [Reading Beloved](25-READING-BELOVED.md).
+
+## Related Literary Forms
+
+- [Literary Adaptation Across Media](LITERARY-ADAPTATION-ACROSS-MEDIA.md)
+
+## Related Italian literature
+
+- [Calvino and combinatorial fiction](CALVINO-AND-COMBINATORIAL-FICTION.md)
+
+## Related French-language literature
+
+- [Duras and narrative silence](DURAS-AND-NARRATIVE-SILENCE.md)

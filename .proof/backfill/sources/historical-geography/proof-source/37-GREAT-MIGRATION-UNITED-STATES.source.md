@@ -18,7 +18,7 @@ status: in-review
 source_custody: partial
 current_path: historical-geography/37-GREAT-MIGRATION-UNITED-STATES.md
 canonical_path: historical-geography/37-GREAT-MIGRATION-UNITED-STATES.md
-backsource_ids: [proof-backfill:historical-geography:37-great-migration-united-states]
+backsource_ids: [proof-backfill:historical-geography:37-great-migration-united-states, git-history:historical-geography:37-great-migration-united-states]
 concepts: [great, migration, united, states]
 root_concepts: [great, migration]
 index_roles: [guide, root-concept]
@@ -60,3 +60,5 @@ See also [Acadian displacement and settlement](34-ACADIAN-DISPLACEMENT-SETTLEMEN
 - Name the phase, origin region, and destination.
 - Compare routes with documents showing how people learned about destinations.
 - Follow settlement and community formation past the date of arrival.
+
+See also [The Great Migration and Chicago’s Bronzeville](GREAT-MIGRATION-AND-CHICAGOS-BRONZEVILLE.md).

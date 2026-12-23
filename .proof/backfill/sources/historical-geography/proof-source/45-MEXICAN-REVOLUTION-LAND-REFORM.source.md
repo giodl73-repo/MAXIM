@@ -18,7 +18,7 @@ status: in-review
 source_custody: partial
 current_path: historical-geography/45-MEXICAN-REVOLUTION-LAND-REFORM.md
 canonical_path: historical-geography/45-MEXICAN-REVOLUTION-LAND-REFORM.md
-backsource_ids: [proof-backfill:historical-geography:45-mexican-revolution-land-reform]
+backsource_ids: [proof-backfill:historical-geography:45-mexican-revolution-land-reform, git-history:historical-geography:45-mexican-revolution-land-reform]
 concepts: [mexican, revolution, land, reform]
 root_concepts: [mexican, revolution]
 index_roles: [guide, root-concept]
@@ -60,3 +60,7 @@ See also [Caribbean plantation economies](23-CARIBBEAN-PLANTATION-ECONOMIES.md) 
 - Start with the place, tenure arrangement, and dated political program.
 - Identify the body empowered to implement the specific measure.
 - Check regional evidence of implementation before interpreting national totals.
+
+See also [Mexico after the Revolution](MEXICO-AFTER-THE-REVOLUTION.md).
+
+See also [The 1910 Mexican census and regional population](THE-1910-MEXICAN-CENSUS-AND-REGIONAL-POPULATION.md).

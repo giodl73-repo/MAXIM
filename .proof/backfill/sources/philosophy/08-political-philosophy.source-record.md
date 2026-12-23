@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: .proof/backfill/sources/philosophy/08-political-philosophy.source-record.md
 canonical_path: .proof/backfill/sources/philosophy/08-political-philosophy.source-record.md
-backsource_ids: []
+backsource_ids: [git-history:philosophy:08-political-philosophy]
 concepts: [political, philosophy]
 root_concepts: [political, philosophy]
 index_roles: [source-map]
@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `2` markdown tables, `0` visual/block candidates |
-| Git provenance | pending |
+| Git provenance | `3d2e6eff1`, `3ce72a0a7`, `7c03fb893`, `316cb84fe` |
 
 ## Custody note
 

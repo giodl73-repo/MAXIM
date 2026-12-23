@@ -18,7 +18,7 @@ status: in-review
 source_custody: partial
 current_path: historical-geography/28-MARITIME-SOUTHEAST-ASIAN-TRADE.md
 canonical_path: historical-geography/28-MARITIME-SOUTHEAST-ASIAN-TRADE.md
-backsource_ids: [proof-backfill:historical-geography:28-maritime-southeast-asian-trade]
+backsource_ids: [proof-backfill:historical-geography:28-maritime-southeast-asian-trade, git-history:historical-geography:28-maritime-southeast-asian-trade]
 concepts: [maritime, southeast, asian, trade]
 root_concepts: [maritime, southeast]
 index_roles: [guide, root-concept]
@@ -64,3 +64,7 @@ See also [the Philippine archipelago before Spanish rule](22-PHILIPPINE-ARCHIPEL
 See also [Caucasus Trade Corridors](33-CAUCASUS-TRADE-CORRIDORS.md).
 
 See also [Baltic Port Cities and Commercial Law](43-BALTIC-PORTS-COMMERCIAL-LAW.md).
+
+See also [Shahbandars at Malacca](SHAHBANDARS-AT-MALACCA.md).
+
+See also [Maritime Southeast Asia](MARITIME-SOUTHEAST-ASIA.md).

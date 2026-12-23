@@ -18,7 +18,7 @@ status: in-review
 source_custody: partial
 current_path: economics/05-PUBLIC-DEBT.md
 canonical_path: economics/05-PUBLIC-DEBT.md
-backsource_ids: [proof-backfill:economics:05-public-debt]
+backsource_ids: [proof-backfill:economics:05-public-debt, git-history:economics:05-public-debt]
 concepts: [public, debt]
 root_concepts: [public, debt]
 index_roles: [guide, root-concept]
@@ -61,3 +61,7 @@ See also [macroeconomics](04-MACROECONOMICS.md).
 - Compare the coverage of debt statistics before comparing ratios.
 - Trace interest, the primary balance, and other adjustments separately.
 - Read the maturity and currency composition alongside aggregate debt.
+
+## Related readings
+
+- [Public debt maturity and refinancing in government budgets](PUBLIC-DEBT-MATURITY-AND-REFINANCING-IN-GOVERNMENT-BUDGETS.md)

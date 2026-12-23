@@ -63,6 +63,7 @@ class GuideDirectoryTests(unittest.TestCase):
         config = load_config(config_file=str(root / ".mkdocs" / "mkdocs.yml"))
         files = config.plugins.on_files(get_files(config), config=config)
         index = files.get_file_from_path("guides/index.md").content_string
+        self.assertIn("](modules.md)", index)
         areas = re.findall(r"\]\((areas/[^)]+\.md)\)", index)
         self.assertEqual(len(set(areas)), 13)
         subjects = []

@@ -9,3 +9,7 @@ A gallery can show the front of a print in relation to others on the wall. A stu
 ## See also
 
 - [How museums build exhibitions around objects](HOW-MUSEUMS-BUILD-EXHIBITIONS-AROUND-OBJECTS.md)
+
+## Art collections and their histories
+
+- [Comparing objects in the Met’s American Wing study collection](COMPARING-OBJECTS-IN-THE-METS-AMERICAN-WING-STUDY-COLLECTION.md)

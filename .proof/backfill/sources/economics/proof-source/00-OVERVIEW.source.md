@@ -211,3 +211,77 @@ See also [Remittances and Household Economies](09-REMITTANCES-HOUSEHOLD-ECONOMIE
 See also [Cooperatives and Mutuals](10-COOPERATIVES-MUTUALS.md).
 
 See also [Unemployment Insurance](11-UNEMPLOYMENT-INSURANCE.md).
+
+See also [Labor Monopsony and Hiring Frictions](25-LABOR-MONOPSONY-HIRING-FRICTIONS.md).
+
+See also [The United States Postal Savings System](26-POSTAL-SAVINGS-INSTITUTIONS.md).
+
+See also [Informal Apprenticeship Markets](27-INFORMAL-APPRENTICESHIP-MARKETS.md).
+
+See also [Cross-Border Commuter Labor Markets](28-CROSS-BORDER-COMMUTER-LABOR-MARKETS.md).
+
+See also [The Economics of Household Insurance](29-HOUSEHOLD-INSURANCE-ECONOMICS.md).
+
+See also [Tax Incidence in Rental Housing](30-RENTAL-HOUSING-TAX-INCIDENCE.md).
+
+See also [Commodity Stabilization Funds](31-COMMODITY-STABILIZATION-FUNDS.md).
+
+See also [Credit Cooperatives and Member Ownership](32-CREDIT-COOPERATIVE-OWNERSHIP.md).
+
+See also [Canadian Dairy Marketing Boards](33-CANADIAN-DAIRY-MARKETING-BOARDS.md).
+
+See also [Australian Wool Auction Catalogues](34-AUSTRALIAN-WOOL-AUCTION-CATALOGUES.md).
+
+See also [Warehouse Receipts in Commodity Trade](WAREHOUSE-RECEIPTS-IN-COMMODITY-TRADE.md).
+
+See also [Piece Rates and Labor Incentives](PIECE-RATES-AND-LABOR-INCENTIVES.md).
+
+See also [Markets as institutions](38-MARKETS-AS-INSTITUTIONS.md).
+
+See also [Supply and demand](41-SUPPLY-AND-DEMAND.md).
+
+See also [Scarcity and feasible choices](40-SCARCITY-AND-FEASIBLE-CHOICES.md).
+
+See also [Opportunity cost](39-OPPORTUNITY-COST.md).
+
+See also [Automatic stabilizers](36-AUTOMATIC-STABILIZERS.md).
+
+See also [Market concentration](37-MARKET-CONCENTRATION.md).
+
+See also [Comparative advantage](42-COMPARATIVE-ADVANTAGE.md).
+
+See also [Market equilibrium](43-MARKET-EQUILIBRIUM.md).
+
+See also [Price elasticity](44-PRICE-ELASTICITY.md).
+
+See also [Public goods](45-PUBLIC-GOODS.md).
+
+See also [Common-pool resources](46-COMMON-POOL-RESOURCES.md).
+
+See also [Labour-force participation](47-LABOUR-FORCE-PARTICIPATION.md).
+
+See also [The creation of the euro](48-CREATION-OF-THE-EURO.md).
+
+See also [Competition and monopoly](COMPETITION-AND-MONOPOLY.md).
+
+See also [Labor markets](LABOR-MARKETS.md).
+
+See also [Wage determination](WAGE-DETERMINATION.md).
+
+See also [Measuring economic growth](MEASURING-ECONOMIC-GROWTH.md).
+
+See also [Industrial relations](INDUSTRIAL-RELATIONS.md).
+
+See also [Income inequality](INCOME-INEQUALITY.md).
+
+## Related readings
+
+- [Member shares in consumer cooperatives](MEMBER-SHARES-IN-CONSUMER-COOPERATIVES.md)
+- [Voting rights and representation in cooperative federations](VOTING-RIGHTS-AND-REPRESENTATION-IN-COOPERATIVE-FEDERATIONS.md)
+- [Patronage dividends in retail cooperatives](PATRONAGE-DIVIDENDS-IN-RETAIL-COOPERATIVES.md)
+- [Indivisible reserves in Italian worker cooperatives](INDIVISIBLE-RESERVES-IN-ITALIAN-WORKER-COOPERATIVES.md)
+- [Equity redemption after cooperative membership ends](EQUITY-REDEMPTION-AFTER-COOPERATIVE-MEMBERSHIP-ENDS.md)
+- [Incidence of a per-unit tax under different elasticities](INCIDENCE-OF-A-PER-UNIT-TAX-UNDER-DIFFERENT-ELASTICITIES.md)
+- [Fiscal capacity in Canada’s Equalization Program](FISCAL-CAPACITY-IN-CANADA-S-EQUALIZATION-PROGRAM.md)
+- [Property tax bases and municipal revenue](PROPERTY-TAX-BASES-AND-MUNICIPAL-REVENUE.md)
+- [Intergovernmental grants with matching requirements](INTERGOVERNMENTAL-GRANTS-WITH-MATCHING-REQUIREMENTS.md)

@@ -9,3 +9,10 @@ Imagine a surface that looks bright outdoors and dim under another light. Each r
 ## See also
 
 - [Philosophical skepticism](96-PHILOSOPHICAL-SKEPTICISM.md)
+
+## Ancient skepticism and late Platonism
+
+- [Agrippa’s five modes and the demand for reasons](AGRIPPAS-FIVE-MODES-AND-THE-DEMAND-FOR-REASONS.md)
+- [The four guides to action in Pyrrhonian skepticism](THE-FOUR-GUIDES-TO-ACTION-IN-PYRRHONIAN-SKEPTICISM.md)
+- [Carneades and persuasive impressions](CARNEADES-AND-PERSUASIVE-IMPRESSIONS.md)
+- [Sextus Empiricus on the criterion of truth](SEXTUS-EMPIRICUS-ON-THE-CRITERION-OF-TRUTH.md)

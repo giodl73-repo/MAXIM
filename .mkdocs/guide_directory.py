@@ -71,11 +71,20 @@ def on_files(files, config):
     navigation = json.loads(NAVIGATION.read_text(encoding="utf-8"))
     cards = deck(files.get_file_from_path("BILL-OF-MATERIALS.md").content_string)
     delivered_topics = {}
+    delivered_titles = {}
     for file in files:
-        if re.fullmatch(r"context/waves/road-to-(?:6000|6500)/BATCH-\d{2}-DELIVERY.tsv", file.src_uri):
+        if re.fullmatch(r"context/waves/road-to-(?:6000|6500|7000)/BATCH-\d{2}-DELIVERY.tsv", file.src_uri):
             for row in csv.DictReader(file.content_string.splitlines(), delimiter="\t"):
                 if row["topic"]:
                     delivered_topics[row["entry_path"]] = row["topic"]
+                # Slugs lose accents, punctuation and capitalization. The new
+                # guides have a plain H1 as their first line.
+                if "/road-to-7000/" in file.src_uri:
+                    guide = files.get_file_from_path(row["entry_path"])
+                    if guide is not None:
+                        heading = guide.content_string.partition("\n")[0].strip()
+                        if heading.startswith("# "):
+                            delivered_titles[row["entry_path"]] = heading[2:]
     for code, additions in navigation["additional_modules"].items():
         cards[code][1].extend(additions)
     titles = {code: name for area in navigation["areas"] for code, name in area["subjects"].items()}
@@ -145,7 +154,7 @@ def on_files(files, config):
         code = owners[module]
         page = [f"# {title}", "", f"[{titles[code]}](../cards/{code}.md) · [All modules](modules.md)", ""]
         rules = navigation["topics"].get(module, {})
-        groups = module_topics(guides, rules, delivered_topics)
+        groups = module_topics(guides, rules, delivered_topics, delivered_titles)
         for topic, links in groups.items():
             if not links:
                 continue
@@ -164,7 +173,7 @@ def on_files(files, config):
     return files
 
 
-def module_topics(guides, rules, delivered_topics):
+def module_topics(guides, rules, delivered_topics, delivered_titles):
     patterns = [(topic, re.compile(pattern, re.IGNORECASE)) for topic, pattern in rules.items()]
     groups = {topic: [] for topic in rules}
     groups["Other articles"] = []
@@ -175,7 +184,9 @@ def module_topics(guides, rules, delivered_topics):
             topic = next((name for name, pattern in patterns if pattern.search(slug)), "Other articles")
         if topic not in groups:
             raise ValueError(f"Unknown topic {topic!r} for {source}")
-        title = label(slug) if kind else f"{number:02d} · {label(slug)}"
+        title = delivered_titles.get(source)
+        if not title:
+            title = label(slug) if kind else f"{number:02d} · {label(slug)}"
         groups[topic].append(f"- [{title}](../{source})")
     return groups
 

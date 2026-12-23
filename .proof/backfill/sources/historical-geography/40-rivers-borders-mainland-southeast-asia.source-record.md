@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: .proof/backfill/sources/historical-geography/40-rivers-borders-mainland-southeast-asia.source-record.md
 canonical_path: .proof/backfill/sources/historical-geography/40-rivers-borders-mainland-southeast-asia.source-record.md
-backsource_ids: []
+backsource_ids: [git-history:historical-geography:40-rivers-borders-mainland-southeast-asia]
 concepts: [rivers, borders, mainland, southeast, asia]
 root_concepts: [rivers, borders]
 index_roles: [source-map]
@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `1` markdown tables, `0` visual/block candidates |
-| Git provenance | pending |
+| Git provenance | `c22566457`, `c2b38cf16`, `316cb84fe` |
 
 ## Custody note
 

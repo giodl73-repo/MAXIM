@@ -1,0 +1,5 @@
+# Votive inventories at the Athenian Acropolis
+
+An inscribed inventory from the Athenian Acropolis records treasures kept in the east porch of the Parthenon. The annual lists documented what treasurers had in their care and could hand over. At the same time, they made offerings to Athena visible in a durable public record. [@r70AcropolisInventory, interpretation and text]
+
+Compare an item's presence in successive lists. If it ceases to appear, that difference gives a question to investigate about transfer, use, or loss. The inventory first establishes what officials recorded in a particular place and year. It gains historical meaning when compared with other inventories and with the institution responsible for custody. [@r70AcropolisInventory, commentary]

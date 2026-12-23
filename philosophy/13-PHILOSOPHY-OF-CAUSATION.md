@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: philosophy/13-PHILOSOPHY-OF-CAUSATION.md
 canonical_path: philosophy/13-PHILOSOPHY-OF-CAUSATION.md
-backsource_ids: [proof-backfill:philosophy:13-philosophy-of-causation]
+backsource_ids: [proof-backfill:philosophy:13-philosophy-of-causation, git-history:philosophy:13-philosophy-of-causation]
 concepts: [philosophy, of, causation]
 root_concepts: [philosophy, of]
 index_roles: [guide, root-concept]
@@ -58,3 +58,10 @@ See also [Philosophy of Historical Explanation](15-PHILOSOPHY-OF-HISTORICAL-EXPL
 See also [Grounding and Metaphysical Explanation](40-GROUNDING-AND-METAPHYSICAL-EXPLANATION.md).
 
 See also [Counterfactual theories of causation](COUNTERFACTUAL-THEORIES-OF-CAUSATION.md).
+
+## Choosing and testing causal explanations
+
+- [Causal proportionality and the choice of variable](CAUSAL-PROPORTIONALITY-AND-THE-CHOICE-OF-VARIABLE.md)
+- [Omissions as causes](OMISSIONS-AS-CAUSES.md)
+- [Probability raising and common causes](PROBABILITY-RAISING-AND-COMMON-CAUSES.md)
+- [Contrast classes in causal questions](CONTRAST-CLASSES-IN-CAUSAL-QUESTIONS.md)

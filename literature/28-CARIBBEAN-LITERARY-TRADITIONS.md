@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: literature/28-CARIBBEAN-LITERARY-TRADITIONS.md
 canonical_path: literature/28-CARIBBEAN-LITERARY-TRADITIONS.md
-backsource_ids: [proof-backfill:literature:28-caribbean-literary-traditions]
+backsource_ids: [proof-backfill:literature:28-caribbean-literary-traditions, git-history:literature:28-caribbean-literary-traditions]
 concepts: [caribbean, literary, traditions]
 root_concepts: [caribbean, literary]
 index_roles: [guide, root-concept]

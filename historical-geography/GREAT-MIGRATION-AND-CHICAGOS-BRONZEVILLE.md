@@ -12,3 +12,7 @@ The housing record helps explain why so many newcomers lived close together. The
 
 - [The Great Migration in the United States](37-GREAT-MIGRATION-UNITED-STATES.md)
 - [The Chicago Defender and the Great Migration](149-CHICAGO-DEFENDER-GREAT-MIGRATION.md)
+
+## Work and settlement in the Midwest
+
+- [From Michigan Central Station to a job in Detroit](FROM-MICHIGAN-CENTRAL-STATION-TO-A-JOB-IN-DETROIT.md)

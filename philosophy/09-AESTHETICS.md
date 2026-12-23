@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: philosophy/09-AESTHETICS.md
 canonical_path: philosophy/09-AESTHETICS.md
-backsource_ids: [proof-backfill:philosophy:09-aesthetics]
+backsource_ids: [proof-backfill:philosophy:09-aesthetics, git-history:philosophy:09-aesthetics]
 concepts: [aesthetics]
 root_concepts: [aesthetics]
 index_roles: [guide, root-concept]

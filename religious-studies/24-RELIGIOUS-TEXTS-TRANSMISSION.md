@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: religious-studies/24-RELIGIOUS-TEXTS-TRANSMISSION.md
 canonical_path: religious-studies/24-RELIGIOUS-TEXTS-TRANSMISSION.md
-backsource_ids: [proof-backfill:religious-studies:24-religious-texts-transmission]
+backsource_ids: [proof-backfill:religious-studies:24-religious-texts-transmission, git-history:religious-studies:24-religious-texts-transmission]
 concepts: [religious, texts, transmission]
 root_concepts: [religious, texts]
 index_roles: [guide, root-concept]

@@ -9,3 +9,7 @@ Pigment is one component of the display. Reflective structures in the skin can c
 ## See also
 
 - [Why octopuses have three hearts](WHY-OCTOPUSES-HAVE-THREE-HEARTS.md)
+
+## Shells and feeding in mollusks
+
+- [Buoyancy in the nautilus shell and the cuttlebone](BUOYANCY-IN-THE-NAUTILUS-SHELL-AND-THE-CUTTLEBONE.md)

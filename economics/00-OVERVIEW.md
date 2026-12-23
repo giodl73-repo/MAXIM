@@ -264,3 +264,15 @@ See also [Measuring economic growth](MEASURING-ECONOMIC-GROWTH.md).
 See also [Industrial relations](INDUSTRIAL-RELATIONS.md).
 
 See also [Income inequality](INCOME-INEQUALITY.md).
+
+## Related readings
+
+- [Member shares in consumer cooperatives](MEMBER-SHARES-IN-CONSUMER-COOPERATIVES.md)
+- [Voting rights and representation in cooperative federations](VOTING-RIGHTS-AND-REPRESENTATION-IN-COOPERATIVE-FEDERATIONS.md)
+- [Patronage dividends in retail cooperatives](PATRONAGE-DIVIDENDS-IN-RETAIL-COOPERATIVES.md)
+- [Indivisible reserves in Italian worker cooperatives](INDIVISIBLE-RESERVES-IN-ITALIAN-WORKER-COOPERATIVES.md)
+- [Equity redemption after cooperative membership ends](EQUITY-REDEMPTION-AFTER-COOPERATIVE-MEMBERSHIP-ENDS.md)
+- [Incidence of a per-unit tax under different elasticities](INCIDENCE-OF-A-PER-UNIT-TAX-UNDER-DIFFERENT-ELASTICITIES.md)
+- [Fiscal capacity in Canada’s Equalization Program](FISCAL-CAPACITY-IN-CANADA-S-EQUALIZATION-PROGRAM.md)
+- [Property tax bases and municipal revenue](PROPERTY-TAX-BASES-AND-MUNICIPAL-REVENUE.md)
+- [Intergovernmental grants with matching requirements](INTERGOVERNMENTAL-GRANTS-WITH-MATCHING-REQUIREMENTS.md)

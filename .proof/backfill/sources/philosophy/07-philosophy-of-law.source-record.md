@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: .proof/backfill/sources/philosophy/07-philosophy-of-law.source-record.md
 canonical_path: .proof/backfill/sources/philosophy/07-philosophy-of-law.source-record.md
-backsource_ids: []
+backsource_ids: [git-history:philosophy:07-philosophy-of-law]
 concepts: [philosophy, of, law]
 root_concepts: [philosophy, of]
 index_roles: [source-map]
@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `2` markdown tables, `1` visual/block candidates |
-| Git provenance | pending |
+| Git provenance | `316cb84fe` |
 
 ## Custody note
 

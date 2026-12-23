@@ -18,7 +18,7 @@ status: in-review
 source_custody: partial
 current_path: religious-studies/22-QUAKER-TRADITIONS.md
 canonical_path: religious-studies/22-QUAKER-TRADITIONS.md
-backsource_ids: [proof-backfill:religious-studies:22-quaker-traditions]
+backsource_ids: [proof-backfill:religious-studies:22-quaker-traditions, git-history:religious-studies:22-quaker-traditions]
 concepts: [quaker, traditions]
 root_concepts: [quaker, traditions]
 index_roles: [guide, root-concept]
@@ -60,3 +60,4 @@ See also [religion and society](06-SOCIOLOGY-RELIGION.md).
 - Identify the community and its form of worship.
 - Distinguish gathered worship from governance responsibilities.
 - Read the minute for the action or deferment actually recorded.
+- [Religious silence as practice](RELIGIOUS-SILENCE-AS-PRACTICE.md)

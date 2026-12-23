@@ -335,3 +335,7 @@ CONSERVATION TILLAGE SPECTRUM:
 ## Related crop and soil stewardship
 
 - [Pea and cereal mixtures for forage](PEA-AND-CEREAL-MIXTURES-FOR-FORAGE.md)
+
+## Insects as sources of materials and pollination
+
+- [Cochineal and its host cactus in Mexican agriculture](COCHINEAL-AND-ITS-HOST-CACTUS-IN-MEXICAN-AGRICULTURE.md)

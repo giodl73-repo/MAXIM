@@ -18,7 +18,7 @@ status: in-review
 source_custody: partial
 current_path: historical-geography/31-PACIFIC-ISLAND-SETTLEMENT.md
 canonical_path: historical-geography/31-PACIFIC-ISLAND-SETTLEMENT.md
-backsource_ids: [proof-backfill:historical-geography:31-pacific-island-settlement]
+backsource_ids: [proof-backfill:historical-geography:31-pacific-island-settlement, git-history:historical-geography:31-pacific-island-settlement]
 concepts: [pacific, island, settlement]
 root_concepts: [pacific, island]
 index_roles: [guide, root-concept]
@@ -63,3 +63,9 @@ See also the [historical geography overview](00-OVERVIEW.md).
 - Keep demonstrated navigational possibility distinct from claims about a specific ancient route.
 
 See also [Indigenous Australian Trade and Exchange](42-INDIGENOUS-AUSTRALIAN-TRADE.md).
+
+See also [Hōkūleʻa’s 1976 voyage to Tahiti](HOKULEAS-1976-VOYAGE-TO-TAHITI.md).
+
+## Related articles
+
+- [Chart surveys and Pacific island maritime baselines](CHART-SURVEYS-AND-PACIFIC-ISLAND-MARITIME-BASELINES.md)

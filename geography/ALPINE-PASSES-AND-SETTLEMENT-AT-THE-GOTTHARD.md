@@ -15,3 +15,7 @@ The federal map of the New Rail Link through the Alps shows the next change. The
 ## See also
 
 - [The Liaoxi corridor and coastal passes](../historical-geography/119-LIAOXI-CORRIDOR-COASTAL-PASSES.md)
+
+## European settlement and transport
+
+- [Sion and the upper Rhône valley corridor](SION-AND-THE-UPPER-RHONE-VALLEY-CORRIDOR.md)

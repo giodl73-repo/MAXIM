@@ -16,3 +16,11 @@ Site means the physical location occupied by a settlement, such as a terrace abo
 - [Mapping population distribution](MAPPING-POPULATION-DISTRIBUTION.md)
 
 See also [Urban regions](URBAN-REGIONS.md).
+
+## European settlement and transport
+
+- [Mariehamn and the inhabited islands of Åland](MARIEHAMN-AND-THE-INHABITED-ISLANDS-OF-ALAND.md)
+
+## African landscapes and regional connections
+
+- [Fishing villages and the boundary of Lake Malawi National Park](FISHING-VILLAGES-AND-THE-BOUNDARY-OF-LAKE-MALAWI-NATIONAL-PARK.md)

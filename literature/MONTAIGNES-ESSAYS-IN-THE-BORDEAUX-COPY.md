@@ -15,3 +15,7 @@ A reader comparing editions can distinguish the 1588 printing, the annotated cop
 ## Related French-language literature
 
 - [Montaigne's Essays and self-portraiture](MONTAIGNES-ESSAYS-AND-SELF-PORTRAITURE.md)
+
+## French essays and public argument
+
+- [The paired additions in Montaigne’s Of Friendship](THE-PAIRED-ADDITIONS-IN-MONTAIGNES-OF-FRIENDSHIP.md)

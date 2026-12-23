@@ -18,7 +18,7 @@ status: in-review
 source_custody: partial
 current_path: religious-studies/20-RELIGION-PILGRIMAGE-NETWORKS.md
 canonical_path: religious-studies/20-RELIGION-PILGRIMAGE-NETWORKS.md
-backsource_ids: [proof-backfill:religious-studies:20-religion-pilgrimage-networks]
+backsource_ids: [proof-backfill:religious-studies:20-religion-pilgrimage-networks, git-history:religious-studies:20-religion-pilgrimage-networks]
 concepts: [religion, pilgrimage, networks]
 root_concepts: [religion, pilgrimage]
 index_roles: [guide, root-concept]
@@ -60,3 +60,15 @@ See also [religion and society](06-SOCIOLOGY-RELIGION.md).
 - Identify the ritual destination and religious purpose.
 - Map where travelers could join, stop, and receive assistance.
 - Match named routes and buildings to the period under discussion.
+
+## Related encyclopedia entries
+
+- [Red Sea Pilgrimage Ports and Seasonal Movement](../historical-geography/57-RED-SEA-PILGRIMAGE-PORTS.md)
+
+See also [Jagannath’s Chariot Festival at Puri and Temple Service](103-PURI-JAGANNATH-CHARIOT-FESTIVAL.md).
+
+See also [Hindu Pilgrimage in Pandharpur](109-PANDHARPUR-WARI.md).
+
+## Related practices and institutions
+
+- [Andean mountain devotion and communal pilgrimage](ANDEAN-MOUNTAIN-DEVOTION-AND-COMMUNAL-PILGRIMAGE.md)

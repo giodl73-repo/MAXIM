@@ -203,6 +203,7 @@ jobs:
           }
           fetch "" maxim-home.html
           fetch "guides/" maxim-guides.html
+          fetch "guides/modules/" maxim-guide-modules.html
           fetch "guides/ai-engineering/" maxim-ai-guide-list.html
           fetch "ai-engineering/04-AGENTS/" maxim-agents.html
           fetch "search/search_index.json" maxim-public-search.json
@@ -215,7 +216,8 @@ jobs:
           output = Path(os.environ["RUNNER_TEMP"])
           checks = {
               "maxim-home.html": 'href="guides/"',
-              "maxim-guides.html": 'href="ai-engineering/"',
+              "maxim-guides.html": 'href="modules/"',
+              "maxim-guide-modules.html": 'href="../ai-engineering/"',
               "maxim-ai-guide-list.html": 'href="../../ai-engineering/04-AGENTS/"',
               "maxim-agents.html": 'href="../../guides/ai-engineering/"',
           }

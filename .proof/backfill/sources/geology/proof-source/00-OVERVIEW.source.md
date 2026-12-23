@@ -250,3 +250,27 @@ New oceanic crust forms at ridges, and oceanic lithosphere can sink at trenches.
 **Rock vs mineral** — A mineral is a naturally occurring crystalline solid with defined chemical composition. A rock is an aggregate of minerals. Granite contains quartz + feldspar + mica/hornblende. Rock salt is the mineral halite.
 
 **Geologic time intuition** — Earth: 4.6 Ga. Multi-celled animals: ~600 Ma. Dinosaur extinction: 66 Ma. Homo sapiens: ~0.3 Ma = 0.007% of Earth history. All of written human civilization: last 5,000 years = 0.0001%.
+
+See also [Isostatic Adjustment and Shoreline Records](12-ISOSTATIC-ADJUSTMENT-SHORELINES.md).
+
+See also [Sediment Provenance and Mineral Assemblages](13-SEDIMENT-PROVENANCE-MINERAL-ASSEMBLAGES.md).
+
+See also [Glacial Trimlines and Ice Extent](GLACIAL-TRIMLINES-AND-ICE-EXTENT.md).
+
+See also [Earth's internal structure](14-EARTHS-INTERNAL-STRUCTURE.md).
+
+See also [Magnetic evidence for seafloor spreading](15-MAGNETIC-EVIDENCE-FOR-SEAFLOOR-SPREADING.md).
+
+See also [Rocks and minerals](16-ROCKS-AND-MINERALS.md).
+
+See also [The rock cycle](17-ROCK-CYCLE.md).
+
+See also [Weathering](18-WEATHERING.md).
+
+See also [Sedimentary basins](19-SEDIMENTARY-BASINS.md).
+
+See also [Earthquake magnitude and local shaking](EARTHQUAKE-MAGNITUDE-AND-LOCAL-SHAKING.md).
+
+See also [Volcanic calderas](VOLCANIC-CALDERAS.md).
+
+- [Formation of the Himalayan mountain belt](FORMATION-OF-THE-HIMALAYAN-MOUNTAIN-BELT.md)

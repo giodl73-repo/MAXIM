@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: clinical-medicine/04-EVIDENCE-BASED-MEDICINE.md
 canonical_path: clinical-medicine/04-EVIDENCE-BASED-MEDICINE.md
-backsource_ids: [proof-backfill:clinical-medicine:04-evidence-based-medicine]
+backsource_ids: [proof-backfill:clinical-medicine:04-evidence-based-medicine, git-history:clinical-medicine:04-evidence-based-medicine]
 concepts: [evidence-based-medicine, pico, grade, number-needed-to-treat, external-validity, surrogate-endpoints]
 root_concepts: [evidence-appraisal]
 index_roles: [guide, root-concept]

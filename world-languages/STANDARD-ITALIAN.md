@@ -28,3 +28,19 @@ Regional Italian is Italian as used in a particular area, with features such as 
 - [Italian spelling and pronunciation](ITALIAN-SPELLING-AND-PRONUNCIATION.md)
 - [Italian as a second language after unification](ITALIAN-AS-A-SECOND-LANGUAGE-AFTER-UNIFICATION.md)
 - [The geography of Italian regional vocabulary](THE-GEOGRAPHY-OF-ITALIAN-REGIONAL-VOCABULARY.md)
+
+## Word histories
+
+- [Inherited and learned Italian doublets from Latin](INHERITED-AND-LEARNED-ITALIAN-DOUBLETS-FROM-LATIN.md)
+- [Arabic loans in Italian trade vocabulary](ARABIC-LOANS-IN-ITALIAN-TRADE-VOCABULARY.md)
+- [French loans in Italian fashion vocabulary](FRENCH-LOANS-IN-ITALIAN-FASHION-VOCABULARY.md)
+- [The Germanic ancestry of Italian bianco](THE-GERMANIC-ANCESTRY-OF-ITALIAN-COLOR-WORDS.md)
+- [Roman landholding suffixes in Italian place names](ROMAN-LANDHOLDING-SUFFIXES-IN-ITALIAN-PLACE-NAMES.md)
+
+## Usage and correspondence
+
+- [Courtesy capitalization in workplace email](COURTESY-CAPITALIZATION-IN-ITALIAN-WORKPLACE-EMAIL.md)
+- [Loro as formal plural address](LORO-AS-FORMAL-PLURAL-ADDRESS-IN-ITALIAN.md)
+- [Ci and vi as place references](CI-AND-VI-AS-PLACE-REFERENCES-IN-ITALIAN-PROSE.md)
+- [Ora, adesso, and mo](ORA-ADESSO-AND-MO-IN-ITALIAN-USAGE.md)
+- [Courtesy titles in written correspondence](ITALIAN-COURTESY-TITLES-IN-WRITTEN-CORRESPONDENCE.md)

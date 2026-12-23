@@ -274,3 +274,16 @@ responsibilities), not an implementation. Repositories like Archivematica, Prese
 or a Fedora-based stack are OAIS-conformant designs. It defines the shape (SIP/AIP/DIP,
 the functional entities), and you choose the implementation — the way a reference
 architecture constrains the design without dictating the stack.
+
+[Finding Aids for Community Archives](15-FINDING-AIDS-COMMUNITY-ARCHIVES.md) explains how collection descriptions and inventories help readers request material.
+
+See also [Archives accessioning](ARCHIVES-ACCESSIONING.md).
+
+See also [Research archives](RESEARCH-ARCHIVES.md).
+
+See also [Digital Preservation of Government Records](41-DIGITAL-PRESERVATION-OF-GOVERNMENT-RECORDS.md).
+
+## Related articles
+
+- [Preservation masters and access copies](PRESERVATION-MASTERS-AND-ACCESS-COPIES.md)
+- [Industrial work in engineering photograph archives](../photography/INDUSTRIAL-WORK-IN-ENGINEERING-PHOTOGRAPH-ARCHIVES.md)

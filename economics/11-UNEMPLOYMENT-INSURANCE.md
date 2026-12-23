@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: economics/11-UNEMPLOYMENT-INSURANCE.md
 canonical_path: economics/11-UNEMPLOYMENT-INSURANCE.md
-backsource_ids: [proof-backfill:economics:11-unemployment-insurance]
+backsource_ids: [proof-backfill:economics:11-unemployment-insurance, git-history:economics:11-unemployment-insurance]
 concepts: [unemployment, insurance]
 root_concepts: [unemployment, insurance]
 index_roles: [guide, root-concept]

@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: literature/21-READING-THE-SHAHNAMEH.md
 canonical_path: literature/21-READING-THE-SHAHNAMEH.md
-backsource_ids: [proof-backfill:literature:21-reading-the-shahnameh]
+backsource_ids: [proof-backfill:literature:21-reading-the-shahnameh, git-history:literature:21-reading-the-shahnameh]
 concepts: [reading, the, shahnameh]
 root_concepts: [reading, the]
 index_roles: [guide, root-concept]

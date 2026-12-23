@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: .proof/backfill/sources/museum-studies/01-preventive-conservation.source-record.md
 canonical_path: .proof/backfill/sources/museum-studies/01-preventive-conservation.source-record.md
-backsource_ids: []
+backsource_ids: [git-history:museum-studies:01-preventive-conservation]
 concepts: [preventive, conservation]
 root_concepts: [preventive, conservation]
 index_roles: [source-map]
@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `2` markdown tables, `1` visual/block candidates |
-| Git provenance | pending |
+| Git provenance | `3d2e6eff1`, `c2b38cf16`, `316cb84fe` |
 
 ## Custody note
 

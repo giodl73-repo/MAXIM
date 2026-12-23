@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: historical-geography/19-SWAHILI-COAST-PORTS.md
 canonical_path: historical-geography/19-SWAHILI-COAST-PORTS.md
-backsource_ids: [proof-backfill:historical-geography:19-swahili-coast-ports]
+backsource_ids: [proof-backfill:historical-geography:19-swahili-coast-ports, git-history:historical-geography:19-swahili-coast-ports]
 concepts: [swahili, coast, ports]
 root_concepts: [swahili, coast]
 index_roles: [guide, root-concept]

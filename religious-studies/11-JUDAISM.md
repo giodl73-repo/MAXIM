@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: religious-studies/11-JUDAISM.md
 canonical_path: religious-studies/11-JUDAISM.md
-backsource_ids: [proof-backfill:religious-studies:11-judaism]
+backsource_ids: [proof-backfill:religious-studies:11-judaism, git-history:religious-studies:11-judaism]
 concepts: [judaism]
 root_concepts: [judaism]
 index_roles: [guide, root-concept]

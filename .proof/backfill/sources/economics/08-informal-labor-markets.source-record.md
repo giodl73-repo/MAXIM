@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: .proof/backfill/sources/economics/08-informal-labor-markets.source-record.md
 canonical_path: .proof/backfill/sources/economics/08-informal-labor-markets.source-record.md
-backsource_ids: []
+backsource_ids: [git-history:economics:08-informal-labor-markets]
 concepts: [informal, labor, markets]
 root_concepts: [informal, labor]
 index_roles: [source-map]
@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `1` markdown tables, `0` visual/block candidates |
-| Git provenance | pending |
+| Git provenance | `c2b38cf16`, `316cb84fe` |
 
 ## Custody note
 

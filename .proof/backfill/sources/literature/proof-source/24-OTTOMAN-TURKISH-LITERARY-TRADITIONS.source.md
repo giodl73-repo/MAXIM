@@ -18,7 +18,7 @@ status: in-review
 source_custody: partial
 current_path: literature/24-OTTOMAN-TURKISH-LITERARY-TRADITIONS.md
 canonical_path: literature/24-OTTOMAN-TURKISH-LITERARY-TRADITIONS.md
-backsource_ids: [proof-backfill:literature:24-ottoman-turkish-literary-traditions]
+backsource_ids: [proof-backfill:literature:24-ottoman-turkish-literary-traditions, git-history:literature:24-ottoman-turkish-literary-traditions]
 concepts: [ottoman, turkish, literary, traditions]
 root_concepts: [ottoman, turkish]
 index_roles: [guide, root-concept]
@@ -59,3 +59,11 @@ See also [Persian literary traditions](18-PERSIAN-LITERARY-TRADITIONS.md).
 - Identify language, form, and edition.
 - Compare what gives a poem or prose account its authority.
 - Record the manuscript's place in transmission when it figures in the interpretation.
+
+## Related encyclopedia entries
+
+- [Uyghur Poetry and Manuscript Circulation](45-UYGHUR-POETRY-MANUSCRIPT-CIRCULATION.md)
+
+## Related language reference articles
+
+- [Nizami and Fuzuli’s versions of Layla and Majnun](NIZAMI-AND-FUZULIS-VERSIONS-OF-LAYLA-AND-MAJNUN.md)

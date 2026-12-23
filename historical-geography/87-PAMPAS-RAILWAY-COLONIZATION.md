@@ -9,6 +9,13 @@ status: in-review
 source_custody: partial
 current_path: historical-geography/87-PAMPAS-RAILWAY-COLONIZATION.md
 canonical_path: historical-geography/87-PAMPAS-RAILWAY-COLONIZATION.md
+backsource_ids: [proof-backfill:historical-geography:87-pampas-railway-colonization, git-history:historical-geography:87-pampas-railway-colonization]
+concepts: [pampas, railway, colonization]
+root_concepts: [pampas, railway]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
 ---
 # 87 — The Pampas and Railway Colonization
 
@@ -42,3 +49,8 @@ The word *colonization* in this case refers to a program of land allocation and 
 See also [Cattle Drives in the Venezuelan Llanos](CATTLE-DRIVES-IN-THE-VENEZUELAN-LLANOS.md).
 
 See also [The Southern Cone](THE-SOUTHERN-CONE.md).
+
+## Provinces, cities and trade in Argentina
+
+- [The station grounds at Carlos Keen in the Pampas](THE-STATION-GROUNDS-AT-CARLOS-KEEN-IN-THE-PAMPAS.md)
+- [Rosario merchants and the wheat trade of Santa Fe](ROSARIO-MERCHANTS-AND-THE-WHEAT-TRADE-OF-SANTA-FE.md)

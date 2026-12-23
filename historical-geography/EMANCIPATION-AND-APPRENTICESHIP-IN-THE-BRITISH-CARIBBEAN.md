@@ -15,3 +15,7 @@ Opposition to apprenticeship drew on testimony like Williams's, pressure from ab
 ## See also
 
 - [Abolition in the Americas](217-ABOLITION-IN-THE-AMERICAS.md)
+
+## Comparisons across ocean routes
+
+- [Dating emancipation in the British Caribbean and Brazil](DATING-EMANCIPATION-IN-THE-BRITISH-CARIBBEAN-AND-BRAZIL.md)

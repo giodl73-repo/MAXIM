@@ -18,7 +18,7 @@ status: in-review
 source_custody: partial
 current_path: religious-studies/16-ZOROASTRIANISM.md
 canonical_path: religious-studies/16-ZOROASTRIANISM.md
-backsource_ids: [proof-backfill:religious-studies:16-zoroastrianism]
+backsource_ids: [proof-backfill:religious-studies:16-zoroastrianism, git-history:religious-studies:16-zoroastrianism]
 concepts: [zoroastrianism]
 root_concepts: [zoroastrianism]
 index_roles: [guide, root-concept]
@@ -62,3 +62,9 @@ See also the [religious studies overview](00-OVERVIEW.md).
 - Begin with the textual layer when making a claim about ancient teaching.
 - Locate a ritual practice within its setting and community.
 - Give dates and places when comparing Iranian, Parsi, and diaspora histories.
+
+See also [Zoroastrian Fire Temples in Iran and India](ZOROASTRIAN-FIRE-TEMPLES-IN-IRAN-AND-INDIA.md).
+
+## Related practices and institutions
+
+- [Zoroastrian calendars across communities](ZOROASTRIAN-CALENDARS-ACROSS-COMMUNITIES.md)

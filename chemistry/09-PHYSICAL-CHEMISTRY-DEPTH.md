@@ -307,3 +307,8 @@ straight back into the partition-function equilibrium calculation above.
 - **Sabatier optimum, not "stronger binding is better."** Too-strong adsorption
   poisons the catalyst by blocking product release; the volcano peak is the whole
   point.
+
+## Composition and phase equilibrium
+
+- [Chemical potential in an ideal binary mixture](CHEMICAL-POTENTIAL-IN-AN-IDEAL-BINARY-MIXTURE.md)
+- [Partial molar volume in a liquid mixture](PARTIAL-MOLAR-VOLUME-IN-A-LIQUID-MIXTURE.md)

@@ -18,7 +18,7 @@ status: in-review
 source_custody: partial
 current_path: religious-studies/21-RELIGIOUS-CALENDARS.md
 canonical_path: religious-studies/21-RELIGIOUS-CALENDARS.md
-backsource_ids: [proof-backfill:religious-studies:21-religious-calendars]
+backsource_ids: [proof-backfill:religious-studies:21-religious-calendars, git-history:religious-studies:21-religious-calendars]
 concepts: [religious, calendars]
 root_concepts: [religious, calendars]
 index_roles: [guide, root-concept]
@@ -60,3 +60,23 @@ See also [Islam](10-ISLAM.md) and [Judaism](11-JUDAISM.md).
 - Identify the calendar rule and the day boundary.
 - Check whether a leap month or sighting affects the answer.
 - Name the community or authority when the observed date is the question.
+
+## Related encyclopedia entries
+
+- [Ethiopian Orthodox Christianity and the Liturgical Year](36-ETHIOPIAN-ORTHODOX-LITURGICAL-YEAR.md)
+
+See also [Determining the Start of Ramadan Across Communities](80-START-OF-RAMADAN.md).
+
+See also [Pilgrimage to Santiago and Devotional Itineraries](102-SANTIAGO-PILGRIMAGE-ITINERARIES.md).
+
+See also [The Lectionary and the Church Year](104-LECTIONARY-CHURCH-YEAR.md).
+
+See also [Liturgical time and remembrance](157-LITURGICAL-TIME-AND-REMEMBRANCE.md).
+
+## Related Religious Studies
+
+- [Intercalation in Religious Calendars](INTERCALATION-IN-RELIGIOUS-CALENDARS.md)
+
+## Related religious practice
+
+- [How movable religious festivals get their dates](HOW-MOVABLE-RELIGIOUS-FESTIVALS-GET-THEIR-DATES.md)

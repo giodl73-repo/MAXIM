@@ -9,11 +9,14 @@ from urllib.parse import unquote, urlsplit
 @cache
 def catalog_routes():
     waves = Path(__file__).resolve().parents[1] / "context/waves"
-    catalogs = [waves / "road-to-4000/DEWEY-ENTRIES.tsv"]
+    # The first 200 additions on the road to 5,000 are in this snapshot.
+    # Only batches 2–5 of that wave have separate delivery ledgers.
+    catalogs = [waves / "road-to-5000/DEWEY-ENTRIES.tsv"]
     catalogs.extend(sorted((waves / "road-to-5000").glob("BATCH-*-DELIVERY.tsv")))
     catalogs.extend(sorted((waves / "road-to-5500").glob("BATCH-*-DELIVERY.tsv")))
     catalogs.extend(sorted((waves / "road-to-6000").glob("BATCH-*-DELIVERY.tsv")))
     catalogs.extend(sorted((waves / "road-to-6500").glob("BATCH-*-DELIVERY.tsv")))
+    catalogs.extend(sorted((waves / "road-to-7000").glob("BATCH-*-DELIVERY.tsv")))
     routes = set()
     for catalog in catalogs:
         with catalog.open(encoding="utf-8-sig", newline="") as handle:

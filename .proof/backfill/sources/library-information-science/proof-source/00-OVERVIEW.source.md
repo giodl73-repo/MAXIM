@@ -270,3 +270,76 @@ He was a mathematician first, and the Five Laws plus faceted classification are 
 small, generative axiom set that predicts modern search-system design with eerie
 accuracy. Reading him is like reading a design doc for a relevance-ranked,
 scalable, multi-axis retrieval system written before the computer existed.
+
+See also [Archival Appraisal and Sampling](18-ARCHIVAL-APPRAISAL-SAMPLING.md).
+
+See also [Books of Hours as Manuscript Objects](19-BOOKS-OF-HOURS-MANUSCRIPTS.md).
+
+See also [Incunabula Copy Censuses](22-INCUNABULA-COPY-CENSUSES.md).
+
+See also [Regional Learned Society Transactions in New Zealand](23-REGIONAL-LEARNED-SOCIETY-TRANSACTIONS.md).
+
+See also [Biographical Directories of Women Scientists](BIOGRAPHICAL-DIRECTORIES-OF-WOMEN-SCIENTISTS.md).
+
+See also [Primary and secondary sources](26-PRIMARY-AND-SECONDARY-SOURCES.md).
+
+See also [Public libraries](27-PUBLIC-LIBRARIES.md).
+
+See also [Knowledge organization](24-KNOWLEDGE-ORGANIZATION.md).
+
+See also [Reference works](28-REFERENCE-WORKS.md).
+
+See also [Academic libraries](29-ACADEMIC-LIBRARIES.md).
+
+See also [Special libraries](SPECIAL-LIBRARIES.md).
+
+See also [Classification schedules](30-CLASSIFICATION-SCHEDULES.md).
+
+See also [National libraries](32-NATIONAL-LIBRARIES.md).
+
+See also [Cataloging in publication](33-CATALOGING-IN-PUBLICATION.md).
+
+See also [Subject headings](35-SUBJECT-HEADINGS.md) and [School libraries](36-SCHOOL-LIBRARIES.md).
+
+See also [Library of Congress Classification](37-LIBRARY-OF-CONGRESS-CLASSIFICATION.md).
+
+## Related articles
+
+- [Evaluating public library collections](EVALUATING-PUBLIC-LIBRARY-COLLECTIONS.md)
+- [The Round Reading Room at the British Museum](../architecture-history/THE-ROUND-READING-ROOM-AT-THE-BRITISH-MUSEUM.md)
+
+## Related cataloging and collection topics
+
+- [Local history collections and selection policy](LOCAL-HISTORY-COLLECTIONS-AND-SELECTION-POLICY.md)
+
+## Related readings
+
+- [Governance Models for Library Consortia](GOVERNANCE-MODELS-FOR-LIBRARY-CONSORTIA.md)
+- [Reciprocal Borrowing Agreements Between Libraries](RECIPROCAL-BORROWING-AGREEMENTS-BETWEEN-LIBRARIES.md)
+- [Shared Print Retention Agreements](SHARED-PRINT-RETENTION-AGREEMENTS.md)
+- [Library Partnerships for Community Oral History Archives](LIBRARY-PARTNERSHIPS-FOR-COMMUNITY-ORAL-HISTORY-ARCHIVES.md)
+- [Joint Licensing in Academic Library Consortia](JOINT-LICENSING-IN-ACADEMIC-LIBRARY-CONSORTIA.md)
+- [Quiet and Collaborative Zones in Library Reading Rooms](QUIET-AND-COLLABORATIVE-ZONES-IN-LIBRARY-READING-ROOMS.md)
+- [Open and Closed Stacks in Research Libraries](OPEN-AND-CLOSED-STACKS-IN-RESEARCH-LIBRARIES.md)
+- [Accessible Circulation Counters at Library Service Points](ACCESSIBLE-CIRCULATION-COUNTERS-AT-LIBRARY-SERVICE-POINTS.md)
+- [Library Collection Moves and Floor Loading](LIBRARY-COLLECTION-MOVES-AND-FLOOR-LOADING.md)
+- [Daylight and Glare in Library Reading Rooms](DAYLIGHT-AND-GLARE-IN-LIBRARY-READING-ROOMS.md)
+- [Staffing a Combined Reference and Circulation Desk](STAFFING-A-COMBINED-REFERENCE-AND-CIRCULATION-DESK.md)
+- [Training Student Employees at a Library Service Point](TRAINING-STUDENT-EMPLOYEES-AT-A-LIBRARY-SERVICE-POINT.md)
+- [Professional Responsibilities at a Library Archives Desk](PROFESSIONAL-RESPONSIBILITIES-AT-A-LIBRARY-ARCHIVES-DESK.md)
+- [Knowledge Transfer for Specialist Library Positions](KNOWLEDGE-TRANSFER-FOR-SPECIALIST-LIBRARY-POSITIONS.md)
+- [Cross-Training for Library Service Coverage](CROSS-TRAINING-FOR-LIBRARY-SERVICE-COVERAGE.md)
+
+## Reading and readers’ services
+
+- [Readers’ advisory conversations and appeal terms](READERS-ADVISORY-CONVERSATIONS-AND-APPEAL-TERMS.md)
+- [Book selection in bilingual reading groups](BOOK-SELECTION-IN-BILINGUAL-READING-GROUPS.md)
+- [Audiobook controls and reading accessibility](AUDIOBOOK-CONTROLS-AND-READING-ACCESSIBILITY.md)
+
+## Reading manuscript evidence
+
+- [Reconstructing manuscript leaves from fragments](RECONSTRUCTING-MANUSCRIPT-LEAVES-FROM-FRAGMENTS.md)
+- [Dating a manuscript from later inscriptions](DATING-A-MANUSCRIPT-FROM-LATER-INSCRIPTIONS.md)
+- [Ownership notes and gaps in manuscript provenance](OWNERSHIP-NOTES-AND-GAPS-IN-MANUSCRIPT-PROVENANCE.md)
+- [Multiple hands in a single manuscript record](MULTIPLE-HANDS-IN-A-SINGLE-MANUSCRIPT-RECORD.md)
+- [Describing manuscript fragments reused as bindings](DESCRIBING-MANUSCRIPT-FRAGMENTS-REUSED-AS-BINDINGS.md)

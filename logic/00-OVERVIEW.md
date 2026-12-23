@@ -288,3 +288,16 @@ See also [Dialogical Approaches to Argument](10-DIALOGICAL-ARGUMENT.md).
 See also [Causal Inference and Counterfactual Dependence](11-CAUSAL-COUNTERFACTUAL-DEPENDENCE.md).
 
 See also [Paraconsistent logic](PARACONSISTENT-LOGIC.md).
+
+## Categorical reasoning
+
+- [How categorical premises support a conclusion](HOW-CATEGORICAL-PREMISES-SUPPORT-A-CONCLUSION.md)
+- [Universal and particular categorical statements](UNIVERSAL-AND-PARTICULAR-CATEGORICAL-STATEMENTS.md)
+- [The middle term in a categorical syllogism](THE-MIDDLE-TERM-IN-A-CATEGORICAL-SYLLOGISM.md)
+- [Figures and moods of categorical syllogisms](FIGURES-AND-MOODS-OF-CATEGORICAL-SYLLOGISMS.md)
+- [Existential import and empty categories](EXISTENTIAL-IMPORT-AND-EMPTY-CATEGORIES.md)
+- [Testing categorical syllogisms with Venn diagrams](TESTING-CATEGORICAL-SYLLOGISMS-WITH-VENN-DIAGRAMS.md)
+- [Distribution of terms in categorical propositions](DISTRIBUTION-OF-TERMS-IN-CATEGORICAL-PROPOSITIONS.md)
+- [Conversion and obversion in categorical logic](CONVERSION-AND-OBVERSION-IN-CATEGORICAL-LOGIC.md)
+- [The fallacy of the undistributed middle](THE-FALLACY-OF-THE-UNDISTRIBUTED-MIDDLE.md)
+- [Syllogistic chains and the sorites form](SYLLOGISTIC-CHAINS-AND-THE-SORITES-FORM.md)

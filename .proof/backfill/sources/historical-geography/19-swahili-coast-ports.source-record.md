@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: .proof/backfill/sources/historical-geography/19-swahili-coast-ports.source-record.md
 canonical_path: .proof/backfill/sources/historical-geography/19-swahili-coast-ports.source-record.md
-backsource_ids: []
+backsource_ids: [git-history:historical-geography:19-swahili-coast-ports]
 concepts: [swahili, coast, ports]
 root_concepts: [swahili, coast]
 index_roles: [source-map]
@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `1` markdown tables, `0` visual/block candidates |
-| Git provenance | pending |
+| Git provenance | `dc77d21d4`, `c22566457`, `6594e39af`, `316cb84fe` |
 
 ## Custody note
 

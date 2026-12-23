@@ -18,7 +18,7 @@ status: in-review
 source_custody: partial
 current_path: literature/27-SERIALIZED-FICTION-PERIODICALS.md
 canonical_path: literature/27-SERIALIZED-FICTION-PERIODICALS.md
-backsource_ids: [proof-backfill:literature:27-serialized-fiction-periodicals]
+backsource_ids: [proof-backfill:literature:27-serialized-fiction-periodicals, git-history:literature:27-serialized-fiction-periodicals]
 concepts: [serialized, fiction, periodicals]
 root_concepts: [serialized, fiction]
 index_roles: [guide, root-concept]
@@ -62,3 +62,7 @@ See also [the novel](04-THE-NOVEL.md).
 - Compare pacing and surrounding material with a collected volume.
 
 See also [Literary Periodization Across Languages](29-LITERARY-PERIODIZATION.md).
+
+## Further reading in MAXIM
+
+- [Bengali Fiction and Literary Periodicals](52-BENGALI-FICTION-LITERARY-PERIODICALS.md)

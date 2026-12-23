@@ -19,3 +19,7 @@ In rabbinic usage, the distinction between Written Torah and Oral Torah places t
 
 - [Jewish Torah reading cycles](JEWISH-TORAH-READING-CYCLES.md)
 - [Jewish biblical interpretation and midrash](JEWISH-BIBLICAL-INTERPRETATION-AND-MIDRASH.md)
+
+## Related readings
+
+- [Titles of the Torah books in Hebrew and Greek editions](TITLES-OF-THE-TORAH-BOOKS-IN-HEBREW-AND-GREEK-EDITIONS.md)

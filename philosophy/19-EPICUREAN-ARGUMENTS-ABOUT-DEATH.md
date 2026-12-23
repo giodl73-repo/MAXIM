@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: philosophy/19-EPICUREAN-ARGUMENTS-ABOUT-DEATH.md
 canonical_path: philosophy/19-EPICUREAN-ARGUMENTS-ABOUT-DEATH.md
-backsource_ids: [proof-backfill:philosophy:19-epicurean-arguments-about-death]
+backsource_ids: [proof-backfill:philosophy:19-epicurean-arguments-about-death, git-history:philosophy:19-epicurean-arguments-about-death]
 concepts: [epicurean, arguments, about, death]
 root_concepts: [epicurean, arguments]
 index_roles: [guide, root-concept]
@@ -55,3 +55,9 @@ See also [Honey and Wormwood in Lucretius](../literature/HONEY-AND-WORMWOOD-IN-L
 ## Related readings in ancient philosophy
 
 - [Epicurean friendship](EPICUREAN-FRIENDSHIP.md)
+
+## Epicurean and Stoic arguments
+
+- [Lucretius and the symmetry of past and future nonexistence](LUCRETIUS-AND-THE-SYMMETRY-OF-PAST-AND-FUTURE-NONEXISTENCE.md)
+- [Sensation and mistaken judgment in Epicurus](SENSATION-AND-MISTAKEN-JUDGMENT-IN-EPICURUS.md)
+- [Thunder and the fear of divine anger in Lucretius](THUNDER-AND-THE-FEAR-OF-DIVINE-ANGER-IN-LUCRETIUS.md)

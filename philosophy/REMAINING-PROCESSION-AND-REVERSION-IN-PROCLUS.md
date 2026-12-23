@@ -13,3 +13,7 @@ Reversion describes the effect’s orientation toward its source. It is the rela
 ## See also
 
 - [43 — Neoplatonism and Procession in Plotinus](43-NEOPLATONISM-PROCESSION.md)
+
+## Ancient skepticism and late Platonism
+
+- [Participation and the unity of a cause in Proclus](PARTICIPATION-AND-THE-UNITY-OF-A-CAUSE-IN-PROCLUS.md)

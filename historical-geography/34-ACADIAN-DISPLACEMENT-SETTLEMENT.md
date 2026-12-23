@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: historical-geography/34-ACADIAN-DISPLACEMENT-SETTLEMENT.md
 canonical_path: historical-geography/34-ACADIAN-DISPLACEMENT-SETTLEMENT.md
-backsource_ids: [proof-backfill:historical-geography:34-acadian-displacement-settlement]
+backsource_ids: [proof-backfill:historical-geography:34-acadian-displacement-settlement, git-history:historical-geography:34-acadian-displacement-settlement]
 concepts: [acadian, displacement, settlement]
 root_concepts: [acadian, displacement]
 index_roles: [guide, root-concept]

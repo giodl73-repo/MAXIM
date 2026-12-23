@@ -23,3 +23,7 @@ Begin with the township, concession, and lot. Locate the parcel in the plan, the
 The grid makes references stable across government records. Earlier Indigenous use, paths, and settlement can extend across the lines that the survey imposed. Historical research pairs patents and plans with other records appropriate to those people and places. The survey remains evidence of an administrative arrangement, with its own date and purpose. [@r35OntarioPatents]
 
 See also [Timber Rafts from the Ottawa River to Québec City](OTTAWA-ST-LAWRENCE-TIMBER-RAFTS.md).
+
+## Comparing township maps across borders
+
+- [Reading a township map against Tazewell County’s changing borders](READING-A-TOWNSHIP-MAP-AGAINST-TAZEWELL-COUNTYS-CHANGING-BORDERS.md)

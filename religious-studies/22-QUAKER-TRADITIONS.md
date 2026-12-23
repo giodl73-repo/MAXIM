@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: religious-studies/22-QUAKER-TRADITIONS.md
 canonical_path: religious-studies/22-QUAKER-TRADITIONS.md
-backsource_ids: [proof-backfill:religious-studies:22-quaker-traditions]
+backsource_ids: [proof-backfill:religious-studies:22-quaker-traditions, git-history:religious-studies:22-quaker-traditions]
 concepts: [quaker, traditions]
 root_concepts: [quaker, traditions]
 index_roles: [guide, root-concept]

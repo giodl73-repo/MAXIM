@@ -18,7 +18,7 @@ status: in-review
 source_custody: partial
 current_path: photography/10-PHOTOGRAPHIC-BOOKS.md
 canonical_path: photography/10-PHOTOGRAPHIC-BOOKS.md
-backsource_ids: [proof-backfill:photography:10-photographic-books]
+backsource_ids: [proof-backfill:photography:10-photographic-books, git-history:photography:10-photographic-books]
 concepts: [photographic, books]
 root_concepts: [photographic, books]
 index_roles: [guide, root-concept]
@@ -62,3 +62,18 @@ See also [the history of photography](09-HISTORY-ARC.md).
 - Compare repeated subjects and differences in scale, reproduction, and captions.
 
 See also [Street Photography and the Public Realm](11-STREET-PHOTOGRAPHY-PUBLIC-REALM.md).
+
+
+## Further reading in MAXIM
+
+- [Photographic Contact Sheets and Editorial Selection](12-CONTACT-SHEETS-EDITORIAL-SELECTION.md)
+
+## Related articles
+
+- [Words and photographs in An American Exodus](WORDS-AND-PHOTOGRAPHS-IN-AN-AMERICAN-EXODUS.md)
+- [Sequencing photographs in The Family of Man](SEQUENCING-PHOTOGRAPHS-IN-THE-FAMILY-OF-MAN.md)
+- [Francis Frith’s photographs in Egypt and Palestine](FRANCIS-FRITHS-PHOTOGRAPHS-IN-EGYPT-AND-PALESTINE.md)
+
+## Landscape, still life and photographic essays
+
+- [One city block in Dave Anderson’s New Orleans photo essay](ONE-CITY-BLOCK-IN-DAVE-ANDERSONS-NEW-ORLEANS-PHOTO-ESSAY.md)

@@ -425,3 +425,24 @@ natural contexts; strict grammar allows es. Don't overthink it.
   Long vowel + ß: Straße, groß, Maß
   ß is only lowercase; uppercase = SS.
   Austria/Switzerland: ss used everywhere instead.
+
+See also [German as an international language](GERMAN-AS-AN-INTERNATIONAL-LANGUAGE.md).
+
+See also [The High German consonant shift](HIGH-GERMAN-CONSONANT-SHIFT.md).
+
+## German grammar and usage articles
+
+- [German subordinate clause word order](GERMAN-SUBORDINATE-CLAUSE-WORD-ORDER.md)
+- [German modal particles](GERMAN-MODAL-PARTICLES.md)
+- [Separable verbs in German](SEPARABLE-VERBS-IN-GERMAN.md)
+- [German adjective endings](GERMAN-ADJECTIVE-ENDINGS.md)
+- [The German passive](THE-GERMAN-PASSIVE.md)
+- [German two-way prepositions](GERMAN-TWO-WAY-PREPOSITIONS.md)
+- [German sentence brackets](GERMAN-SENTENCE-BRACKETS.md)
+- [German compound nouns and linking elements](GERMAN-COMPOUND-NOUNS-AND-LINKING-ELEMENTS.md)
+- [German indirect speech and the subjunctive](GERMAN-INDIRECT-SPEECH-AND-THE-SUBJUNCTIVE.md)
+- [German pronouns of address](GERMAN-PRONOUNS-OF-ADDRESS.md)
+
+## Word histories
+
+Follow [French loans in court vocabulary](FRENCH-LOANS-IN-MIDDLE-HIGH-GERMAN-COURT-VOCABULARY.md), [Latin roots in school vocabulary](THE-LATIN-ANCESTRY-OF-GERMAN-SCHOOL-VOCABULARY.md), and [English loans in popular music](ENGLISH-LOANS-IN-POSTWAR-GERMAN-POPULAR-MUSIC-VOCABULARY.md). For two more examples, see [the ancestry of Zitrone](LATIN-CITRUS-NAMES-AND-THEIR-DESCENDANTS-IN-GERMAN.md) and [place names ending in -heim and -hausen](THE-PLACE-NAME-ENDINGS-HEIM-AND-HAUSEN.md).

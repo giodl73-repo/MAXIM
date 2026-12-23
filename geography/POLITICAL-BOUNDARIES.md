@@ -14,3 +14,7 @@ The International Boundary Commission describes how the United States and Canada
 
 - [Geography](00-OVERVIEW.md)
 - [Boundary demarcation in the Gran Chaco](../historical-geography/BOUNDARY-DEMARCATION-IN-THE-GRAN-CHACO.md)
+
+## African landscapes and regional connections
+
+- [Crossing the Congo between Kinshasa and Brazzaville](CROSSING-THE-CONGO-BETWEEN-KINSHASA-AND-BRAZZAVILLE.md)

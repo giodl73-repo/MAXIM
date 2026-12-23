@@ -18,7 +18,7 @@ status: in-review
 source_custody: partial
 current_path: literature/23-READING-THE-POPOL-VUH.md
 canonical_path: literature/23-READING-THE-POPOL-VUH.md
-backsource_ids: [proof-backfill:literature:23-reading-the-popol-vuh]
+backsource_ids: [proof-backfill:literature:23-reading-the-popol-vuh, git-history:literature:23-reading-the-popol-vuh]
 concepts: [reading, the, popol, vuh]
 root_concepts: [reading, the]
 index_roles: [guide, root-concept]
@@ -60,3 +60,7 @@ See also [epic and lyric](02-EPIC-AND-LYRIC.md).
 - Identify the episode and what comes before it.
 - Mark the repetition and the change that gives it significance.
 - Record whether an observation comes from the K’iche’ text, a manuscript rendering, or a modern translation.
+
+## Related language reference articles
+
+- [Humberto Ak’abal’s Paradise in three languages](HUMBERTO-AKABALS-PARADISE-IN-THREE-LANGUAGES.md)

@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: .proof/backfill/sources/photography/11-street-photography-public-realm.source-record.md
 canonical_path: .proof/backfill/sources/photography/11-street-photography-public-realm.source-record.md
-backsource_ids: []
+backsource_ids: [git-history:photography:11-street-photography-public-realm]
 concepts: [street, photography, public, realm]
 root_concepts: [street, photography]
 index_roles: [source-map]
@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `1` markdown tables, `0` visual/block candidates |
-| Git provenance | pending |
+| Git provenance | `219268fb0`, `adb6a448e`, `316cb84fe` |
 
 ## Custody note
 

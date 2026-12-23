@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: historical-geography/27-GREAT-LAKES-KINGDOMS.md
 canonical_path: historical-geography/27-GREAT-LAKES-KINGDOMS.md
-backsource_ids: [proof-backfill:historical-geography:27-great-lakes-kingdoms]
+backsource_ids: [proof-backfill:historical-geography:27-great-lakes-kingdoms, git-history:historical-geography:27-great-lakes-kingdoms]
 concepts: [great, lakes, kingdoms]
 root_concepts: [great, lakes]
 index_roles: [guide, root-concept]

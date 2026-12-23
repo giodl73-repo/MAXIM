@@ -279,3 +279,7 @@ TIMING:          All must coincide — generation + migration +
 ## Related field evidence and processes
 
 - [Cross-bedding and paleocurrent directions](CROSS-BEDDING-AND-PALEOCURRENT-DIRECTIONS.md)
+
+## Interpreting textures in a rock sample
+
+- [Sorting and rounding in clastic sediments](SORTING-AND-ROUNDING-IN-CLASTIC-SEDIMENTS.md)

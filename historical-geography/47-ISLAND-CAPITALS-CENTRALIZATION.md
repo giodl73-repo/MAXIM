@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: historical-geography/47-ISLAND-CAPITALS-CENTRALIZATION.md
 canonical_path: historical-geography/47-ISLAND-CAPITALS-CENTRALIZATION.md
-backsource_ids: [proof-backfill:historical-geography:47-island-capitals-centralization]
+backsource_ids: [proof-backfill:historical-geography:47-island-capitals-centralization, git-history:historical-geography:47-island-capitals-centralization]
 concepts: [island, capitals, centralization]
 root_concepts: [island, capitals]
 index_roles: [guide, root-concept]

@@ -263,3 +263,8 @@ Preserved retrograde minerals (e.g., chlorite replacing garnet) record the cooli
 ## Related field evidence and processes
 
 - [Fold geometry in outcrop](FOLD-GEOMETRY-IN-OUTCROP.md)
+
+## Interpreting textures in a rock sample
+
+- [Distinguishing metamorphic facies in a basaltic rock](DISTINGUISHING-METAMORPHIC-FACIES-IN-A-BASALTIC-ROCK.md)
+- [A plagioclase reaction rim around kyanite in Nevada](A-PLAGIOCLASE-REACTION-RIM-AROUND-KYANITE-IN-NEVADA.md)

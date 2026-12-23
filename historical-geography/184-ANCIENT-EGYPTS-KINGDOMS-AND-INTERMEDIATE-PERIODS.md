@@ -25,3 +25,9 @@ A period boundary summarizes changes that could unfold over several reigns. Duri
 ## Related reading
 
 - [Nile flood basins and Egyptian settlement patterns](NILE-FLOOD-BASINS-AND-EGYPTIAN-SETTLEMENT-PATTERNS.md)
+
+## Royal centers and provincial government in Egypt
+
+- [The accession of the child king Pepi II](THE-ACCESSION-OF-THE-CHILD-KING-PEPI-II.md)
+- [Thebes and Heracleopolis in Egypt’s First Intermediate Period](THEBES-AND-HERACLEOPOLIS-IN-EGYPTS-FIRST-INTERMEDIATE-PERIOD.md)
+- [Pi-Ramesse and the movement of monuments to Tanis](PI-RAMESSE-AND-THE-MOVEMENT-OF-MONUMENTS-TO-TANIS.md)

@@ -9,6 +9,13 @@ status: in-review
 source_custody: partial
 current_path: world-languages/42-AMHARIC-ETHIOPIC-SYLLABARY.md
 canonical_path: world-languages/42-AMHARIC-ETHIOPIC-SYLLABARY.md
+backsource_ids: [proof-backfill:world-languages:42-amharic-ethiopic-syllabary, git-history:world-languages:42-amharic-ethiopic-syllabary]
+concepts: [amharic, ethiopic, syllabary]
+root_concepts: [amharic, ethiopic]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
 ---
 # 42 — Amharic and the Ethiopic Syllabary
 
@@ -44,3 +51,9 @@ A change in spoken Amharic can leave more than one traditional consonant family 
 - [Amazigh Language Standardization and Tifinagh](39-AMAZIGH-STANDARDIZATION-TIFINAGH.md) gives another example of the relationship between a script and a digital character set.
 
 See also [Amharic in Addis Zemen](AMHARIC-IN-ADDIS-ZEMEN.md).
+
+
+## Related language structure
+
+- [Amharic relative clauses](AMHARIC-RELATIVE-CLAUSES.md)
+- [Ge’ez verbal stems](GE-EZ-VERBAL-STEMS.md)

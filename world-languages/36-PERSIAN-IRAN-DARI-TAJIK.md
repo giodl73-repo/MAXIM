@@ -9,6 +9,13 @@ status: in-review
 source_custody: partial
 current_path: world-languages/36-PERSIAN-IRAN-DARI-TAJIK.md
 canonical_path: world-languages/36-PERSIAN-IRAN-DARI-TAJIK.md
+backsource_ids: [proof-backfill:world-languages:36-persian-iran-dari-tajik, git-history:world-languages:36-persian-iran-dari-tajik]
+concepts: [persian, iran, dari, tajik]
+root_concepts: [persian, iran]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
 ---
 # 36 — Persian Varieties in Iran Afghanistan and Tajikistan
 
@@ -38,3 +45,8 @@ A transliteration makes texts in different scripts easier to compare. To interpr
 See also [Kurdish literary standards and script variation](35-KURDISH-LITERARY-STANDARDS-SCRIPT-VARIATION.md).
 
 [Pashto dialects and writing conventions](37-PASHTO-DIALECTS-WRITING-CONVENTIONS.md) compares how the same written character is pronounced in different regions.
+
+
+## Related language structure
+
+- [Persian ezafe in adjective phrases](PERSIAN-EZAFE-IN-ADJECTIVE-PHRASES.md)

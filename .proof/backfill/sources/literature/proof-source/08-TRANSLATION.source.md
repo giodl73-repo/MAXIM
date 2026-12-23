@@ -512,3 +512,7 @@ Human translation involves understanding and interpretation — what does this t
 See also [Eastern European Literary Translation Networks](26-EASTERN-EUROPEAN-TRANSLATION-NETWORKS.md).
 
 See also [Translation and the Reception of Poetry](31-TRANSLATION-RECEPTION-POETRY.md).
+
+## Related Public Life Entry
+
+- [Public Funding for Literary Translation](PUBLIC-FUNDING-FOR-LITERARY-TRANSLATION.md)

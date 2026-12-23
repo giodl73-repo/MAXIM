@@ -18,7 +18,7 @@ status: in-review
 source_custody: partial
 current_path: historical-geography/35-BORDER-RIVER-COMMUNITIES.md
 canonical_path: historical-geography/35-BORDER-RIVER-COMMUNITIES.md
-backsource_ids: [proof-backfill:historical-geography:35-border-river-communities]
+backsource_ids: [proof-backfill:historical-geography:35-border-river-communities, git-history:historical-geography:35-border-river-communities]
 concepts: [border, river, communities]
 root_concepts: [border, river]
 index_roles: [guide, root-concept]
@@ -64,3 +64,5 @@ See also [historical geography of divided cities](29-HISTORICAL-GEOGRAPHY-DIVIDE
 See also [Rivers and Borders in Mainland Southeast Asia](40-RIVERS-BORDERS-MAINLAND-SOUTHEAST-ASIA.md).
 
 See also [Historic Rail Corridors and Settlement](44-HISTORIC-RAIL-CORRIDORS.md).
+
+See also [Border cities](BORDER-CITIES.md).

@@ -269,3 +269,15 @@ TETRAPODA (4-limbed descendants of Sarcopterygii):
 **Nematodes are massively undescribed**: ~25,000 species described but estimated >1 million exist. A teaspoon of good agricultural soil contains ~1 million nematodes. The most abundant animal on Earth by individual count is probably a nematode, not an insect.
 
 **Sponges are animals**: Porifera (sponges) lack true tissues and muscles, have no nervous system, and are sessile as adults. Yet they are animals — multicellular, heterotrophic, no cell walls, with a blastula stage in development. They represent the most divergent animal body plan.
+
+See also [Fish Otoliths and Age Interpretation](10-FISH-OTOLITHS-AND-AGE-INTERPRETATION.md).
+
+See also [Bird Molt and Plumage Sequence](BIRD-MOLT-AND-PLUMAGE-SEQUENCE.md).
+
+See also [Mammalian Dentition and Diet](MAMMALIAN-DENTITION-AND-DIET.md).
+
+See also [Sampling animal behavior](SAMPLING-ANIMAL-BEHAVIOR.md).
+
+## Mammalian development and anatomy
+
+- [The tail membrane in bats](THE-TAIL-MEMBRANE-IN-BATS.md)

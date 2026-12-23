@@ -709,3 +709,7 @@ OGL CRISIS (2023):
 See also [Playtesting a board game](PLAYTESTING-A-BOARD-GAME.md).
 
 See also [Chance and skill in backgammon](CHANCE-AND-SKILL-IN-BACKGAMMON.md).
+
+## Party games and word puzzles
+
+- [Hidden information in One Night Ultimate Werewolf](HIDDEN-INFORMATION-IN-ONE-NIGHT-ULTIMATE-WEREWOLF.md)

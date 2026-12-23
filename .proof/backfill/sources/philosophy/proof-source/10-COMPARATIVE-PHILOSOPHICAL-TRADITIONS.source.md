@@ -18,7 +18,7 @@ status: in-review
 source_custody: partial
 current_path: philosophy/10-COMPARATIVE-PHILOSOPHICAL-TRADITIONS.md
 canonical_path: philosophy/10-COMPARATIVE-PHILOSOPHICAL-TRADITIONS.md
-backsource_ids: [proof-backfill:philosophy:10-comparative-philosophical-traditions]
+backsource_ids: [proof-backfill:philosophy:10-comparative-philosophical-traditions, git-history:philosophy:10-comparative-philosophical-traditions]
 concepts: [comparative, philosophical, traditions]
 root_concepts: [comparative, philosophical]
 index_roles: [guide, root-concept]
@@ -122,3 +122,26 @@ historical context.
 | Nyaya testimony | What makes the speaker competent and the report intelligible? |
 | Mohist inclusive concern | Who entered the assessment of benefits and harms? |
 | Avicenna’s suspended person | What does the person take themselves to know, and what follows about the soul? |
+
+## Related encyclopedia entries
+
+- [Nāgārjuna on Dependence and Emptiness](23-NAGARJUNA-DEPENDENCE-EMPTINESS.md)
+- [Zhuangzi on Perspective and Skill](24-ZHUANGZI-PERSPECTIVE-AND-SKILL.md)
+- [Xunzi on Ritual and Human Nature](25-XUNZI-RITUAL-HUMAN-NATURE.md)
+
+## Further reading in MAXIM
+
+- [Akan Accounts of Personhood and Community](27-AKAN-PERSONHOOD-AND-COMMUNITY.md)
+
+See also [Nyāya Accounts of Inference](41-NYAYA-INFERENCE.md).
+
+See also [Neoplatonism and Procession in Plotinus](43-NEOPLATONISM-PROCESSION.md).
+
+See also [Scottish Common-Sense Philosophy](49-SCOTTISH-COMMON-SENSE-PHILOSOPHY.md).
+
+See also [Mīmāṃsā Theories of Linguistic Authority](52-MIMAMSA-LINGUISTIC-AUTHORITY.md).
+
+## Related philosophical traditions
+
+- [Recollection and the geometry lesson in Plato’s Meno](RECOLLECTION-AND-THE-GEOMETRY-LESSON-IN-PLATOS-MENO.md)
+- [Middle Platonism and Alcinous’s Handbook](MIDDLE-PLATONISM-AND-ALCINOUSS-HANDBOOK.md)

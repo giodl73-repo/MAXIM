@@ -338,3 +338,7 @@ CONSEQUENCES:
 **GPS guidance ≠ autonomous farming** — Most "autosteer" tractors still require a human to manage headland turns, monitor for obstacles, and make agronomic decisions. True autonomy (no human in/near cab) was only commercially launched in 2022 (John Deere) and requires extensive pre-mapping.
 
 **The combine "wastes" much of the crop** — A combine harvests grain but leaves behind ~50–70% of plant biomass as straw and chaff. In developing countries, straw is valuable (feed, fuel, thatching, paper). In industrial farming, straw is often burned (pollution problem) or incorporated. Managing harvest residue is a significant agronomic challenge.
+
+## Insects as sources of materials and pollination
+
+- [Sericulture schools and the Tomioka silk industry](SERICULTURE-SCHOOLS-AND-THE-TOMIOKA-SILK-INDUSTRY.md)

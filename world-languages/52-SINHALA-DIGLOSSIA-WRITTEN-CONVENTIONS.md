@@ -9,6 +9,13 @@ status: in-review
 source_custody: partial
 current_path: world-languages/52-SINHALA-DIGLOSSIA-WRITTEN-CONVENTIONS.md
 canonical_path: world-languages/52-SINHALA-DIGLOSSIA-WRITTEN-CONVENTIONS.md
+backsource_ids: [proof-backfill:world-languages:52-sinhala-diglossia-written-conventions, git-history:world-languages:52-sinhala-diglossia-written-conventions]
+concepts: [sinhala, diglossia, written, conventions]
+root_concepts: [sinhala, diglossia]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
 ---
 # 52 — Sinhala Diglossia and Written Conventions
 
@@ -38,3 +45,8 @@ When reading a story, record who is speaking before assigning a register to the 
 
 - [Tamil Diglossia Across Speech and Print](48-TAMIL-DIGLOSSIA-SPEECH-PRINT.md)
 - [Sinhala Chronicle and Narrative Traditions](../literature/54-SINHALA-CHRONICLE-NARRATIVE-TRADITIONS.md)
+
+
+## Related language structure
+
+- [Verb agreement in literary and spoken Sinhala](VERB-AGREEMENT-IN-LITERARY-AND-SPOKEN-SINHALA.md)

@@ -9,6 +9,13 @@ status: in-review
 source_custody: partial
 current_path: religious-studies/77-GREEK-TORAH-LETTER-OF-ARISTEAS.md
 canonical_path: religious-studies/77-GREEK-TORAH-LETTER-OF-ARISTEAS.md
+backsource_ids: [proof-backfill:religious-studies:77-greek-torah-letter-of-aristeas, git-history:religious-studies:77-greek-torah-letter-of-aristeas]
+concepts: [greek, torah, letter, of, aristeas]
+root_concepts: [greek, torah]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
 ---
 # 77 — The Greek Torah and the Letter of Aristeas
 
@@ -27,3 +34,8 @@ A reader can use the Letter to study how an ancient Jewish writer represented th
 See also [study and transmission of religious texts](24-RELIGIOUS-TEXTS-TRANSMISSION.md) and [Judaism](11-JUDAISM.md).
 
 See also [Psalm Numbering in the Septuagint](134-PSALM-NUMBERING-IN-THE-SEPTUAGINT.md).
+
+## Related readings
+
+- [Reading the arrangement of a Septuagint edition](READING-THE-ARRANGEMENT-OF-A-SEPTUAGINT-EDITION.md)
+- [Advice to the king at the Letter of Aristeas banquets](ADVICE-TO-THE-KING-AT-THE-LETTER-OF-ARISTEAS-BANQUETS.md)

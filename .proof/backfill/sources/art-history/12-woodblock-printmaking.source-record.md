@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: .proof/backfill/sources/art-history/12-woodblock-printmaking.source-record.md
 canonical_path: .proof/backfill/sources/art-history/12-woodblock-printmaking.source-record.md
-backsource_ids: []
+backsource_ids: [git-history:art-history:12-woodblock-printmaking]
 concepts: [woodblock, printmaking]
 root_concepts: [woodblock, printmaking]
 index_roles: [source-map]
@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `1` markdown tables, `0` visual/block candidates |
-| Git provenance | pending |
+| Git provenance | `219268fb0`, `d214b9929`, `d9f631c15`, `316cb84fe` |
 
 ## Custody note
 

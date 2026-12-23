@@ -18,7 +18,7 @@ status: in-review
 source_custody: partial
 current_path: religious-studies/10-ISLAM.md
 canonical_path: religious-studies/10-ISLAM.md
-backsource_ids: [proof-backfill:religious-studies:10-islam]
+backsource_ids: [proof-backfill:religious-studies:10-islam, git-history:religious-studies:10-islam]
 concepts: [islam]
 root_concepts: [islam]
 index_roles: [guide, root-concept]
@@ -93,3 +93,37 @@ Other Indonesian regions had their own organizations and histories.
 See also [Sufism and Devotional Orders](18-SUFISM-DEVOTIONAL-ORDERS.md).
 
 See also [Study and Transmission of Religious Texts](24-RELIGIOUS-TEXTS-TRANSMISSION.md).
+
+## Further reading in MAXIM
+
+- [Sunni Schools of Jurisprudence and Teaching Lineages](45-SUNNI-JURISPRUDENCE-TEACHING-LINEAGES.md)
+- [Twelver Shi‘i Authority and the Hawza](46-TWELVER-SHII-AUTHORITY-HAWZA.md)
+- [Ismaili Traditions and Community Institutions](47-ISMAILI-TRADITIONS-COMMUNITY-INSTITUTIONS.md)
+- [Ibadi Traditions in Oman and North Africa](48-IBADI-TRADITIONS-OMAN-NORTH-AFRICA.md)
+- [Mosque Sermons and Congregational Authority](50-MOSQUE-SERMONS-CONGREGATIONAL-AUTHORITY.md)
+
+- [Qur’anic Commentary as a Literary and Teaching Practice](51-QURANIC-COMMENTARY-TEACHING.md)
+
+- [Hadith Collections and Transmission Chains](52-HADITH-COLLECTIONS-TRANSMISSION.md)
+
+See also [The Hajj and Official Pilgrim Infrastructures](97-HAJJ-PILGRIM-INFRASTRUCTURES.md).
+
+See also [Islamic Charitable Giving and Zakat Administration](108-ZAKAT-ADMINISTRATION.md).
+
+See also [Friday Prayer and Congregational Time in Islam](119-FRIDAY-PRAYER-CONGREGATIONAL-TIME.md).
+
+See also [Islamic Lunar Sighting and Calendar Calculation](130-ISLAMIC-CALENDAR-LUNAR-SIGHTING.md).
+
+See also [Schools of Islamic jurisprudence](SCHOOLS-OF-ISLAMIC-JURISPRUDENCE.md).
+
+See also [Sunni Islam](SUNNI-ISLAM.md).
+
+See also [The Qur’an](THE-QURAN.md).
+
+See also [Islamic theology](ISLAMIC-THEOLOGY.md).
+
+## Related Islamic practices and institutions
+
+- [Islamic burial and funeral prayer](ISLAMIC-BURIAL-AND-FUNERAL-PRAYER.md)
+- [Islamic religious education in neighborhood schools](ISLAMIC-RELIGIOUS-EDUCATION-IN-NEIGHBORHOOD-SCHOOLS.md)
+- [Islamic marriage contracts and local practice](ISLAMIC-MARRIAGE-CONTRACTS-AND-LOCAL-PRACTICE.md)

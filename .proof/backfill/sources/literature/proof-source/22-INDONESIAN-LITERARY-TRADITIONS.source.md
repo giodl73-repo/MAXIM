@@ -18,7 +18,7 @@ status: in-review
 source_custody: partial
 current_path: literature/22-INDONESIAN-LITERARY-TRADITIONS.md
 canonical_path: literature/22-INDONESIAN-LITERARY-TRADITIONS.md
-backsource_ids: [proof-backfill:literature:22-indonesian-literary-traditions]
+backsource_ids: [proof-backfill:literature:22-indonesian-literary-traditions, git-history:literature:22-indonesian-literary-traditions]
 concepts: [indonesian, literary, traditions]
 root_concepts: [indonesian, literary]
 index_roles: [guide, root-concept]
@@ -59,3 +59,11 @@ See also [world literature](06-WORLD-LITERATURE.md).
 - Identify the work's language, genre, and available edition.
 - Ask what institution governs each character's options.
 - Follow the work's circulation as a separate historical question.
+
+See also [Indonesian fiction after independence](INDONESIAN-FICTION-AFTER-INDEPENDENCE.md).
+
+See also [Household space in Pramoedya’s This Earth of Mankind](HOUSEHOLD-SPACE-IN-THIS-EARTH-OF-MANKIND.md).
+
+## Related Literary Traditions
+
+- [Balai Pustaka in Indonesian Literature](BALAI-PUSTAKA-IN-INDONESIAN-LITERATURE.md)

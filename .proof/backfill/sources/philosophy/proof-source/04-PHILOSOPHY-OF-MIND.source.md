@@ -467,3 +467,8 @@ unexplained.                     the model is doing" in the
 **Mary's Room argument can be accepted without rejecting physicalism:** Several physicalist responses (ability hypothesis, phenomenal concepts strategy) accept that Mary learns something new without conceding she learned a non-physical fact. The question is whether the "new learning" constitutes new propositional knowledge or just a new ability/cognitive mode of accessing the same physical fact.
 
 **Extended mind ≠ saying you and your phone are the same thing:** The claim is specifically about cognitive processes and their boundaries. It says that some cognitive processes (storing memories, navigating space) can partially occur in the environment. This is a claim about the functional/cognitive boundary, not about physical or personal identity.
+
+## Related readings in modern philosophy
+
+- [Locke on personal identity](LOCKE-ON-PERSONAL-IDENTITY.md)
+- [Hume on personal identity](HUME-ON-PERSONAL-IDENTITY.md)

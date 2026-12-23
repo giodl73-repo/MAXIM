@@ -16,3 +16,12 @@ A table of contents can differ in order, in how books are counted, and in which 
 ## Related New Testament studies
 
 - [Daniel’s beasts and the sea beast in Revelation](DANIELS-BEASTS-AND-THE-SEA-BEAST-IN-REVELATION.md)
+
+## Related readings
+
+- [Samuel and Kings in Hebrew and Greek editions](SAMUEL-AND-KINGS-IN-HEBREW-AND-GREEK-EDITIONS.md)
+- [The sequence of judgment oracles in Amos](THE-SEQUENCE-OF-JUDGMENT-ORACLES-IN-AMOS.md)
+- [The linen belt in Jeremiah’s sign act](THE-LINEN-BELT-IN-JEREMIAH-S-SIGN-ACT.md)
+- [Historical headings in the Book of Hosea](HISTORICAL-HEADINGS-IN-THE-BOOK-OF-HOSEA.md)
+- [The valley of dry bones in Ezekiel’s restoration sequence](THE-VALLEY-OF-DRY-BONES-IN-EZEKIEL-S-RESTORATION-SEQUENCE.md)
+- [The city as an audience in the Book of Jonah](THE-CITY-AS-AN-AUDIENCE-IN-THE-BOOK-OF-JONAH.md)

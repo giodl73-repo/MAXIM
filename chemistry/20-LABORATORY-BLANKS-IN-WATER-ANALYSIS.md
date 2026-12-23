@@ -1,3 +1,22 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:chemistry:laboratory-blanks-in-water-analysis
+kind: guide
+module: chemistry
+section: chemistry
+title: Laboratory Blanks in Water Analysis
+status: source-custody
+source_custody: partial
+current_path: chemistry/20-LABORATORY-BLANKS-IN-WATER-ANALYSIS.md
+canonical_path: chemistry/20-LABORATORY-BLANKS-IN-WATER-ANALYSIS.md
+backsource_ids: [proof-backfill:chemistry:20-laboratory-blanks-in-water-analysis, git-history:chemistry:20-laboratory-blanks-in-water-analysis]
+concepts: [laboratory, blanks, in, water, analysis]
+root_concepts: [laboratory, blanks]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
+---
 # Laboratory Blanks in Water Analysis
 
 A laboratory blank is a control sample used to find out whether chemicals are introduced during analysis. A method blank starts with a clean material, often reagent water, and accompanies a batch through the relevant laboratory preparation and measurement. A target compound detected in the blank may have come from reagents, vessels, preparation equipment or the instrument. [@r52EpaLabQC]
@@ -14,3 +33,7 @@ Suppose a laboratory finds a trace metal in a river sample and in the method bla
 
 - [Analytical and Quantitative Chemistry](04-ANALYTICAL-QUANTITATIVE.md)
 - [Detection Limits in Environmental Monitoring](21-DETECTION-LIMITS-IN-ENVIRONMENTAL-MONITORING.md)
+
+## Interpreting analytical measurements
+
+- [Blank subtraction and the calibration intercept](BLANK-SUBTRACTION-AND-THE-CALIBRATION-INTERCEPT.md)

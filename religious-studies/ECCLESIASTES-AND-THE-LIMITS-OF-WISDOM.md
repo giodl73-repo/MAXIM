@@ -11,3 +11,7 @@ Both passages also commend enjoyment amid ordinary activity. The advice follows 
 ## See also
 
 - [Religious Studies](00-OVERVIEW.md)
+
+## Related readings
+
+- [The narrative frame of Ecclesiastes](THE-NARRATIVE-FRAME-OF-ECCLESIASTES.md)

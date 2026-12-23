@@ -92,7 +92,8 @@ class BibliographyTree(Treeprocessor):
                 prefix = ", ".join(filter(None, authors))
                 if year:
                     prefix = f"{prefix} ({year[0]})".strip()
-                entry.text = f"{prefix}. " if prefix else ""
+                if prefix:
+                    entry.text = prefix + (" " if prefix.endswith(".") else ". ")
                 title = ET.SubElement(entry, "a", {"href": record["URL"]}) if "URL" in record else ET.SubElement(entry, "cite")
                 title.text = record["title"]
                 if record.get("container-title"):
@@ -112,12 +113,15 @@ class BibliographyTree(Treeprocessor):
 
 
 class CitationExtension(Extension):
-    def __init__(self, **kwargs):
+    def __init__(self, *, preload=False, **kwargs):
         self.config = {"bibliography": ["", "Path to a CSL JSON bibliography"]}
         super().__init__(**kwargs)
+        self._records = load_bibliography(self.getConfig("bibliography")) if preload else None
 
     def extendMarkdown(self, md):
-        bibliography = load_bibliography(self.getConfig("bibliography"))
+        bibliography = self._records
+        if bibliography is None:
+            bibliography = load_bibliography(self.getConfig("bibliography"))
         md.inlinePatterns.register(CitationInline(CITATION, md), "mdkit-citation", 115)
         # Run after inline and attribute processing and before the table of contents.
         md.treeprocessors.register(BibliographyTree(md, bibliography), "mdkit-bibliography", 7)

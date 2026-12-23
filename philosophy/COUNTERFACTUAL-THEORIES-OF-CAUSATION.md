@@ -13,3 +13,7 @@ One response, developed by David Lewis, traces intermediate events. The signal i
 ## See also
 
 - [Philosophy of causation](13-PHILOSOPHY-OF-CAUSATION.md)
+
+## Choosing and testing causal explanations
+
+- [Symmetric overdetermination in causal explanation](SYMMETRIC-OVERDETERMINATION-IN-CAUSAL-EXPLANATION.md)

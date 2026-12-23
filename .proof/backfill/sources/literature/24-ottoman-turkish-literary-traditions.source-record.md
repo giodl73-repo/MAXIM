@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: .proof/backfill/sources/literature/24-ottoman-turkish-literary-traditions.source-record.md
 canonical_path: .proof/backfill/sources/literature/24-ottoman-turkish-literary-traditions.source-record.md
-backsource_ids: []
+backsource_ids: [git-history:literature:24-ottoman-turkish-literary-traditions]
 concepts: [ottoman, turkish, literary, traditions]
 root_concepts: [ottoman, turkish]
 index_roles: [source-map]
@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `1` markdown tables, `0` visual/block candidates |
-| Git provenance | pending |
+| Git provenance | `219268fb0`, `1231d111b`, `316cb84fe` |
 
 ## Custody note
 
