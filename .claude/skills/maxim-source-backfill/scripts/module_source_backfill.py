@@ -106,6 +106,14 @@ def bracket_list(values: list[str]) -> str:
     return "[" + ", ".join(values) + "]"
 
 
+def numbered_guides(module_dir: Path) -> list[Path]:
+    """Include numbers above 99 and exclude unnumbered names like ON-…."""
+    return sorted(
+        path for path in module_dir.glob("[0-9][0-9]*-*.md")
+        if re.match(r"^[0-9]{2,}-", path.name) and path.is_file()
+    )
+
+
 def guide_slug(path: Path, title: str) -> str:
     name = re.sub(r"^\d{2,}-", "", path.stem)
     if name:
@@ -336,11 +344,7 @@ def main() -> None:
     registry_path = Path(".fletch") / "registries" / f"maxim-{module_id}-source-corpus.json"
 
     guides: list[dict[str, str]] = []
-    # Larger modules have guides past 99. A two-letter word followed by a
-    # hyphen also fits the old glob, but has no numbered source identity.
-    for path in sorted(module_dir.glob("[0-9][0-9]*-*.md")):
-        if not re.match(r"^\d{2,}-", path.name):
-            continue
+    for path in numbered_guides(module_dir):
         hashes = git_hashes(path.as_posix())
         fields = ensure_frontmatter(path, module_id, section, has_history=bool(hashes))
         slug = fields["id"].replace(f"maxim:{module_id}:", "")
