@@ -409,3 +409,10 @@ PUMP-AND-TREAT LIMITATIONS:
 **Pumping one well affects neighboring wells**: Because drawdown cones overlap. Pumping two wells close together → each well "sees" the other's drawdown → more total drawdown than one well alone. This is the multiple-well interference problem — superposition of Theis solutions gives total drawdown from multiple wells.
 
 **"Fossil water" is not renewable on human timescales**: Deep confined aquifers (Ogallala, Arabian, Nubian) were recharged during wetter past climates (Pleistocene). Modern recharge is negligible. Pumping them is mining a finite resource. Ogallala Aquifer: average depletion 1–3 m/yr in some areas; natural recharge ~6 mm/yr. Net balance: massively unsustainable.
+
+## Related Hydrology Entries
+
+- [Baseflow and Dry-Season Streamflow](11-BASEFLOW-AND-DRY-SEASON-STREAMFLOW.md)
+- [Groundwater Recharge Estimation](12-GROUNDWATER-RECHARGE-ESTIMATION.md)
+- [Groundwater Age and Residence Time](14-GROUNDWATER-AGE-AND-RESIDENCE-TIME.md)
+- [Salinity in Coastal Aquifers](15-SALINITY-IN-COASTAL-AQUIFERS.md)

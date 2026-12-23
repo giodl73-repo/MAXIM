@@ -18,7 +18,7 @@ status: "in-review"
 source_custody: "partial"
 current_path: "public-administration/00-OVERVIEW.md"
 canonical_path: "public-administration/00-OVERVIEW.md"
-backsource_ids: [proof-backfill:public-administration:00-overview]
+backsource_ids: [proof-backfill:public-administration:00-overview, git-history:public-administration:00-overview]
 concepts: ["public-budgeting", "procurement", "performance-audit"]
 root_concepts: ["public-budgeting", "procurement", "performance-audit"]
 index_roles: [guide, root-concept]
@@ -105,3 +105,49 @@ See also [Public Libraries as Civic Institutions](05-PUBLIC-LIBRARY-INSTITUTIONS
 See also [Civil Service Recruitment and Merit Systems](06-CIVIL-SERVICE-MERIT.md).
 
 See also [Public Utilities and Tariff Setting](07-PUBLIC-UTILITY-TARIFFS.md).
+
+See also [Municipal Ombuds Offices](34-MUNICIPAL-OMBUDS-OFFICES.md).
+
+See also [Performance Auditing in Public Agencies](35-PERFORMANCE-AUDITING-PUBLIC-AGENCIES.md).
+
+See also [Procurement Challenges and Bid Protest Review](36-PROCUREMENT-CHALLENGES-REVIEW.md).
+
+See also [Government Grants Management](37-GOVERNMENT-GRANTS-MANAGEMENT.md).
+
+See also [Emergency Mutual Aid among Municipalities](38-MUNICIPAL-EMERGENCY-MUTUAL-AID.md).
+
+See also [Municipal Annexation Procedures](39-MUNICIPAL-ANNEXATION.md).
+
+See also [Food Assistance and Benefit Delivery](40-FOOD-ASSISTANCE-DELIVERY.md).
+
+See also [Public Consultation in Regulatory Rulemaking](41-RULEMAKING-CONSULTATION.md).
+
+See also [Special-Purpose Districts and Accountability](42-SPECIAL-PURPOSE-DISTRICTS.md).
+
+See also [Housing First and Supportive Services](43-HOUSING-FIRST-SUPPORT.md).
+
+See also [Municipal Budget Hearings in New York City](NEW-YORK-CITY-BUDGET-HEARINGS.md).
+
+See also [Early U.S. Social Insurance Enrollment Records](EARLY-US-SOCIAL-INSURANCE-ENROLLMENT-RECORDS.md).
+
+See also [Home Care Eligibility Assessments](HOME-CARE-ELIGIBILITY-ASSESSMENTS.md).
+
+See also [Administrative Inspections and Compliance Notices](ADMINISTRATIVE-INSPECTIONS-AND-COMPLIANCE-NOTICES.md).
+
+See also [Child Welfare Kinship Placement](CHILD-WELFARE-KINSHIP-PLACEMENT.md).
+
+See also [Local government](LOCAL-GOVERNMENT.md).
+
+See also [Administrative agencies](ADMINISTRATIVE-AGENCIES.md).
+
+See also [Public administration of fisheries](68-PUBLIC-ADMINISTRATION-OF-FISHERIES.md).
+
+## Related articles
+
+- [Community resource directories and social service referrals](COMMUNITY-RESOURCE-DIRECTORIES-AND-SOCIAL-SERVICE-REFERRALS.md)
+- [Coordinating family services through a shared plan](COORDINATING-FAMILY-SERVICES-THROUGH-A-SHARED-PLAN.md)
+- [Community needs assessments for Arizona Community Action agencies](COMMUNITY-NEEDS-ASSESSMENTS-FOR-ARIZONA-COMMUNITY-ACTION-AGENCIES.md)
+
+## Related administrative procedures and measures
+
+- [Service standards and response times](SERVICE-STANDARDS-AND-RESPONSE-TIMES.md)

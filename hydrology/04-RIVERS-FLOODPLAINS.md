@@ -467,3 +467,7 @@ FLOODPLAIN RECONNECTION:
 - [River Delta Sediment Budgets](10-RIVER-DELTA-SEDIMENT-BUDGETS.md)
 
 See also [The Mississippi–Ohio confluence at Cairo](../historical-geography/THE-MISSISSIPPI-OHIO-CONFLUENCE-AT-CAIRO.md).
+
+## Water at the edge of a city
+
+- [What a flood bypass protects](../infrastructure-systems/WHAT-A-FLOOD-BYPASS-PROTECTS.md) · Why would engineers deliberately route part of a river through farmland?

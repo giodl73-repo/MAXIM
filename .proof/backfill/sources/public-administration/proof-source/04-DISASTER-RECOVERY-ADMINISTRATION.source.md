@@ -18,7 +18,7 @@ status: in-review
 source_custody: partial
 current_path: public-administration/04-DISASTER-RECOVERY-ADMINISTRATION.md
 canonical_path: public-administration/04-DISASTER-RECOVERY-ADMINISTRATION.md
-backsource_ids: [proof-backfill:public-administration:04-disaster-recovery-administration]
+backsource_ids: [proof-backfill:public-administration:04-disaster-recovery-administration, git-history:public-administration:04-disaster-recovery-administration]
 concepts: [disaster, recovery, administration]
 root_concepts: [disaster, recovery]
 index_roles: [guide, root-concept]

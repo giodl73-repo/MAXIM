@@ -337,3 +337,11 @@ The notation {hkl} means all symmetrically equivalent planes (the whole family).
 **d-spacing and lattice planes**: The d-spacing is the perpendicular distance between adjacent parallel planes in the (hkl) family. It is NOT the same as the unit cell parameter. For cubic crystals: d(hkl) = a/√(h²+k²+l²).
 
 **Polycrystalline vs. single crystal**: Metals, rocks, and most minerals are polycrystalline aggregates of randomly oriented grains. A single crystal is a continuous, consistently oriented lattice. Semiconductor wafers are deliberately grown as large single crystals; most natural minerals are not.
+
+## What a crystal face reveals
+
+- [The absent intercept in a Miller index](THE-ABSENT-INTERCEPT-IN-A-MILLER-INDEX.md) · How does a crystal face parallel to one axis earn a zero in its three numbers?
+- [A twin plane in feldspar](A-TWIN-PLANE-IN-FELDSPAR.md) · Why do alternating bands of one mineral change together as a thin section turns?
+- [Handedness in quartz faces](HANDEDNESS-IN-QUARTZ-FACES.md) · How can a tiny extra face distinguish two crystals that seem identical at first?
+- [The same angles in different habits](THE-SAME-ANGLES-IN-DIFFERENT-HABITS.md) · Why do stubby and elongated specimens keep matching angles between corresponding faces?
+- [The missing spots in a diffraction pattern](THE-MISSING-SPOTS-IN-A-DIFFRACTION-PATTERN.md) · How can a blank position in a pattern help identify a centered lattice?

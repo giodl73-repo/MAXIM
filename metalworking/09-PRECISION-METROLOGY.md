@@ -437,3 +437,12 @@ Ra averages out spikes and valleys. A surface with deep isolated grooves and a s
 
 **SPC control limits are not the same as specification limits**
 Control limits (UCL/LCL) are ±3σ from the process mean — statistical estimates of process variation. Specification limits (USL/LSL) are engineering requirements from the design. They are independent: a process can be in statistical control (all points within control limits) while producing out-of-spec parts (if it's off-center). A capable, centered process has its ±3σ well inside the ±spec limits.
+
+## Precise instruments in motion
+
+- [Backlash in a micrometer screw](../watchmaking/BACKLASH-IN-A-MICROMETER-SCREW.md) · Why might the indicated length of the same gauge block depend on the direction of approach?
+
+## Standards people can share
+
+- [The chain from a harbor scale to a reference mass](../history-of-science/THE-CHAIN-FROM-A-HARBOR-SCALE-TO-A-REFERENCE-MASS.md) · What makes one weighing traceable to another laboratory’s standard?
+- [Reading the uncertainty on a calibration certificate](../history-of-science/READING-THE-UNCERTAINTY-ON-A-CALIBRATION-CERTIFICATE.md) · What does a number in parentheses add to the stated value of a reference weight?

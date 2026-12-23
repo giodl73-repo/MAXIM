@@ -84,8 +84,8 @@ CCD OPERATION:
   Single output amplifier → low noise, uniform → historically superior quality
 
   ┌──────────────────────────────────┐
-  │  Row 1: ●●●●●●●●●●●●●●●●●●●●●●    │
-  │  Row 2: ●●●●●●●●●●●●●●●●●●●●●●    │
+  │  Row 1: ●●●●●●●●●●●●●●●●●●●●●●   │
+  │  Row 2: ●●●●●●●●●●●●●●●●●●●●●●   │
   │  ...                             │
   │  Output register ← ← ← ← ← ← ←   │
   └──────────────────────────────────┘

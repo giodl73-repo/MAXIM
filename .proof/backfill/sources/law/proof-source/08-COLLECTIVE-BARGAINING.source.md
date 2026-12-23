@@ -18,7 +18,7 @@ status: in-review
 source_custody: partial
 current_path: law/08-COLLECTIVE-BARGAINING.md
 canonical_path: law/08-COLLECTIVE-BARGAINING.md
-backsource_ids: [proof-backfill:law:08-collective-bargaining]
+backsource_ids: [proof-backfill:law:08-collective-bargaining, git-history:law:08-collective-bargaining]
 concepts: [collective, bargaining]
 root_concepts: [collective, bargaining]
 index_roles: [guide, root-concept]

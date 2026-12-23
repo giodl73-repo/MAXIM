@@ -18,7 +18,7 @@ status: in-review
 source_custody: partial
 current_path: public-administration/05-PUBLIC-LIBRARY-INSTITUTIONS.md
 canonical_path: public-administration/05-PUBLIC-LIBRARY-INSTITUTIONS.md
-backsource_ids: [proof-backfill:public-administration:05-public-library-institutions]
+backsource_ids: [proof-backfill:public-administration:05-public-library-institutions, git-history:public-administration:05-public-library-institutions]
 concepts: [public, library, institutions]
 root_concepts: [public, library]
 index_roles: [guide, root-concept]
@@ -60,3 +60,8 @@ See also [local government finance](02-LOCAL-GOVERNMENT-FINANCE.md).
 - Identify the responsible public body and the area it serves.
 - Compare what each service point offers and who can reach it.
 - Read the funding and performance measures together.
+
+## Related articles
+
+- [Legal service areas for public libraries](../library-information-science/LEGAL-SERVICE-AREAS-FOR-PUBLIC-LIBRARIES.md)
+- [Mobile library routes in rural communities](../library-information-science/MOBILE-LIBRARY-ROUTES-IN-RURAL-COMMUNITIES.md)

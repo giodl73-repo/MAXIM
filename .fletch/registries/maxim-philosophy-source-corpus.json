@@ -184,6 +184,16 @@
           }
         },
         {
+          "to": "maxim.philosophy.augustine-time-and-memory.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "philosophy",
+            "guide": "philosophy/20-AUGUSTINE-TIME-AND-MEMORY.md",
+            "custody": "partial"
+          }
+        },
+        {
           "to": "maxim.philosophy.neoplatonism-procession.mdport",
           "kind": "derived-from",
           "label": "Full guide PROOF Mdport",
@@ -3971,6 +3981,227 @@
         "source_repo": "MAXIM",
         "module": "philosophy",
         "guide": "philosophy/19-EPICUREAN-ARGUMENTS-ABOUT-DEATH.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.philosophy.augustine-time-and-memory.view",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".mdcrop/views/maxim-philosophy-augustine-time-and-memory.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.philosophy.augustine-time-and-memory.proof-source",
+          "kind": "derived-from",
+          "label": "View over canonical guide source",
+          "metadata": {
+            "module": "philosophy",
+            "guide": "philosophy/20-AUGUSTINE-TIME-AND-MEMORY.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "mdcrop.view.v1",
+        "record_shape": "view-recipe",
+        "preferred_local": ".mdcrop/views/maxim-philosophy-augustine-time-and-memory.json"
+      },
+      "tags": [
+        "source-corpus",
+        "mdcrop",
+        "view",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "philosophy",
+        "guide": "philosophy/20-AUGUSTINE-TIME-AND-MEMORY.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.philosophy.augustine-time-and-memory.mdport",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".mdport/packs/maxim-philosophy-augustine-time-and-memory.mdport.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.philosophy.augustine-time-and-memory.proof-source",
+          "kind": "derived-from",
+          "label": "Full guide PROOF publication",
+          "metadata": {
+            "module": "philosophy",
+            "guide": "philosophy/20-AUGUSTINE-TIME-AND-MEMORY.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "mdport.v1",
+        "record_shape": "document",
+        "preferred_local": ".mdport/packs/maxim-philosophy-augustine-time-and-memory.mdport.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "mdport",
+        "full-guide",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "philosophy",
+        "guide": "philosophy/20-AUGUSTINE-TIME-AND-MEMORY.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.philosophy.augustine-time-and-memory.proof-source",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/philosophy/proof-source/20-AUGUSTINE-TIME-AND-MEMORY.source.md"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.philosophy.augustine-time-and-memory.view",
+          "kind": "derived-from",
+          "label": "Literal PROOF source for guide view",
+          "metadata": {
+            "module": "philosophy",
+            "guide": "philosophy/20-AUGUSTINE-TIME-AND-MEMORY.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "text/markdown",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.source.literal_markdown.v1",
+        "record_shape": "literal-source",
+        "preferred_local": ".proof/backfill/sources/philosophy/proof-source/20-AUGUSTINE-TIME-AND-MEMORY.source.md"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "source",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "philosophy",
+        "guide": "philosophy/20-AUGUSTINE-TIME-AND-MEMORY.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.philosophy.augustine-time-and-memory.tables",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/philosophy/proof-source/20-AUGUSTINE-TIME-AND-MEMORY.tables.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.philosophy.augustine-time-and-memory.proof-source",
+          "kind": "derived-from",
+          "label": "PROOF markdown table sidecar",
+          "metadata": {
+            "module": "philosophy",
+            "guide": "philosophy/20-AUGUSTINE-TIME-AND-MEMORY.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.backfill.tables.v1",
+        "record_shape": "table-sidecar",
+        "preferred_local": ".proof/backfill/sources/philosophy/proof-source/20-AUGUSTINE-TIME-AND-MEMORY.tables.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "tables",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "philosophy",
+        "guide": "philosophy/20-AUGUSTINE-TIME-AND-MEMORY.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.philosophy.augustine-time-and-memory.blocks",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/philosophy/proof-source/20-AUGUSTINE-TIME-AND-MEMORY.blocks.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.philosophy.augustine-time-and-memory.proof-source",
+          "kind": "derived-from",
+          "label": "PROOF structured block sidecar",
+          "metadata": {
+            "module": "philosophy",
+            "guide": "philosophy/20-AUGUSTINE-TIME-AND-MEMORY.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.backfill.blocks.v1",
+        "record_shape": "structured-block-sidecar",
+        "preferred_local": ".proof/backfill/sources/philosophy/proof-source/20-AUGUSTINE-TIME-AND-MEMORY.blocks.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "blocks",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "philosophy",
+        "guide": "philosophy/20-AUGUSTINE-TIME-AND-MEMORY.md",
         "publication_state": "partial-source-custody"
       }
     },

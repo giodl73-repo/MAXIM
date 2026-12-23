@@ -9,7 +9,7 @@ status: "in-review"
 source_custody: "partial"
 current_path: "cartography/11-MAP-UNCERTAINTY.md"
 canonical_path: "cartography/11-MAP-UNCERTAINTY.md"
-backsource_ids: [proof-backfill:cartography:11-map-uncertainty]
+backsource_ids: [proof-backfill:cartography:11-map-uncertainty, git-history:cartography:11-map-uncertainty]
 concepts: ["thematic-maps", "uncertainty", "missing-data"]
 root_concepts: ["thematic-maps", "uncertainty", "missing-data"]
 index_roles: [guide, root-concept]
@@ -88,3 +88,7 @@ not establish that two different districts are statistically distinct.
 | Whether two areas differ | Results of the survey's appropriate comparison method |
 
 See also [The Epistemology of Maps](../philosophy/74-EPISTEMOLOGY-OF-MAPS.md).
+
+## Standards people can share
+
+- [Two definitions of a foot in the same map archive](../history-of-science/TWO-DEFINITIONS-OF-A-FOOT-IN-THE-SAME-MAP-ARCHIVE.md) · Why do two maps using a unit called a foot need a date and a definition?

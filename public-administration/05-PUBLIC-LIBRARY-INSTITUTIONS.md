@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: public-administration/05-PUBLIC-LIBRARY-INSTITUTIONS.md
 canonical_path: public-administration/05-PUBLIC-LIBRARY-INSTITUTIONS.md
-backsource_ids: [proof-backfill:public-administration:05-public-library-institutions]
+backsource_ids: [proof-backfill:public-administration:05-public-library-institutions, git-history:public-administration:05-public-library-institutions]
 concepts: [public, library, institutions]
 root_concepts: [public, library]
 index_roles: [guide, root-concept]

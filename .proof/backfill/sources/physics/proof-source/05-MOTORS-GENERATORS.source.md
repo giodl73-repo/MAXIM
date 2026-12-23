@@ -535,3 +535,7 @@ A zero-slip induction motor produces zero torque. Slip creates the relative
 motion between rotor and field that induces rotor current that produces torque.
 More load → more slip → more torque, up to the breakdown torque beyond which
 slip increases but torque decreases (motor stalls).
+
+## Reading electricity in the world
+
+- [A falling magnet and a copper tube](A-FALLING-MAGNET-AND-A-COPPER-TUBE.md) · Where does the missing motion go when a magnet falls slowly through metal?

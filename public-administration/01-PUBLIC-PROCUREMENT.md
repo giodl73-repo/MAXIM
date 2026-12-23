@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: public-administration/01-PUBLIC-PROCUREMENT.md
 canonical_path: public-administration/01-PUBLIC-PROCUREMENT.md
-backsource_ids: [proof-backfill:public-administration:01-public-procurement]
+backsource_ids: [proof-backfill:public-administration:01-public-procurement, git-history:public-administration:01-public-procurement]
 concepts: [public, procurement]
 root_concepts: [public, procurement]
 index_roles: [guide, root-concept]

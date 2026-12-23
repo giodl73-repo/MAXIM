@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `1` markdown tables, `8` visual/block candidates |
-| Git provenance | `89e9d8233`, `3d2e6eff1`, `c22566457`, `3ce72a0a7`, `264f92b30`, `c47dc46f3`, `7c03fb893`, `99ecd60d9`, `da3cf18a2`, `6594e39af`, `6c2ee8fc5`, `3606a6b71`, `34cd04730`, `7ee200e90`, `9eb9e8414`, `d214b9929`, `9de3aa6c2`, `316cb84fe`, `7f0dedcc7`, `137ee522a`, `c3d7a7402`, `ddd24c0f1`, `3377f135c`, `617a3f373`, `425ce1f8e` |
+| Git provenance | `1a4d22688`, `3d2e6eff1`, `c22566457`, `3ce72a0a7`, `264f92b30`, `c47dc46f3`, `7c03fb893`, `99ecd60d9`, `da3cf18a2`, `6594e39af`, `6c2ee8fc5`, `3606a6b71`, `34cd04730`, `7ee200e90`, `9eb9e8414`, `d214b9929`, `9de3aa6c2`, `316cb84fe`, `7f0dedcc7`, `137ee522a`, `c3d7a7402`, `ddd24c0f1`, `3377f135c`, `617a3f373`, `425ce1f8e` |
 
 ## Custody note
 

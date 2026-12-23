@@ -13,3 +13,7 @@ A ruler already has equal intervals marked along its edge. Its numbers record ac
 ## See also
 
 - [Curriculum Design and Learning Objectives](04-CURRICULUM.md)
+
+## Standards people can share
+
+- [Where the meter began on a platinum-iridium bar](../history-of-science/WHERE-THE-METER-BEGAN-ON-A-PLATINUM-IRIDIUM-BAR.md) · Where did the length of a line standard begin and end?

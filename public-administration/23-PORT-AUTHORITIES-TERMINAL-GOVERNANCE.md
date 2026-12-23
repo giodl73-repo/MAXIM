@@ -9,6 +9,13 @@ status: in-review
 source_custody: partial
 current_path: public-administration/23-PORT-AUTHORITIES-TERMINAL-GOVERNANCE.md
 canonical_path: public-administration/23-PORT-AUTHORITIES-TERMINAL-GOVERNANCE.md
+backsource_ids: [proof-backfill:public-administration:23-port-authorities-terminal-governance, git-history:public-administration:23-port-authorities-terminal-governance]
+concepts: [port, authorities, terminal, governance]
+root_concepts: [port, authorities]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
 ---
 # 23 — Port Authorities and Terminal Governance
 
@@ -43,3 +50,7 @@ See also [local government finance](02-LOCAL-GOVERNMENT-FINANCE.md) for a relate
 ## Further reading in MAXIM
 
 - [The Isthmus of Panama Before the Canal](../historical-geography/83-PANAMA-ISTHMUS-BEFORE-CANAL.md)
+
+## Managing shared resources
+
+- [Allocating a scarce berth in a public port](ALLOCATING-A-SCARCE-BERTH-IN-A-PUBLIC-PORT.md) · Who sets the queue when passenger and cargo vessels compete for limited space?

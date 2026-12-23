@@ -13,3 +13,8 @@ A trade policy can help a domestic producer that competes with imports while inc
 - [Comparative advantage](42-COMPARATIVE-ADVANTAGE.md)
 
 See also [Regional economic integration](REGIONAL-ECONOMIC-INTEGRATION.md).
+
+## Comparing trade records
+
+- [Two prices for the same shipment](TWO-PRICES-FOR-THE-SAME-SHIPMENT.md) · Why might the importing country report a higher trade value than the exporter?
+- [The origin of a re-export](THE-ORIGIN-OF-A-RE-EXPORT.md) · Why do two trade tables disagree about which country supplied a cargo?

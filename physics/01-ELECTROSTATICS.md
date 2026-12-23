@@ -488,3 +488,7 @@ V is potential energy per unit charge (J/C = Volt).
 U = qV is the actual potential energy of charge q in potential V.
 When you say "voltage drop of 5V," you mean 5 J/C of energy is released
 per unit charge flowing through — exactly as in circuit analysis.
+
+## Reading electricity in the world
+
+- [A rising voltage on separated plates](A-RISING-VOLTAGE-ON-SEPARATED-PLATES.md) · What would an electrometer show if the gap doubled with the source connected and then in a separate trial with the plates isolated?

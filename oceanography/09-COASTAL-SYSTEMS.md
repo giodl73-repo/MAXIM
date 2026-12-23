@@ -446,3 +446,7 @@ HOLOCENE REEF RECORDS:
   Reefs "kept up" during some phases, "drowned" during rapid SLR pulses
   Paleoclimate record shows reefs are sensitive sea level change indicators
 ```
+
+## Water at the edge of a city
+
+- [Sediment behind a breakwater](../infrastructure-systems/SEDIMENT-BEHIND-A-BREAKWATER.md) · Why can keeping waves away from a landing also leave it full of sand?

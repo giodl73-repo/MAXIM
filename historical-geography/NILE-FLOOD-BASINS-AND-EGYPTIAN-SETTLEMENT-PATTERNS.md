@@ -13,3 +13,7 @@ Around Hierakonpolis, the desert terrace rises near the edge of the floodplain. 
 ## Royal centers and provincial government in Egypt
 
 - [Riverbank grain collection in Ramesside Egypt](RIVERBANK-GRAIN-COLLECTION-IN-RAMESSIDE-EGYPT.md)
+
+## Egypt and the Nile corridor
+
+- [The Aswan dams and Nubian relocation](THE-ASWAN-DAMS-AND-NUBIAN-RELOCATION.md) · How did two generations of resettlement change the ties between river villages?

@@ -1,3 +1,22 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:historical-geography:the-erie-canal-and-new-yorks-hinterland
+kind: guide
+module: historical-geography
+section: historical-geography
+title: The Erie Canal and New York’s hinterland
+status: source-custody
+source_custody: partial
+current_path: historical-geography/201-THE-ERIE-CANAL-AND-NEW-YORKS-HINTERLAND.md
+canonical_path: historical-geography/201-THE-ERIE-CANAL-AND-NEW-YORKS-HINTERLAND.md
+backsource_ids: [proof-backfill:historical-geography:201-the-erie-canal-and-new-yorks-hinterland, git-history:historical-geography:201-the-erie-canal-and-new-yorks-hinterland]
+concepts: [the, erie, canal, and, new]
+root_concepts: [the, erie]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
+---
 # The Erie Canal and New York’s hinterland
 
 The Erie Canal opened in 1825, linking Lake Erie at Buffalo with the Hudson River at Albany. The Hudson already carried traffic to New York Harbor. Joining those waterways gave New York City a commercially important route to western New York and to places served by Great Lakes shipping. [@r42ErieSmithsonian] [@r42ErieLOC]
@@ -16,3 +35,7 @@ Before the canal, some Genesee Valley grain reached Albany by road and continued
 - [44 — Historic Rail Corridors and Settlement](44-HISTORIC-RAIL-CORRIDORS.md)
 
 See also [Ports and hinterlands](../geography/PORTS-AND-HINTERLANDS.md).
+
+## Water at the edge of a city
+
+- [Where the water for a summit canal comes from](../infrastructure-systems/WHERE-THE-WATER-FOR-A-SUMMIT-CANAL-COMES-FROM.md) · Why is the highest stretch often the first part of a canal to run short of water?

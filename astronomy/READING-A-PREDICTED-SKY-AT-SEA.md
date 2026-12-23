@@ -20,3 +20,4 @@ A black entry by itself leaves a question open. A star outside the selected list
 
 - [04 — Celestial Navigation Chart](../atlas/04-CELESTIAL-NAVIGATION.md)
 - [One star and a circle of possible positions](ONE-STAR-AND-A-CIRCLE-OF-POSSIBLE-POSITIONS.md) · How can a star at 60° above the horizon put a ship anywhere on a circle, and why does the chart show a line?
+- [Reading a chronometer rate book](../watchmaking/READING-A-CHRONOMETER-RATE-BOOK.md) · Why might a navigator prefer a clock that gains predictably to one that usually seems right?

@@ -2,18 +2,18 @@
   "schema_version": "1",
   "generated_by": "proof backfill",
   "summary": {
-    "files_scanned": 18,
-    "files_generated": 18,
-    "roundtrip_checked": 18,
-    "roundtrip_passed": 18,
+    "files_scanned": 19,
+    "files_generated": 19,
+    "roundtrip_checked": 19,
+    "roundtrip_passed": 19,
     "roundtrip_failed": 0,
-    "tables_extracted": 20,
+    "tables_extracted": 21,
     "structured_blocks_extracted": 70,
     "blocks": {
-      "total": 607,
-      "prose": 489,
-      "fenced": 96,
-      "markdown_tables": 20,
+      "total": 624,
+      "prose": 504,
+      "fenced": 97,
+      "markdown_tables": 21,
       "ascii_table_candidates": 6,
       "chart_like": 1,
       "diagram_like": 63,
@@ -493,8 +493,8 @@
       "classification": "literal_markdown",
       "confidence": "high",
       "blocks": {
-        "total": 54,
-        "prose": 39,
+        "total": 56,
+        "prose": 41,
         "fenced": 14,
         "markdown_tables": 1,
         "ascii_table_candidates": 0,
@@ -1601,6 +1601,48 @@
           "rows": 2,
           "notes": [
             "fenced visual/source block"
+          ]
+        }
+      ],
+      "roundtrip": {
+        "passed": true,
+        "diff_summary": "identical"
+      },
+      "notes": [
+        "preserved literal markdown body"
+      ]
+    },
+    {
+      "original_path": "philosophy\\20-AUGUSTINE-TIME-AND-MEMORY.md",
+      "generated_path": ".proof\\backfill\\sources\\philosophy\\proof-source\\20-AUGUSTINE-TIME-AND-MEMORY.source.md",
+      "generated_status": "generated_candidate",
+      "safe_edit_path": "edit 20-AUGUSTINE-TIME-AND-MEMORY.md or promote .proof/backfill/sources/philosophy/proof-source/20-AUGUSTINE-TIME-AND-MEMORY.source.md after review",
+      "repair_command": "proof backfill 20-AUGUSTINE-TIME-AND-MEMORY.md --output-source .proof/backfill/sources/philosophy/proof-source --literal-first --check-roundtrip",
+      "classification": "literal_markdown",
+      "confidence": "high",
+      "blocks": {
+        "total": 15,
+        "prose": 13,
+        "fenced": 1,
+        "markdown_tables": 1,
+        "ascii_table_candidates": 0,
+        "chart_like": 0,
+        "diagram_like": 0,
+        "ambiguous": 0
+      },
+      "evidence": [
+        "line 34: markdown table candidate"
+      ],
+      "extractions": [
+        {
+          "kind": "markdown_table",
+          "generated_path": ".proof\\backfill\\sources\\philosophy\\proof-source\\20-AUGUSTINE-TIME-AND-MEMORY.tables.json",
+          "confidence": "high",
+          "line": 34,
+          "columns": 2,
+          "rows": 3,
+          "notes": [
+            "extracted from markdown pipe table"
           ]
         }
       ],

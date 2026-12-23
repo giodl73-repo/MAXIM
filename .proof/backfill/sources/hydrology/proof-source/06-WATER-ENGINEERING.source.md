@@ -484,3 +484,7 @@ Water hammer (transient flow) Acoustic pressure wave in pipe
 **Hydropower is renewable but not always sustainable**: Run-of-river hydropower has minimal storage and disruption. Large reservoir hydropower disrupts sediment transport (downstream delta starvation), floods riparian habitat, alters thermal regime, and blocks fish migration. It's not zero-impact. The Three Gorges Dam displaced ~1.4 million people and dramatically changed the Yangtze ecosystem.
 
 **Safe yield ≠ firm yield**: Safe yield assumes historical hydrology continues unchanged. Firm yield is yield available under specified drought conditions. Under climate change, historical records don't represent future hydrology — drought sequences longer and more severe than historical record → "safe yield" analysis may overestimate actual available supply.
+
+## Water at the edge of a city
+
+- [Reading a spillway profile](../infrastructure-systems/READING-A-SPILLWAY-PROFILE.md) · Where does fast water lose its energy before returning to the river?

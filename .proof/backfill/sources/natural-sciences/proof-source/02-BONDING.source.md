@@ -463,3 +463,7 @@ Strict definition: hydrogen bond requires high-EN atom bound to H.
 Even polar molecules (water, HCl) have London dispersion in addition to
 permanent dipole interactions. For large molecules and heavy atoms,
 London forces dominate even over dipole–dipole interactions.
+
+## Common inorganic materials
+
+- [Ions on the move in molten salt](../chemistry/IONS-ON-THE-MOVE-IN-MOLTEN-SALT.md) · Why can liquid sodium chloride carry a current while a perfect cold crystal conducts poorly?

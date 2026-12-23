@@ -42,7 +42,7 @@ DIGITAL WORKFLOW PIPELINE:
   └────────────────────────────────┬─────────────────────────────┘
                                    │ RAW file (.CR3, .NEF, .ARW, .DNG)
   ┌──────────────────────────────────────────────────────────────┐
-  │ RAW PROCESSING (Lightroom, Capture One, darktable, RawTherapee)│
+  │ RAW editors (Lightroom, Capture One, darktable, RawTherapee) │
   │  1. White balance → chromatic adaptation → neutral grays     │
   │  2. Demosaicing → full RGB at every pixel                    │
   │  3. Tone curve → map linear scene values to perceptual space │
@@ -398,3 +398,11 @@ Capture sharpening compensates for sensor/lens-introduced softness — should be
 
 **JPEG "quality 100" is not lossless**
 JPEG is intrinsically lossy due to DCT block compression and chroma subsampling. Quality 100 in Photoshop means "maximum quality JPEG" but still applies the DCT transform, which introduces quantization error (very small at Q100, but present). Lossless formats: TIFF (LZW), PNG (8-bit), DNG (lossless) — use these for archival editing masters.
+
+## What a camera file remembers
+
+- [Two previews from one raw photograph](TWO-PREVIEWS-FROM-ONE-RAW-PHOTOGRAPH.md) · Why can the color of a picture change the moment an editor finishes opening it?
+- [A gray card in mixed light](A-GRAY-CARD-IN-MIXED-LIGHT.md) · Why does balancing one patch of a photograph leave another patch tinted?
+- [The histogram on the camera screen](THE-HISTOGRAM-ON-THE-CAMERA-SCREEN.md) · Can a highlight warning appear before the raw sensor value reaches its limit?
+- [The clock in a travel photograph](THE-CLOCK-IN-A-TRAVEL-PHOTOGRAPH.md) · How can two cameras record the same sunset under different dates after a flight?
+- [A rotating propeller in a rolling shutter](A-ROTATING-PROPELLER-IN-A-ROLLING-SHUTTER.md) · Why can a straight blade look curved even in a sharply focused frame?

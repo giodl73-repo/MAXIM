@@ -514,3 +514,11 @@ Flag state: country where ship is registered (Panama, Liberia, Marshall Islands 
 
 **The LNG vs methanol vs ammonia debate**
 There is no single right answer. LNG has the infrastructure advantage; methanol has better energy density than ammonia and known engine technology; ammonia is the only zero-carbon option at scale. The answer depends on route, cargo, fleet replacement cycle, and which fuel supply chain builds out fastest. Most major operators are dual-fuel (can run on conventional fuel + alternative), hedging the uncertainty.
+
+## Crossings and inland routes
+
+- [Eight minutes to catch the last ferry at Oban](EIGHT-MINUTES-TO-CATCH-THE-LAST-FERRY-AT-OBAN.md) · What does a missed rail connection cost a passenger on the last boat of the day?
+- [The tow that splits at a lock](THE-TOW-THAT-SPLITS-AT-A-LOCK.md) · Why might a barge convoy need two passages through one chamber?
+- [Low water and a Rhine freight bill](LOW-WATER-AND-A-RHINE-FREIGHT-BILL.md) · How can the same freight order require more vessels when a river falls?
+- [A commuter ferry after a bridge opens](A-COMMUTER-FERRY-AFTER-A-BRIDGE-OPENS.md) · Why might a ferry keep its passengers even after the road reaches the opposite bank?
+- [Winter stores before the Soo Locks close](WINTER-STORES-BEFORE-THE-SOO-LOCKS-CLOSE.md) · How did a seasonal closure change the timing of deliveries to Great Lakes ports?

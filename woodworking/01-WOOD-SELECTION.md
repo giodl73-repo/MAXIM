@@ -329,3 +329,11 @@ TIP: Buy 20–30% extra (waste from defect cutoff, jointing, planing)
 **Janka hardness doesn't predict workability.** Mahogany has a lower Janka rating than oak but is far easier to work because it has straight, predictable grain. Teak has moderate hardness but dulls tools rapidly due to high silica content. Grain character and silica content matter as much as hardness.
 
 **Board feet math trips up beginners.** Lumber dealers sell by the board foot. A 1" × 6" × 8' board is 4 BF. A 2" thick board at the same face dimensions is 8 BF. Remember that rough lumber (sold by nominal dimensions) is thicker and wider than the stated dimensions — a "4/4" (four-quarter, nominally 1") board is actually ~1-1/8" thick as rough-sawn.
+
+## Timber from log to shipment
+
+- [Reading a sawmill recovery table](READING-A-SAWMILL-RECOVERY-TABLE.md) · Why can equal volumes of logs yield different amounts of saleable board?
+- [Checking at the ends of drying lumber](CHECKING-AT-THE-ENDS-OF-DRYING-LUMBER.md) · Why can a board split at its ends while its middle stays sound?
+- [A repeating grain pattern in rotary veneer](A-REPEATING-GRAIN-PATTERN-IN-ROTARY-VENEER.md) · How can a rotating log give a single sheet repeated features whose spacing changes?
+- [Saw marks in historic building timber](SAW-MARKS-IN-HISTORIC-BUILDING-TIMBER.md) · Which traces can distinguish a reciprocating sawmill from a circular saw in a surviving plank?
+- [Grading a bale of cork](GRADING-A-BALE-OF-CORK.md) · Which defects change what a strip of harvested bark can become?

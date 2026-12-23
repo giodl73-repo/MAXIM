@@ -514,3 +514,7 @@ If (E₁, B₁) and (E₂, B₂) are both solutions, so is any linear combinatio
 This is why you can have two radio waves pass through each other without
 interaction. Nonlinearity appears only in quantum electrodynamics (photon-photon
 scattering) — negligibly small at everyday field strengths.
+
+## Reading electricity in the world
+
+- [When a capacitor’s electric field stops changing](WHEN-A-CAPACITORS-ELECTRIC-FIELD-STOPS-CHANGING.md) · Why can the magnetic effect of charging be strongest while the voltage is still small?

@@ -261,3 +261,5 @@ woodworking/
 **Shop tools require sequential use in a specific order.** The sequence for milling rough lumber: face flattening (jointer or hand plane) → edge jointing → thickness planing → ripping to width → crosscutting to length. Skipping steps or reversing order produces twisted, non-square stock that causes problems downstream.
 
 **Hand tool work is not inherently slower than power tools for small batches.** Setup time for power tools (fence adjustment, blade changes, test cuts, jig construction) means that for a single piece or a few pieces, hand tools are often faster. Power tools win on batch production of identical parts.
+
+See also [Woodcarving](WOODCARVING.md).

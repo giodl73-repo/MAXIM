@@ -18,7 +18,7 @@ status: in-review
 source_custody: partial
 current_path: public-administration/07-PUBLIC-UTILITY-TARIFFS.md
 canonical_path: public-administration/07-PUBLIC-UTILITY-TARIFFS.md
-backsource_ids: [proof-backfill:public-administration:07-public-utility-tariffs]
+backsource_ids: [proof-backfill:public-administration:07-public-utility-tariffs, git-history:public-administration:07-public-utility-tariffs]
 concepts: [public, utility, tariffs]
 root_concepts: [public, utility]
 index_roles: [guide, root-concept]
@@ -60,3 +60,7 @@ See also [local government finance](02-LOCAL-GOVERNMENT-FINANCE.md).
 - Identify the service obligation and how the allowed costs are defined.
 - Calculate bills for several usage levels rather than one typical customer.
 - Check which institution bears any gap between revenues and costs.
+
+## Related articles
+
+- [Cost of service in municipal electricity rates](COST-OF-SERVICE-IN-MUNICIPAL-ELECTRICITY-RATES.md)

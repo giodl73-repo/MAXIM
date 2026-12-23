@@ -145,9 +145,9 @@ Hyperfocal distance H = f² / (N·c)
 
 ### Bokeh and Out-of-Focus Rendering
 
-```
-"Bokeh" (Japanese ボケ = blur/haze): quality of out-of-focus rendering
+Bokeh (Japanese ボケ, “blur” or “haze”) describes the quality of out-of-focus rendering.
 
+```
 Geometric bokeh shape:
   Circular aperture → circular blur circles
   Hexagonal diaphragm blades → hexagonal specular highlights

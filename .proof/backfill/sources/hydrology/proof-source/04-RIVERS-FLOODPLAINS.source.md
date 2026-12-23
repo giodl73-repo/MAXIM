@@ -470,3 +470,13 @@ FLOODPLAIN RECONNECTION:
 **Sediment transport equations have huge uncertainty**: Factor of 2–10 errors are common comparing different bedload transport equations applied to the same site. The physical complexity (grain shapes, hiding and exposure effects, bed armoring, sand-gravel transition) is poorly captured by analytical formulas. Always use multiple equations and field calibration.
 
 **Floodplains are part of the river system, not just adjacent land**: The floodplain is where the river naturally stores water during floods, deposits sediment, and exchanges nutrients. A river without floodplain access (leveed) has higher and faster flood peaks, less habitat, and exports rather than stores sediment. Separating rivers from floodplains (for development) fundamentally changes river function.
+
+## Related encyclopedia entries
+
+- [River Delta Sediment Budgets](10-RIVER-DELTA-SEDIMENT-BUDGETS.md)
+
+See also [The Mississippi–Ohio confluence at Cairo](../historical-geography/THE-MISSISSIPPI-OHIO-CONFLUENCE-AT-CAIRO.md).
+
+## Water at the edge of a city
+
+- [What a flood bypass protects](../infrastructure-systems/WHAT-A-FLOOD-BYPASS-PROTECTS.md) · Why would engineers deliberately route part of a river through farmland?

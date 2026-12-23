@@ -412,3 +412,11 @@ EMPLOYEE MOBILITY AND TRADE SECRETS:
 **Trade secret vs NDA:** An NDA is a contract (breach → contract damages). Trade secret protection is statutory/common law (misappropriation → DTSA damages including exemplary damages and attorney fees). NDAs and trade secrets work together but are distinct legal theories.
 
 **Alice doesn't kill all software patents:** Alice's two-step only knocks out "abstract ideas" without "something more." Patents on concrete technical improvements to software systems (better compression algorithms with specific implementations, hardware-software interactions) survive. Over 40% of post-Alice §101 challenges still result in valid patents.
+
+## A record of invention
+
+- [What the patent model leaves out](../engineers-inventors/WHAT-THE-PATENT-MODEL-LEAVES-OUT.md) · How did a small wooden model show the important part of a full-size machine?
+- [Matching a drawing to a specification](../engineers-inventors/MATCHING-A-DRAWING-TO-A-SPECIFICATION.md) · What new motion becomes visible when a reader traces the same letter through two patent figures?
+- [A machine with two named inventors](../engineers-inventors/A-MACHINE-WITH-TWO-NAMED-INVENTORS.md) · What can correspondence reveal that the names on an invention record leave open?
+- [An invention after the Patent Office fire](../engineers-inventors/AN-INVENTION-AFTER-THE-PATENT-OFFICE-FIRE.md) · Why can the number 72 lead to two different inventions in early United States patent records?
+- [The improvement behind a familiar object](../engineers-inventors/THE-IMPROVEMENT-BEHIND-A-FAMILIAR-OBJECT.md) · How can two nineteenth-century patents with nearly identical pictures describe different changes?

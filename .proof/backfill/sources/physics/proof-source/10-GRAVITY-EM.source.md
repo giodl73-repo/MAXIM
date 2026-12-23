@@ -621,3 +621,5 @@ PHYSICS TRACK COMPLETE
 *Next tracks:*
 - **mathematics/** — vector calc done, 11 modules pending (trig → differential geometry → probability → Fourier/Laplace)
 - **electronics/** — 6.002/6.003/6.111/DSP refreshers, 8 modules planned
+
+See also [Gravity](GRAVITY.md).

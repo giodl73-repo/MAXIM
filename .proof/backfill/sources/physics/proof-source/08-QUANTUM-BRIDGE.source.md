@@ -624,3 +624,9 @@ representation. The commutation relations of Pauli matrices ARE the Lie algebra
 su(2) = so(3). The representation theory Artin skims — irreducible representations
 labeled by j = 0, 1/2, 1, 3/2, ... — IS the classification of all particle spins.
 You already had the mathematics. Now it has physical content.
+
+## Evidence for modern physics
+
+- [The stopping voltage in the photoelectric effect](THE-STOPPING-VOLTAGE-IN-THE-PHOTOELECTRIC-EFFECT.md) · Why does brighter light produce more electrons without increasing their maximum energy at a fixed frequency?
+- [The extra wavelength in scattered X-rays](THE-EXTRA-WAVELENGTH-IN-SCATTERED-X-RAYS.md) · How did changing the observation angle help Compton distinguish two kinds of scattering?
+- [Rings made by a beam of electrons](RINGS-MADE-BY-A-BEAM-OF-ELECTRONS.md) · Why did thin polycrystalline films produce rings where a single crystal could give spots?

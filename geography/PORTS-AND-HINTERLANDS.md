@@ -19,3 +19,9 @@ Containerization made it easier to move many goods between ships, trains, and tr
 ## African landscapes and regional connections
 
 - [Mombasa’s inland container depots and the Northern Corridor](MOMBASAS-INLAND-CONTAINER-DEPOTS-AND-THE-NORTHERN-CORRIDOR.md)
+
+## Moving cargo between ports
+
+- [Empty containers on a return voyage](../transportation/EMPTY-CONTAINERS-ON-A-RETURN-VOYAGE.md) · Why can a port run short of boxes while another pays to store empty ones?
+- [The call a liner leaves out](../transportation/THE-CALL-A-LINER-LEAVES-OUT.md) · How can skipping one port bring a weekly sailing schedule back into step?
+- [Ship time at anchor and at berth](../transportation/SHIP-TIME-AT-ANCHOR-AND-AT-BERTH.md) · Which delays disappear when a port reports only time alongside the quay?

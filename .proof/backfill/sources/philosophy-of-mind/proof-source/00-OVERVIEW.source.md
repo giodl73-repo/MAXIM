@@ -333,3 +333,24 @@ Neuroscience can answer the "easy problems" — how the brain implements functio
 
 **"Dualism was definitively refuted."**
 Substance dualism (Descartes) is almost universally rejected due to the interaction problem and the causal closure of the physical. But property dualism (Chalmers) is a serious, well-defended contemporary position held by prominent philosophers. "Dualism" in the substance sense is dead; in the property sense it is very much alive.
+
+## Related encyclopedia entries
+
+- [Augustine on Time and Memory](../philosophy/20-AUGUSTINE-TIME-AND-MEMORY.md)
+
+## Further reading in MAXIM
+
+- [Personal Identity and Psychological Continuity](10-PERSONAL-IDENTITY-PSYCHOLOGICAL-CONTINUITY.md)
+- [The Problem of Other Minds](11-PROBLEM-OF-OTHER-MINDS.md)
+
+See also [Physicalism](PHYSICALISM.md).
+
+See also [Dualism in philosophy of mind](DUALISM.md).
+
+See also [Intentionality](INTENTIONALITY.md).
+
+## Self-Knowledge and Self-Evaluation
+
+- [The Philosophy of Self-Deception](THE-PHILOSOPHY-OF-SELF-DECEPTION.md)
+- [First-Person Authority](FIRST-PERSON-AUTHORITY.md)
+- [The Philosophy of Shame](THE-PHILOSOPHY-OF-SHAME.md)
