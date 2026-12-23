@@ -13,3 +13,7 @@ Middle English *doute* also had a French source. The Anglo-Norman Dictionary rec
 ## See also
 
 - [Orthography](50-ORTHOGRAPHY.md)
+
+## English letters and sounds
+
+- [The silent consonant in English knight](../world-languages/THE-SILENT-CONSONANT-IN-ENGLISH-KNIGHT.md) · How do earlier spellings and cognates help reconstruct the start of the word?

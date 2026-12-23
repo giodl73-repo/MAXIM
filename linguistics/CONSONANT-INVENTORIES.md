@@ -13,3 +13,7 @@ Some English speakers use a velar fricative [x] in *loch*, while others use [k].
 ## See also
 
 - [Phonetics and phonology](01-PHONETICS-PHONOLOGY.md)
+
+## Sounds at a boundary
+
+- [An extra consonant between two vowels](AN-EXTRA-CONSONANT-BETWEEN-TWO-VOWELS.md) · How could a listener distinguish an inserted sound from an underlying consonant that reappears between vowels?

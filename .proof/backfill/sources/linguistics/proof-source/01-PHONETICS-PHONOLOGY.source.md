@@ -484,3 +484,7 @@ Tone = phonemic, lexically contrastive pitch. Intonation = phrasal pitch contour
 
 **Sonority is not loudness:**
 Sonority is an abstract scale of "openness" of the vocal tract. It correlates with loudness and salience but is a theoretical construct, not a physical measurement.
+
+## Related Entry
+
+- [Ideophones and Sound Symbolism](IDEOPHONES-AND-SOUND-SYMBOLISM.md)

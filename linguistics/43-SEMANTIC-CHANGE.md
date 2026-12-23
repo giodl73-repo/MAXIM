@@ -1,3 +1,22 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:linguistics:semantic-change
+kind: guide
+module: linguistics
+section: linguistics
+title: Semantic change
+status: source-custody
+source_custody: partial
+current_path: linguistics/43-SEMANTIC-CHANGE.md
+canonical_path: linguistics/43-SEMANTIC-CHANGE.md
+backsource_ids: [proof-backfill:linguistics:43-semantic-change, git-history:linguistics:43-semantic-change]
+concepts: [semantic, change]
+root_concepts: [semantic, change]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
+---
 # Semantic change
 
 **Semantic change** is a change over time in the conventional meanings of a word or expression. Historical linguists compare dated examples and use surrounding language to determine what sense is present. An existing word can acquire a new sense through metaphor, and both senses can remain in use. [@oup-semantic-pragmatic-change-wave2]
@@ -13,3 +32,7 @@ The 1968 paper provides a dated attestation of the device sense in technical wri
 ## See also
 
 - [Historical Linguistics — Language Change](06-HISTORICAL-LINGUISTICS.md)
+
+## Following a word backward
+
+- [A new boundary in the word apron](A-NEW-BOUNDARY-IN-THE-WORD-APRON.md) · What evidence suggests that a consonant moved from a noun to the article before it?

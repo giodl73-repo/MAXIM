@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: .proof/backfill/sources/linguistics/10-linguistic-typology.source-record.md
 canonical_path: .proof/backfill/sources/linguistics/10-linguistic-typology.source-record.md
-backsource_ids: []
+backsource_ids: [git-history:linguistics:10-linguistic-typology]
 concepts: [linguistic, typology]
 root_concepts: [linguistic, typology]
 index_roles: [source-map]
@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `2` markdown tables, `0` visual/block candidates |
-| Git provenance | pending |
+| Git provenance | `f39049811`, `99ecd60d9`, `da3cf18a2`, `9eb9e8414`, `d214b9929`, `9de3aa6c2`, `316cb84fe` |
 
 ## Custody note
 

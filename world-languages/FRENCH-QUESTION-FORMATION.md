@@ -14,3 +14,7 @@ Intonation questions can have word order identical to statements. In a recording
 
 - [French language reference](04-FRENCH.md)
 - [Subject pronouns in spoken French](SUBJECT-PRONOUNS-IN-SPOKEN-FRENCH.md)
+
+## French across regions
+
+- [A question particle in Québec French](A-QUESTION-PARTICLE-IN-QUEBEC-FRENCH.md) · How can tu mark a question even when the sentence is about somebody else?

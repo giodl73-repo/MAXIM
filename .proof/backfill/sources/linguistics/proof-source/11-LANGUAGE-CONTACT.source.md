@@ -18,7 +18,7 @@ status: in-review
 source_custody: partial
 current_path: linguistics/11-LANGUAGE-CONTACT.md
 canonical_path: linguistics/11-LANGUAGE-CONTACT.md
-backsource_ids: [proof-backfill:linguistics:11-language-contact]
+backsource_ids: [proof-backfill:linguistics:11-language-contact, git-history:linguistics:11-language-contact]
 concepts: [language, contact]
 root_concepts: [language, contact]
 index_roles: [guide, root-concept]
@@ -64,3 +64,19 @@ The same evidence rule applies to smaller changes. Suppose a bilingual speaker q
 | Speakers switch codes in an interaction | A recording, the surrounding turns, and the speakers’ roles |
 | A community borrowed a form | Recurrent use across speakers and contexts |
 | Contact shaped a language structure | Comparative evidence and an independently documented history of contact |
+
+See also [Community Language Archives and Permissions](12-LANGUAGE-ARCHIVES-AND-PERMISSIONS.md).
+
+See also [Loanword Adaptation and Sound Systems](14-LOANWORD-SOUND-ADAPTATION.md).
+
+See also [Code-Switching and Conversational Footing](16-CODE-SWITCHING-CONVERSATIONAL-FOOTING.md).
+
+See also [Receptive multilingualism](RECEPTIVE-MULTILINGUALISM.md).
+
+See also [Language shift](LANGUAGE-SHIFT.md).
+
+See also [Language policy](LANGUAGE-POLICY.md).
+
+## Related language reference articles
+
+- [Substrate influence in language contact](../world-languages/SUBSTRATE-INFLUENCE-IN-LANGUAGE-CONTACT.md)

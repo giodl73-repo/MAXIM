@@ -14,3 +14,10 @@ Halkett and Laing's dictionary gives researchers a separate place to look up ano
 
 - [Subject bibliographies](34-SUBJECT-BIBLIOGRAPHIES.md)
 - [Bibliographical fingerprints](17-BIBLIOGRAPHICAL-FINGERPRINTS.md)
+
+## The missing author
+
+- [A shared pen name in a bibliography](A-SHARED-PEN-NAME-IN-A-BIBLIOGRAPHY.md) · How should a reader follow a name such as Michael Field back to two writers?
+- [Who wrote Federalist No. 55?](WHO-WROTE-FEDERALIST-NO-55.md) · How should a catalog describe a Federalist essay claimed by two authors?
+- [A false name on a playbook](A-FALSE-NAME-ON-A-PLAYBOOK.md) · How can a bibliography preserve a printed claim to authorship after scholars reject it?
+- [A French edition and its English translation](A-FRENCH-EDITION-AND-ITS-ENGLISH-TRANSLATION.md) · Where can a reader connect a translated title credited to George Sand with the French editions behind it?

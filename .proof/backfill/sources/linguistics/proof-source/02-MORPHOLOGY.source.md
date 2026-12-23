@@ -521,3 +521,14 @@ English -er: comparative (big-ger), agentive (teach-er), instrumental (open-er),
 
 **Zero morphemes are not nothing:**
 "Sheep" plural is analyzed as sheep + ∅PL. The zero morpheme is licensed by the grammar to mark plural — it's not "no morphology," it's a morpheme with zero phonological realization. Controversial, but widely used in morphological theory.
+
+See also [Derivation](DERIVATION.md).
+
+See also [Grammatical aspect](GRAMMATICAL-ASPECT.md).
+
+## Related Grammar Entry
+
+- [Grammatical Case](GRAMMATICAL-CASE.md)
+- [Clitics and Grammatical Words](CLITICS-AND-GRAMMATICAL-WORDS.md)
+- [Compounding in Word Formation](COMPOUNDING-IN-WORD-FORMATION.md)
+- [Inflectional Paradigms](INFLECTIONAL-PARADIGMS.md)

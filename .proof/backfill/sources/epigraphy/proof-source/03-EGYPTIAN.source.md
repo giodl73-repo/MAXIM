@@ -381,3 +381,8 @@ ADMINISTRATIVE (hieratic/demotic):
 **Thomas Young was partly right.** He correctly identified the phonetic principle for proper names and correctly read "Ptolemaios" in the cartouche. His failure was in assuming the phonetic principle was limited to foreign names. Champollion's insight was that it applied throughout.
 
 **Coptic is still used.** As the liturgical language of the Coptic Orthodox Church (Egypt, diaspora), Coptic is actively maintained. It is not spoken as a native language, but it is read and chanted. Its survival made Egyptian phonology partially recoverable.
+
+## Languages across northern and eastern Africa
+
+- [Possession in Middle Egyptian](../world-languages/POSSESSION-IN-MIDDLE-EGYPTIAN.md) · How can two adjacent nouns and a phrase with a linking word express different forms of possession?
+- [The Coptic definite article](../world-languages/THE-COPTIC-DEFINITE-ARTICLE.md) · Which part of a written Coptic noun phrase can tell us whether it refers to one person or several?

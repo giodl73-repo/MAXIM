@@ -420,3 +420,97 @@ A linguist studying Mandarin phonology doesn't necessarily speak Mandarin. The o
 
 **Prescriptivism vs. descriptivism:**
 Linguistics is descriptive. "Ain't" and "he don't" are linguistically systematic (with regular paradigms) even if nonstandard. The linguist's job is to describe the system, not enforce schoolbook norms.
+
+See also [Counting Speakers in Multilingual Settings](19-COUNTING-SPEAKERS.md).
+
+See also [Grammatical Alignment in Split Systems](20-SPLIT-GRAMMATICAL-ALIGNMENT.md).
+
+See also [Writing System Reform and Literacy](21-WRITING-REFORM-LITERACY.md).
+
+See also [Language Standardization Committees](22-LANGUAGE-STANDARDIZATION-COMMITTEES.md).
+
+See also [Reduplication and Grammatical Meaning](23-REDUPLICATION-GRAMMATICAL-MEANING.md).
+
+See also [Dictionary Citation Forms across Languages](24-DICTIONARY-CITATION-FORMS.md).
+
+See also [Language Access in New York City Services](25-LANGUAGE-ACCESS-IN-NYC-SERVICES.md).
+
+See also [Consonant Harmony](26-CONSONANT-HARMONY.md).
+
+See also [Tone Sandhi and Phrase Boundaries](27-TONE-SANDHI-AND-PHRASE-BOUNDARIES.md).
+
+See also [Community Language Documentation Agreements](28-COMMUNITY-LANGUAGE-DOCUMENTATION-AGREEMENTS.md).
+
+See also [Serial Verbs and Event Structure](SERIAL-VERBS-AND-EVENT-STRUCTURE.md).
+
+See also [Phonetic transcription of speech sounds](37-PHONETIC-TRANSCRIPTION-OF-SPEECH-SOUNDS.md).
+
+See also [Language relatedness](35-LANGUAGE-RELATEDNESS.md).
+
+See also [Alphabetic writing](31-ALPHABETIC-WRITING.md).
+
+See also [Articulation of speech](32-ARTICULATION-OF-SPEECH.md).
+
+See also [The comparative method in linguistics](42-THE-COMPARATIVE-METHOD-IN-LINGUISTICS.md).
+
+See also [Phonemes and allophones](36-PHONEMES-AND-ALLOPHONES.md).
+
+See also [Regular and conditioned sound change](39-REGULAR-AND-CONDITIONED-SOUND-CHANGE.md).
+
+See also [Abjads](30-ABJADS.md).
+
+See also [Syllable structure](41-SYLLABLE-STRUCTURE.md).
+
+See also [Internal reconstruction in linguistics](34-INTERNAL-RECONSTRUCTION-IN-LINGUISTICS.md).
+
+See also [Script adoption](40-SCRIPT-ADOPTION.md).
+
+See also [Phonotactics](38-PHONOTACTICS.md).
+
+See also [Family trees and wave models](33-FAMILY-TREES-AND-WAVE-MODELS.md).
+
+See also [Semantic change](43-SEMANTIC-CHANGE.md).
+
+See also [Abugidas](44-ABUGIDAS.md).
+
+See also [Stress and rhythm](45-STRESS-AND-RHYTHM.md).
+
+See also [Grammaticalization](46-GRAMMATICALIZATION.md).
+
+See also [Logographic writing](47-LOGOGRAPHIC-WRITING.md).
+
+See also [Intonation](48-INTONATION.md).
+
+See also [Lexical borrowing](49-LEXICAL-BORROWING.md).
+
+See also [Orthography](50-ORTHOGRAPHY.md).
+
+See also [Vowel systems](51-VOWEL-SYSTEMS.md).
+
+See also [Language isolates](52-LANGUAGE-ISOLATES.md).
+
+See also [Orthographic depth](53-ORTHOGRAPHIC-DEPTH.md).
+
+See also [Morphological productivity](54-MORPHOLOGICAL-PRODUCTIVITY.md).
+
+See also [Areal linguistics](55-AREAL-LINGUISTICS.md).
+
+See also [Contact-induced grammatical change](56-CONTACT-INDUCED-GRAMMATICAL-CHANGE.md).
+
+See also [Etymological respelling in English](ETYMOLOGICAL-RESPELLING-IN-ENGLISH.md).
+
+See also [Consonant inventories](CONSONANT-INVENTORIES.md).
+
+See also [Romanization](ROMANIZATION.md).
+
+See also [Interlinear glosses and word structure](INTERLINEAR-GLOSSES-AND-WORD-STRUCTURE.md).
+
+See also [Script conversion with intermediate scripts](SCRIPT-CONVERSION-WITH-INTERMEDIATE-SCRIPTS.md).
+
+See also [Syncretism in inflection](SYNCRETISM-IN-INFLECTION.md).
+
+See also [Digraphia](DIGRAPHIA.md).
+
+See also [Argument structure](ARGUMENT-STRUCTURE.md).
+
+See also [Language of assessment in multilingual classrooms](LANGUAGE-OF-ASSESSMENT-IN-MULTILINGUAL-CLASSROOMS.md).

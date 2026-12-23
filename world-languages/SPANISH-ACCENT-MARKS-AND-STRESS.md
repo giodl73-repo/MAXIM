@@ -14,3 +14,9 @@ In *país* the stressed closed vowel *í* is written with a tilde and belongs to
 
 - [Spanish language reference](02-SPANISH.md)
 - [Spanish seseo and distinción](SPANISH-SESEO-AND-DISTINCI-N.md)
+
+## Hearing written Spanish
+
+- [The silent u in Spanish](THE-SILENT-U-IN-SPANISH.md) · Why does a pair of dots make a difference in the middle of pingüino?
+- [One tap or a trill in Spanish](ONE-TAP-OR-A-TRILL-IN-SPANISH.md) · How can the difference between pero and perro be heard in a short recording?
+- [One sound behind Spanish b and v](ONE-SOUND-BEHIND-SPANISH-B-AND-V.md) · Why does the sound at the start of vaca tell a learner so little about the first letter to write?

@@ -15,3 +15,9 @@ In 2018, NASA’s announcement of a contract for Goddard Space Flight Center des
 - [Library and information science](00-OVERVIEW.md)
 - [Academic libraries](29-ACADEMIC-LIBRARIES.md)
 - [National libraries](32-NATIONAL-LIBRARIES.md)
+
+## Libraries built around a field
+
+- [The parts desk in an orchestra library](THE-PARTS-DESK-IN-AN-ORCHESTRA-LIBRARY.md) · How does a librarian find the marked parts that match one conductor’s score?
+- [The working collection of a botanical library](THE-WORKING-COLLECTION-OF-A-BOTANICAL-LIBRARY.md) · Why might a botanist need the date on a single fascicle of a long series?
+- [An architect’s drawings in a design library](AN-ARCHITECTS-DRAWINGS-IN-A-DESIGN-LIBRARY.md) · How does a project number connect a drawing, a specification and a later alteration?

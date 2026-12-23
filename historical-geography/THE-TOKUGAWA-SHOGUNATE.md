@@ -13,3 +13,7 @@ The shogunate restricted travel and designated channels for foreign relations. C
 ## See also
 
 - [Feudal East Asia](15-EAST-ASIA-FEUDAL.md)
+
+## Japan’s readers in transition
+
+- [The lending libraries of Edo](THE-LENDING-LIBRARIES-OF-EDO.md) · How could a reader in Edo follow a story that filled seventy-five volumes?

@@ -114,6 +114,26 @@
           }
         },
         {
+          "to": "maxim.library-information-science.rare-book-provenance-ownership-marks.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "library-information-science",
+            "guide": "library-information-science/13-RARE-BOOK-PROVENANCE-OWNERSHIP-MARKS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.library-information-science.national-bibliographies.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "library-information-science",
+            "guide": "library-information-science/16-NATIONAL-BIBLIOGRAPHIES.md",
+            "custody": "partial"
+          }
+        },
+        {
           "to": "maxim.library-information-science.incunabula-copy-censuses.mdport",
           "kind": "derived-from",
           "label": "Full guide PROOF Mdport",
@@ -130,6 +150,16 @@
           "metadata": {
             "module": "library-information-science",
             "guide": "library-information-science/27-PUBLIC-LIBRARIES.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.library-information-science.subject-bibliographies.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "library-information-science",
+            "guide": "library-information-science/34-SUBJECT-BIBLIOGRAPHIES.md",
             "custody": "partial"
           }
         }
@@ -2368,6 +2398,448 @@
       }
     },
     {
+      "id": "maxim.library-information-science.rare-book-provenance-ownership-marks.view",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".mdcrop/views/maxim-library-information-science-rare-book-provenance-ownership-marks.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.library-information-science.rare-book-provenance-ownership-marks.proof-source",
+          "kind": "derived-from",
+          "label": "View over canonical guide source",
+          "metadata": {
+            "module": "library-information-science",
+            "guide": "library-information-science/13-RARE-BOOK-PROVENANCE-OWNERSHIP-MARKS.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "mdcrop.view.v1",
+        "record_shape": "view-recipe",
+        "preferred_local": ".mdcrop/views/maxim-library-information-science-rare-book-provenance-ownership-marks.json"
+      },
+      "tags": [
+        "source-corpus",
+        "mdcrop",
+        "view",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "library-information-science",
+        "guide": "library-information-science/13-RARE-BOOK-PROVENANCE-OWNERSHIP-MARKS.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.library-information-science.rare-book-provenance-ownership-marks.mdport",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".mdport/packs/maxim-library-information-science-rare-book-provenance-ownership-marks.mdport.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.library-information-science.rare-book-provenance-ownership-marks.proof-source",
+          "kind": "derived-from",
+          "label": "Full guide PROOF publication",
+          "metadata": {
+            "module": "library-information-science",
+            "guide": "library-information-science/13-RARE-BOOK-PROVENANCE-OWNERSHIP-MARKS.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "mdport.v1",
+        "record_shape": "document",
+        "preferred_local": ".mdport/packs/maxim-library-information-science-rare-book-provenance-ownership-marks.mdport.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "mdport",
+        "full-guide",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "library-information-science",
+        "guide": "library-information-science/13-RARE-BOOK-PROVENANCE-OWNERSHIP-MARKS.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.library-information-science.rare-book-provenance-ownership-marks.proof-source",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/library-information-science/proof-source/13-RARE-BOOK-PROVENANCE-OWNERSHIP-MARKS.source.md"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.library-information-science.rare-book-provenance-ownership-marks.view",
+          "kind": "derived-from",
+          "label": "Literal PROOF source for guide view",
+          "metadata": {
+            "module": "library-information-science",
+            "guide": "library-information-science/13-RARE-BOOK-PROVENANCE-OWNERSHIP-MARKS.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "text/markdown",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.source.literal_markdown.v1",
+        "record_shape": "literal-source",
+        "preferred_local": ".proof/backfill/sources/library-information-science/proof-source/13-RARE-BOOK-PROVENANCE-OWNERSHIP-MARKS.source.md"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "source",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "library-information-science",
+        "guide": "library-information-science/13-RARE-BOOK-PROVENANCE-OWNERSHIP-MARKS.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.library-information-science.rare-book-provenance-ownership-marks.tables",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/library-information-science/proof-source/13-RARE-BOOK-PROVENANCE-OWNERSHIP-MARKS.tables.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.library-information-science.rare-book-provenance-ownership-marks.proof-source",
+          "kind": "derived-from",
+          "label": "PROOF markdown table sidecar",
+          "metadata": {
+            "module": "library-information-science",
+            "guide": "library-information-science/13-RARE-BOOK-PROVENANCE-OWNERSHIP-MARKS.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.backfill.tables.v1",
+        "record_shape": "table-sidecar",
+        "preferred_local": ".proof/backfill/sources/library-information-science/proof-source/13-RARE-BOOK-PROVENANCE-OWNERSHIP-MARKS.tables.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "tables",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "library-information-science",
+        "guide": "library-information-science/13-RARE-BOOK-PROVENANCE-OWNERSHIP-MARKS.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.library-information-science.rare-book-provenance-ownership-marks.blocks",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/library-information-science/proof-source/13-RARE-BOOK-PROVENANCE-OWNERSHIP-MARKS.blocks.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.library-information-science.rare-book-provenance-ownership-marks.proof-source",
+          "kind": "derived-from",
+          "label": "PROOF structured block sidecar",
+          "metadata": {
+            "module": "library-information-science",
+            "guide": "library-information-science/13-RARE-BOOK-PROVENANCE-OWNERSHIP-MARKS.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.backfill.blocks.v1",
+        "record_shape": "structured-block-sidecar",
+        "preferred_local": ".proof/backfill/sources/library-information-science/proof-source/13-RARE-BOOK-PROVENANCE-OWNERSHIP-MARKS.blocks.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "blocks",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "library-information-science",
+        "guide": "library-information-science/13-RARE-BOOK-PROVENANCE-OWNERSHIP-MARKS.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.library-information-science.national-bibliographies.view",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".mdcrop/views/maxim-library-information-science-national-bibliographies.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.library-information-science.national-bibliographies.proof-source",
+          "kind": "derived-from",
+          "label": "View over canonical guide source",
+          "metadata": {
+            "module": "library-information-science",
+            "guide": "library-information-science/16-NATIONAL-BIBLIOGRAPHIES.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "mdcrop.view.v1",
+        "record_shape": "view-recipe",
+        "preferred_local": ".mdcrop/views/maxim-library-information-science-national-bibliographies.json"
+      },
+      "tags": [
+        "source-corpus",
+        "mdcrop",
+        "view",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "library-information-science",
+        "guide": "library-information-science/16-NATIONAL-BIBLIOGRAPHIES.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.library-information-science.national-bibliographies.mdport",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".mdport/packs/maxim-library-information-science-national-bibliographies.mdport.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.library-information-science.national-bibliographies.proof-source",
+          "kind": "derived-from",
+          "label": "Full guide PROOF publication",
+          "metadata": {
+            "module": "library-information-science",
+            "guide": "library-information-science/16-NATIONAL-BIBLIOGRAPHIES.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "mdport.v1",
+        "record_shape": "document",
+        "preferred_local": ".mdport/packs/maxim-library-information-science-national-bibliographies.mdport.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "mdport",
+        "full-guide",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "library-information-science",
+        "guide": "library-information-science/16-NATIONAL-BIBLIOGRAPHIES.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.library-information-science.national-bibliographies.proof-source",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/library-information-science/proof-source/16-NATIONAL-BIBLIOGRAPHIES.source.md"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.library-information-science.national-bibliographies.view",
+          "kind": "derived-from",
+          "label": "Literal PROOF source for guide view",
+          "metadata": {
+            "module": "library-information-science",
+            "guide": "library-information-science/16-NATIONAL-BIBLIOGRAPHIES.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "text/markdown",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.source.literal_markdown.v1",
+        "record_shape": "literal-source",
+        "preferred_local": ".proof/backfill/sources/library-information-science/proof-source/16-NATIONAL-BIBLIOGRAPHIES.source.md"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "source",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "library-information-science",
+        "guide": "library-information-science/16-NATIONAL-BIBLIOGRAPHIES.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.library-information-science.national-bibliographies.tables",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/library-information-science/proof-source/16-NATIONAL-BIBLIOGRAPHIES.tables.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.library-information-science.national-bibliographies.proof-source",
+          "kind": "derived-from",
+          "label": "PROOF markdown table sidecar",
+          "metadata": {
+            "module": "library-information-science",
+            "guide": "library-information-science/16-NATIONAL-BIBLIOGRAPHIES.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.backfill.tables.v1",
+        "record_shape": "table-sidecar",
+        "preferred_local": ".proof/backfill/sources/library-information-science/proof-source/16-NATIONAL-BIBLIOGRAPHIES.tables.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "tables",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "library-information-science",
+        "guide": "library-information-science/16-NATIONAL-BIBLIOGRAPHIES.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.library-information-science.national-bibliographies.blocks",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/library-information-science/proof-source/16-NATIONAL-BIBLIOGRAPHIES.blocks.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.library-information-science.national-bibliographies.proof-source",
+          "kind": "derived-from",
+          "label": "PROOF structured block sidecar",
+          "metadata": {
+            "module": "library-information-science",
+            "guide": "library-information-science/16-NATIONAL-BIBLIOGRAPHIES.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.backfill.blocks.v1",
+        "record_shape": "structured-block-sidecar",
+        "preferred_local": ".proof/backfill/sources/library-information-science/proof-source/16-NATIONAL-BIBLIOGRAPHIES.blocks.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "blocks",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "library-information-science",
+        "guide": "library-information-science/16-NATIONAL-BIBLIOGRAPHIES.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
       "id": "maxim.library-information-science.incunabula-copy-censuses.view",
       "node_kind": "fletch",
       "shafts": [
@@ -2806,6 +3278,227 @@
         "source_repo": "MAXIM",
         "module": "library-information-science",
         "guide": "library-information-science/27-PUBLIC-LIBRARIES.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.library-information-science.subject-bibliographies.view",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".mdcrop/views/maxim-library-information-science-subject-bibliographies.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.library-information-science.subject-bibliographies.proof-source",
+          "kind": "derived-from",
+          "label": "View over canonical guide source",
+          "metadata": {
+            "module": "library-information-science",
+            "guide": "library-information-science/34-SUBJECT-BIBLIOGRAPHIES.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "mdcrop.view.v1",
+        "record_shape": "view-recipe",
+        "preferred_local": ".mdcrop/views/maxim-library-information-science-subject-bibliographies.json"
+      },
+      "tags": [
+        "source-corpus",
+        "mdcrop",
+        "view",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "library-information-science",
+        "guide": "library-information-science/34-SUBJECT-BIBLIOGRAPHIES.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.library-information-science.subject-bibliographies.mdport",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".mdport/packs/maxim-library-information-science-subject-bibliographies.mdport.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.library-information-science.subject-bibliographies.proof-source",
+          "kind": "derived-from",
+          "label": "Full guide PROOF publication",
+          "metadata": {
+            "module": "library-information-science",
+            "guide": "library-information-science/34-SUBJECT-BIBLIOGRAPHIES.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "mdport.v1",
+        "record_shape": "document",
+        "preferred_local": ".mdport/packs/maxim-library-information-science-subject-bibliographies.mdport.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "mdport",
+        "full-guide",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "library-information-science",
+        "guide": "library-information-science/34-SUBJECT-BIBLIOGRAPHIES.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.library-information-science.subject-bibliographies.proof-source",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/library-information-science/proof-source/34-SUBJECT-BIBLIOGRAPHIES.source.md"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.library-information-science.subject-bibliographies.view",
+          "kind": "derived-from",
+          "label": "Literal PROOF source for guide view",
+          "metadata": {
+            "module": "library-information-science",
+            "guide": "library-information-science/34-SUBJECT-BIBLIOGRAPHIES.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "text/markdown",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.source.literal_markdown.v1",
+        "record_shape": "literal-source",
+        "preferred_local": ".proof/backfill/sources/library-information-science/proof-source/34-SUBJECT-BIBLIOGRAPHIES.source.md"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "source",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "library-information-science",
+        "guide": "library-information-science/34-SUBJECT-BIBLIOGRAPHIES.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.library-information-science.subject-bibliographies.tables",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/library-information-science/proof-source/34-SUBJECT-BIBLIOGRAPHIES.tables.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.library-information-science.subject-bibliographies.proof-source",
+          "kind": "derived-from",
+          "label": "PROOF markdown table sidecar",
+          "metadata": {
+            "module": "library-information-science",
+            "guide": "library-information-science/34-SUBJECT-BIBLIOGRAPHIES.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.backfill.tables.v1",
+        "record_shape": "table-sidecar",
+        "preferred_local": ".proof/backfill/sources/library-information-science/proof-source/34-SUBJECT-BIBLIOGRAPHIES.tables.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "tables",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "library-information-science",
+        "guide": "library-information-science/34-SUBJECT-BIBLIOGRAPHIES.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.library-information-science.subject-bibliographies.blocks",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/library-information-science/proof-source/34-SUBJECT-BIBLIOGRAPHIES.blocks.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.library-information-science.subject-bibliographies.proof-source",
+          "kind": "derived-from",
+          "label": "PROOF structured block sidecar",
+          "metadata": {
+            "module": "library-information-science",
+            "guide": "library-information-science/34-SUBJECT-BIBLIOGRAPHIES.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.backfill.blocks.v1",
+        "record_shape": "structured-block-sidecar",
+        "preferred_local": ".proof/backfill/sources/library-information-science/proof-source/34-SUBJECT-BIBLIOGRAPHIES.blocks.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "blocks",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "library-information-science",
+        "guide": "library-information-science/34-SUBJECT-BIBLIOGRAPHIES.md",
         "publication_state": "partial-source-custody"
       }
     }

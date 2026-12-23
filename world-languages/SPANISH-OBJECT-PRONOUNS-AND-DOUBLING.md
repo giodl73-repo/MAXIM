@@ -14,3 +14,7 @@ A tonic pronoun such as *a mí* can contrast one participant with another. With 
 
 - [Spanish language reference](02-SPANISH.md)
 - [Spanish unaccusative and impersonal se](SPANISH-UNACCUSATIVE-AND-IMPERSONAL-SE.md)
+
+## Spanish in daily use
+
+- [Clitic doubling in River Plate Spanish](CLITIC-DOUBLING-IN-RIVER-PLATE-SPANISH.md) · Why can a speaker use a pronoun and then name the object in the same sentence?

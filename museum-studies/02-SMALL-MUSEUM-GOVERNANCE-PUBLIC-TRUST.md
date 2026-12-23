@@ -9,6 +9,13 @@ status: in-review
 source_custody: partial
 current_path: museum-studies/02-SMALL-MUSEUM-GOVERNANCE-PUBLIC-TRUST.md
 canonical_path: museum-studies/02-SMALL-MUSEUM-GOVERNANCE-PUBLIC-TRUST.md
+backsource_ids: [proof-backfill:museum-studies:02-small-museum-governance-public-trust, git-history:museum-studies:02-small-museum-governance-public-trust]
+concepts: [small, museum, governance, public, trust]
+root_concepts: [small, museum]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
 ---
 # 02 — Small Museum Governance and Public Trust
 
@@ -46,3 +53,7 @@ See also [Community Museums and Local History](09-COMMUNITY-MUSEUMS-AND-LOCAL-HI
 ## Related reading
 
 - [Museum acquisitions committees](MUSEUM-ACQUISITIONS-COMMITTEES.md)
+
+## Institutions and their collections
+
+- [A society’s cabinet becomes a public museum](A-SOCIETYS-CABINET-BECOMES-A-PUBLIC-MUSEUM.md) · How did a learned society describe the purpose of opening its collections to visitors?

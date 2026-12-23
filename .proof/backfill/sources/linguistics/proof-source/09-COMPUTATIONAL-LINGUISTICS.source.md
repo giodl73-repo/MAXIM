@@ -613,3 +613,7 @@ Despite some attention heads learning syntactic relations, Transformers are not 
 
 **UD is annotation, not theory:**
 Universal Dependencies is an annotation scheme for treebanks — not a syntactic theory. You can agree with dependency grammar as a formalism and still debate UD's specific choices. UD prioritizes cross-linguistic consistency over theoretical purity.
+
+## Related Linguistic Methods
+
+- [Linguistic Corpora and Sampling](LINGUISTIC-CORPORA-AND-SAMPLING.md)

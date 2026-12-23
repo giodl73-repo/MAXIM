@@ -520,3 +520,20 @@ Grimm's Law = consonant changes in the pre-history of Germanic (affecting all Ge
 
 **The Neogrammarians were not right about everything:**
 The "no exceptions" claim is too strong — analogy, dialect mixture, and borrowing all introduce irregularity. But it was a productive research methodology: when you find exceptions, look for the regular conditioning environment you missed.
+
+## Related encyclopedia entries
+
+- [Catalan in Public Life and Education](../world-languages/16-CATALAN-PUBLIC-LIFE-EDUCATION.md)
+- [Romanian and the Balkan Sprachbund](../world-languages/17-ROMANIAN-BALKAN-SPRACHBUND.md)
+- [Basque Dialect Diversity and Standardization](../world-languages/18-BASQUE-DIALECTS-STANDARDIZATION.md)
+- [West Frisian and Dutch Language Contact](../world-languages/24-WEST-FRISIAN-DUTCH-CONTACT.md)
+- [Yiddish Dialects and the Press](../world-languages/25-YIDDISH-DIALECTS-AND-PRESS.md)
+
+## Further reading in MAXIM
+
+- [Finnish and Estonian in Comparative Grammar](../world-languages/28-FINNISH-ESTONIAN-COMPARATIVE-GRAMMAR.md)
+
+## Related Linguistic Methods
+
+- [Lexicostatistics and Its Limits](LEXICOSTATISTICS-AND-ITS-LIMITS.md)
+- [Historical Syntax and Textual Evidence](HISTORICAL-SYNTAX-AND-TEXTUAL-EVIDENCE.md)

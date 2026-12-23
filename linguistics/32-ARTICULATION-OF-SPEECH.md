@@ -1,3 +1,22 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:linguistics:articulation-of-speech
+kind: guide
+module: linguistics
+section: linguistics
+title: Articulation of speech
+status: source-custody
+source_custody: partial
+current_path: linguistics/32-ARTICULATION-OF-SPEECH.md
+canonical_path: linguistics/32-ARTICULATION-OF-SPEECH.md
+backsource_ids: [proof-backfill:linguistics:32-articulation-of-speech, git-history:linguistics:32-articulation-of-speech]
+concepts: [articulation, of, speech]
+root_concepts: [articulation, of]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
+---
 # Articulation of speech
 
 Speech articulation uses movements and positions of the vocal tract to shape sound. Three properties help distinguish consonants. *Place* describes where the airflow is constricted, *manner* describes the kind of constriction and how air passes it, and *phonation* describes how the vocal folds are set. [@r42ArticulationPlace] [@r42ArticulationManner]
@@ -14,3 +33,7 @@ These properties can be recorded together in a description such as *voiced bilab
 
 - [Phonetics & Phonology — Sound Systems](01-PHONETICS-PHONOLOGY.md)
 - [Phonetic transcription of speech sounds](37-PHONETIC-TRANSCRIPTION-OF-SPEECH-SOUNDS.md)
+
+## English letters and sounds
+
+- [The two sounds of English th](../world-languages/THE-TWO-SOUNDS-OF-ENGLISH-TH.md) · Why do thin and then begin with the same written pair but different consonants?

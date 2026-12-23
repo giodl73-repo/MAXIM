@@ -132,6 +132,36 @@
             "guide": "linguistics/11-LANGUAGE-CONTACT.md",
             "custody": "partial"
           }
+        },
+        {
+          "to": "maxim.linguistics.articulation-of-speech.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "linguistics",
+            "guide": "linguistics/32-ARTICULATION-OF-SPEECH.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.linguistics.semantic-change.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "linguistics",
+            "guide": "linguistics/43-SEMANTIC-CHANGE.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.linguistics.lexical-borrowing.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "linguistics",
+            "guide": "linguistics/49-LEXICAL-BORROWING.md",
+            "custody": "partial"
+          }
         }
       ],
       "format": {
@@ -2806,6 +2836,669 @@
         "source_repo": "MAXIM",
         "module": "linguistics",
         "guide": "linguistics/11-LANGUAGE-CONTACT.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.linguistics.articulation-of-speech.view",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".mdcrop/views/maxim-linguistics-articulation-of-speech.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.linguistics.articulation-of-speech.proof-source",
+          "kind": "derived-from",
+          "label": "View over canonical guide source",
+          "metadata": {
+            "module": "linguistics",
+            "guide": "linguistics/32-ARTICULATION-OF-SPEECH.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "mdcrop.view.v1",
+        "record_shape": "view-recipe",
+        "preferred_local": ".mdcrop/views/maxim-linguistics-articulation-of-speech.json"
+      },
+      "tags": [
+        "source-corpus",
+        "mdcrop",
+        "view",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "linguistics",
+        "guide": "linguistics/32-ARTICULATION-OF-SPEECH.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.linguistics.articulation-of-speech.mdport",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".mdport/packs/maxim-linguistics-articulation-of-speech.mdport.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.linguistics.articulation-of-speech.proof-source",
+          "kind": "derived-from",
+          "label": "Full guide PROOF publication",
+          "metadata": {
+            "module": "linguistics",
+            "guide": "linguistics/32-ARTICULATION-OF-SPEECH.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "mdport.v1",
+        "record_shape": "document",
+        "preferred_local": ".mdport/packs/maxim-linguistics-articulation-of-speech.mdport.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "mdport",
+        "full-guide",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "linguistics",
+        "guide": "linguistics/32-ARTICULATION-OF-SPEECH.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.linguistics.articulation-of-speech.proof-source",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/linguistics/proof-source/32-ARTICULATION-OF-SPEECH.source.md"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.linguistics.articulation-of-speech.view",
+          "kind": "derived-from",
+          "label": "Literal PROOF source for guide view",
+          "metadata": {
+            "module": "linguistics",
+            "guide": "linguistics/32-ARTICULATION-OF-SPEECH.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "text/markdown",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.source.literal_markdown.v1",
+        "record_shape": "literal-source",
+        "preferred_local": ".proof/backfill/sources/linguistics/proof-source/32-ARTICULATION-OF-SPEECH.source.md"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "source",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "linguistics",
+        "guide": "linguistics/32-ARTICULATION-OF-SPEECH.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.linguistics.articulation-of-speech.tables",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/linguistics/proof-source/32-ARTICULATION-OF-SPEECH.tables.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.linguistics.articulation-of-speech.proof-source",
+          "kind": "derived-from",
+          "label": "PROOF markdown table sidecar",
+          "metadata": {
+            "module": "linguistics",
+            "guide": "linguistics/32-ARTICULATION-OF-SPEECH.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.backfill.tables.v1",
+        "record_shape": "table-sidecar",
+        "preferred_local": ".proof/backfill/sources/linguistics/proof-source/32-ARTICULATION-OF-SPEECH.tables.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "tables",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "linguistics",
+        "guide": "linguistics/32-ARTICULATION-OF-SPEECH.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.linguistics.articulation-of-speech.blocks",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/linguistics/proof-source/32-ARTICULATION-OF-SPEECH.blocks.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.linguistics.articulation-of-speech.proof-source",
+          "kind": "derived-from",
+          "label": "PROOF structured block sidecar",
+          "metadata": {
+            "module": "linguistics",
+            "guide": "linguistics/32-ARTICULATION-OF-SPEECH.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.backfill.blocks.v1",
+        "record_shape": "structured-block-sidecar",
+        "preferred_local": ".proof/backfill/sources/linguistics/proof-source/32-ARTICULATION-OF-SPEECH.blocks.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "blocks",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "linguistics",
+        "guide": "linguistics/32-ARTICULATION-OF-SPEECH.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.linguistics.semantic-change.view",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".mdcrop/views/maxim-linguistics-semantic-change.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.linguistics.semantic-change.proof-source",
+          "kind": "derived-from",
+          "label": "View over canonical guide source",
+          "metadata": {
+            "module": "linguistics",
+            "guide": "linguistics/43-SEMANTIC-CHANGE.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "mdcrop.view.v1",
+        "record_shape": "view-recipe",
+        "preferred_local": ".mdcrop/views/maxim-linguistics-semantic-change.json"
+      },
+      "tags": [
+        "source-corpus",
+        "mdcrop",
+        "view",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "linguistics",
+        "guide": "linguistics/43-SEMANTIC-CHANGE.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.linguistics.semantic-change.mdport",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".mdport/packs/maxim-linguistics-semantic-change.mdport.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.linguistics.semantic-change.proof-source",
+          "kind": "derived-from",
+          "label": "Full guide PROOF publication",
+          "metadata": {
+            "module": "linguistics",
+            "guide": "linguistics/43-SEMANTIC-CHANGE.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "mdport.v1",
+        "record_shape": "document",
+        "preferred_local": ".mdport/packs/maxim-linguistics-semantic-change.mdport.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "mdport",
+        "full-guide",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "linguistics",
+        "guide": "linguistics/43-SEMANTIC-CHANGE.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.linguistics.semantic-change.proof-source",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/linguistics/proof-source/43-SEMANTIC-CHANGE.source.md"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.linguistics.semantic-change.view",
+          "kind": "derived-from",
+          "label": "Literal PROOF source for guide view",
+          "metadata": {
+            "module": "linguistics",
+            "guide": "linguistics/43-SEMANTIC-CHANGE.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "text/markdown",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.source.literal_markdown.v1",
+        "record_shape": "literal-source",
+        "preferred_local": ".proof/backfill/sources/linguistics/proof-source/43-SEMANTIC-CHANGE.source.md"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "source",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "linguistics",
+        "guide": "linguistics/43-SEMANTIC-CHANGE.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.linguistics.semantic-change.tables",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/linguistics/proof-source/43-SEMANTIC-CHANGE.tables.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.linguistics.semantic-change.proof-source",
+          "kind": "derived-from",
+          "label": "PROOF markdown table sidecar",
+          "metadata": {
+            "module": "linguistics",
+            "guide": "linguistics/43-SEMANTIC-CHANGE.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.backfill.tables.v1",
+        "record_shape": "table-sidecar",
+        "preferred_local": ".proof/backfill/sources/linguistics/proof-source/43-SEMANTIC-CHANGE.tables.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "tables",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "linguistics",
+        "guide": "linguistics/43-SEMANTIC-CHANGE.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.linguistics.semantic-change.blocks",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/linguistics/proof-source/43-SEMANTIC-CHANGE.blocks.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.linguistics.semantic-change.proof-source",
+          "kind": "derived-from",
+          "label": "PROOF structured block sidecar",
+          "metadata": {
+            "module": "linguistics",
+            "guide": "linguistics/43-SEMANTIC-CHANGE.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.backfill.blocks.v1",
+        "record_shape": "structured-block-sidecar",
+        "preferred_local": ".proof/backfill/sources/linguistics/proof-source/43-SEMANTIC-CHANGE.blocks.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "blocks",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "linguistics",
+        "guide": "linguistics/43-SEMANTIC-CHANGE.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.linguistics.lexical-borrowing.view",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".mdcrop/views/maxim-linguistics-lexical-borrowing.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.linguistics.lexical-borrowing.proof-source",
+          "kind": "derived-from",
+          "label": "View over canonical guide source",
+          "metadata": {
+            "module": "linguistics",
+            "guide": "linguistics/49-LEXICAL-BORROWING.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "mdcrop.view.v1",
+        "record_shape": "view-recipe",
+        "preferred_local": ".mdcrop/views/maxim-linguistics-lexical-borrowing.json"
+      },
+      "tags": [
+        "source-corpus",
+        "mdcrop",
+        "view",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "linguistics",
+        "guide": "linguistics/49-LEXICAL-BORROWING.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.linguistics.lexical-borrowing.mdport",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".mdport/packs/maxim-linguistics-lexical-borrowing.mdport.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.linguistics.lexical-borrowing.proof-source",
+          "kind": "derived-from",
+          "label": "Full guide PROOF publication",
+          "metadata": {
+            "module": "linguistics",
+            "guide": "linguistics/49-LEXICAL-BORROWING.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "mdport.v1",
+        "record_shape": "document",
+        "preferred_local": ".mdport/packs/maxim-linguistics-lexical-borrowing.mdport.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "mdport",
+        "full-guide",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "linguistics",
+        "guide": "linguistics/49-LEXICAL-BORROWING.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.linguistics.lexical-borrowing.proof-source",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/linguistics/proof-source/49-LEXICAL-BORROWING.source.md"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.linguistics.lexical-borrowing.view",
+          "kind": "derived-from",
+          "label": "Literal PROOF source for guide view",
+          "metadata": {
+            "module": "linguistics",
+            "guide": "linguistics/49-LEXICAL-BORROWING.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "text/markdown",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.source.literal_markdown.v1",
+        "record_shape": "literal-source",
+        "preferred_local": ".proof/backfill/sources/linguistics/proof-source/49-LEXICAL-BORROWING.source.md"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "source",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "linguistics",
+        "guide": "linguistics/49-LEXICAL-BORROWING.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.linguistics.lexical-borrowing.tables",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/linguistics/proof-source/49-LEXICAL-BORROWING.tables.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.linguistics.lexical-borrowing.proof-source",
+          "kind": "derived-from",
+          "label": "PROOF markdown table sidecar",
+          "metadata": {
+            "module": "linguistics",
+            "guide": "linguistics/49-LEXICAL-BORROWING.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.backfill.tables.v1",
+        "record_shape": "table-sidecar",
+        "preferred_local": ".proof/backfill/sources/linguistics/proof-source/49-LEXICAL-BORROWING.tables.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "tables",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "linguistics",
+        "guide": "linguistics/49-LEXICAL-BORROWING.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.linguistics.lexical-borrowing.blocks",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/linguistics/proof-source/49-LEXICAL-BORROWING.blocks.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.linguistics.lexical-borrowing.proof-source",
+          "kind": "derived-from",
+          "label": "PROOF structured block sidecar",
+          "metadata": {
+            "module": "linguistics",
+            "guide": "linguistics/49-LEXICAL-BORROWING.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.backfill.blocks.v1",
+        "record_shape": "structured-block-sidecar",
+        "preferred_local": ".proof/backfill/sources/linguistics/proof-source/49-LEXICAL-BORROWING.blocks.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "blocks",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "linguistics",
+        "guide": "linguistics/49-LEXICAL-BORROWING.md",
         "publication_state": "partial-source-custody"
       }
     }

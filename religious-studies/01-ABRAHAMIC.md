@@ -226,9 +226,9 @@ How is Jesus related to God? This question drove three centuries of dispute.
 |  Jesus has two natures SO distinct they're nearly two persons.      |
 |  Mary = Christotokos (Christ-bearer), not Theotokos (God-bearer).   |
 |                                                                     |
-|  Oriental Orthodox churches did not receive Chalcedon (451).       |
-|  Their forms of miaphysite teaching affirm Christ's humanity       |
-|  and divinity united, without absorption of the human nature.      |
+|  Oriental Orthodox churches did not receive Chalcedon (451).        |
+|  Their forms of miaphysite teaching affirm Christ's humanity        |
+|  and divinity united, without absorption of the human nature.       |
 |                                                                     |
 |  Chalcedonian formula (451 CE, still normative for                  |
 |  Catholic, Orthodox, Protestant):                                   |

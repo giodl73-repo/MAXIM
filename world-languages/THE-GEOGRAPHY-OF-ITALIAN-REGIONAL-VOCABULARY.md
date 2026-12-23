@@ -14,3 +14,9 @@ A regional label summarizes patterns of use. It does not assign each person in a
 
 - [Standard Italian](STANDARD-ITALIAN.md)
 - [Italian as a second language after unification](ITALIAN-AS-A-SECOND-LANGUAGE-AFTER-UNIFICATION.md)
+
+## Italian across communities
+
+- [Yesterday in northern and southern Italian speech](YESTERDAY-IN-NORTHERN-AND-SOUTHERN-ITALIAN-SPEECH.md) · How do regional speakers choose a tense for an event that happened yesterday?
+- [The article before an Italian personal name](THE-ARTICLE-BEFORE-AN-ITALIAN-PERSONAL-NAME.md) · Where can an ordinary reference to Maria include la, and who is speaking to whom?
+- [Standard Italian in emigrant letters](STANDARD-ITALIAN-IN-EMIGRANT-LETTERS.md) · How can readers distinguish a regional expression from an individual writer’s spelling habit?
