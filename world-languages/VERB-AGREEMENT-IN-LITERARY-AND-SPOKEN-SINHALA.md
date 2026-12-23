@@ -1,7 +1,14 @@
 # Verb agreement in literary and spoken Sinhala
 
-Literary and colloquial Sinhala can mark the subject differently. In the descriptions compared here, literary finite verb forms vary with categories of the subject, while colloquial Sinhala permits the same verbal form with different subjects. This is a concrete grammatical distinction within the broader study of Sinhala diglossia. [@r70SinhalaAgreement, examples 12–13]
+In Chamindi Dilkushi Senaratne’s examples of literary Sinhala, the verb meaning “write” ends in *-mi* when the subject is “I” and *-mu* when the subject is “we.” Both sentences use the first person. Changing the number of writers changes the verb ending. [@r70SinhalaAgreement, §2.4.2, examples 12a–b]
 
-## Compare the same action across subjects
+| Meaning | Literary Sinhala | Colloquial Sinhala |
+| --- | --- | --- |
+| I write | *mamə liyə-mi* | *mamə liyə-nəvaa* |
+| We write | *api liyə-mu* | *api liyə-nəvaa* |
 
-To see the difference, compare examples of writing with two subjects. The colloquial series uses *liya-navaa* without separate personal endings for the subjects in the comparison. The literary series selects forms with different subject features. This comparison makes the register difference visible without relying on whether a particular sentence happens to be printed or spoken. [@r70SinhalaAgreement, examples 12–13]
+Cover the first word in each cell. The literary forms still let you recover the difference between “I” and “we.” The two colloquial forms are identical. Uncover the pronouns *mamə* and *api* and the difference reappears. The hyphens mark the division between stem and ending in the grammatical analysis. [@r70SinhalaAgreement, §2.4.2, examples 12–13]
+
+## See also
+
+- [Sinhala diglossia and written conventions](52-SINHALA-DIGLOSSIA-WRITTEN-CONVENTIONS.md)

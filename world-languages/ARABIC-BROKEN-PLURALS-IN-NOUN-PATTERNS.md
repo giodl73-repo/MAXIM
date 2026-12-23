@@ -1,7 +1,13 @@
 # Arabic broken plurals in noun patterns
 
-In Arabic a noun can form a plural by changing the pattern within the stem. Compare كِتَاب (*kitāb*, book) with كُتُب (*kutub*, books). The consonants *k–t–b* remain in order, while the vowels and their lengths change. Grammars call this a **broken plural**. [@r70ArabicPlural, broken plurals]
+A learner who knows Arabic *shahr* (شهر, “month”) might expect a single answer to the question “What is its plural?” The grammar lists two common forms, *shuhūr* (شهور) and *ashhur* (أشهر). Both are **broken plurals**. The noun changes its internal pattern to express number. [@r70ArabicPlural, §§75–76]
 
-## Read the singular and plural together
+## Find the three consonants
 
-Some nouns take a suffix plural, some change their stem, and a noun can sometimes have more than one plural form. The grammar's examples for *shahr*, month, include *shuhūr* and *ashhur*. When learning a noun or reading an unfamiliar plural, look for the corresponding singular and check its listed plural forms before predicting a pattern from the consonants alone. [@r70ArabicPlural, broken plural patterns]
+In the transliteration, *sh* stands for the single Arabic letter ش. Separate it from the following *h* (ه). In *shuhūr* the two consonants have a vowel between them. In *ashhur* they are adjacent and a vowel precedes the pair. The final *r* stays in place. [@r70ArabicPlural, §76, three common broken plurals]
+
+When you look up either form, the sequence ش ه ر can take you back to the same dictionary entry. The shared consonants help you find the singular. You still need the entry to learn which plural patterns this noun admits.
+
+## See also
+
+- [Arabic language reference](07-ARABIC.md)

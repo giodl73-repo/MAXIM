@@ -1,5 +1,13 @@
 # Ethical naturalism and the open question argument
 
-A moral naturalist may hold that moral facts are natural facts. Consider a proposed analysis on which calling an outcome good means saying it produces pleasure. G. E. Moore asks why someone who understands the description could still intelligibly ask whether producing that pleasure is good. He takes the apparent openness of the question to count against the proposed definition. [@r70MoralNat, §4.1, the Open Question Argument]
+Imagine a philosopher who proposes a definition of goodness in terms of some natural feature of an action. A listener understands the description perfectly and still wonders whether an action with that feature is good. G. E. Moore takes the apparent openness of this question as evidence against the proposed definition. But what would it take for a definition to pass that test? [@r70MoralNat, §4.1, the Open Question Argument]
 
-One reply distinguishes a definition from a claim about what a property is. Learning that two descriptions pick out the same feature of the world can require discovery. A challenge to an equivalence of meanings therefore leaves a further question about whether the properties themselves are identical. [@r70MoralNat, §4.1, responses to Moore]
+## The paradox of analysis
+
+Suppose every correct analysis had to be obvious to everyone who understood the word. How could a successful analysis ever teach a competent speaker anything? One reply to Moore allows a definition to reveal a connection that takes work to recognize. [@r70MoralNat, §4.1, paradox of analysis]
+
+The listener’s surprise now admits two explanations. The definition could be wrong, or its correctness could be difficult to see. To decide between them, the critic needs some reason to expect this particular connection to be obvious.
+
+## See also
+
+- [Metaethics, moral realism and anti-realism](../ethics/01-METAETHICS.md)

@@ -1,6 +1,19 @@
 # Road to 7,000 commissioning checks
 
-The [candidate ledger](CANDIDATES.tsv) has five batches of 100 titles. Each title has a proposed Dewey section, a module home, and an existing overview or article as an inbound route. Use an article-level route wherever it gives the reader a clearer next step. The ledger records scope decisions for the close filename matches surfaced by the screening pass. An empty match field means the screen found no close filename. Related coverage can still appear inside a guide with a different title.
+The [candidate ledger](CANDIDATES.tsv) has five batches of 100 titles. Each title has a Dewey section, a module home and an overview or article that links to it. The match column identifies an earlier guide considered during review. An empty match field means the initial filename screen found no close match. A guide filed under another name or in another discipline can still cover the same material.
+
+## Checking the questions against earlier guides
+
+The final review compared the text of each addition with the 6,500 earlier articles. It used shared terms, sequences of five words and short passages in longer guides to identify close matches for reading. It also checked for shared source URLs. A shared text or source can support several different questions. The deciding test was whether the earlier article already gave the reader the proposed explanation.
+
+This pass revised 23 guides and their commissioning records. Each of the 23 links to earlier coverage under “See also.” The changes kept the same article paths, batches and Dewey codes. Four examples show how the question changed.
+
+| Earlier coverage | Distinct question in the new article |
+| --- | --- |
+| [Classical Tamil Sangam poetry](../../../literature/48-CLASSICAL-TAMIL-SANGAM-POETRY.md) already interprets the rain and red earth in poem 40. | [Why is the heron a poor witness in poem 25?](../../../literature/LANDSCAPE-CONVENTIONS-IN-KURUNTOKAI.md) |
+| [Religious silence](../../../religious-studies/RELIGIOUS-SILENCE-AS-PRACTICE.md) describes how a meeting can return to quiet after someone speaks. | [How does the British advice of 1964 ask a Friend to decide when to speak?](../../../religious-studies/CORPORATE-SILENCE-IN-UNPROGRAMMED-QUAKER-WORSHIP.md) |
+| [Community college transfer agreements](../../../education/30-COMMUNITY-COLLEGE-TRANSFER-AGREEMENTS.md) distinguishes course credit from admission. | [What does a missing agreement in California’s ASSIST directory mean?](../../../education/ARTICULATION-AGREEMENTS-AND-CREDIT-TRANSFER.md) |
+| [Experimental philosophy](../../../philosophy/39-EXPERIMENTAL-PHILOSOPHY-INTUITIONS.md) explains the chairman vignette. | [What happened when the researcher changed the setting in the second experiment?](../../../philosophy/EXPERIMENTAL-PHILOSOPHY-AND-JUDGMENTS-OF-INTENTION.md) |
 
 ## Classification and overlap decisions
 
@@ -31,6 +44,8 @@ The religion allocation covers biblical collections, several Christian tradition
 The examples above describe the initial review. The [five delivery ledgers](PLAN.md#local-delivery-progress) now pair each commissioned question with the finished article, a reference and locator, a reader entry point, a browse topic and a primary Dewey section. Each candidate retains its batch and slot through changes of title and scope.
 
 ## Checked examples
+
+**Additional checks after the text review.** For the Canadian fiscal capacity example, weighting $8,000, $8,000 and $8,400 by one quarter, one quarter and one half gives $8,200 per resident. In the quarterly revisions example, +1.5 and −1.5 percentage points average to zero with signs and 1.5 in magnitude. For the view camera, converting arcsin(150/1,500) to degrees gives 5.7° to one decimal place. For a 96-page text without blanks, dividing by 4, 8 and 16 pages per sheet gives 24, 12 and 6 sheets per copy.
 
 **Quantitative examples in Batch 5.** Independent Python calculations checked five mechanics examples, three mixture calculations and five analytical chemistry examples. The calibration fit reproduced the slope, intercept and interpolated concentration shown below. The standard addition example gave an intercept on the concentration axis of −2 mg/L and a concentration of 4 mg/L in the original solution after accounting for dilution.
 

@@ -1,5 +1,11 @@
 # ACE Recommendations and Credit for Prior Learning
 
-The American Council on Education evaluates some learning outside conventional college courses and publishes recommendations that colleges may use when considering credit. A receiving college makes its own decision on credit and determines how an award applies to a student's requirements. ACE's guidance describes these decisions in the context of institutional credit-for-prior-learning policies. [@r70AceCpl, institutional CPL policies]
+The American Council on Education (ACE) lists U.S. colleges with published policies that recognize credit recommendations from its Military Guide or National Guide. Consider a learner with a particular training certificate and two prospective colleges. One college appears in the directory. The other is absent. [@r70AceCpl, introduction to the directory of institutions]
 
-For example, recognition of workplace training might result in elective credit at one institution and credit toward a named course at another. A student's degree audit shows what the institution applied to the programme. A recommendation, the award of credit, and the application of credit are three separate records.
+The listing identifies a policy worth reading. The college still has to evaluate that certificate, determine an award and say how it applies to the learner’s degree. The missing entry is even less conclusive. ACE calls the list incomplete and warns that institutional policies can change between updates.
+
+For each college, record the date of the applicable policy alongside any evaluation of the learner’s training. That separates evidence about a general practice from a decision about this student.
+
+## See also
+
+- [Prior learning assessment in higher education](20-PRIOR-LEARNING-ASSESSMENT.md)

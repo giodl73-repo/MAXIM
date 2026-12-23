@@ -1,7 +1,9 @@
 # Guaraní and Spanish versions of Susy Delgado’s Tataypýpe
 
-Susy Delgado’s *Tataypýpe / Junto al fuego* places the image of sitting by a fire within a work published in Guaraní and Spanish. A bilingual reading starts from the comparable images that the two versions offer and then asks how each version shapes the speaker's relation to memory, warmth, and inherited speech. [@r70DelgadoFire, title and bilingual poems]
+In poem 13 of Paraguayan poet Susy Delgado’s *Tataypýpe / Junto al fuego*, a child addresses a grandfather near daybreak. Compare the two openings in the 1998 Arandurã edition reproduced by Portal Guaraní. After the address, the Guaraní version puts *Chemombayraíma* before *nde puraheimi*. The child’s waking comes into view before the small song that causes it. [@r70DelgadoFire, poem 13, Guaraní opening]
 
-## Compare images before attempting word alignment
+The Spanish version gives the grandfather’s song a line of its own before describing its effect on the child. Pause at that break. A Spanish reader already knows what the child hears and awaits the result. A reader following the Guaraní order encounters the effect and then its source. The same intimate scene gives the two readers different moments of discovery. [@r70DelgadoFire, poem 13, Spanish opening]
 
-Select one pair of passages, identify where the fire enters, and note what surrounds it in both. The same central image can support a different sequence of phrases or emphases. That makes a bilingual encounter more useful than treating each line only as an answer key for the other. Different editions of the work also add different presentation materials, so record the edition used for the comparison. [@r70DelgadoFire, edition description and text]
+## See also
+
+- [Guaraní poetry and bilingual publication](79-GUARANI-POETRY-BILINGUAL-PUBLICATION.md)

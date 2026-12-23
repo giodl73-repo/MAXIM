@@ -1,7 +1,11 @@
 # Domestic speech in Sholem Aleichem’s Tevye stories
 
-Tevye often tells his own story as if addressing a listener in person. In the opening of “Tevye Strikes It Rich,” the reader encounters the events through his speech and the way he introduces his situation. The Yiddish Book Center gives an audio performance and English translation of the early passage, so readers can follow how the address sounds as well as what the words report. [@r70TevyeAudio, opening excerpt]
+In Sholem Aleichem’s Yiddish story “Tevye Strikes It Rich,” Tevye borrows a form of words his listeners might know from home. At Havdalah, the ceremony that ends the Sabbath, a blessing praises God for separating the holy from the ordinary. Tevye adds a rhyme that puts the division between rich and poor on the same footing. [@r70TevyeAudio, selection 2, Havdalah blessing]
 
-## Hear the turn toward the listener
+## Listen for the change in subject
 
-Listen once for the events and once for where Tevye comments on them or invites the listener's response. A change in his tone can make a difficulty appear comic before its outcome is known. This is one way the telling gives Tevye some control over the impression he makes, even while the events expose limits on his control at home. [@r70TevyeAudio, audio and discussion]
+The Yiddish Book Center pairs Shmuel Atzmon’s reading with Hillel Halkin’s English translation. Follow the change from kinds of time to kinds of people. The familiar cadence lets the new comparison sound briefly like part of the blessing. A complaint about the speaker’s circumstances has slipped into a form associated with praise. How much of the joke survives if a reader delivers the whole passage in the same solemn voice? [@r70TevyeAudio, selection 2, recording and Halkin translation, p. 3]
+
+## See also
+
+- [Yiddish literature](227-YIDDISH-LITERATURE.md)

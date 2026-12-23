@@ -1,5 +1,13 @@
 # Corporate silence in unprogrammed Quaker worship
 
-In an unprogrammed Quaker meeting, participants gather in expectant silence. Someone may offer vocal ministry, but a prepared sequence of speech need not organize the gathering. The silence is itself the shared form of worship and is described by Friends in relation to openness to spiritual guidance. [@r70QuakerSilence, unprogrammed worship]
+A worshipper has something to say just before an unprogrammed Quaker meeting ends. Should the Friend speak? Advice published in 1964 and collected in Britain Yearly Meeting’s *Quaker faith & practice* assigns everyone a part in the worship, including those who remain silent. Speaking to the gathering as one feels spiritually led is called **vocal ministry**. [@r70QuakerSilence, §2.55, opening paragraph]
 
-Follow how words enter and leave the gathering. A contribution can emerge from the waiting rather than occupying a scheduled slot, and the meeting can return to silence afterward. Some Friends gather in programmed settings with prepared elements. Naming the kind of meeting avoids making one account of silence stand for all Quaker worship. [@r70QuakerSilence, programmed and unprogrammed practice]
+## Two reasons to hesitate
+
+The advice asks a Friend to distinguish anxiety about finding the right words from doubt about whether the meeting needs the message. A hesitant speaker may still have something to offer. A few words can help another person speak. Yet the same passage asks a speaker to consider the timing, especially when a late addition might disturb a fitting close. [@r70QuakerSilence, §2.55, Advices of 1964]
+
+Two Friends who both remain seated may therefore have made quite different judgments. The silence alone cannot tell a visitor what each considered.
+
+## See also
+
+- [Religious silence as practice](RELIGIOUS-SILENCE-AS-PRACTICE.md)

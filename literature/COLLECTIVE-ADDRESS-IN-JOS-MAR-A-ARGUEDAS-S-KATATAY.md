@@ -1,7 +1,11 @@
 # Collective address in José María Arguedas’s Katatay
 
-In *Katatay / Temblar*, José María Arguedas’s address to Tupac Amaru gives the experience of migrants a place in Quechua lyric. The Casa de la Literatura Peruana identifies the poem as important for bringing the migrant to the foreground. Its address gives a historically named figure a role as listener to the poet's contemporary concerns. [@r70ArguedasKatatay, discussion of A nuestro padre creador Tupac Amaru]
+Who speaks to Tupac Amaru in José María Arguedas’s *Katatay / Temblar*? The Spanish title of the address names him as a father shared by the speakers. In his reading for the Casa de la Literatura Peruana, Antonio Chumbile draws attention to the prominence of migrants in the poem. A line he cites from page 7 lets us hear that group speaking for itself. [@r70ArguedasKatatay, discussion of A nuestro padre creador Tupac Amaru]
 
-## Read the address alongside the edition’s languages
+## Two moments in one sentence
 
-Note who is addressed and which contemporary lives the speaker brings into the address. Then check the Quechua and Spanish placement in the edition. A reader using Spanish can identify the subject and addressee while leaving close claims about Quechua sound or syntax to the Quechua text. [@r70ArguedasKatatay, discussion of Quechua and the reissue]
+The speakers announce their arrival with *hemos llegado*, “we have arrived.” The construction *estamos removiendo* presents their action on the place as still underway. They have reached a destination and are already changing it. The shift in the Spanish verbs makes the end of a journey the beginning of a shared undertaking. A comparison of how the Quechua version marks those moments would require a separate grammatical reading. [@r70ArguedasKatatay, Chumbile’s quotation from p. 7]
+
+## See also
+
+- [Quechua poetry and bilingual editions](77-QUECHUA-POETRY-BILINGUAL-EDITIONS.md)
