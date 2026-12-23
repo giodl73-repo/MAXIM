@@ -397,3 +397,7 @@ IMPLICATION:
 **Multiple versions are not a problem.** The existence of the Perrault and Grimm versions of Little Red Riding Hood is not a defect — it is how oral tradition works. Searching for the "original" version is usually a category error.
 
 **"Telephone game" is often used to dismiss oral tradition.** This is intellectually lazy. The telephone game models the worst case (single-chain transmission, no community correction, unfamiliar material). It does not model religious recitation, court genealogy, or legal custom.
+
+## Stories in circulation
+
+- [How a Grimm tale changed between its editions](HOW-A-GRIMM-TALE-CHANGED-BETWEEN-ITS-EDITIONS.md) · What changes when a spinning girl gives way to a household of toads in The Three Feathers?

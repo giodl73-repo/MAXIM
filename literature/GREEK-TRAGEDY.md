@@ -14,3 +14,7 @@ Track who occupies the stage, who learns what, and whether a development appears
 
 - [Sophocles' Oedipus Tyrannus and recognition](SOPHOCLES-OEDIPUS-TYRANNUS-AND-RECOGNITION.md)
 - [Messenger Speeches in Greek Tragedy](137-GREEK-TRAGEDY-MESSENGER-SPEECHES.md)
+
+## What an audience knows first
+
+- [The recognition tokens in Euripides’ Electra](THE-RECOGNITION-TOKENS-IN-EURIPIDES-ELECTRA.md) · Why does a character challenge clues an audience might remember from another version of the story?

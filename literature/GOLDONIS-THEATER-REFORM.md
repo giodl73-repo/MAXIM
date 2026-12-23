@@ -14,3 +14,7 @@ The part previously secured by a familiar mask can be carried by recurring behav
 
 - [Alfieri's Saul and tragic kingship](ALFIERIS-SAUL-AND-TRAGIC-KINGSHIP.md)
 - [Mirandolina’s Asides in Goldoni’s La locandiera](MIRANDOLINAS-ASIDES-IN-GOLDONI.md)
+
+## Italian plays and public selves
+
+- [A pair of twins in Goldoni’s The Venetian Twins](A-PAIR-OF-TWINS-IN-GOLDONIS-THE-VENETIAN-TWINS.md) · How can an audience tell two identical-looking visitors apart before their hosts do?

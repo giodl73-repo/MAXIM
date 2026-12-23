@@ -1,3 +1,22 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:literature:argentine-literature
+kind: guide
+module: literature
+section: literature
+title: Argentine literature
+status: source-custody
+source_custody: partial
+current_path: literature/214-ARGENTINE-LITERATURE.md
+canonical_path: literature/214-ARGENTINE-LITERATURE.md
+backsource_ids: [proof-backfill:literature:214-argentine-literature, git-history:literature:214-argentine-literature]
+concepts: [argentine, literature]
+root_concepts: [argentine, literature]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
+---
 # Argentine literature
 
 In two works of twentieth-century Argentine fantastic fiction, an impossible event occurs in a place described through ordinary routines. Jorge Luis Borges's “The Aleph,” in Andrew Hurley's translation, places a point containing all places in a Buenos Aires cellar. Julio Cortázar's “House Taken Over,” in Paul Blackburn's translation, renders an intrusion through a brother and sister's use of a familiar house. [@penguin-aleph-wave2] [@prh-cortazar-blowup-wave2]
@@ -11,3 +30,7 @@ Cortázar's narrator outlines rooms and describes meals, cleaning, and knitting.
 ## See also
 
 - [The Latin American Boom](195-THE-LATIN-AMERICAN-BOOM.md)
+
+## Mixed forms in Spanish prose
+
+- [The folded genres of Cortázar’s instruction pieces](THE-FOLDED-GENRES-OF-CORTAZARS-INSTRUCTION-PIECES.md) · Why does a set of directions for an ordinary activity begin to sound like a story?

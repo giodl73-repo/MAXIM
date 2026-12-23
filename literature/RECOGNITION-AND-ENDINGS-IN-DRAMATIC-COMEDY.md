@@ -15,3 +15,7 @@ In the last scene, the Duke reveals that he was the friar, Angelo's conduct beco
 - [Drama](03-DRAMA.md)
 - [Attic comedy and civic address](121-ATTIC-COMEDY-CIVIC-ADDRESS.md)
 - [Restoration comedy and marriage settlements](RESTORATION-COMEDY-AND-MARRIAGE-SETTLEMENTS.md)
+
+## Arguments on the German stage
+
+- [A judge on trial in Kleist’s The Broken Jug](A-JUDGE-ON-TRIAL-IN-KLEISTS-THE-BROKEN-JUG.md) · How does an official’s attempt to manage the testimony reveal the case against him?

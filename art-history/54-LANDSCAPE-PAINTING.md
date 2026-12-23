@@ -1,3 +1,22 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:art-history:landscape-painting
+kind: guide
+module: art-history
+section: art-history
+title: Landscape painting
+status: source-custody
+source_custody: partial
+current_path: art-history/54-LANDSCAPE-PAINTING.md
+canonical_path: art-history/54-LANDSCAPE-PAINTING.md
+backsource_ids: [proof-backfill:art-history:54-landscape-painting, git-history:art-history:54-landscape-painting]
+concepts: [landscape, painting]
+root_concepts: [landscape, painting]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
+---
 # Landscape painting
 
 In a landscape painting, the depicted environment organizes the picture. People, buildings, and daily work can remain important: a boat shows how a river is used, while a building on the horizon helps establish distance. The genre depends on how those elements relate to the setting and to each other. [@r42MetDutchLandscape]
@@ -18,3 +37,7 @@ In Jacob van Ruisdael's *Wheat Fields*, cultivated ground and a broad sky share 
 ## Related articles
 
 - [Peder Balke’s Norwegian coastal painting](PEDER-BALKES-NORWEGIAN-COASTAL-PAINTING.md)
+
+## Objects and places in paint
+
+- [An ordinary road in a Dutch landscape](AN-ORDINARY-ROAD-IN-A-DUTCH-LANDSCAPE.md) · How does the bend of a sandy track lead the eye into a scene with no central monument?

@@ -11,3 +11,7 @@ At the end Bernarda tries to determine what account of events will leave the hou
 ## See also
 
 - [Reading The Aleph Through Catalogues and Scale](03-DRAMA.md)
+
+## Poems in Spanish
+
+- [The recurring color in Lorca’s Romance sonámbulo](THE-RECURRING-COLOR-IN-LORCAS-ROMANCE-SONAMBULO.md) · Why does the repeated word for green seem to change its meaning as the ballad unfolds?

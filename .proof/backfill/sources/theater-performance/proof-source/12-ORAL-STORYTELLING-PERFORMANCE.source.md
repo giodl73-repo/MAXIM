@@ -18,7 +18,7 @@ status: in-review
 source_custody: partial
 current_path: theater-performance/12-ORAL-STORYTELLING-PERFORMANCE.md
 canonical_path: theater-performance/12-ORAL-STORYTELLING-PERFORMANCE.md
-backsource_ids: [proof-backfill:theater-performance:12-oral-storytelling-performance]
+backsource_ids: [proof-backfill:theater-performance:12-oral-storytelling-performance, git-history:theater-performance:12-oral-storytelling-performance]
 concepts: [oral, storytelling, performance]
 root_concepts: [oral, storytelling]
 index_roles: [guide, root-concept]

@@ -11,3 +11,7 @@ On a second reading, count the exchanges between the sonnet and Alceste’s expl
 ## See also
 
 - [Molière and the Stage Household](MOLIERE-AND-THE-STAGE-HOUSEHOLD.md)
+
+## French drama and the audience
+
+- [Who can hear whom in Molière’s The Misanthrope?](WHO-CAN-HEAR-WHOM-IN-MOLIERES-THE-MISANTHROPE.md) · How do three stage directions change the audience’s sense of who is listening?

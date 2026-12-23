@@ -407,3 +407,7 @@ Key distinction from Ong's "secondary orality":
 **The ATU index has geographic bias.** It was built from European and Western Asian material. The Berezkin database is more globally comprehensive. Using ATU numbering for non-European traditions imposes European categories on different structures.
 
 **Lévi-Strauss and Propp disagree fundamentally.** Propp: structure is temporal (sequence of events). Lévi-Strauss: structure is spatial (simultaneous oppositions that are read "like an orchestral score"). Both are right about different aspects; neither is complete.
+
+## Stories in circulation
+
+- [Two locations for a vanishing hitchhiker](TWO-LOCATIONS-FOR-A-VANISHING-HITCHHIKER.md) · Which place belongs on a map of a ghost story, the road in the telling or the place where it was told?

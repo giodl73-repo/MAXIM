@@ -11,3 +11,8 @@ Translations make it possible to compare images and subjects across poems while 
 ## See also
 
 - [Literature](00-OVERVIEW.md)
+
+## Places in modern Greek writing
+
+- [The destination in Cavafy’s Ithaka](THE-DESTINATION-IN-CAVAFYS-ITHAKA.md) · Why does an address to a traveler delay the promised arrival until the very end?
+- [A broken statue in Seferis’s Mythistorema](A-BROKEN-STATUE-IN-SEFERISS-MYTHISTOREMA.md) · What changes when the narrator must carry a piece of the past instead of looking at it?

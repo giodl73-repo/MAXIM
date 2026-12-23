@@ -18,7 +18,7 @@ status: in-review
 source_custody: partial
 current_path: theater-performance/13-DANCE-NOTATION-RECONSTRUCTION.md
 canonical_path: theater-performance/13-DANCE-NOTATION-RECONSTRUCTION.md
-backsource_ids: [proof-backfill:theater-performance:13-dance-notation-reconstruction]
+backsource_ids: [proof-backfill:theater-performance:13-dance-notation-reconstruction, git-history:theater-performance:13-dance-notation-reconstruction]
 concepts: [dance, notation, reconstruction]
 root_concepts: [dance, notation]
 index_roles: [guide, root-concept]

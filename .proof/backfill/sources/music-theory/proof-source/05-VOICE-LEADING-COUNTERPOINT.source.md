@@ -401,3 +401,7 @@ FINAL SECTION:
 **Tonal vs real answer:** A real answer exactly transposes the subject up a fifth. A tonal answer adjusts certain intervals (typically the opening) to prevent the fugue from quickly leaving the home key. Bach's Well-Tempered Clavier fugues: roughly half use tonal answers, half real answers.
 
 **Countersubject continuity:** The CS doesn't have to appear with every subject entry — it should, but it's not strictly required. What defines a CS is that it's distinct enough to be identifiable and designed to work in double counterpoint with the subject.
+
+## Related forms and performance practices
+
+- [The fugue subject and answer](THE-FUGUE-SUBJECT-AND-ANSWER.md)

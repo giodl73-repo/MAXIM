@@ -16,3 +16,15 @@ Autobiographers select events and reconstruct experiences from a later position.
 - [Tibetan life writing and namthar](64-TIBETAN-LIFE-WRITING-NAMTHAR.md)
 
 See also [Memoir](MEMOIR.md).
+
+## Life writing in the United States
+
+- [The ledger of habits in Franklin’s Autobiography](THE-LEDGER-OF-HABITS-IN-FRANKLINS-AUTOBIOGRAPHY.md) · What does a tidy table let the narrator admit about the disorder of an ordinary week?
+
+## Stories told in Italian
+
+- [The last cigarette in Svevo’s Zeno’s Conscience](THE-LAST-CIGARETTE-IN-SVEVOS-ZENOS-CONSCIENCE.md) · How can another failed attempt to quit give an autobiographical chapter its structure?
+
+## Letters in Spanish
+
+- [A Cuban childhood in Avellaneda’s autobiographical manuscript](A-CUBAN-CHILDHOOD-IN-AVELLANEDAS-AUTOBIOGRAPHICAL-MANUSCRIPT.md) · How does a writer far from Cuba locate a reader inside an account of home?

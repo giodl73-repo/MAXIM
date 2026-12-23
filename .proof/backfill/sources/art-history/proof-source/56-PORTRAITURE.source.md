@@ -50,3 +50,8 @@ Velázquez's standing portrait of Philip IV shows the king in black court dress 
 ## Clay as a visual art
 
 - [A portrait on a Moche vessel](../ceramics/A-PORTRAIT-ON-A-MOCHE-VESSEL.md) · How does a modeled face change when a viewer turns the pot to the side?
+
+## A sitter meets the viewer
+
+- [The turned shoulder in a self-portrait by Rembrandt](THE-TURNED-SHOULDER-IN-A-SELF-PORTRAIT-BY-REMBRANDT.md) · How can a small turn of the body make a posed figure seem to have just noticed us?
+- [The changing scale of a court portrait](THE-CHANGING-SCALE-OF-A-COURT-PORTRAIT.md) · How does a full-length figure communicate rank differently from a miniature meant to be held?

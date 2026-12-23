@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: theater-performance/10-PUPPETRY-OBJECT-THEATER.md
 canonical_path: theater-performance/10-PUPPETRY-OBJECT-THEATER.md
-backsource_ids: [proof-backfill:theater-performance:10-puppetry-object-theater]
+backsource_ids: [proof-backfill:theater-performance:10-puppetry-object-theater, git-history:theater-performance:10-puppetry-object-theater]
 concepts: [puppetry, object, theater]
 root_concepts: [puppetry, object]
 index_roles: [guide, root-concept]

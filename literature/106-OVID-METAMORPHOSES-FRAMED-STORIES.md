@@ -9,6 +9,13 @@ status: in-review
 source_custody: partial
 current_path: literature/106-OVID-METAMORPHOSES-FRAMED-STORIES.md
 canonical_path: literature/106-OVID-METAMORPHOSES-FRAMED-STORIES.md
+backsource_ids: [proof-backfill:literature:106-ovid-metamorphoses-framed-stories, git-history:literature:106-ovid-metamorphoses-framed-stories]
+concepts: [ovid, metamorphoses, framed, stories]
+root_concepts: [ovid, metamorphoses]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
 ---
 # 106 — Reading Ovid’s Metamorphoses Through Framed Stories
 
@@ -33,3 +40,7 @@ See also [Venus as Storyteller in Ovid’s Metamorphoses](VENUS-AS-STORYTELLER-I
 ## Reading Latin verse
 
 - [The roll call of Actaeon’s hounds in Ovid](THE-ROLL-CALL-OF-ACTAEONS-HOUNDS-IN-OVID.md)
+
+## Narrative experiments in Latin
+
+- [The closing claim of Ovid’s Metamorphoses](THE-CLOSING-CLAIM-OF-OVIDS-METAMORPHOSES.md) · Why can a narrator who has described so many endings predict that his own words will survive?

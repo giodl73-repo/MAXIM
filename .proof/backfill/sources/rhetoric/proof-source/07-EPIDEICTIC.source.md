@@ -598,3 +598,7 @@ The turn from praise to future direction at the end of a eulogy or commencement 
 
 **Epideictic also includes blame**
 Aristotle's definition is "praise and blame." Blame epideictic (vituperatio) includes the roast (humor as controlled blame), the critique, and the denunciation. The roast operates by the same structural logic as the eulogy — specific stories, the subject's defining qualities — but in the blame register, with humor as the modal marker that distinguishes friendly blame from hostile attack. The distinction: the roast affirms the relationship; the attack severs it.
+
+## Speakers before Greek audiences
+
+- [The imagined festival audience of Isocrates](../literature/THE-IMAGINED-FESTIVAL-AUDIENCE-OF-ISOCRATES.md) · How can a written address invite rival cities to hear themselves as a single community?

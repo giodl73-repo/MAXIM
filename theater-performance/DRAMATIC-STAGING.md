@@ -19,3 +19,15 @@ See also [Theatre audiences](THEATRE-AUDIENCES.md).
 
 - [Opera staging from piano rehearsal to dress rehearsal](OPERA-STAGING-FROM-PIANO-REHEARSAL-TO-DRESS-REHEARSAL.md)
 - [Adaptable staging on the First Encounters tour](ADAPTABLE-STAGING-ON-THE-FIRST-ENCOUNTERS-TOUR.md)
+
+## American plays in English
+
+- [A kitchen full of clues in Trifles](../literature/A-KITCHEN-FULL-OF-CLUES-IN-TRIFLES.md) · Why do the objects two women notice lead them to a story the official investigators miss?
+
+## Arguments on the German stage
+
+- [The broken sequence of Büchner’s Woyzeck](../literature/THE-BROKEN-SEQUENCE-OF-BUCHNERS-WOYZECK.md) · How does Büchner’s soldier go from watching a show to becoming an exhibit himself?
+
+## French drama and the audience
+
+- [Two voices at the balcony in Cyrano de Bergerac](../literature/TWO-VOICES-AT-THE-BALCONY-IN-CYRANO-DE-BERGERAC.md) · What does a spectator know about the speaker that Roxane cannot see?

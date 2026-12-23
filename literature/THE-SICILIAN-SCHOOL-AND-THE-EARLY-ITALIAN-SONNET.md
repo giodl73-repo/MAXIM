@@ -14,3 +14,11 @@ Much of the surviving corpus passed through Tuscan copying and adaptation. Conse
 
 - [Dante's Divine Comedy as a whole](DANTES-DIVINE-COMEDY-AS-A-WHOLE.md)
 - [Poetry Forms and Prosody](05-POETRY-FORMS.md)
+
+## Voice in English verse
+
+- [The last rhyme in an Elizabethan sonnet](THE-LAST-RHYME-IN-AN-ELIZABETHAN-SONNET.md) · When does the final couplet of Shakespeare’s Sonnet 130 overturn the reader’s expectations?
+
+## Poems in Spanish
+
+- [Dust and memory in Quevedo’s love sonnet](DUST-AND-MEMORY-IN-QUEVEDOS-LOVE-SONNET.md) · Why does the final image of dust carry the emotional force of a promise?

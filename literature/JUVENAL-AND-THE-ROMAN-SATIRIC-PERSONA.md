@@ -14,3 +14,8 @@ A persona is the role or voice a text gives its speaker. The distinction matters
 
 - [Horace and Roman satire](120-HORACE-ROMAN-SATIRE-SOCIAL-ADDRESS.md)
 - [Martial and the Roman epigram](MARTIAL-AND-THE-ROMAN-EPIGRAM.md)
+
+## The voices of Roman satire
+
+- [The skeptical first reader of Persius’s Satires](THE-SKEPTICAL-FIRST-READER-OF-PERSIUSS-SATIRES.md) · Why does Persius imagine an unsympathetic reader before making his first attack?
+- [A pumpkin in the place of an apotheosis](A-PUMPKIN-IN-THE-PLACE-OF-AN-APOTHEOSIS.md) · How does the mixed prose and verse of the Apocolocyntosis unsettle the ceremony of an emperor’s ascent?

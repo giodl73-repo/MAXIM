@@ -42,3 +42,7 @@ Consolation is a recurring expectation in English elegy. A poem may imagine that
 
 - [The final pair in Wulf and Eadwacer](THE-FINAL-PAIR-IN-WULF-AND-EADWACER.md) · Does the last line identify who shares the speaker’s song, or can more than one pairing fit?
 - [The empty hall in The Wanderer](THE-EMPTY-HALL-IN-THE-WANDERER.md) · How does the speaker turn an abandoned building into a question about vanished companions?
+
+## French poetry across places
+
+- [A city lost in Baudelaire’s The Swan](A-CITY-LOST-IN-BAUDELAIRES-THE-SWAN.md) · How does construction in a familiar square open a chain of memories about exile?

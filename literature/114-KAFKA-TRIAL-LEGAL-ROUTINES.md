@@ -9,6 +9,13 @@ status: in-review
 source_custody: partial
 current_path: literature/114-KAFKA-TRIAL-LEGAL-ROUTINES.md
 canonical_path: literature/114-KAFKA-TRIAL-LEGAL-ROUTINES.md
+backsource_ids: [proof-backfill:literature:114-kafka-trial-legal-routines, git-history:literature:114-kafka-trial-legal-routines]
+concepts: [kafka, trial, legal, routines]
+root_concepts: [kafka, trial]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
 ---
 # 114 — Reading The Trial Through Legal Routines
 
@@ -23,3 +30,7 @@ List the things the visitors tell K. to do or expect. Next list his requests for
 At the first interrogation, compare the setting, the roles of people present, and what K. learns about later proceedings. This makes the comparison one of scenes and procedures rather than a general claim that every aspect of the book forms a coherent system. Since the novel was left unfinished, use a named chapter and edition when discussing its sequence. [@r35KafkaProzess, First Interrogation]
 
 See also [The Attic Court Offices in Kafka’s Trial](ATTIC-COURT-OFFICES-IN-KAFKAS-TRIAL.md).
+
+## Time in German fiction
+
+- [The first morning of Kafka’s Metamorphosis](THE-FIRST-MORNING-OF-KAFKAS-METAMORPHOSIS.md) · Why do worries about a train timetable persist after the narrator announces an impossible change?

@@ -1,3 +1,22 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:art-history:sienese-altarpiece-predella-panels
+kind: guide
+module: art-history
+section: art-history
+title: Predella Panels in Sienese Altarpieces
+status: source-custody
+source_custody: partial
+current_path: art-history/50-SIENESE-ALTARPIECE-PREDELLA-PANELS.md
+canonical_path: art-history/50-SIENESE-ALTARPIECE-PREDELLA-PANELS.md
+backsource_ids: [proof-backfill:art-history:50-sienese-altarpiece-predella-panels, git-history:art-history:50-sienese-altarpiece-predella-panels]
+concepts: [sienese, altarpiece, predella, panels]
+root_concepts: [sienese, altarpiece]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
+---
 # Predella Panels in Sienese Altarpieces
 
 A predella is the lower tier of an altarpiece. It can carry a sequence of small paintings that viewers encounter beneath the larger central figures. When an altarpiece has been dismantled, the position of a panel becomes a historical question. Its subject, format, physical features, and the terms of a surviving commission can all help establish its place. [@r40SassettaCatalog] [@r40SassettaPanels]
@@ -11,3 +30,7 @@ The National Gallery identifies *The Funeral of Saint Francis* as the final epis
 ## See also
 
 - [Art History](00-OVERVIEW.md)
+
+## Religious scenes in paint
+
+- [A distant procession in Gentile da Fabriano’s Adoration of the Magi](A-DISTANT-PROCESSION-IN-GENTILE-DA-FABRIANOS-ADORATION-OF-THE-MAGI.md) · How does placing a distant procession in the same scene as the child turn one panel into a journey?

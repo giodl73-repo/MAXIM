@@ -18,3 +18,7 @@ A joke can circulate on its own, but the collection changes its surroundings fro
 ## Reading Latin verse
 
 - [From fame to a shop address in Martial’s first book](FROM-FAME-TO-A-SHOP-ADDRESS-IN-MARTIALS-FIRST-BOOK.md)
+
+## The voices of Roman satire
+
+- [A dinner without an invitation in Martial](A-DINNER-WITHOUT-AN-INVITATION-IN-MARTIAL.md) · How does a speaker turn the daily pursuit of a dinner invitation into a portrait of social dependence?

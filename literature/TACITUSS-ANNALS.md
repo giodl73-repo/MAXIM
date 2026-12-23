@@ -14,3 +14,7 @@ For any episode, label what a speaker says, what the narrator asserts, and what 
 
 - [Pliny’s letters as a curated collection](176-PLINYS-LETTERS-AS-A-CURATED-COLLECTION.md)
 - [Roman literary biography and Suetonius](ROMAN-LITERARY-BIOGRAPHY-AND-SUETONIUS.md)
+
+## Memory and testimony in Rome
+
+- [The opening comparison in Tacitus’s Germania](THE-OPENING-COMPARISON-IN-TACITUSS-GERMANIA.md) · How does a description of rivers and forests introduce the author’s way of grouping peoples?

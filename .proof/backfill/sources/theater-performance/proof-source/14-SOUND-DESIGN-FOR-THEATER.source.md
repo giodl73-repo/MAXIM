@@ -18,7 +18,7 @@ status: in-review
 source_custody: partial
 current_path: theater-performance/14-SOUND-DESIGN-FOR-THEATER.md
 canonical_path: theater-performance/14-SOUND-DESIGN-FOR-THEATER.md
-backsource_ids: [proof-backfill:theater-performance:14-sound-design-for-theater]
+backsource_ids: [proof-backfill:theater-performance:14-sound-design-for-theater, git-history:theater-performance:14-sound-design-for-theater]
 concepts: [sound, design, for, theater]
 root_concepts: [sound, design]
 index_roles: [guide, root-concept]
@@ -61,3 +61,8 @@ See also [stagecraft](06-STAGECRAFT.md).
 - Begin with the cue's role in the scene.
 - Tie it to a trigger the performance team can observe or call.
 - Check level, placement, transition, and intelligibility in rehearsal.
+
+## American plays in English
+
+- [The music in Death of a Salesman](../literature/THE-MUSIC-IN-DEATH-OF-A-SALESMAN.md) · How does the recurring sound of a flute bring a father’s distant past into his son’s memory?
+- [The sound of a train in A Streetcar Named Desire](../literature/THE-SOUND-OF-A-TRAIN-IN-A-STREETCAR-NAMED-DESIRE.md) · What can a stage direction ask the audience to hear that the characters cannot say?

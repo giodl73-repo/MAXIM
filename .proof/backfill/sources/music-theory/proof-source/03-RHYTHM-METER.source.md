@@ -403,3 +403,13 @@ TEMPO MAPS:
 **Tuplets vs actual meter change:** A triplet (³) is a one-time subdivision of a beat into 3 rather than 2. It doesn't change the meter — it's a local exception. A metric modulation actually changes the tempo.
 
 **Compound meter denominator trap:** 6/8 does NOT mean "6 beats of eighth notes." It means 6 eighth notes grouped as 2 compound beats. The "8" is the subdivision value, not the beat. At performance tempo, you count in 2, not 6.
+
+See [West African Drum Ensembles and Timeline Patterns](13-WEST-AFRICAN-DRUM-ENSEMBLES-TIMELINE-PATTERNS.md) for a worked twelve-pulse bell cycle.
+
+## See also
+
+- [Gong cycles in Javanese gamelan](GONG-CYCLES-IN-JAVANESE-GAMELAN.md)
+
+## Related articles
+
+- [Changing meter and expectations of the downbeat](CHANGING-METER-AND-EXPECTATIONS-OF-THE-DOWNBEAT.md)

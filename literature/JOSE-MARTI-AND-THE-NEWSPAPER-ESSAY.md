@@ -11,3 +11,7 @@ The title’s first-person plural invites readers to identify with a region wide
 ## See also
 
 - [Literature](00-OVERVIEW.md)
+
+## Letters in Spanish
+
+- [The unfinished letter from José Martí to Manuel Mercado](THE-UNFINISHED-LETTER-FROM-JOSE-MARTI-TO-MANUEL-MERCADO.md) · How does an unfinished letter join a private friendship to a public cause?

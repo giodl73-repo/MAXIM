@@ -17,3 +17,7 @@ The Metropolitan Museum of Art describes the central painting as preceding the w
 ## Related works and painting traditions
 
 - [Open and closed views in the Braque Triptych](OPEN-AND-CLOSED-VIEWS-IN-THE-BRAQUE-TRIPTYCH.md)
+
+## Religious scenes in paint
+
+- [The fenced garden in Fra Angelico’s Annunciation at San Marco](THE-FENCED-GARDEN-IN-FRA-ANGELICOS-ANNUNCIATION-AT-SAN-MARCO.md) · What does a wooden fence add to an open arcade in a painted Annunciation?

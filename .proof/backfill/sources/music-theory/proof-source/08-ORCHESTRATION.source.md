@@ -374,3 +374,21 @@ LATE ROMANTIC (~1860–1910):
 See also [Early Sound Recording and Performance](10-EARLY-SOUND-RECORDING.md).
 
 See also [Chamber Music and Small Ensembles](11-CHAMBER-MUSIC-SMALL-ENSEMBLES.md).
+
+## See also
+
+- [Magindanao kulintang ensembles](MAGINDANAO-KULINTANG-ENSEMBLES.md)
+- [The duduk and its drone](THE-DUDUK-AND-ITS-DRONE.md)
+
+## Related forms and performance practices
+
+- [The tango orchestra and rhythmic roles](THE-TANGO-ORCHESTRA-AND-RHYTHMIC-ROLES.md)
+
+## Large instrumental forces
+
+- [The first four solos in Ravel’s Boléro](THE-FIRST-FOUR-SOLOS-IN-RAVELS-BOLERO.md) · At which of the first four entries does Ravel change the tune as well as the instrument?
+
+## What a keyboard can do
+
+- [Two manuals, several voices in a French harpsichord](TWO-MANUALS-SEVERAL-VOICES-IN-A-FRENCH-HARPSICHORD.md) · How can a player change the sound of a repeated phrase without hitting the keys harder?
+- [The stops of a pipe organ](THE-STOPS-OF-A-PIPE-ORGAN.md) · How can pressing one key admit several pitches without changing the written melody?

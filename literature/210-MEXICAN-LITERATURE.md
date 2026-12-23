@@ -1,3 +1,22 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:literature:mexican-literature
+kind: guide
+module: literature
+section: literature
+title: Mexican literature
+status: source-custody
+source_custody: partial
+current_path: literature/210-MEXICAN-LITERATURE.md
+canonical_path: literature/210-MEXICAN-LITERATURE.md
+backsource_ids: [proof-backfill:literature:210-mexican-literature, git-history:literature:210-mexican-literature]
+concepts: [mexican, literature]
+root_concepts: [mexican, literature]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
+---
 # Mexican literature
 
 Mexican prose includes forms that give different kinds of authority to a narrator. Carlos Monsiváis's urban **crónica** “Sobre el metro las coronas,” collected in *Los rituales del caos* (1995), observes a public space in use. Juan Rulfo's novel *Pedro Páramo* (1955) constructs a place from voices whose relationship to the living can be hard to determine. These two works offer a comparison of prose techniques within a much wider literature. [@monsivais-city-chronicle-wave2] [@elem-juan-rulfo-wave2]
@@ -15,3 +34,7 @@ In *Pedro Páramo*, Juan Preciado goes to Comala in search of his father. The no
 ## Related language reference articles
 
 - [Demetrio Macías and the Revolution in The Underdogs](DEMETRIO-MACIAS-AND-THE-REVOLUTION-IN-THE-UNDERDOGS.md)
+
+## Mixed forms in Spanish prose
+
+- [The toad in Juan José Arreola’s Bestiario](THE-TOAD-IN-JUAN-JOSE-ARREOLAS-BESTIARIO.md) · Where does an account of an animal turn into a judgment on human habits?

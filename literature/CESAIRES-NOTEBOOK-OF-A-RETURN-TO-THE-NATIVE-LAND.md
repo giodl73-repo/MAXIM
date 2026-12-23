@@ -11,3 +11,7 @@ Read two occurrences by marking what the repeated phrase holds constant and what
 ## See also
 
 - [---](02-EPIC-AND-LYRIC.md)
+
+## French poetry across places
+
+- [The boat that tells its own story in Rimbaud](THE-BOAT-THAT-TELLS-ITS-OWN-STORY-IN-RIMBAUD.md) · How does giving the vessel a voice change what counts as freedom in The Drunken Boat?

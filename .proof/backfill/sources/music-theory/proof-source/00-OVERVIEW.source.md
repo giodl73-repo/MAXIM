@@ -392,3 +392,49 @@ Neither. JI has pure intervals but can't modulate freely. 12-TET enables modulat
 See also [Early Sound Recording and Performance](10-EARLY-SOUND-RECORDING.md).
 
 See also [Chamber Music and Small Ensembles](11-CHAMBER-MUSIC-SMALL-ENSEMBLES.md).
+
+See [Balinese Gamelan and Ensemble Coordination](12-BALINESE-GAMELAN-ENSEMBLE-COORDINATION.md) for an example of interlocking parts and cyclic form.
+
+See [Sacred Harp Singing and Shape-Note Books](16-SACRED-HARP-SINGING-SHAPE-NOTE-BOOKS.md) for how a notation system organizes participatory singing.
+
+See also [West Javanese Angklung Ensembles](19-WEST-JAVANESE-ANGKLUNG.md).
+
+See also [Senufo Balafon Tuning and Ensemble Roles](20-SENUFO-BALAFON-ENSEMBLE-ROLES.md).
+
+See also [Algerian Raï and Recording Circuits](21-ALGERIAN-RAI-RECORDING.md).
+
+See also [Colombian Vallenato and Accordion Performance](22-VALLENATO-ACCORDION.md).
+
+See also [Klezmer Dance Repertoire and Immigrant Recordings](23-KLEZMER-DANCE-RECORDINGS.md).
+
+See also [Sicilian Frame Drum and Song](20-SICILIAN-FRAME-DRUM-AND-SONG.md).
+
+See also [Multipart Singing at Baltic Festivals](MULTIPART-SINGING-AT-BALTIC-FESTIVALS.md).
+
+See also [Nubian Wedding Music in Cairo](NUBIAN-WEDDING-MUSIC-IN-CAIRO.md).
+
+See also [Binary and ternary musical forms](25-BINARY-AND-TERNARY-MUSICAL-FORMS.md).
+
+See also [Hearing and notating syncopation](27-HEARING-AND-NOTATING-SYNCOPATION.md).
+
+See also [Harmonic function in tonal music](26-HARMONIC-FUNCTION-IN-TONAL-MUSIC.md).
+
+See also [Imitative counterpoint](28-IMITATIVE-COUNTERPOINT.md).
+
+See also [The recurring theme in Berlioz's Symphonie fantastique](29-THE-RECURRING-THEME-IN-BERLIOZS-SYMPHONIE-FANTASTIQUE.md).
+
+See also [Musical texture](30-MUSICAL-TEXTURE.md).
+
+See also [Musical improvisation](31-MUSICAL-IMPROVISATION.md).
+
+See also [Folk music](32-FOLK-MUSIC.md).
+
+See also [Oral transmission in music](33-ORAL-TRANSMISSION-IN-MUSIC.md).
+
+See also [Symphonic form](34-SYMPHONIC-FORM.md).
+
+See also [Sacred music in worship and performance](SACRED-MUSIC-IN-WORSHIP-AND-PERFORMANCE.md).
+
+See also [Choral music and vocal parts](CHORAL-MUSIC-AND-VOCAL-PARTS.md).
+
+See also [Rhythmic cycles in a Hindustani tabla performance](RHYTHMIC-CYCLES-IN-A-HINDUSTANI-TABLA-PERFORMANCE.md).

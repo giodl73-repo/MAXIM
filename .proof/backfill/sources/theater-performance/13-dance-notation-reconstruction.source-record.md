@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: .proof/backfill/sources/theater-performance/13-dance-notation-reconstruction.source-record.md
 canonical_path: .proof/backfill/sources/theater-performance/13-dance-notation-reconstruction.source-record.md
-backsource_ids: []
+backsource_ids: [git-history:theater-performance:13-dance-notation-reconstruction]
 concepts: [dance, notation, reconstruction]
 root_concepts: [dance, notation]
 index_roles: [source-map]
@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `1` markdown tables, `1` visual/block candidates |
-| Git provenance | pending |
+| Git provenance | `316cb84fe` |
 
 ## Custody note
 

@@ -18,3 +18,9 @@ Identify who is represented as speaking, who will decide, and what decision is s
 ## Greek communities before 323 BCE
 
 - [A voice in the Athenian assembly](../historical-geography/A-VOICE-IN-THE-ATHENIAN-ASSEMBLY.md) · Who could rise to speak on the Pnyx, and whose absence does an account of a vote conceal?
+
+## Speakers before Greek audiences
+
+- [The house plan in Lysias 1](THE-HOUSE-PLAN-IN-LYSIAS-1.md) · How does a speaker turn a description of rooms and stairs into a claim about his own conduct?
+- [The crown in Demosthenes’ defense](THE-CROWN-IN-DEMOSTHENES-DEFENSE.md) · Why does an argument about an honor become a contest over how to remember a city’s past?
+- [The timing of a decision in the First Philippic](THE-TIMING-OF-A-DECISION-IN-THE-FIRST-PHILIPPIC.md) · How does a public speaker make the delay of his listeners part of the case for action?

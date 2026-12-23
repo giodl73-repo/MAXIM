@@ -1,3 +1,22 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:music-theory:imitative-counterpoint
+kind: guide
+module: music-theory
+section: music-theory
+title: Imitative counterpoint
+status: source-custody
+source_custody: partial
+current_path: music-theory/28-IMITATIVE-COUNTERPOINT.md
+canonical_path: music-theory/28-IMITATIVE-COUNTERPOINT.md
+backsource_ids: [proof-backfill:music-theory:28-imitative-counterpoint, git-history:music-theory:28-imitative-counterpoint]
+concepts: [imitative, counterpoint]
+root_concepts: [imitative, counterpoint]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
+---
 # Imitative counterpoint
 
 Imitative counterpoint occurs when one musical line takes up material heard earlier in another line while the parts overlap. The later entry can repeat a melody closely or alter it to suit a different pitch level or harmony. A round and a tonal fugue opening offer two ways to hear the difference. [@r42BerkleeCanon] [@r42BachTonalAnswer]
@@ -14,3 +33,7 @@ In Bach's C minor Fugue from Book I of *The Well-Tempered Clavier*, BWV 847, a v
 
 - [Voice Leading & Counterpoint](05-VOICE-LEADING-COUNTERPOINT.md)
 - [Harmonic function in tonal music](26-HARMONIC-FUNCTION-IN-TONAL-MUSIC.md)
+
+## One player on each part
+
+- [Two violins one bar apart in Telemann](TWO-VIOLINS-ONE-BAR-APART-IN-TELEMANN.md) · How can two players trade the lower line while playing the same music?

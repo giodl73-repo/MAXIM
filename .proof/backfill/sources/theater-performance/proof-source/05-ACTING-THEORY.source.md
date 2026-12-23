@@ -443,3 +443,8 @@ Meisner's formulation "living truthfully in imaginary circumstances" is sometime
 
 **The neutral mask is not silence or blankness**
 The neutral mask is a tool for discovering physical expressiveness, not physical suppression. When all facial expression is removed, the actor must communicate through the whole body. Lecoq's "neutral" is not deadness — it is "a state of potential, of readiness, before any expression."
+
+
+## Further reading in MAXIM
+
+- [Commedia dell’Arte Masks and Improvisation](16-COMMEDIA-DELL-ARTE-MASKS-IMPROVISATION.md)
