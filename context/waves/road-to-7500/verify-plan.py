@@ -112,6 +112,73 @@ def verify_site(site, entries_path, deliveries, sources, bibliography, full_cata
           f"search export, and {citation_count} citation calls.")
 
 
+def verify_classifications(baseline, totals, budget):
+    """Separate inherited assignments from assessed depth and hypothetical moves."""
+    inherited = {r["entry_path"]: r["dewey_section"] for r in baseline
+                 if r.get("assignment_basis") == "module-default"}
+    require(len(inherited) == 2433, "Unexpected module-default count")
+    defaults = Counter(inherited.values())
+    assessed = totals - defaults
+    require(sum(assessed.values()) == 5067 and sum(n >= 5 for n in assessed.values()) == 458,
+            "Individually assessed coverage changed")
+    dependent = {s for s in totals if totals[s] >= 5 and assessed[s] < 5}
+    queue = read_tsv(WAVE / "INHERITED-SECTIONS.tsv")
+    require(len(dependent) == len(queue) == 42 and {r["section"] for r in queue} == dependent,
+            "Incorrect list of sections depending on defaults")
+    for row in queue:
+        code = row["section"]
+        columns = ("assigned_now", "individually_assessed", "module_defaults", "minimum_confirmations")
+        require([int(row[c]) for c in columns] == [
+            totals[code], assessed[code], defaults[code], 5 - assessed[code]
+        ], f"Incorrect inherited coverage for {code}")
+    records = read_tsv(WAVE / "EXISTING-GUIDES-TO-REVIEW.tsv")
+    require(len(records) == 1020 and {r["entry_path"]: r["section"] for r in records} == {
+        path: code for path, code in inherited.items() if code in dependent
+    }, "Incorrect review queue")
+    require(sum(int(r["minimum_confirmations"]) for r in queue) == 166, "Incorrect review total")
+
+    current = {r["entry_path"]: r["dewey_section"] for r in baseline}
+    moves = read_tsv(WAVE / "CLASSIFICATION-REVIEW.tsv")
+    expected = {"216": "205", "261": "306", "650": "658", "775": "778", "785": "784", "938": "939"}
+    require(len(moves) == 6 and {r["current"]: r["scenario_only"] for r in moves} == expected,
+            "Review scenario differs from the six proposed changes")
+    for row in moves:
+        require(current.get(row["entry_path"]) == row["current"], "Review item differs from baseline")
+    for mask in range(1 << len(moves)):
+        scenario = totals.copy()
+        for i, row in enumerate(moves):
+            if mask & (1 << i):
+                scenario[row["current"]] -= 1
+                scenario[row["scenario_only"]] += 1
+        require(sum(scenario.values()) == 7500 and sum(n >= 5 for n in scenario.values()) == 500
+                and len(+scenario) == 500 + scenario["216"], f"Unexpected result for scenario {mask}")
+    # The final mask selects all six changes. Only this column models that outcome.
+    for row in budget:
+        code = row["dewey_section"]
+        require(int(row["after_six_possible_recodings"]) == scenario[code],
+                f"Scenario column disagrees for {code}")
+    print("Verified 458 sections with five individually assessed guides and 42 relying on defaults. "
+          "Checked all 64 scenarios separately.")
+
+
+def verify_reading_paths(candidates):
+    by_key = {r["key"]: r for r in candidates}
+    paths = read_tsv(WAVE / "READING-PATHS.tsv")
+    require([r["batch"] for r in paths] == list("12345"), "Expected five ordered reading paths")
+    for row in paths:
+        route = row["article_keys"].split(" → ")
+        bridge = row["cross_batch_keys"].split(" → ")
+        for stops in (route, bridge):
+            require(len(stops) >= 2 and len(set(stops)) == len(stops) and set(stops) <= by_key.keys(),
+                    f"Invalid stops on path {row['batch']}")
+        first = by_key[route[0]]
+        inbound = first["inbound_entry"].removesuffix(".md")
+        require(first["batch"] == row["batch"] and urlsplit(row["entry_url"]).path == f"/MAXIM/{inbound}/",
+                f"Unexpected entrance to path {row['batch']}")
+        require(row["opening"] and row["reader_task"] and row["exit_question"].endswith("?"),
+                f"Incomplete reader task on path {row['batch']}")
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--catalog", type=Path, help="Write the 7,000-entry DEWEY baseline")
@@ -150,7 +217,7 @@ def main():
         require(before[code] == int(row["at_7000"]), f"Baseline mismatch for {code}")
         require(before[code] + count == int(row["at_7500"]), f"Projection mismatch for {code}")
         additions[row["batch"], code] = count
-
+    topics = {r["dewey_section"]: (r["module"], r["cluster"]) for r in budget}
 
     candidates = read_tsv(WAVE / "CANDIDATES.tsv")
     n = len(candidates)
@@ -169,6 +236,8 @@ def main():
     for row in candidates:
         code = row["dewey_section"]
         require(row["key"].startswith(code + "-"), f"Section mismatch for {row['key']}")
+        require((Path(row["entry_path"]).parent.name, row["topic"]) == topics.get(code),
+                f"Module or group changed for {row['key']}")
         require(allocation[row["batch"], code] == additions.get((row["batch"], code)), f"Budget mismatch {code}")
     by_slot = dict(zip(expected_slots, candidates))
     records = json.loads((ROOT / ".mkdocs/references.json").read_text(encoding="utf-8"))
@@ -254,9 +323,8 @@ def main():
         require(totals == before | Counter({r["dewey_section"]: int(r["at_7500"]) for r in budget}),
                 "Missing section target")
         require([code for code in totals if totals[code] < 5] == ["216"], "Review the remaining thin section")
-        for row in read_tsv(WAVE / "READING-PATHS.tsv"):
-            for col in ("article_keys", "cross_batch_keys"):
-                require(set(row[col].split(" → ")) <= keys, f"Unresolved reading path {row['batch']}")
+        verify_classifications(baseline, totals, budget)
+        verify_reading_paths(candidates)
     sys.path.insert(0, str(ROOT / "tools"))
     from guide_routes import catalog_routes
     expected = {p.removesuffix(".md") for p in paths | delivered_paths}
