@@ -42,6 +42,8 @@ def verify_directory(site, report):
         if re.fullmatch(r"guides/[a-z][a-z0-9-]*/", route)
     }
     directory = article_links(site, "guides/")
+    if "guides/modules/" not in directory:
+        raise ValueError("The guide directory lacks a link to the A–Z module list")
     areas = {route for route in directory if route.startswith("guides/areas/")}
     if len(areas) != 13 or "cards/0/" not in directory:
         raise ValueError("The rendered directory must link to 13 areas and Read This First")
