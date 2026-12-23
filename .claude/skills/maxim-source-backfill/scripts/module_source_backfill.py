@@ -107,7 +107,7 @@ def bracket_list(values: list[str]) -> str:
 
 
 def guide_slug(path: Path, title: str) -> str:
-    name = re.sub(r"^\d\d-", "", path.stem)
+    name = re.sub(r"^\d{2,}-", "", path.stem)
     if name:
         return slugify(name)
     return slugify(title)
@@ -119,7 +119,7 @@ def ensure_frontmatter(path: Path, module_id: str, section: str, has_history: bo
     slug = (fields.get("id") or "").replace(f"maxim:{module_id}:", "")
     if not slug or slug == fields.get("id"):
         slug = guide_slug(path, title)
-    num = path.name[:2]
+    num = path.stem.partition("-")[0]
     concepts = fields.get("concepts") or bracket_list(slug.replace("-", " ").split()[:5] or [slug])
     roots = fields.get("root_concepts") or bracket_list(slug.replace("-", " ").split()[:2] or [slug])
     defaults = {
@@ -336,12 +336,16 @@ def main() -> None:
     registry_path = Path(".fletch") / "registries" / f"maxim-{module_id}-source-corpus.json"
 
     guides: list[dict[str, str]] = []
-    for path in sorted(module_dir.glob("??-*.md")):
+    # Larger modules have guides past 99. A two-letter word followed by a
+    # hyphen also fits the old glob, but has no numbered source identity.
+    for path in sorted(module_dir.glob("[0-9][0-9]*-*.md")):
+        if not re.match(r"^\d{2,}-", path.name):
+            continue
         hashes = git_hashes(path.as_posix())
         fields = ensure_frontmatter(path, module_id, section, has_history=bool(hashes))
         slug = fields["id"].replace(f"maxim:{module_id}:", "")
         base = path.stem
-        num = path.name[:2]
+        num = path.stem.partition("-")[0]
         view_path = view_store / f"maxim-{module_id}-{slug}.json"
         pack_path = pack_store / f"maxim-{module_id}-{slug}.mdport.json"
         source_record = source_store / f"{num}-{slug}.source-record.md"
