@@ -1,6 +1,7 @@
 """Check the generated guide directory against MkDocs' file inventory."""
 from pathlib import Path
 import re
+import sys
 import unittest
 
 from mkdocs.config import load_config
@@ -10,6 +11,23 @@ from guide_routes import guide_module
 
 
 class GuideDirectoryTests(unittest.TestCase):
+    def test_explicit_wave_topics_keep_titles_and_do_not_relabel_existing_guides(self):
+        root = Path(__file__).resolve().parents[1]
+        sys.path.insert(0, str(root / ".mkdocs"))
+        try:
+            from guide_directory import module_topics
+        finally:
+            sys.path.pop(0)
+        new = "astronomy/FROM-THE-SUNS-RIM-TO-ITS-CENTER.md"
+        old = "astronomy/01-EARTH-MOTIONS.md"
+        topic = "A ship under the stars"
+        title = "From the Sun’s rim to its center"
+        groups = module_topics([old, new], {}, {new: topic}, {new: title}, [topic])
+        self.assertEqual(groups[topic], [f"- [{title}](../{new})"])
+        self.assertEqual(groups["Other articles"], [f"- [01 · Earth motions](../{old})"])
+        with self.assertRaisesRegex(ValueError, "Unknown topic"):
+            module_topics([new], {}, {new: topic}, {new: title})
+
     def test_cards_navigation_resolves_to_published_guide_modules(self):
         root = Path(__file__).resolve().parents[1]
         config = load_config(config_file=str(root / ".mkdocs" / "mkdocs.yml"))
