@@ -17,3 +17,7 @@ Venice's Scuola Grande di San Rocco was a lay religious confraternity. In 1564 i
 ## See also
 
 - [Renaissance art](../art-history/03-RENAISSANCE.md)
+
+## Local power in Italy
+
+- [The bell of the Florentine commune](THE-BELL-OF-THE-FLORENTINE-COMMUNE.md) · When could the sound of a bell call townspeople into a political crisis?

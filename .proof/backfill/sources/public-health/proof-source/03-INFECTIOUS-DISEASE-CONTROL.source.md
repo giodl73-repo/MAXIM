@@ -328,3 +328,5 @@ AMR THREAT LANDSCAPE:
 **Quarantine duration debates**: "Optimal" quarantine length involves tradeoff between false-negative rate (ending quarantine before exposure manifests) and cost (compliance, economic disruption). Shortening COVID-19 quarantine from 14 days to 7 days with testing missed ~1% of cases — acceptable tradeoff given compliance collapse at 14 days.
 
 **Case fatality rate vs. infection fatality rate**: CFR = deaths / confirmed cases (inflated by undercounting). IFR = deaths / true infections (requires seroprevalence or model). COVID-19: CFR ≈ 2-3%, IFR ≈ 0.3-1% depending on age structure and healthcare capacity.
+
+See also [London’s nineteenth-century cholera and water reforms](LONDONS-NINETEENTH-CENTURY-CHOLERA-AND-WATER-REFORMS.md).

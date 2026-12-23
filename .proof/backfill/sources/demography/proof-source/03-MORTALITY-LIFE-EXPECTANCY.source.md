@@ -325,3 +325,8 @@ EXCESS MORTALITY:
 **Gompertz doubling time vs. calendar doubling time**: Gompertz β ≈ 0.085 means mortality HAZARD doubles every ~8 years from age 30-85. This is a statement about individual aging risk, not population growth. Doubling time of hazard = ln(2)/β = 0.693/0.085 ≈ 8.2 years.
 
 **Cause-of-death data quality**: In countries without complete vital registration (<60% of deaths have certified cause), cause-of-death data is modeled. GBD redistributes "garbage codes" (ill-defined causes like "heart failure" or "old age") to probable underlying causes. This modeling introduces uncertainty; cause-specific comparisons across countries with very different data quality require caution.
+
+
+## Further reading in MAXIM
+
+- [Vital Registration and Completeness Assessment](10-VITAL-REGISTRATION-COMPLETENESS.md)

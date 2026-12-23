@@ -452,3 +452,7 @@ Stonehenge phasing study (Darvill/Parker Pearson 2012, Bayesian):
 **K-Ar dates volcanic minerals, not bones**: K-Ar cannot directly date hominin bones or artifacts. It dates the volcanic rocks (tuffs, lava flows) that geologically bracket the archaeological horizon. The archaeological age is inferred from the bracketing geology, not directly from the remains.
 
 **Wiggle-matching is not the same as dendrochronology**: Wiggle-matching uses ¹⁴C dates at known ring-number intervals on wood without extending a ring-width chronology. It's a combined C14 + tree ring spacing approach. Full dendrochronology requires matching ring-width patterns to a master chronology — it doesn't just count rings.
+
+## Related encyclopedia entries
+
+- [Chronology and Uncertainty in Tree-Ring Dating](10-TREE-RING-DATING-UNCERTAINTY.md)

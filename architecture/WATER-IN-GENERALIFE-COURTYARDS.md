@@ -13,3 +13,7 @@ The same account distinguishes the original water layout from later changes. In 
 ## See also
 
 - [Architecture](00-OVERVIEW.md)
+
+## Water as part of a garden
+
+- [A cascade heard before it is seen](A-CASCADE-HEARD-BEFORE-IT-IS-SEEN.md) · What does the timing of the sound add to the approach to a garden waterfall?

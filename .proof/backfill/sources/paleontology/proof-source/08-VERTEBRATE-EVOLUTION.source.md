@@ -555,3 +555,8 @@ K-Pg AVIAN SURVIVAL:
 **Limb digit reduction is not the reverse of origin**: Modern tetrapods have at most 5 digits because pentadactyly was fixed by ~350 Ma after polydactyl ancestors (Acanthostega had 8). Digit reduction (snakes losing legs; horses going to 1 digit) is evolutionary loss via different developmental mechanisms. You can lose digits; vertebrates never re-evolve lost digits (Dollo's Law for complex structures — while not absolute, holds well for digit re-evolution).
 
 **The jaw-to-ear transition is the most documented macroevolutionary transition**: The gradual transformation of reptilian jaw bones (articular, quadrate) into mammalian middle ear ossicles (malleus, incus) is documented by a complete series of transitional fossils. Morganucodon had both jaw joints simultaneously. Yanoconodon had ossicles partially detached from the jaw. This sequence definitively shows gradual transformation of function-switching structures — often used as a response to claims that macroevolution has no transitional fossils.
+
+## Related fossils and deep time
+
+- [Mammal diversification before the end of the Cretaceous](MAMMAL-DIVERSIFICATION-BEFORE-THE-END-OF-THE-CRETACEOUS.md)
+- [Estimating fossil body mass from limb bones](ESTIMATING-FOSSIL-BODY-MASS-FROM-LIMB-BONES.md)

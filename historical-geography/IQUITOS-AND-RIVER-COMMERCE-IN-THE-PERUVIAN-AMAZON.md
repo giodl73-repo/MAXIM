@@ -13,3 +13,7 @@ The places connected to Iquitos followed navigable waters as much as straight-li
 ## See also
 
 - [Ayutthaya and River Commerce](176-AYUTTHAYA-AND-RIVER-COMMERCE.md)
+
+## The Pacific and Caribbean sides of the northern Andes
+
+- [Steam traffic on Colombia’s Magdalena River](STEAM-TRAFFIC-ON-COLOMBIAS-MAGDALENA-RIVER.md) · Why could rain bring a cargo closer to Bogotá and then hold it up at Honda?

@@ -430,3 +430,7 @@ Leaders typically intervene when problems become visible (mid-project or late). 
 | What creates psychological safety | Leader fallibility + curiosity + constructive response to bad news |
 | Hackman: when does team effectiveness get determined | ~60% at launch (structure, direction, composition) |
 | Fault lines cause | Correlation of multiple diversity attributes within same team |
+
+## Entering the world of work
+
+- [A work sample with a clear individual contribution](A-WORK-SAMPLE-WITH-A-CLEAR-INDIVIDUAL-CONTRIBUTION.md) · How can a reader tell which part of a team project an applicant actually completed?

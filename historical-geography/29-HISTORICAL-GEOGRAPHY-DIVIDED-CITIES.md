@@ -55,3 +55,7 @@ See also the [historical geography overview](00-OVERVIEW.md).
 See also [The Rural–Urban Fringe](32-RURAL-URBAN-FRINGE.md).
 
 See also [Border River Communities](35-BORDER-RIVER-COMMUNITIES.md).
+
+## Central European life and government
+
+- [Berlin’s divided suburban railway](BERLINS-DIVIDED-SUBURBAN-RAILWAY.md) · How did a familiar commuter journey change after the construction of the Wall?

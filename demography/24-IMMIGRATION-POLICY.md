@@ -1,3 +1,22 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:demography:immigration-policy
+kind: guide
+module: demography
+section: demography
+title: Immigration policy
+status: source-custody
+source_custody: partial
+current_path: demography/24-IMMIGRATION-POLICY.md
+canonical_path: demography/24-IMMIGRATION-POLICY.md
+backsource_ids: [proof-backfill:demography:24-immigration-policy, git-history:demography:24-immigration-policy]
+concepts: [immigration, policy]
+root_concepts: [immigration, policy]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
+---
 # Immigration policy
 
 **Immigration policy** sets rules for entering, staying, changing status, and leaving a country. Admission channels can serve different purposes. Work and study permissions can be time-limited, family channels can allow relatives to join residents, and protection procedures address people who need refuge. Administrative agencies apply those rules through decisions on applications and compliance with conditions. [@oecd-migration-policy-wave2]
@@ -14,3 +33,7 @@ A policy can set selection criteria, documentary requirements, limits, and condi
 
 - [Family reunification](18-FAMILY-REUNIFICATION.md)
 - [Forced migration](19-FORCED-MIGRATION.md)
+
+## Patterns of migration
+
+- [What a port’s rejection figures leave out](WHAT-A-PORTS-REJECTION-FIGURES-LEAVE-OUT.md) · How can a historian separate a drop in departures from a rise in refused entry when a quota changes?

@@ -595,3 +595,11 @@ The cool stone floor of a Romanesque church is an acoustic, thermal, and tactile
 **Modulor criticism**: Le Corbusier's Modulor was criticized extensively — first, by the British, who noted that a 6-foot man is not the universal standard, and second, by any contractor who had to figure out how to build 113 cm modules when material comes in standard metric or imperial sheets. The system works better as a proportional guide than a dimensional standard.
 
 **Lynch at building scale**: Lynch developed his framework for city-scale analysis. It translates directly to buildings and campuses, but the scale shifts the meaning — a "district" in a hospital is a wing, not a neighborhood; a "landmark" is a staircase, not a tower. The framework is structural; the scale is variable.
+
+## Related reading
+
+- [Repair sequencing for historic plaster interiors](REPAIR-SEQUENCING-FOR-HISTORIC-PLASTER-INTERIORS.md)
+
+## Buildings for study
+
+- [The sloping floor of a demonstration theater](THE-SLOPING-FLOOR-OF-A-DEMONSTRATION-THEATER.md) · Which sight lines let a class follow an experiment performed on a table?

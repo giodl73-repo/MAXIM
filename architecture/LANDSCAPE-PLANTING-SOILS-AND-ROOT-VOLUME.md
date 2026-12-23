@@ -9,3 +9,7 @@ Two tree pits can have the same opening at pavement level. One may have compacte
 ## See also
 
 - [Landscape architecture](LANDSCAPE-ARCHITECTURE.md)
+
+## Trees and shrubs in designed spaces
+
+- [A winter screen in a small park](A-WINTER-SCREEN-IN-A-SMALL-PARK.md) · Why can a mixed group of shrubs frame a path differently after the leaves fall?

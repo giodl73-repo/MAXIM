@@ -122,6 +122,16 @@
             "guide": "paleontology/10-PALEOCLIMATOLOGY.md",
             "custody": "partial"
           }
+        },
+        {
+          "to": "maxim.paleontology.trace-fossils-and-behavior.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "paleontology",
+            "guide": "paleontology/13-TRACE-FOSSILS-AND-BEHAVIOR.md",
+            "custody": "partial"
+          }
         }
       ],
       "format": {
@@ -2575,6 +2585,227 @@
         "source_repo": "MAXIM",
         "module": "paleontology",
         "guide": "paleontology/10-PALEOCLIMATOLOGY.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.paleontology.trace-fossils-and-behavior.view",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".mdcrop/views/maxim-paleontology-trace-fossils-and-behavior.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.paleontology.trace-fossils-and-behavior.proof-source",
+          "kind": "derived-from",
+          "label": "View over canonical guide source",
+          "metadata": {
+            "module": "paleontology",
+            "guide": "paleontology/13-TRACE-FOSSILS-AND-BEHAVIOR.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "mdcrop.view.v1",
+        "record_shape": "view-recipe",
+        "preferred_local": ".mdcrop/views/maxim-paleontology-trace-fossils-and-behavior.json"
+      },
+      "tags": [
+        "source-corpus",
+        "mdcrop",
+        "view",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "paleontology",
+        "guide": "paleontology/13-TRACE-FOSSILS-AND-BEHAVIOR.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.paleontology.trace-fossils-and-behavior.mdport",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".mdport/packs/maxim-paleontology-trace-fossils-and-behavior.mdport.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.paleontology.trace-fossils-and-behavior.proof-source",
+          "kind": "derived-from",
+          "label": "Full guide PROOF publication",
+          "metadata": {
+            "module": "paleontology",
+            "guide": "paleontology/13-TRACE-FOSSILS-AND-BEHAVIOR.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "mdport.v1",
+        "record_shape": "document",
+        "preferred_local": ".mdport/packs/maxim-paleontology-trace-fossils-and-behavior.mdport.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "mdport",
+        "full-guide",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "paleontology",
+        "guide": "paleontology/13-TRACE-FOSSILS-AND-BEHAVIOR.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.paleontology.trace-fossils-and-behavior.proof-source",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/paleontology/proof-source/13-TRACE-FOSSILS-AND-BEHAVIOR.source.md"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.paleontology.trace-fossils-and-behavior.view",
+          "kind": "derived-from",
+          "label": "Literal PROOF source for guide view",
+          "metadata": {
+            "module": "paleontology",
+            "guide": "paleontology/13-TRACE-FOSSILS-AND-BEHAVIOR.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "text/markdown",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.source.literal_markdown.v1",
+        "record_shape": "literal-source",
+        "preferred_local": ".proof/backfill/sources/paleontology/proof-source/13-TRACE-FOSSILS-AND-BEHAVIOR.source.md"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "source",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "paleontology",
+        "guide": "paleontology/13-TRACE-FOSSILS-AND-BEHAVIOR.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.paleontology.trace-fossils-and-behavior.tables",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/paleontology/proof-source/13-TRACE-FOSSILS-AND-BEHAVIOR.tables.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.paleontology.trace-fossils-and-behavior.proof-source",
+          "kind": "derived-from",
+          "label": "PROOF markdown table sidecar",
+          "metadata": {
+            "module": "paleontology",
+            "guide": "paleontology/13-TRACE-FOSSILS-AND-BEHAVIOR.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.backfill.tables.v1",
+        "record_shape": "table-sidecar",
+        "preferred_local": ".proof/backfill/sources/paleontology/proof-source/13-TRACE-FOSSILS-AND-BEHAVIOR.tables.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "tables",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "paleontology",
+        "guide": "paleontology/13-TRACE-FOSSILS-AND-BEHAVIOR.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.paleontology.trace-fossils-and-behavior.blocks",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/paleontology/proof-source/13-TRACE-FOSSILS-AND-BEHAVIOR.blocks.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.paleontology.trace-fossils-and-behavior.proof-source",
+          "kind": "derived-from",
+          "label": "PROOF structured block sidecar",
+          "metadata": {
+            "module": "paleontology",
+            "guide": "paleontology/13-TRACE-FOSSILS-AND-BEHAVIOR.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.backfill.blocks.v1",
+        "record_shape": "structured-block-sidecar",
+        "preferred_local": ".proof/backfill/sources/paleontology/proof-source/13-TRACE-FOSSILS-AND-BEHAVIOR.blocks.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "blocks",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "paleontology",
+        "guide": "paleontology/13-TRACE-FOSSILS-AND-BEHAVIOR.md",
         "publication_state": "partial-source-custody"
       }
     }

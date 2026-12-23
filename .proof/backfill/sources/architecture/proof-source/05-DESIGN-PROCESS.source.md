@@ -572,3 +572,8 @@ BIM is a database of building objects with properties, not just geometry. A wall
 **Revit is not BIM**: Revit is one BIM authoring tool. BIM is the process and the data standard. A project using Revit without a common data environment, without coordination meetings, without clash detection is using Revit as fancy CAD — not BIM.
 
 **Integrated Project Delivery hype vs reality**: IPD sounds optimal — owner, architect, and contractor aligned with shared risk/reward, BIM-intensive, collaborative. In practice, IPD requires deep mutual trust, and the legal framework (multi-party agreement) is unfamiliar to most construction lawyers. It works where organizations have built the relationship over multiple projects. It fails when procurement departments insist on traditional competitive bidding and then call it IPD.
+
+## Related reading
+
+- [Construction sequencing for occupied building renovation](CONSTRUCTION-SEQUENCING-FOR-OCCUPIED-BUILDING-RENOVATION.md)
+- [Design drawings and construction specifications](DESIGN-DRAWINGS-AND-CONSTRUCTION-SPECIFICATIONS.md)

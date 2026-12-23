@@ -9,3 +9,7 @@ If a plan shows a path running along the edge of a planted slope, a cross sectio
 ## See also
 
 - [Landscape architecture](LANDSCAPE-ARCHITECTURE.md)
+
+## Water as part of a garden
+
+- [A lake that looks like a river at Wimpole](A-LAKE-THAT-LOOKS-LIKE-A-RIVER-AT-WIMPOLE.md) · How can planting and a curved watercourse make a garden seem to continue beyond its actual boundaries?

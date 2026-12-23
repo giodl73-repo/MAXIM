@@ -64,3 +64,7 @@ See also [employment law](06-EMPLOYMENT.md).
 - To analyze an individual dispute, identify the clause and the procedure for applying it.
 
 See also [Labor Migration and Recruitment](../economics/07-LABOR-MIGRATION-RECRUITMENT.md).
+
+## The Pacific and Caribbean sides of the northern Andes
+
+- [Negotiation and memory in the 1928 banana strike](../historical-geography/NEGOTIATION-AND-MEMORY-IN-THE-1928-BANANA-STRIKE.md) · Why was a list of concessions in November 1928 insufficient to tell how the banana strike ended?

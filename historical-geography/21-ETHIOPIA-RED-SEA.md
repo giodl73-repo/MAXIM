@@ -50,3 +50,7 @@ See also [African kingdoms and trade](13-AFRICA-KINGDOMS.md).
 - Start with the highland and coastal sites and place each in its modern geography.
 - For a claim about trade, identify the object, its context, and its likely origin.
 - For a claim about control, compare inscriptions and settlement evidence across dated sites.
+
+## Movement through the Horn of Africa
+
+- [The railway from Djibouti to Addis Ababa](THE-RAILWAY-FROM-DJIBOUTI-TO-ADDIS-ABABA.md) · How did the fifteen years between railway arrivals at Dire Dawa and Addis Ababa shape a new town?

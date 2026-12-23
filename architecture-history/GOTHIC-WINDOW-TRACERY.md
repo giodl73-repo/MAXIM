@@ -13,3 +13,7 @@ At Reims Cathedral, begun in 1211, early thirteenth-century choir windows use th
 ## See also
 
 - [Medieval Gothic architecture](03-MEDIEVAL-GOTHIC.md)
+
+## Reading medieval buildings
+
+- [Light in the ambulatory at Saint-Denis](LIGHT-IN-THE-AMBULATORY-AT-SAINT-DENIS.md) · How did the arrangement of the radiating chapels alter the view from one shrine toward another?

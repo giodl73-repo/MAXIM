@@ -15,3 +15,4 @@ This conclusion depends on how the first panel justified the extension. If it ha
 - [44 — Defeasible Reasoning and Exceptions](../philosophy/44-DEFEASIBLE-REASONING.md)
 - [A city compared to a living body](A-CITY-COMPARED-TO-A-LIVING-BODY.md) · When does a useful resemblance slip into a claim about what citizens owe the whole?
 - [Montaigne and the force of custom](../philosophy/MONTAIGNE-AND-THE-FORCE-OF-CUSTOM.md) · Why does a familiar practice look natural to the people who learned it?
+- [The watch left at a repair shop](../law/THE-WATCH-LEFT-AT-A-REPAIR-SHOP.md) · How did a court describe the difference between having custody of an object and owning it?

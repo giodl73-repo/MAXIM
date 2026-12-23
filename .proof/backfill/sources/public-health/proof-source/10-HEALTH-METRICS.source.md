@@ -367,3 +367,7 @@ TOP ATTRIBUTABLE RISK FACTORS (GBD 2019, global DALYs):
 **Direct vs. indirect standardization**: Direct = apply study rates to standard population. Indirect = apply reference rates to study population, compare observed to expected. Indirect (SMR) is used when age-specific rates in the study population are unstable (small numbers). Direct allows comparison between multiple populations on one standard base.
 
 **Disability weights are not objective**: DW values come from population surveys of perceived disability severity. They reflect cultural and contextual value judgments. DW for deafness varies between hearing and deaf communities. GBD DWs reflect the majority hearing population's perception of deafness — controversial in disability rights communities. This is an inherent limitation of aggregating disparate health states into a single utility scale.
+
+## Understanding everyday health information
+
+- [A day in a physical activity diary](A-DAY-IN-A-PHYSICAL-ACTIVITY-DIARY.md) · How can a walk to work disappear when a survey asks only about exercise taken for recreation?

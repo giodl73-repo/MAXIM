@@ -366,3 +366,7 @@ PALEOZOIC CLIMATE SUMMARY:
 **Carboniferous coal and CO₂**: Carboniferous forests drew down CO₂ through weathering AND through organic carbon burial in swamps. This contributed to the Carboniferous ice age and falling O₂ eventually. The coal is fossilized carbon — atmospheric carbon removed from circulation. Modern coal burning re-releases this carbon on human timescales (centuries) vs. the millions of years over which it was stored.
 
 **Fusulinids as Permian index fossils**: Fusulinids (giant foraminifera, rice-grain to coin-sized) are excellent index fossils for the Carboniferous and Permian — they evolved rapidly and had global distribution. Their abrupt disappearance at the P-T boundary is one of the clearest signals of the end-Permian extinction. When you find fusulinids in a rock, you know it's Carboniferous-Permian and the level of evolution tells you which part.
+
+## Related fossils and deep time
+
+- [Coal balls and fossil plant anatomy](COAL-BALLS-AND-FOSSIL-PLANT-ANATOMY.md)

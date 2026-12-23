@@ -9,3 +9,11 @@ The rear of the property held basins after the conversion, while an elaborately 
 ## See also
 
 - [Rome from Republic to Principate](187-ROME-FROM-REPUBLIC-TO-PRINCIPATE.md)
+
+## People and institutions in Roman Italy
+
+- [Campaign notices on Pompeian walls](CAMPAIGN-NOTICES-ON-POMPEIAN-WALLS.md) · Whose support can be heard in a painted recommendation for a candidate?
+
+## Ancient island and Anatolian cities
+
+- [The streets left behind at Akrotiri](THE-STREETS-LEFT-BEHIND-AT-AKROTIRI.md) · How do stairs and upper floors help reconstruct life in the town before the Thera eruption?

@@ -13,3 +13,7 @@ The court offers space for people to gather and for a procession to take shape b
 ## See also
 
 - [13 — Courtyard Houses in Fez](13-COURTYARD-HOUSES-FEZ.md)
+
+## Reading medieval buildings
+
+- [The passage through Middleham’s curtain wall](THE-PASSAGE-THROUGH-MIDDLEHAMS-CURTAIN-WALL.md) · What does a vertical section add to a plan of the routes through Middleham Castle?

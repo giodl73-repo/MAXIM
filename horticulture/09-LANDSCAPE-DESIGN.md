@@ -530,3 +530,7 @@ ESTABLISHMENT PERIOD:
 **Oudolf-style planting requires specific maintenance knowledge**: matrix planting with grasses and perennials looks right in summer and into winter, but requires leaving plant material standing through winter (the point — seedheads, dried stems are ornamental). Cut down in late winter/early spring. Clients accustomed to "tidy up in fall" will ruin the effect.
 
 **"Right plant, right place" overrides all other design considerations**: a plant that is wrong for the site conditions will fail regardless of how perfectly it fits the design concept. Begin with site conditions; identify plants appropriate to those conditions; then design within that constrained palette. Not the reverse.
+
+## Trees and shrubs in designed spaces
+
+- [An avenue as its crowns meet](../architecture/AN-AVENUE-AS-ITS-CROWNS-MEET.md) · How does the enclosure of a walk change between the first planting and maturity?

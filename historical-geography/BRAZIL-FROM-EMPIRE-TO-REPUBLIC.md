@@ -17,3 +17,7 @@ Coffee exports strengthened São Paulo, and alliances with other influential sta
 ## Related language reference articles
 
 - [Land and military narrative in Euclides da Cunha’s Backlands](../literature/LAND-AND-MILITARY-NARRATIVE-IN-EUCLIDES-DA-CUNHAS-BACKLANDS.md)
+
+## Brazilian towns and citizenship
+
+- [The rebuilding of Rio’s port district](THE-REBUILDING-OF-RIOS-PORT-DISTRICT.md) · Where did residents go as Rio’s port expanded, and how did a later generation contest removal?

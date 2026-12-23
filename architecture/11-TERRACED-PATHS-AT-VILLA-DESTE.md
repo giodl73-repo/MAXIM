@@ -1,3 +1,22 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:architecture:terraced-paths-at-villa-deste
+kind: guide
+module: architecture
+section: architecture
+title: Terraced Paths at Villa d’Este
+status: source-custody
+source_custody: partial
+current_path: architecture/11-TERRACED-PATHS-AT-VILLA-DESTE.md
+canonical_path: architecture/11-TERRACED-PATHS-AT-VILLA-DESTE.md
+backsource_ids: [proof-backfill:architecture:11-terraced-paths-at-villa-deste, git-history:architecture:11-terraced-paths-at-villa-deste]
+concepts: [terraced, paths, at, villa, deste]
+root_concepts: [terraced, paths]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
+---
 # Terraced Paths at Villa d’Este
 
 The Renaissance garden at Villa d’Este in Tivoli descends steeply from the palace toward a flat terrace. Its paths organize travel across and between levels, while the central axis relates those levels to the palace. The garden’s design uses the slope to make some features visible from a distance and others apparent as a visitor moves along a terrace. [@r40VillaEste] [@r40VillaEsteNomination, garden layout]
@@ -11,3 +30,7 @@ A path on a terrace can draw attention to fountains at its ends. A route between
 ## See also
 
 - [Architecture](00-OVERVIEW.md)
+
+## Water as part of a garden
+
+- [Walking beside the Hundred Fountains](WALKING-BESIDE-THE-HUNDRED-FOUNTAINS.md) · How can a long watercourse give a garden walk direction and still reward looking closely?

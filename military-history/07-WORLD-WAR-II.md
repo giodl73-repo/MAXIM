@@ -548,3 +548,7 @@ The organizational lesson: **tempo is architecture**. France lost not because Fr
 **MacArthur's invasion casualty estimates are debated.** Estimates ranged from Stimson's 250,000 to some staff estimates of over 1 million. Actual Okinawa casualties (April-June 1945) were severe: ~12,000 US dead + ~100,000 Japanese military + ~100,000 Okinawan civilians in one island. Extrapolating to the Japanese home islands produced enormous numbers that genuinely influenced the atomic bomb decision. Whether the bombs "saved lives" vs continued blockade or Soviet entry alone would have forced surrender is still historically contested.
 
 **Germany's V-weapon program was strategically counterproductive.** V-1 and V-2 programs consumed resources that could have built aircraft or trained pilots. The V-2 especially — first ballistic missile — was accurate only to ~5 km CEP (circular error probable) and carried 1 tonne of HE. This was tactically negligible. Hitler's attachment to "revenge weapons" diverted substantial engineering talent and production capacity from operationally decisive systems.
+
+## Public life in France
+
+- [The Liberation of Paris in neighborhood records](../historical-geography/THE-LIBERATION-OF-PARIS-IN-NEIGHBORHOOD-RECORDS.md) · Why might a citywide date tell only part of the story of liberation on a particular street?

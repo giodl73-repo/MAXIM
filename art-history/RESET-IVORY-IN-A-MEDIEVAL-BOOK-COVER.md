@@ -11,3 +11,7 @@ The museum describes the commission by Felicia, queen of Aragon and Navarre, as 
 ## See also
 
 - [Museum Label Writing for Contested Provenance](27-MUSEUM-LABELS-CONTESTED-PROVENANCE.md)
+
+## Design in everyday things
+
+- [Paired clasps on a medieval book cover](../industrial-design/PAIRED-CLASPS-ON-A-MEDIEVAL-BOOK-COVER.md) · How does the placement of a clasp change the symmetry of the decoration?

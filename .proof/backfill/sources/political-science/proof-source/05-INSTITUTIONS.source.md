@@ -422,3 +422,7 @@ The AB (appellate review) cannot because US has blocked appointments. Countries 
 appeal "into the void" (appeals with no body to hear them, effectively blocking final
 binding outcomes). This is a structural crisis that makes WTO dispute settlement
 increasingly dysfunctional for any party willing to appeal.
+
+## Related political institutions and procedures
+
+- [Referendums and turnout requirements](REFERENDUMS-AND-TURNOUT-REQUIREMENTS.md)

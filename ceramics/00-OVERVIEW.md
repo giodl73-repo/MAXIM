@@ -298,3 +298,7 @@ Only in thin cross-section. A standard dinner plate of porcelain is not visibly 
 See also [Ceramic Tile Patterns and Architectural Panels](12-TILE-PANELS-ARCHITECTURE.md).
 
 See also [Firing and sintering ceramics](13-FIRING-AND-SINTERING-CERAMICS.md).
+
+## Clay as a visual art
+
+- [The repair line on a Japanese tea bowl](THE-REPAIR-LINE-ON-A-JAPANESE-TEA-BOWL.md) · How can a visible mend become part of the way an object is displayed and appreciated?

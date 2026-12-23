@@ -680,3 +680,7 @@ Local historic district designation requires review and a Certificate of Appropr
 | Understand if a proposed project is legal | Check zoning map (use district), zoning code (dimensional standards), then overlay zones |
 | Enable housing near transit | TOD overlay: higher FAR + parking maximum + ground-floor retail required |
 | Understand density limit precisely | FAR × lot area = maximum floor area; then divide by typical unit size = max units |
+
+## Further reading in MAXIM
+
+- [Land Registration and Customary Tenure](08-LAND-REGISTRATION-CUSTOMARY-TENURE.md)

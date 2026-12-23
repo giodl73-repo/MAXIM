@@ -1,3 +1,22 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:historical-geography:refugee-settlement-in-greek-macedonia
+kind: guide
+module: historical-geography
+section: historical-geography
+title: Refugee Settlement in Greek Macedonia in the 1920s
+status: source-custody
+source_custody: partial
+current_path: historical-geography/175-REFUGEE-SETTLEMENT-IN-GREEK-MACEDONIA.md
+canonical_path: historical-geography/175-REFUGEE-SETTLEMENT-IN-GREEK-MACEDONIA.md
+backsource_ids: [proof-backfill:historical-geography:175-refugee-settlement-in-greek-macedonia, git-history:historical-geography:175-refugee-settlement-in-greek-macedonia]
+concepts: [refugee, settlement, in, greek, macedonia]
+root_concepts: [refugee, settlement]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
+---
 # Refugee Settlement in Greek Macedonia in the 1920s
 
 After the displacement of people from Asia Minor in 1922 and the compulsory population exchange between Greece and Turkey, the Greek government and the Refugee Settlement Commission developed agricultural settlements in northern Greece. In Macedonia, placing households in villages meant finding housing and land and establishing a basis for work. The policy also sought to develop agriculture and reshape settlement in a politically sensitive border region. [@r40GreekSettlement]
@@ -11,3 +30,7 @@ A household’s placement and its ability to establish a livelihood were differe
 ## See also
 
 - [Historical Geography](00-OVERVIEW.md)
+
+## Changing states in southeastern Europe
+
+- [A family’s documents in the Greek–Turkish population exchange](A-FAMILYS-DOCUMENTS-IN-THE-GREEKTURKISH-POPULATION-EXCHANGE.md) · How did a compulsory move change the evidence needed to claim property left behind?

@@ -1,3 +1,22 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:public-administration:civil-service-recruitment
+kind: guide
+module: public-administration
+section: public-administration
+title: Civil Service Recruitment
+status: source-custody
+source_custody: partial
+current_path: public-administration/59-CIVIL-SERVICE-RECRUITMENT.md
+canonical_path: public-administration/59-CIVIL-SERVICE-RECRUITMENT.md
+backsource_ids: [proof-backfill:public-administration:59-civil-service-recruitment, git-history:public-administration:59-civil-service-recruitment]
+concepts: [civil, service, recruitment]
+root_concepts: [civil, service]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
+---
 # Civil Service Recruitment
 
 Civil service recruitment is how public bodies attract and select people for administrative work. Merit-based recruitment uses relevant qualifications, skills and demonstrated abilities as the basis for selection. It can be implemented through an open competition, examinations, structured assessments or a combination of approaches. The method matters because it determines what evidence of suitability is considered and who has an opportunity to present it. [@r55OecdMerit]
@@ -17,3 +36,8 @@ Governments can recruit for a career stream or fill a particular post. Central p
 ## Related articles
 
 - [Succession planning in public agencies](SUCCESSION-PLANNING-IN-PUBLIC-AGENCIES.md)
+
+## Entering the world of work
+
+- [Experience in two different occupations](../organizational-behavior/EXPERIENCE-IN-TWO-DIFFERENT-OCCUPATIONS.md) · What evidence connects organizing a community event to a job coordinating deliveries?
+- [Reading the verbs in a job description](../organizational-behavior/READING-THE-VERBS-IN-A-JOB-DESCRIPTION.md) · How does supporting a project differ from owning its final decision in a sample vacancy?

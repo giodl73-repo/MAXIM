@@ -15,3 +15,7 @@ A type can recur under different ownership arrangements or building regulations.
 ## Related buildings and building traditions
 
 - [Garden suburbs and domestic architecture](GARDEN-SUBURBS-AND-DOMESTIC-ARCHITECTURE.md)
+
+## Homes around a common space
+
+- [The shared gallery of a courtyard tenement](THE-SHARED-GALLERY-OF-A-COURTYARD-TENEMENT.md) · How could a single walkway serve as both the way home and a place to meet neighbors?

@@ -1,3 +1,22 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:archaeology:ur-iii-tablet-archives
+kind: guide
+module: archaeology
+section: archaeology
+title: Ur III Administration and Tablet Archives
+status: source-custody
+source_custody: partial
+current_path: archaeology/11-UR-III-TABLET-ARCHIVES.md
+canonical_path: archaeology/11-UR-III-TABLET-ARCHIVES.md
+backsource_ids: [proof-backfill:archaeology:11-ur-iii-tablet-archives, git-history:archaeology:11-ur-iii-tablet-archives]
+concepts: [ur, iii, tablet, archives]
+root_concepts: [ur, iii]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
+---
 # Ur III Administration and Tablet Archives
 
 Clay documents from the Third Dynasty of Ur record transfers, obligations and other administrative events. At Puzriš-Dagan, modern Drehem, many texts concern the receipt and movement of animals. Their dates, names and descriptions allow researchers to trace recurring transactions and reconstruct parts of the institution that produced them. [@r35DrehemLivestock]
@@ -11,3 +30,7 @@ Findspots and publication histories complicate the reconstruction. Texts from a 
 ## See also
 
 - [archaeology](00-OVERVIEW.md)
+
+## Ancient island and Anatolian cities
+
+- [The archives of Hattusa](../historical-geography/THE-ARCHIVES-OF-HATTUSA.md) · How do tablets from different rooms of the capital reveal the work of Hittite government?

@@ -9,3 +9,11 @@ Distinguishing a company township from the adjoining urban settlement helps expl
 ## See also
 
 - [The Central African Federation and Territorial Politics](147-CENTRAL-AFRICAN-FEDERATION.md)
+
+## Iran in an age of change
+
+- [Workers’ districts in the oil town of Abadan](WORKERS-DISTRICTS-IN-THE-OIL-TOWN-OF-ABADAN.md) · How did the grades of refinery work become visible in Abadan’s residential districts?
+
+## Venezuela after independence
+
+- [Lake Maracaibo’s first oil settlements](LAKE-MARACAIBOS-FIRST-OIL-SETTLEMENTS.md) · How did a lakeside fishing community change when oil camps appeared on shore?

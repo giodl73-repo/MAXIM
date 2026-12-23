@@ -9,3 +9,7 @@ Locate where the ribs spring and how they meet overhead, then trace those locati
 ## See also
 
 - [Medieval and Gothic Architecture](03-MEDIEVAL-GOTHIC.md)
+
+## Reading medieval buildings
+
+- [The alternating supports at Durham Cathedral](THE-ALTERNATING-SUPPORTS-AT-DURHAM-CATHEDRAL.md) · How do massive round piers and compound supports organize the bays of the nave?

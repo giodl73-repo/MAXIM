@@ -443,3 +443,7 @@ University ceramics MFA programs are art programs where ceramics is the medium. 
 | Whether tea-ceremony lineage is the focus | Japanese raku and the Raku Museum, Kyoto | The tradition is aesthetic, ritual, and familial, not just a firing technique. |
 | Whether efficient throwing is the learning goal | Production studio or community class | Speed follows repetition and body mechanics, not shortcut recipes. |
 | Whether folk pottery philosophy is the question | Mingei movement and Yanagi's writings | Mingei contains both craft insight and contested romanticization. |
+
+## Further reading in MAXIM
+
+- [Korean Buncheong Ceramics and Surface Technique](11-KOREAN-BUNCHEONG-SURFACE-TECHNIQUE.md)

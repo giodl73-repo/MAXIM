@@ -647,3 +647,7 @@ FUTURE CLIMATE ANALOGS IN THE PAST:
 **The PETM is NOT a perfect analog for modern warming — injection rate matters**: The PETM added ~3,000–7,000 Gt C over ~20,000 years, for an average rate of ~150–350 Mt C/year. Modern anthropogenic emissions are ~10 Gt C/year — 30–70× faster. The faster the injection, the less time for natural buffering (weathering, ocean uptake) to operate. This means even if the total carbon added were similar, the fast rate of modern emissions may produce more severe acidification and warming than the PETM did, because the PETM had ~20,000 years of gradual buffering. The PETM analogy is useful for understanding consequences; it understates the pace problem.
 
 **Proxy reconstructions of deep-time CO₂ are uncertain by factors of 2–3**: Unlike ice core CO₂ (direct gas measurement), Mesozoic and Paleozoic CO₂ is reconstructed from proxies: stomatal density, boron isotopes, δ¹³C fractionation in organic matter, pedogenic carbonates. These proxies don't always agree, and calibrations are imperfect. "Cretaceous CO₂ was 2000 ppm" often has error bars of ±500–1000 ppm. The direction is clear (much higher than today) but precise values are uncertain. Treat specific numbers with more skepticism the older the time period.
+
+## Related encyclopedia entries
+
+- [Pollen Records and Past Vegetation](11-POLLEN-RECORDS-PAST-VEGETATION.md)

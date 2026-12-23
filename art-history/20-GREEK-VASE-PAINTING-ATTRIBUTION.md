@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: art-history/20-GREEK-VASE-PAINTING-ATTRIBUTION.md
 canonical_path: art-history/20-GREEK-VASE-PAINTING-ATTRIBUTION.md
-backsource_ids: [proof-backfill:art-history:20-greek-vase-painting-attribution]
+backsource_ids: [proof-backfill:art-history:20-greek-vase-painting-attribution, git-history:art-history:20-greek-vase-painting-attribution]
 concepts: [greek, vase, painting, attribution]
 root_concepts: [greek, vase]
 index_roles: [guide, root-concept]
@@ -59,3 +59,7 @@ See also [prehistoric and ancient art](01-PREHISTORIC-ANCIENT.md).
 ## See also
 
 - [Monograms and attribution in German Renaissance art](MONOGRAMS-AND-ATTRIBUTION-IN-GERMAN-RENAISSANCE-ART.md)
+
+## Clay as a visual art
+
+- [A painted story around a Greek cup](../ceramics/A-PAINTED-STORY-AROUND-A-GREEK-CUP.md) · Which part of a drinking scene only becomes visible as the cup empties?

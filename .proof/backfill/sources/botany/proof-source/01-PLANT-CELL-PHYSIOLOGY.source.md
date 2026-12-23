@@ -322,3 +322,7 @@ Plants coordinate growth via chemical signals. The full set comprises nine major
 **Phloem flow direction ≠ one-way downward.** Phloem moves from source to sink. In spring, when roots release stored sugar to growing shoots, phloem flows upward. In summer, photosynthesizing leaves send sugar down to roots. Direction is context-dependent.
 
 **Turgor ≠ wilting-prevention only.** Turgor is also growth force. Cell expansion is driven by loosening the wall (expansins) + turgor pressure. Stop turgor → stop growth. Young seedlings grow by turgor, not cell division.
+
+## Related plant structure and development
+
+- [How callose gates plasmodesmata](HOW-CALLOSE-GATES-PLASMODESMATA.md)

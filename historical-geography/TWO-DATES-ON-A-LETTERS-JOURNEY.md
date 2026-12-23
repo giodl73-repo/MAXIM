@@ -14,3 +14,4 @@ A writer’s date inside a letter can precede its entry into the post. A dated t
 
 - [Mail routes across the Atlantic and Pacific in the steamship era](MAIL-ROUTES-ACROSS-THE-ATLANTIC-AND-PACIFIC-IN-THE-STEAMSHIP-ERA.md)
 - [The price of a folded letter](THE-PRICE-OF-A-FOLDED-LETTER.md) · How did another sheet of paper change a British letter’s charge before uniform penny postage?
+- [The sorting floor behind a post office](../architecture/THE-SORTING-FLOOR-BEHIND-A-POST-OFFICE.md) · Why does the public counter describe so little of the building’s work?

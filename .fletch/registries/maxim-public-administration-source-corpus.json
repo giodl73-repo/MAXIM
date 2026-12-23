@@ -104,6 +104,16 @@
           }
         },
         {
+          "to": "maxim.public-administration.civil-service-recruitment.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "public-administration",
+            "guide": "public-administration/59-CIVIL-SERVICE-RECRUITMENT.md",
+            "custody": "partial"
+          }
+        },
+        {
           "to": "maxim.public-administration.public-administration-of-fisheries.mdport",
           "kind": "derived-from",
           "label": "Full guide PROOF Mdport",
@@ -2123,6 +2133,227 @@
         "source_repo": "MAXIM",
         "module": "public-administration",
         "guide": "public-administration/23-PORT-AUTHORITIES-TERMINAL-GOVERNANCE.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.public-administration.civil-service-recruitment.view",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".mdcrop/views/maxim-public-administration-civil-service-recruitment.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.public-administration.civil-service-recruitment.proof-source",
+          "kind": "derived-from",
+          "label": "View over canonical guide source",
+          "metadata": {
+            "module": "public-administration",
+            "guide": "public-administration/59-CIVIL-SERVICE-RECRUITMENT.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "mdcrop.view.v1",
+        "record_shape": "view-recipe",
+        "preferred_local": ".mdcrop/views/maxim-public-administration-civil-service-recruitment.json"
+      },
+      "tags": [
+        "source-corpus",
+        "mdcrop",
+        "view",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "public-administration",
+        "guide": "public-administration/59-CIVIL-SERVICE-RECRUITMENT.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.public-administration.civil-service-recruitment.mdport",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".mdport/packs/maxim-public-administration-civil-service-recruitment.mdport.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.public-administration.civil-service-recruitment.proof-source",
+          "kind": "derived-from",
+          "label": "Full guide PROOF publication",
+          "metadata": {
+            "module": "public-administration",
+            "guide": "public-administration/59-CIVIL-SERVICE-RECRUITMENT.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "mdport.v1",
+        "record_shape": "document",
+        "preferred_local": ".mdport/packs/maxim-public-administration-civil-service-recruitment.mdport.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "mdport",
+        "full-guide",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "public-administration",
+        "guide": "public-administration/59-CIVIL-SERVICE-RECRUITMENT.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.public-administration.civil-service-recruitment.proof-source",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/public-administration/proof-source/59-CIVIL-SERVICE-RECRUITMENT.source.md"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.public-administration.civil-service-recruitment.view",
+          "kind": "derived-from",
+          "label": "Literal PROOF source for guide view",
+          "metadata": {
+            "module": "public-administration",
+            "guide": "public-administration/59-CIVIL-SERVICE-RECRUITMENT.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "text/markdown",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.source.literal_markdown.v1",
+        "record_shape": "literal-source",
+        "preferred_local": ".proof/backfill/sources/public-administration/proof-source/59-CIVIL-SERVICE-RECRUITMENT.source.md"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "source",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "public-administration",
+        "guide": "public-administration/59-CIVIL-SERVICE-RECRUITMENT.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.public-administration.civil-service-recruitment.tables",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/public-administration/proof-source/59-CIVIL-SERVICE-RECRUITMENT.tables.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.public-administration.civil-service-recruitment.proof-source",
+          "kind": "derived-from",
+          "label": "PROOF markdown table sidecar",
+          "metadata": {
+            "module": "public-administration",
+            "guide": "public-administration/59-CIVIL-SERVICE-RECRUITMENT.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.backfill.tables.v1",
+        "record_shape": "table-sidecar",
+        "preferred_local": ".proof/backfill/sources/public-administration/proof-source/59-CIVIL-SERVICE-RECRUITMENT.tables.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "tables",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "public-administration",
+        "guide": "public-administration/59-CIVIL-SERVICE-RECRUITMENT.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.public-administration.civil-service-recruitment.blocks",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/public-administration/proof-source/59-CIVIL-SERVICE-RECRUITMENT.blocks.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.public-administration.civil-service-recruitment.proof-source",
+          "kind": "derived-from",
+          "label": "PROOF structured block sidecar",
+          "metadata": {
+            "module": "public-administration",
+            "guide": "public-administration/59-CIVIL-SERVICE-RECRUITMENT.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.backfill.blocks.v1",
+        "record_shape": "structured-block-sidecar",
+        "preferred_local": ".proof/backfill/sources/public-administration/proof-source/59-CIVIL-SERVICE-RECRUITMENT.blocks.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "blocks",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "public-administration",
+        "guide": "public-administration/59-CIVIL-SERVICE-RECRUITMENT.md",
         "publication_state": "partial-source-custody"
       }
     },

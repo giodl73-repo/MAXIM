@@ -332,3 +332,7 @@ Originally: Welf (Guelph) = German dynasty supporting papal authority; Waiblinge
 
 **The HRE and modern Germany**
 The HRE's eastern expansion (Ostsiedlung — colonization of Slavic lands) created the German-speaking presence in Silesia, Pomerania, Prussia, and the Baltic. The borders of these expansions shaped conflicts that lasted until 1945.
+
+## Central European life and government
+
+- [The Prague defenestration in its Bohemian setting](THE-PRAGUE-DEFENESTRATION-IN-ITS-BOHEMIAN-SETTING.md) · What brought an argument over religious guarantees into a room in Prague Castle in 1618?

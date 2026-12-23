@@ -321,3 +321,7 @@ DEEPEST ROOTS:
 **Succession doesn't "want" to reach forest.** In grasslands maintained by fire and grazing (great plains, African savanna), forest never establishes — this is not arrested succession, it's an alternative stable state. Suppressing fire converts these to shrubland/forest — often with biodiversity loss.
 
 **Old-growth isn't necessarily the highest carbon storage per acre.** Middle-aged forests (50-150 years) may accumulate carbon faster than old-growth (which is near equilibrium). Old-growth is highest in total carbon stored. Different metrics, different conclusions.
+
+## Related plant diversity
+
+- [Feather moss and nitrogen cycling in boreal forests](FEATHER-MOSS-AND-NITROGEN-CYCLING-IN-BOREAL-FORESTS.md)

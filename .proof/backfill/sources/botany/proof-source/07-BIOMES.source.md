@@ -423,3 +423,9 @@ DIFFERENCE FROM ARCTIC TUNDRA:
 **Tundra ≠ just cold.** Arctic tundra = treeless due to permafrost + short growing season + wind. Alpine tundra = treeless due to altitude + wind. Both have similar appearances; different ecological constraints.
 
 **Desert ≠ sand.** Most of the Sahara is rocky (reg/hamada) not sand dune (erg). The sand dune image comes from a small fraction. Cold deserts (Gobi, Great Basin) are rocky, gravelly, shrubby — not sand.
+
+See also [Ecotones](../ecology/ECOTONES.md).
+
+## Related plant diversity
+
+- [How sedge tussocks create wetland microhabitats](HOW-SEDGE-TUSSOCKS-CREATE-WETLAND-MICROHABITATS.md)

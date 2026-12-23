@@ -343,3 +343,7 @@ Shade adaptation in rainforest understory:
 ## Related plant diversity
 
 - [Succulence across flowering plant lineages](SUCCULENCE-ACROSS-FLOWERING-PLANT-LINEAGES.md)
+
+## Small plants underfoot
+
+- [The water-holding cells of Sphagnum](THE-WATER-HOLDING-CELLS-OF-SPHAGNUM.md) · Where does a carpet of Sphagnum hold water besides the empty cells of its leaves?

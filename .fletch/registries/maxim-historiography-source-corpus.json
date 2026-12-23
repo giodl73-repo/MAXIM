@@ -112,6 +112,16 @@
             "guide": "historiography/09-PHILOSOPHY-OF-HIST.md",
             "custody": "partial"
           }
+        },
+        {
+          "to": "maxim.historiography.city-directories-evidence.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "historiography",
+            "guide": "historiography/11-CITY-DIRECTORIES-EVIDENCE.md",
+            "custody": "partial"
+          }
         }
       ],
       "format": {
@@ -2344,6 +2354,227 @@
         "source_repo": "MAXIM",
         "module": "historiography",
         "guide": "historiography/09-PHILOSOPHY-OF-HIST.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.historiography.city-directories-evidence.view",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".mdcrop/views/maxim-historiography-city-directories-evidence.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.historiography.city-directories-evidence.proof-source",
+          "kind": "derived-from",
+          "label": "View over canonical guide source",
+          "metadata": {
+            "module": "historiography",
+            "guide": "historiography/11-CITY-DIRECTORIES-EVIDENCE.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "mdcrop.view.v1",
+        "record_shape": "view-recipe",
+        "preferred_local": ".mdcrop/views/maxim-historiography-city-directories-evidence.json"
+      },
+      "tags": [
+        "source-corpus",
+        "mdcrop",
+        "view",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "historiography",
+        "guide": "historiography/11-CITY-DIRECTORIES-EVIDENCE.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.historiography.city-directories-evidence.mdport",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".mdport/packs/maxim-historiography-city-directories-evidence.mdport.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.historiography.city-directories-evidence.proof-source",
+          "kind": "derived-from",
+          "label": "Full guide PROOF publication",
+          "metadata": {
+            "module": "historiography",
+            "guide": "historiography/11-CITY-DIRECTORIES-EVIDENCE.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "mdport.v1",
+        "record_shape": "document",
+        "preferred_local": ".mdport/packs/maxim-historiography-city-directories-evidence.mdport.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "mdport",
+        "full-guide",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "historiography",
+        "guide": "historiography/11-CITY-DIRECTORIES-EVIDENCE.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.historiography.city-directories-evidence.proof-source",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/historiography/proof-source/11-CITY-DIRECTORIES-EVIDENCE.source.md"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.historiography.city-directories-evidence.view",
+          "kind": "derived-from",
+          "label": "Literal PROOF source for guide view",
+          "metadata": {
+            "module": "historiography",
+            "guide": "historiography/11-CITY-DIRECTORIES-EVIDENCE.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "text/markdown",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.source.literal_markdown.v1",
+        "record_shape": "literal-source",
+        "preferred_local": ".proof/backfill/sources/historiography/proof-source/11-CITY-DIRECTORIES-EVIDENCE.source.md"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "source",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "historiography",
+        "guide": "historiography/11-CITY-DIRECTORIES-EVIDENCE.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.historiography.city-directories-evidence.tables",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/historiography/proof-source/11-CITY-DIRECTORIES-EVIDENCE.tables.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.historiography.city-directories-evidence.proof-source",
+          "kind": "derived-from",
+          "label": "PROOF markdown table sidecar",
+          "metadata": {
+            "module": "historiography",
+            "guide": "historiography/11-CITY-DIRECTORIES-EVIDENCE.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.backfill.tables.v1",
+        "record_shape": "table-sidecar",
+        "preferred_local": ".proof/backfill/sources/historiography/proof-source/11-CITY-DIRECTORIES-EVIDENCE.tables.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "tables",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "historiography",
+        "guide": "historiography/11-CITY-DIRECTORIES-EVIDENCE.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.historiography.city-directories-evidence.blocks",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/historiography/proof-source/11-CITY-DIRECTORIES-EVIDENCE.blocks.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.historiography.city-directories-evidence.proof-source",
+          "kind": "derived-from",
+          "label": "PROOF structured block sidecar",
+          "metadata": {
+            "module": "historiography",
+            "guide": "historiography/11-CITY-DIRECTORIES-EVIDENCE.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.backfill.blocks.v1",
+        "record_shape": "structured-block-sidecar",
+        "preferred_local": ".proof/backfill/sources/historiography/proof-source/11-CITY-DIRECTORIES-EVIDENCE.blocks.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "blocks",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "historiography",
+        "guide": "historiography/11-CITY-DIRECTORIES-EVIDENCE.md",
         "publication_state": "partial-source-custody"
       }
     }

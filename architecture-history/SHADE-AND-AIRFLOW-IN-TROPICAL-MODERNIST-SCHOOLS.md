@@ -13,3 +13,7 @@ At Opoku Ware School in Ghana, the V&A relates the pattern in the concrete scree
 ## See also
 
 - [Architecture History — Overview: Frozen Technology](00-OVERVIEW.md)
+
+## Buildings for study
+
+- [Daylight in a courtyard school plan](../architecture/DAYLIGHT-IN-A-COURTYARD-SCHOOL-PLAN.md) · How can a courtyard turn a deep school corridor into a place to study?

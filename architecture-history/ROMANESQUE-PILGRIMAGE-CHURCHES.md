@@ -9,3 +9,7 @@ On a plan of Conques, follow the outer route around the eastern end and mark whe
 ## See also
 
 - [Medieval and Gothic Architecture](03-MEDIEVAL-GOTHIC.md)
+
+## Reading medieval buildings
+
+- [The double-ended plan of a Romanesque church](THE-DOUBLE-ENDED-PLAN-OF-A-ROMANESQUE-CHURCH.md) · Why might a church give both east and west ends a major architectural focus?

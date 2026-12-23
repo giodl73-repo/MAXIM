@@ -590,3 +590,7 @@ The cool stone floor of a Romanesque church is an acoustic, thermal, and tactile
 ## Related reading
 
 - [Repair sequencing for historic plaster interiors](REPAIR-SEQUENCING-FOR-HISTORIC-PLASTER-INTERIORS.md)
+
+## Buildings for study
+
+- [The sloping floor of a demonstration theater](THE-SLOPING-FLOOR-OF-A-DEMONSTRATION-THEATER.md) · Which sight lines let a class follow an experiment performed on a table?

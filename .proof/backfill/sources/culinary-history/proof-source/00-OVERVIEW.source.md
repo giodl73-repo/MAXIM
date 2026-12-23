@@ -282,3 +282,7 @@ Without preservation, there is no long-distance trade, no off-season food supply
 **French cuisine domination is not inherent quality, it's historical accident.** French political centralization (Louis XIV), Paris as cultural capital, and Escoffier's systematic codification spread it globally. Japanese, Chinese, and Indian culinary traditions are equally sophisticated and far older.
 
 See also [Salt Curing and Water Activity](10-SALT-CURING-AND-WATER-ACTIVITY.md).
+
+## Household planning
+
+- [What a kitchen account can tell us about the larder](WHAT-A-KITCHEN-ACCOUNT-CAN-TELL-US-ABOUT-THE-LARDER.md) · When cheese disappears from a shopping list, how could we tell if the cook was using stored food?

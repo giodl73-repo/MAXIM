@@ -1,3 +1,22 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:art-history:versailles-garden-statuary-and-sight-lines
+kind: guide
+module: art-history
+section: art-history
+title: Garden Statuary and Sight Lines at Versailles
+status: source-custody
+source_custody: partial
+current_path: art-history/49-VERSAILLES-GARDEN-STATUARY-AND-SIGHT-LINES.md
+canonical_path: art-history/49-VERSAILLES-GARDEN-STATUARY-AND-SIGHT-LINES.md
+backsource_ids: [proof-backfill:art-history:49-versailles-garden-statuary-and-sight-lines, git-history:art-history:49-versailles-garden-statuary-and-sight-lines]
+concepts: [versailles, garden, statuary, and, sight]
+root_concepts: [versailles, garden]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
+---
 # Garden Statuary and Sight Lines at Versailles
 
 Garden statuary can organize a view by marking points along a path. At Versailles, the Grande Perspective runs through Latona's Fountain and along the Royal Way toward the Grand Canal, with Apollo's Fountain farther down the axis. The fountain sculptures belong to a sequence that can be read from a distance and encountered in detail on foot. [@r40VersaillesWalks] [@r40VersaillesFountains]
@@ -11,3 +30,7 @@ A plan of the garden identifies which works share the axis. Comparing views alon
 ## See also
 
 - [Art History](00-OVERVIEW.md)
+
+## Water as part of a garden
+
+- [Looking both ways across the Water Parterre](../architecture/LOOKING-BOTH-WAYS-ACROSS-THE-WATER-PARTERRE.md) · How can two pools extend a view across the garden and also light the palace behind them?

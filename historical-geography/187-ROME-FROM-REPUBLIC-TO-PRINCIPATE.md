@@ -1,3 +1,22 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:historical-geography:rome-from-republic-to-principate
+kind: guide
+module: historical-geography
+section: historical-geography
+title: Rome from Republic to Principate
+status: source-custody
+source_custody: partial
+current_path: historical-geography/187-ROME-FROM-REPUBLIC-TO-PRINCIPATE.md
+canonical_path: historical-geography/187-ROME-FROM-REPUBLIC-TO-PRINCIPATE.md
+backsource_ids: [proof-backfill:historical-geography:187-rome-from-republic-to-principate, git-history:historical-geography:187-rome-from-republic-to-principate]
+concepts: [rome, from, republic, to, principate]
+root_concepts: [rome, from]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
+---
 # Rome from Republic to Principate
 
 Rome's transition from Republic to Principate changed where effective authority lay. Under the Republic, elected magistrates held offices with defined terms, assemblies voted on laws and elections, and the Senate gave direction on matters such as finance and foreign affairs. After the civil wars of the first century BCE, Augustus held a combination of powers that made him preeminent while those institutions continued to operate. [@r42RomanRepublic] [@r42AugustusCambridge]
@@ -19,3 +38,7 @@ In 23 BCE, Augustus gave up the regular consulship and received tribunician powe
 - [Watling Street and Roman roads in Britain](WATLING-STREET-AND-ROMAN-ROADS-IN-BRITAIN.md)
 - [Workshops in Roman Pompeii and the Fullonica of Stephanus](WORKSHOPS-IN-ROMAN-POMPEII-AND-THE-FULLONICA-OF-STEPHANUS.md)
 - [Vindolanda and supply on Roman Britain's frontier](VINDOLANDA-AND-SUPPLY-ON-ROMAN-BRITAINS-FRONTIER.md)
+
+## People and institutions in Roman Italy
+
+- [Land for the colonists of Aquileia](LAND-FOR-THE-COLONISTS-OF-AQUILEIA.md) · What do Aquileia’s land grants tell us about newcomers and people already living there?

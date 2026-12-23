@@ -1,3 +1,22 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:historical-geography:dissolution-of-gran-colombia
+kind: guide
+module: historical-geography
+section: historical-geography
+title: The Dissolution of Gran Colombia
+status: source-custody
+source_custody: partial
+current_path: historical-geography/286-DISSOLUTION-OF-GRAN-COLOMBIA.md
+canonical_path: historical-geography/286-DISSOLUTION-OF-GRAN-COLOMBIA.md
+backsource_ids: [proof-backfill:historical-geography:286-dissolution-of-gran-colombia, git-history:historical-geography:286-dissolution-of-gran-colombia]
+concepts: [dissolution, of, gran, colombia]
+root_concepts: [dissolution, of]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
+---
 # The Dissolution of Gran Colombia
 
 Gran Colombia began to break apart in 1830 when Venezuela and Ecuador separated from the republic. The union formed in the wars against Spain had joined regions with different political centres. Breaking up the republic required more than drawing new borders. It brought disputes over who could govern while the common institutions were losing territorial authority. [@r55Urdaneta] [@r55Santander]
@@ -16,3 +35,7 @@ The Republic of New Granada emerged from the part of the union that retained Bog
 - [The Separation of Panama from Colombia](287-SEPARATION-OF-PANAMA-FROM-COLOMBIA.md)
 
 See also [Venezuelan Independence](288-VENEZUELAN-INDEPENDENCE.md).
+
+## The Pacific and Caribbean sides of the northern Andes
+
+- [Cacao and the rise of Guayaquil](CACAO-AND-THE-RISE-OF-GUAYAQUIL.md) · What connected the cacao fields inland from Guayaquil to the city’s rise as a banking center?

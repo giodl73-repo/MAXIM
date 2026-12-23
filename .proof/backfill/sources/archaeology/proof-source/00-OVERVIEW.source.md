@@ -304,3 +304,7 @@ CURRENT PRACTICE:
 **Prehistoric vs. historic**: The boundary varies enormously by region. Egypt has writing at ~3100 BC. Britain's Iron Age is prehistoric until the Roman conquest (43 AD). The American Southwest has written records only after Spanish contact (~1540 AD). Pre-literate ≠ primitive — Göbekli Tepe (10,000 BC) is architecturally complex.
 
 **Antiquarianism vs. archaeology**: Before ~1850, objects were collected without stratigraphic context. Antiquarians (like John Aubrey at Stonehenge) documented but didn't excavate scientifically. General Pitt Rivers' Cranborne Chase excavations (1880s) are often cited as the start of systematic archaeological recording.
+
+See also [Ur III Administration and Tablet Archives](11-UR-III-TABLET-ARCHIVES.md).
+
+See also [Nabataean Water Systems at Petra](NABATAEAN-WATER-SYSTEMS-AT-PETRA.md).

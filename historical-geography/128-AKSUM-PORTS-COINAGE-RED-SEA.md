@@ -9,6 +9,13 @@ status: in-review
 source_custody: partial
 current_path: historical-geography/128-AKSUM-PORTS-COINAGE-RED-SEA.md
 canonical_path: historical-geography/128-AKSUM-PORTS-COINAGE-RED-SEA.md
+backsource_ids: [proof-backfill:historical-geography:128-aksum-ports-coinage-red-sea, git-history:historical-geography:128-aksum-ports-coinage-red-sea]
+concepts: [aksum, ports, coinage, red, sea]
+root_concepts: [aksum, ports]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
 ---
 # 128 — Aksumite Ports, Coinage, and Red Sea Exchange
 
@@ -23,3 +30,7 @@ Identify the layer or dated context for a group of imports, then ask what compar
 Aksum and its coastal points of access should be mapped as separate locations connected through routes and exchange. To describe a particular period of trade, relate the port’s dated deposits to what is known of commercial contacts at that time. Evidence of a later trading phase should not silently stand in for an earlier one. [@r35AdulisTrade] [@r35AdulisChronology]
 
 See also [royal conversion and Christian institutions in Aksum](../religious-studies/78-ROYAL-CONVERSION-CHRISTIAN-AKSUM.md).
+
+## Ancient island and Anatolian cities
+
+- [The gold workshops of ancient Sardis](THE-GOLD-WORKSHOPS-OF-ANCIENT-SARDIS.md) · What evidence connects a river deposit with the economic life of the Lydian capital?

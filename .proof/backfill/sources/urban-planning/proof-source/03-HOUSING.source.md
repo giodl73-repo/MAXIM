@@ -836,3 +836,9 @@ Gentrification often involves racial change (lower-income minority communities -
 | 50% rule | >50% of income = severely cost-burdened |
 | Fair Market Rent (FMR) | HUD's 40th percentile gross rent in metro |
 | Affordability gap | Units affordable to 30% AMI households minus households at 30% AMI |
+
+## Further reading in MAXIM
+
+- [Tenure Security and Rental Institutions](07-RENTAL-TENURE-SECURITY.md)
+
+See [Housing Cooperatives and Allocation Rules](09-HOUSING-COOPERATIVES-ALLOCATION-RULES.md) for how cooperatives fill vacancies and [Housing Vouchers and Search Constraints](10-HOUSING-VOUCHERS-SEARCH-CONSTRAINTS.md) for how households move from a voucher to a lease.

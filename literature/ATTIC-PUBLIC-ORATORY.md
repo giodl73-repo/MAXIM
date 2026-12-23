@@ -14,3 +14,7 @@ Identify who is represented as speaking, who will decide, and what decision is s
 
 - [Xenophon's Anabasis](XENOPHONS-ANABASIS.md)
 - [The Attic Court Offices in Kafka’s Trial](ATTIC-COURT-OFFICES-IN-KAFKAS-TRIAL.md)
+
+## Greek communities before 323 BCE
+
+- [A voice in the Athenian assembly](../historical-geography/A-VOICE-IN-THE-ATHENIAN-ASSEMBLY.md) · Who could rise to speak on the Pnyx, and whose absence does an account of a vote conceal?

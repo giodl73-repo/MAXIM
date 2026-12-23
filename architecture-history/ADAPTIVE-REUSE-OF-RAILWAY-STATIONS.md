@@ -9,3 +9,7 @@ Rail passengers need paths toward departures and arrivals. Museum visitors need 
 ## See also
 
 - [St Pancras station as a railway entrance to London](ST-PANCRAS-STATION-AS-A-RAILWAY-ENTRANCE-TO-LONDON.md)
+
+## Buildings for shared services
+
+- [The sorting floor behind a post office](../architecture/THE-SORTING-FLOOR-BEHIND-A-POST-OFFICE.md) · Why does the public counter describe so little of the building’s work?

@@ -227,3 +227,17 @@ Periderm (secondary):        Living support             Sugar transport
 **Photosynthesis ≠ respiration.** All plants respire 24 hours/day (mitochondria consume O₂). Photosynthesis only in light (chloroplasts produce O₂). Net gas exchange depends on light — the compensation point is where photosynthesis rate = respiration rate.
 
 **"Wood Wide Web" / plant intelligence:** Mycorrhizal networks do facilitate resource transfer between trees. Whether this constitutes "communication" or "cooperation" is semantically contested. The chemistry is real; intentionality framing is projection.
+
+See also [Fleshy Fruit Dispersal Syndromes](10-FLESHY-FRUIT-DISPERSAL-SYNDROMES.md).
+
+See also [Seed Dormancy and Seasonal Cues](SEED-DORMANCY-AND-SEASONAL-CUES.md).
+
+See also [Stomatal Density and Index](STOMATAL-DENSITY-AND-INDEX.md).
+
+See also [Clonal Plant Growth and Spatial Spread](CLONAL-PLANT-GROWTH-AND-SPATIAL-SPREAD.md).
+
+See also [Alternation of generations in land plants](ALTERNATION-OF-GENERATIONS-IN-LAND-PLANTS.md).
+
+## Related plant diversity
+
+- [Gnetophytes and the seed plant family tree](GNETOPHYTES-AND-THE-SEED-PLANT-FAMILY-TREE.md)

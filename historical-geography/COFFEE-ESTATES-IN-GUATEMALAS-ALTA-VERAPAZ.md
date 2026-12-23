@@ -13,3 +13,7 @@ Foreign investment and local labor were both central to the district’s develop
 ## See also
 
 - [The history of Central America](THE-HISTORY-OF-CENTRAL-AMERICA.md)
+
+## Venezuela after independence
+
+- [A coffee mule train bound for La Guaira](A-COFFEE-MULE-TRAIN-BOUND-FOR-LA-GUAIRA.md) · How did a mountain road shape the price and timing of a shipment from the Caracas valley?

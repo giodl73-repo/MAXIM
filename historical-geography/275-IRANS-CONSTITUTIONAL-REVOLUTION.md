@@ -1,3 +1,22 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:historical-geography:irans-constitutional-revolution
+kind: guide
+module: historical-geography
+section: historical-geography
+title: Iran's Constitutional Revolution
+status: source-custody
+source_custody: partial
+current_path: historical-geography/275-IRANS-CONSTITUTIONAL-REVOLUTION.md
+canonical_path: historical-geography/275-IRANS-CONSTITUTIONAL-REVOLUTION.md
+backsource_ids: [proof-backfill:historical-geography:275-irans-constitutional-revolution, git-history:historical-geography:275-irans-constitutional-revolution]
+concepts: [irans, constitutional, revolution]
+root_concepts: [irans, constitutional]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
+---
 # Iran's Constitutional Revolution
 
 Iran's Constitutional Revolution began with protests in the last years of the Qajar ruler Mozaffar al-Din Shah. It led to the opening of the first Majles, or national assembly, in 1906 and to constitutional laws setting out limits on royal authority. The shah's successor shut down the assembly by force in 1908. Constitutionalists restored it in 1909, but continuing conflict and pressure from foreign powers led to the dissolution of the second Majles in 1911. [@r55IranRevolution] [@r55IranConstitution]
@@ -13,3 +32,7 @@ Mohammad Ali Shah moved against the Majles in June 1908. Resistance continued ou
 ## See also
 
 - [Historical Geography](00-OVERVIEW.md)
+
+## Iran in an age of change
+
+- [The tobacco protest in Qajar Iran](THE-TOBACCO-PROTEST-IN-QAJAR-IRAN.md) · Why did shopkeepers and households join opposition to a commercial concession?

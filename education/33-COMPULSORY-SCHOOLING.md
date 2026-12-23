@@ -1,3 +1,22 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:education:compulsory-schooling
+kind: guide
+module: education
+section: education
+title: Compulsory schooling
+status: source-custody
+source_custody: partial
+current_path: education/33-COMPULSORY-SCHOOLING.md
+canonical_path: education/33-COMPULSORY-SCHOOLING.md
+backsource_ids: [proof-backfill:education:33-compulsory-schooling, git-history:education:33-compulsory-schooling]
+concepts: [compulsory, schooling]
+root_concepts: [compulsory, schooling]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
+---
 # Compulsory schooling
 
 Compulsory schooling is a legal requirement for children to receive education during a specified period. The law may express the period in ages, grades, or both. Free schooling is an entitlement to education without tuition fees and can extend after the legal obligation ends. [@r42FreeCompulsory]
@@ -12,3 +31,7 @@ If a survey finds that 92 of 100 children aged 6 to 15 attended school during it
 
 - [22 — School Attendance Registers as Historical Evidence](22-SCHOOL-ATTENDANCE-REGISTERS-EVIDENCE.md)
 - [Education systems and pathways](34-EDUCATION-SYSTEMS-AND-PATHWAYS.md)
+
+## Public life in France
+
+- [A schoolbook on trial in Lavaur](../historical-geography/A-SCHOOLBOOK-ON-TRIAL-IN-LAVAUR.md) · How did a school attendance hearing in 1882 become an argument over the authority to teach morality?

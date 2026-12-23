@@ -227,3 +227,36 @@ Public health operates on populations as dynamical systems; the concepts map cle
 **Incidence vs. prevalence**: Incidence = new cases per time period at risk. Prevalence = existing cases at a point in time. P ≈ I × D (prevalence ≈ incidence × mean duration). Interventions that reduce duration (better treatment) reduce prevalence without changing incidence. This distinction matters enormously for interpreting surveillance data.
 
 **Efficacy vs. effectiveness**: Efficacy = works under ideal randomized trial conditions. Effectiveness = works in real-world delivery. The gap is the implementation challenge: cold chain failures, adherence, access barriers, provider variation. A 95%-efficacious vaccine delivered to 50% of the target population has 47.5% population effectiveness.
+
+See also [Health Registries and Case Definitions](12-HEALTH-REGISTRIES-CASE-DEFINITIONS.md).
+
+See also [Community Health Workers in Minnesota](13-COMMUNITY-HEALTH-WORKERS-IN-MINNESOTA.md).
+
+See also [Public Health Visiting in England](14-PUBLIC-HEALTH-VISITING-IN-ENGLAND.md).
+
+See also [Community Mental Health Outreach](15-COMMUNITY-MENTAL-HEALTH-OUTREACH.md).
+
+See also [Harm Reduction Service Delivery](HARM-REDUCTION-SERVICE-DELIVERY.md).
+
+See also [Screening and diagnostic follow-up](19-SCREENING-AND-DIAGNOSTIC-FOLLOW-UP.md).
+
+See also [Primary care](18-PRIMARY-CARE.md).
+
+See also [Health system financing](17-HEALTH-SYSTEM-FINANCING.md).
+
+See also [Community health workers in Brazil's Family Health Strategy](16-COMMUNITY-HEALTH-WORKERS-IN-BRAZILS-FAMILY-HEALTH-STRATEGY.md).
+
+See also [Health insurance](20-HEALTH-INSURANCE.md).
+
+See also [Health workforce](21-HEALTH-WORKFORCE.md).
+
+See also [Community health workers](22-COMMUNITY-HEALTH-WORKERS.md).
+See also [Hospitals in referral networks](HOSPITALS-IN-REFERRAL-NETWORKS.md).
+
+See also [Emergency medical services as a system](EMERGENCY-MEDICAL-SERVICES-AS-A-SYSTEM.md).
+
+See also [Maternal health systems](MATERNAL-HEALTH-SYSTEMS.md).
+
+See also [Indoor air quality and public health](INDOOR-AIR-QUALITY-AND-PUBLIC-HEALTH.md).
+
+See also [Health communication](HEALTH-COMMUNICATION.md).

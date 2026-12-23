@@ -9,3 +9,7 @@ If a project creates a planted area intended to provide shade, handover informat
 ## See also
 
 - [Landscape architecture](LANDSCAPE-ARCHITECTURE.md)
+
+## Water as part of a garden
+
+- [A fountain turned off for winter](A-FOUNTAIN-TURNED-OFF-FOR-WINTER.md) · Which parts of a public square’s design still work on a day without a jet of water?
