@@ -82,7 +82,12 @@ def verify_site(site, entries_path, deliveries, sources, bibliography, full_cata
         body = article(site, route)
         links = re.findall(r'href="#cite-ref-([^"]+)"', body)
         references = re.findall(r'id="cite-ref-([^"]+)"', body)
-        require(Counter(links) == Counter(expected_calls), f"Citation call mismatch in {route}")
+        require(links == [key for key, _ in expected_calls], f"Citation call mismatch in {route}")
+        numbers = {key: number for number, key in enumerate(dict.fromkeys(links), 1)}
+        labels = re.findall(r'<a href="#cite-ref-[^"]+">([^<]+)</a>', body)
+        require([unescape(label) for label in labels] == [
+            f"[{numbers[key]}, {locator}]" for key, locator in expected_calls
+        ], f"Citation number or locator mismatch in {route}")
         require(Counter(references) == Counter(set(links)), f"Bad citation targets in {route}")
         items = re.findall(r'<li id="cite-ref-([^"]+)">(.*?)</li>', body, re.S)
         require(len(items) == len(references), f"Missing bibliography entry in {route}")
@@ -200,14 +205,18 @@ def main():
             body = (ROOT / path).read_text(encoding="utf-8")
             title = candidate["proposed_title"]
             require(body.startswith(f"# {title}\n"), f"Source title differs for {path}")
-            ids = [key for key, locator in CITATION.findall(body) if locator.strip()]
+            calls = [
+                (key, re.sub(r"[ \t]*\n[ \t]*", " ", locator))
+                for key, locator in CITATION.findall(body) if locator.strip()
+            ]
+            ids = [key for key, _ in calls]
             require(0 < len(ids) == body.count("[@") == int(row["inline_citation_calls"]),
                     f"Missing locator or mismatched citation count: {path}")
             require(all(urlsplit(bibliography.get(key, "")).netloc for key in ids),
                     f"Unresolved source in {path}")
             require(note["controlling_source"] in {bibliography[key] for key in ids},
                     f"Controlling source is not cited in {path}")
-            sources[path] = (title, ids)
+            sources[path] = (title, calls)
             delivered_slots.add(slot)
             delivered_paths.add(path)
             delivered_sections[code] += 1

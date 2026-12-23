@@ -9,7 +9,9 @@ verdict: APPROVED-WITH-CONDITIONS
 
 # Role review of the Road to 7,000
 
-The [plan](../../../context/waves/road-to-7000/PLAN.md) and [section budget](../../../context/waves/road-to-7000/SECTION-BUDGET.tsv) are ready for candidate development. Each batch needs a reconciled ledger of 100 distinct new articles before its scope is locked. Review used the five lenses in the [MAXIM role index](../../../.roles/ROLE.md), the 6,500-entry baseline, and targeted checks against existing articles.
+The [plan](../../../context/waves/road-to-7000/PLAN.md) and [section budget](../../../context/waves/road-to-7000/SECTION-BUDGET.tsv) are ready for candidate development. Each batch needs a reconciled ledger of 100 distinct new articles before its scope is locked. Review used five roles from the source checkout's `.roles/ROLE.md`, the 6,500-entry baseline, and targeted checks against existing articles.
+
+**Delivery update.** The [five batch ledgers](../../../context/waves/road-to-7000/PLAN.md#local-delivery-progress) now account for 100 article paths per batch in the local build. See the [commissioning checks](../../../context/waves/road-to-7000/COMMISSIONING-CHECKS.md) for the source and scope decisions and the [coverage report](../../../context/waves/road-to-7000/COVERAGE-AT-7000.md) for the measured change. The findings below describe the plan at review time.
 
 **Roles reviewed** 5 · **P1 blockers** 0 · **P2 issues** 9 · **P3 notes** 6
 

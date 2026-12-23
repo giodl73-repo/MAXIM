@@ -12,6 +12,14 @@ Five batches added **500 guides in 84 sections across 49 divisions**. Occupied D
 
 The [section budget](SECTION-BUDGET.tsv) assigned 125 articles to previously empty sections and 355 to sections that had one to three articles. The remaining 20 deepened two existing subjects. The one-guide row above is a subset of the one-to-three row.
 
+## Finding and checking the new guides
+
+The [five batch ledgers](PLAN.md#local-delivery-progress) pair each article with a reader question, an incoming link, a browse topic and a source locator. Of the 500 additions, 498 have an incoming link directly from the baseline. Two more are one further link away. Together the new guides appear under 58 module and topic combinations in 28 modules.
+
+The local render of these guides has 884 citation calls, 582 bibliography entries counted separately per article, and 544 distinct source URLs when page fragments are ignored. The verifier compares displayed citation numbers and locators with the source text, follows the bibliography targets and checks the destination URLs. A matching URL does not guarantee continued access to the external site.
+
+The [worked examples](COMMISSIONING-CHECKS.md#checked-examples) include independent checks of 88 results in 42 articles, from a tax incidence example to a beam in equilibrium. These checks address the arithmetic and reasoning under the stated assumptions.
+
 ## Change by class
 
 | Class | At 6,500 | Added | At 7,000 | Share | Occupied sections before → after |
@@ -71,6 +79,7 @@ Run from the repository root with Python 3.10 or later and the DEWEY executable 
 python context/waves/road-to-7000/verify-plan.py --final --catalog maxim-6500-baseline.tsv --delivered-catalog maxim-7000.tsv
 dewey project maxim-6500-baseline.tsv context/waves/road-to-7000/CLASS-ADDITIONS.tsv
 dewey stats maxim-7000.tsv
+dewey diff maxim-6500-baseline.tsv maxim-7000.tsv
 ```
 
 For a complete rendered site, regenerate the search export outside the site and check the resulting pages, topics, source links and citation targets.
