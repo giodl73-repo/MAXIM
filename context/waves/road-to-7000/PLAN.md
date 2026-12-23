@@ -35,6 +35,8 @@ Occupied sections rose from 443 to 465 without recoding any baseline guide. An u
 
 The cumulative calls count the new guides only. The delivery ledgers identify a linking guide and a browse topic for every addition. The commissioning ledgers pair each reader question with its controlling source and locator.
 
+See the [coverage report](COVERAGE-AT-7000.md) for the 22 newly occupied sections, sample articles, assignment limits and verification commands.
+
 ## Delivered class totals
 
 | Dewey class | At 6,500 | Add | At 7,000 |

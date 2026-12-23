@@ -4,9 +4,9 @@ The German noun *Hit* names a particularly successful piece of popular music. It
 
 ## Recognize the loan in a German sentence
 
-The forms *der Hit* and *die Hits* show how the borrowed noun behaves in German. An expression such as *ein Hit werden* describes a piece becoming popular. The same noun can be applied outside music when the subject is a successful product. The topic of the sentence determines which reading fits. [@r70DudenHit, grammar and examples] [@r70SwissAnglicisms, Hit]
+The forms *der Hit* and *die Hits* show how the borrowed noun behaves in German. An expression such as *ein Hit werden* describes a piece becoming popular. The same noun can be applied outside music when the subject is a successful product. The topic of the sentence determines which reading fits. [@r70DudenHit, grammar and examples]
 
-Terms such as *Schlager* can overlap with *Hit* in discussion of popular music. A reader deciding how to translate a passage should check whether the writer is talking about a recording's success or placing it within a recognizable musical category. [@r70SwissAnglicisms, Hit]
+Duden also describes a *Schlager* as a catchy song popular for a time. [@r70DudenSchlager, Bedeutung 1] A reader deciding how to translate a passage should check whether the writer is talking about a recording's success or placing it within a recognizable musical category. [@r70DudenHit, meaning 1]
 
 ## See also
 
