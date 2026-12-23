@@ -19,3 +19,10 @@ The Canadian Museum of History documents a distinct Indigenous response through 
 - [Historical geography overview](00-OVERVIEW.md)
 
 See also [Indigenous sovereignty and treaties in Canada](INDIGENOUS-SOVEREIGNTY-AND-TREATIES-IN-CANADA.md).
+
+## Assemblies and government in Canada
+
+- [Red River and the Manitoba Act of 1870](RED-RIVER-AND-THE-MANITOBA-ACT-OF-1870.md)
+- [Prairie provincehood and Saskatchewan land records](PRAIRIE-PROVINCEHOOD-AND-SASKATCHEWAN-LAND-RECORDS.md)
+- [Upper and Lower Canada in a single legislature](UPPER-AND-LOWER-CANADA-IN-A-SINGLE-LEGISLATURE.md)
+- [How Montreal chose its mayor in 1851 and 1852](HOW-MONTREAL-CHOSE-ITS-MAYOR-IN-1851-AND-1852.md)

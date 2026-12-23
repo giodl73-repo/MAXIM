@@ -1,17 +1,17 @@
 # Road to 7,000
 
-Add 500 encyclopedia articles in five batches of 100. The [section budget](SECTION-BUDGET.tsv) allocates all 500 slots across 84 Dewey sections. The [candidate ledger](CANDIDATES.tsv) names every proposed article, its module, and its starting reader route.
+MAXIM now has 7,000 cataloged articles. Five batches of 100 added coverage in 84 Dewey sections. The [section budget](SECTION-BUDGET.tsv) reconciles the counts, and the [candidate ledger](CANDIDATES.tsv) records each delivered title, module and reader entry point.
 
-The [five-role review](../../../signals/roles/check/road-to-7000-roles-check-2026-12-22.md) informed the candidate ledger and [commissioning checks](COMMISSIONING-CHECKS.md). Confirm evidence, narrow scope where flagged, and reconcile final assignments before locking a batch.
+The [five-role review](../../../signals/roles/check/road-to-7000-roles-check-2026-12-22.md) informed the candidate ledger and [commissioning checks](COMMISSIONING-CHECKS.md). The priorities below refer to the 6,500-article baseline.
 
 | Priority | Sections | Slots |
 | --- | ---: | ---: |
-| No assigned article in the current catalog | 22 | 125 |
+| No assigned article in the baseline catalog | 22 | 125 |
 | One to three assigned articles | 60 | 355 |
 | Further depth in ancient philosophy and world languages | 2 | 20 |
 | Total | 84 | 500 |
 
-The plan would move section coverage from 443 to 465 if all proposed assignments hold and the existing codes stay fixed. An unoccupied section can still be a subject readers can find elsewhere in MAXIM. For example, [Incunabula Copy Censuses](../../../library-information-science/22-INCUNABULA-COPY-CENSUSES.md) sits under 010 in the baseline, while the published section for incunabula is 093. Review its principal subject and use its coverage when deciding which additional questions deserve articles. Use the [OCLC Dewey summaries](https://www.oclc.org/content/dam/oclc/dewey/resources/summaries/deweysummaries.pdf) as the section reference and confirm exact codes during commissioning.
+Occupied sections rose from 443 to 465 without recoding any baseline guide. An unoccupied section can still be a subject readers can find elsewhere in MAXIM. For example, [Incunabula Copy Censuses](../../../library-information-science/22-INCUNABULA-COPY-CENSUSES.md) sits under 010 in the baseline, while the [OCLC Dewey summaries](https://www.oclc.org/content/dam/oclc/dewey/resources/summaries/deweysummaries.pdf) place incunabula under 093. The new guides cover different questions about early printed editions.
 
 ## Five batches
 
@@ -31,10 +31,11 @@ The plan would move section coverage from 443 to 465 if all proposed assignments
 | 2 | [Questions and sources](BATCH-02-COMMISSIONING.tsv) · [Routes](BATCH-02-DELIVERY.tsv) | 6,700 | 453 | 428 |
 | 3 | [Questions and sources](BATCH-03-COMMISSIONING.tsv) · [Routes](BATCH-03-DELIVERY.tsv) | 6,800 | 462 | 579 |
 | 4 | [Questions and sources](BATCH-04-COMMISSIONING.tsv) · [Routes](BATCH-04-DELIVERY.tsv) | 6,900 | 463 | 729 |
+| 5 | [Questions and sources](BATCH-05-COMMISSIONING.tsv) · [Routes](BATCH-05-DELIVERY.tsv) | 7,000 | 465 | 884 |
 
-A focused MkDocs build verified the first 400 additions, their inbound and browse links, citation targets and MAXIM search entries. The publication build and source-corpus integration are pending.
+The cumulative calls count the new guides only. The delivery ledgers identify a linking guide and a browse topic for every addition. The commissioning ledgers pair each reader question with its controlling source and locator.
 
-## Class projection
+## Delivered class totals
 
 | Dewey class | At 6,500 | Add | At 7,000 |
 | --- | ---: | ---: | ---: |

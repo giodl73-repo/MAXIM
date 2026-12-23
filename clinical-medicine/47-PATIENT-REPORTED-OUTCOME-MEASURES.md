@@ -14,3 +14,8 @@ If the scores are meant to support a clinical discussion, the care team needs to
 
 - [Shared Decision-Making in Clinical Care](46-SHARED-DECISION-MAKING-IN-CLINICAL-CARE.md)
 - [Symptom Assessment in Palliative Care](39-SYMPTOM-ASSESSMENT-IN-PALLIATIVE-CARE.md)
+
+## Surgical facilities and outcome records
+
+- [Common diagnoses in Codman’s Bone Sarcoma Registry](COMMON-DIAGNOSES-IN-CODMANS-BONE-SARCOMA-REGISTRY.md)
+- [Which operations enter a surgical outcomes cohort](WHICH-OPERATIONS-ENTER-A-SURGICAL-OUTCOMES-COHORT.md)

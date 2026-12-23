@@ -368,3 +368,7 @@ EXPERIMENTAL EVOLUTION EVIDENCE:
 **Contingency doesn't mean "random"**: Gould's contingency means "historically dependent" not "random at every step." Selection is still operating; but which outcomes are available depends on historical sequence. Small early differences can cascade. It's sensitive-dependence-on-initial-conditions (butterfly effect) not pure randomness.
 
 **Conway Morris's religious motivation is irrelevant to the science**: Conway Morris has argued for the convergence-implies-possible-intelligence thesis in religious contexts (suggesting life converges toward something like consciousness). His theological views don't affect the scientific evidence for widespread convergence, which is well-documented regardless of philosophical interpretation.
+
+## Mammalian development and anatomy
+
+- [Convergent swimming structures in manatees and dolphins](CONVERGENT-SWIMMING-STRUCTURES-IN-MANATEES-AND-DOLPHINS.md)

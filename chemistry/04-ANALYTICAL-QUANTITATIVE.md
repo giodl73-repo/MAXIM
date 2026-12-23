@@ -260,3 +260,10 @@ a common way to overstate a method.
 
 - [Laboratory Blanks in Water Analysis](20-LABORATORY-BLANKS-IN-WATER-ANALYSIS.md)
 - [Detection Limits in Environmental Monitoring](21-DETECTION-LIMITS-IN-ENVIRONMENTAL-MONITORING.md)
+
+## Interpreting analytical measurements
+
+- [Concentration from a linear calibration curve](CONCENTRATION-FROM-A-LINEAR-CALIBRATION-CURVE.md)
+- [Recognizing a matrix effect from calibration slopes](RECOGNIZING-A-MATRIX-EFFECT-FROM-CALIBRATION-SLOPES.md)
+- [Internal standards and signal ratios](INTERNAL-STANDARDS-AND-SIGNAL-RATIOS.md)
+- [Standard addition with equal final volumes](STANDARD-ADDITION-WITH-EQUAL-FINAL-VOLUMES.md)

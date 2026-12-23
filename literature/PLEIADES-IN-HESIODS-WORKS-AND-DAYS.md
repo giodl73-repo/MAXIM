@@ -11,3 +11,7 @@ The surrounding instructions tell Perses to get the household ready in advance s
 ## See also
 
 - [Honey and Wormwood in Lucretius](HONEY-AND-WORMWOOD-IN-LUCRETIUS.md)
+
+## Reading Greek verse
+
+- [Who knows the names of Hesiod’s rivers?](WHO-KNOWS-THE-NAMES-OF-HESIODS-RIVERS.md)

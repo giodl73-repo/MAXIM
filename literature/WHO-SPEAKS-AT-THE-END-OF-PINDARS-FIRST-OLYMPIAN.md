@@ -1,0 +1,5 @@
+# Who speaks at the end of Pindar’s first Olympian?
+
+Near the close of the first *Olympian*, a collective voice promises to adorn the victor with song. Within a few lines a singular voice hopes to celebrate a greater victory. The last wish pairs Hieron’s continuing eminence with the singer’s own distinction among the Greeks. [@r40PindarOlympianOne, Olympian 1.100–116, translated by Diane Arnson Svarlien]
+
+A choral reading gives the shift a purpose. Gregory Nagy describes how the celebrating group in a victory ode can assume the voice of a particular participant, including the poet who gives praise. [@r70ChorusNagy, discussion of the speaking chorus in victory odes] On that reading, the plural gathers the company around Hieron. The singular gives the maker of the song a stake in its future.

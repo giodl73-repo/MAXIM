@@ -375,3 +375,9 @@ See also [Assessment of Diagnostic Test Agreement](12-DIAGNOSTIC-AGREEMENT.md).
 See also [Calibration Plots for Diagnostic Predictions](13-CALIBRATION-PLOTS-FOR-DIAGNOSTIC-PREDICTIONS.md).
 
 See also [Written Clinical Handover and Pending Results](WRITTEN-HANDOVER-AND-PENDING-RESULTS.md).
+
+## Surgical facilities and outcome records
+
+- [A dedicated operating theatre at St Thomas’ Hospital](A-DEDICATED-OPERATING-THEATRE-AT-ST-THOMAS-HOSPITAL.md)
+- [Washable surfaces in Dundee’s operating theatre of 1895](WASHABLE-SURFACES-IN-DUNDEES-OPERATING-THEATRE-OF-1895.md)
+- [The opening of a freestanding surgery center in Phoenix](THE-OPENING-OF-A-FREESTANDING-SURGERY-CENTER-IN-PHOENIX.md)

@@ -11,3 +11,7 @@ The numerical coefficient depends on the concentration scale and standard state.
 ## See also
 
 - [chemistry](00-OVERVIEW.md)
+
+## Composition and phase equilibrium
+
+- [Estimating an activity coefficient from vapor pressure](ESTIMATING-AN-ACTIVITY-COEFFICIENT-FROM-VAPOR-PRESSURE.md)

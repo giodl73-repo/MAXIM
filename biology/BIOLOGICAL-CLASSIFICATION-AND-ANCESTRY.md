@@ -13,3 +13,7 @@ In everyday use, reptiles often include crocodilians and lizards while excluding
 ## See also
 
 - [Animal phylogeny](../animal-phylogeny/00-OVERVIEW.md)
+
+## Reading natural history records
+
+- [Voucher specimens in a biodiversity inventory](VOUCHER-SPECIMENS-IN-A-BIODIVERSITY-INVENTORY.md)

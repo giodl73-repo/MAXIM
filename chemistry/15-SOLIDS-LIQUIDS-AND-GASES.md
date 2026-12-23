@@ -16,3 +16,7 @@ Reducing the volume of a gas mainly reduces the space between molecules. In a li
 
 - [Chemistry — Discipline Map and Module Boundaries](00-OVERVIEW.md)
 - [Phase Transitions and Critical Phenomena](../statistical-mechanics/05-PHASE-TRANSITIONS.md)
+
+## Composition and phase equilibrium
+
+- [The slope of the melting curve of ice](THE-SLOPE-OF-THE-MELTING-CURVE-OF-ICE.md)

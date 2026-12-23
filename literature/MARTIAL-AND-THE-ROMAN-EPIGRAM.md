@@ -14,3 +14,7 @@ A joke can circulate on its own, but the collection changes its surroundings fro
 
 - [Roman verse epistles](112-ROMAN-VERSE-EPISTLES.md)
 - [Juvenal and the Roman satiric persona](JUVENAL-AND-THE-ROMAN-SATIRIC-PERSONA.md)
+
+## Reading Latin verse
+
+- [From fame to a shop address in Martial’s first book](FROM-FAME-TO-A-SHOP-ADDRESS-IN-MARTIALS-FIRST-BOOK.md)

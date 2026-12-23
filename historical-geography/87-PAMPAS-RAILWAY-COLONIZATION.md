@@ -42,3 +42,8 @@ The word *colonization* in this case refers to a program of land allocation and 
 See also [Cattle Drives in the Venezuelan Llanos](CATTLE-DRIVES-IN-THE-VENEZUELAN-LLANOS.md).
 
 See also [The Southern Cone](THE-SOUTHERN-CONE.md).
+
+## Provinces, cities and trade in Argentina
+
+- [The station grounds at Carlos Keen in the Pampas](THE-STATION-GROUNDS-AT-CARLOS-KEEN-IN-THE-PAMPAS.md)
+- [Rosario merchants and the wheat trade of Santa Fe](ROSARIO-MERCHANTS-AND-THE-WHEAT-TRADE-OF-SANTA-FE.md)

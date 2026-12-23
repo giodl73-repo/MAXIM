@@ -16,3 +16,9 @@ In the same period José de San Martín organized a campaign across the Andes. T
 - [Chilean Independence](283-CHILEAN-INDEPENDENCE.md)
 
 See also [Paraguayan Independence](289-PARAGUAYAN-INDEPENDENCE.md).
+
+## Provinces, cities and trade in Argentina
+
+- [Buenos Aires, La Plata and the question of a provincial capital](BUENOS-AIRES-LA-PLATA-AND-THE-QUESTION-OF-A-PROVINCIAL-CAPITAL.md)
+- [Immigration and the growth of La Boca in Buenos Aires, 1887–1895](IMMIGRATION-AND-THE-GROWTH-OF-LA-BOCA-IN-BUENOS-AIRES-1887-1895.md)
+- [Urquiza’s challenge to Rosas in 1851](URQUIZAS-CHALLENGE-TO-ROSAS-IN-1851.md)

@@ -7,3 +7,9 @@ Expanding production also brought disputes over pay, hours, safety, and control 
 ## See also
 
 - [Historical geography](00-OVERVIEW.md)
+
+## Work and settlement in the Midwest
+
+- [Farming in Wisconsin’s lead district in the 1830s](FARMING-IN-WISCONSINS-LEAD-DISTRICT-IN-THE-1830S.md)
+- [Passengers and grain on the Illinois and Michigan Canal](PASSENGERS-AND-GRAIN-ON-THE-ILLINOIS-AND-MICHIGAN-CANAL.md)
+- [Cleveland’s two-cent municipal baths](CLEVELANDS-TWO-CENT-MUNICIPAL-BATHS.md)

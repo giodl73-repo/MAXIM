@@ -18,3 +18,7 @@ In Robert Browning's *My Last Duchess*, the duke addresses an envoy involved in 
 ## Related German literature
 
 - [Heine's lyric irony](HEINES-LYRIC-IRONY.md)
+
+## Reading Greek verse
+
+- [Addressing Aphrodite in Sappho’s first fragment](ADDRESSING-APHRODITE-IN-SAPPHOS-FIRST-FRAGMENT.md)

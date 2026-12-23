@@ -29,3 +29,7 @@ See also [Venus as Storyteller in Ovid’s Metamorphoses](VENUS-AS-STORYTELLER-I
 ## Related Latin literature
 
 - [Ovid's Fasti and the Roman year](OVIDS-FASTI-AND-THE-ROMAN-YEAR.md)
+
+## Reading Latin verse
+
+- [The roll call of Actaeon’s hounds in Ovid](THE-ROLL-CALL-OF-ACTAEONS-HOUNDS-IN-OVID.md)

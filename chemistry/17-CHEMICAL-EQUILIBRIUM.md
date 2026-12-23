@@ -14,3 +14,7 @@ The reaction quotient Q describes the current composition using the balanced equ
 
 - [Acid-Base Theory and Solution Equilibria](02-ACID-BASE-SOLUTION.md)
 - [Bond polarity and molecular polarity](16-BOND-POLARITY-AND-MOLECULAR-POLARITY.md)
+
+## Composition and phase equilibrium
+
+- [Chemical potential across two liquid layers](CHEMICAL-POTENTIAL-ACROSS-TWO-LIQUID-LAYERS.md)

@@ -17,3 +17,7 @@ Where pollinizer trees are placed affects whether insects moving among blossoms 
 ## Related crop and soil stewardship
 
 - [Almond pollination in commercial orchards](ALMOND-POLLINATION-IN-COMMERCIAL-ORCHARDS.md)
+
+## Insects as sources of materials and pollination
+
+- [Bumblebee visits to greenhouse tomatoes](BUMBLEBEE-VISITS-TO-GREENHOUSE-TOMATOES.md)

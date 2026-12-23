@@ -559,3 +559,18 @@ stages. Early design decisions (structure type, material mix) lock in ~80% of
 embodied carbon and cannot be undone.
 
 See also [Thermal Expansion Joints in Built Structures](12-THERMAL-EXPANSION-JOINTS.md).
+
+## Reading construction documents
+
+- [Quantity takeoffs from building drawings](QUANTITY-TAKEOFFS-FROM-BUILDING-DRAWINGS.md)
+- [How construction specifications organize requirements](HOW-CONSTRUCTION-SPECIFICATIONS-ORGANIZE-REQUIREMENTS.md)
+- [Allowances and unit prices in an estimate](ALLOWANCES-AND-UNIT-PRICES-IN-AN-ESTIMATE.md)
+- [Addenda and amendments before construction bids open](ADDENDA-AND-AMENDMENTS-BEFORE-CONSTRUCTION-BIDS-OPEN.md)
+- [Matching a door symbol to a drawing schedule](MATCHING-A-DOOR-SYMBOL-TO-A-DRAWING-SCHEDULE.md)
+
+## How roofs shed water
+
+- [Slate roof layout and headlap](SLATE-ROOF-LAYOUT-AND-HEADLAP.md)
+- [Step flashing and the end of a roof-wall joint](STEP-FLASHING-AND-THE-END-OF-A-ROOF-WALL-JOINT.md)
+- [Underlayment beneath asphalt shingles](UNDERLAYMENT-BENEATH-ASPHALT-SHINGLES.md)
+- [Pan and cover tiles on clay roofs](PAN-AND-COVER-TILES-ON-CLAY-ROOFS.md)

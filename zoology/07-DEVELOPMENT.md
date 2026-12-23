@@ -374,3 +374,8 @@ Strongylocentrotus purpuratus (sea urchin):
 ## Related reading
 
 - [Metamorphosis in amphibian life cycles](METAMORPHOSIS-IN-AMPHIBIAN-LIFE-CYCLES.md)
+
+## Mammalian development and anatomy
+
+- [Forelimb development in newborn marsupials](FORELIMB-DEVELOPMENT-IN-NEWBORN-MARSUPIALS.md)
+- [Eggs and milk in the life of a platypus](EGGS-AND-MILK-IN-THE-LIFE-OF-A-PLATYPUS.md)

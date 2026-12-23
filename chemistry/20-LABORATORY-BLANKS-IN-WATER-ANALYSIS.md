@@ -14,3 +14,7 @@ Suppose a laboratory finds a trace metal in a river sample and in the method bla
 
 - [Analytical and Quantitative Chemistry](04-ANALYTICAL-QUANTITATIVE.md)
 - [Detection Limits in Environmental Monitoring](21-DETECTION-LIMITS-IN-ENVIRONMENTAL-MONITORING.md)
+
+## Interpreting analytical measurements
+
+- [Blank subtraction and the calibration intercept](BLANK-SUBTRACTION-AND-THE-CALIBRATION-INTERCEPT.md)
