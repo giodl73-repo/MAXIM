@@ -38,6 +38,8 @@ for (const width of [1280, 390]) {
     await expect(page).toHaveURL(/\/MAXIM\/guides\/$/);
 
     const article = page.locator('article');
+    await article.getByRole('link', { name: 'All modules A–Z', exact: true }).click();
+    await expect(page).toHaveURL(/\/MAXIM\/guides\/modules\/$/);
     await article.getByRole('link', { name: /^AI Engineering$/i }).click();
     await expect(page).toHaveURL(/\/MAXIM\/guides\/ai-engineering\/$/);
     await article.getByRole('link', { name: '04 · Agents', exact: true }).click();
