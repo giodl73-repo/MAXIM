@@ -9,3 +9,7 @@ A thinker may argue from the existence of dependent beings toward a first cause.
 ## See also
 
 - [Philosophy of Religion](05-PHILOSOPHY-RELIGION.md)
+
+## Different accounts of the divine
+
+- [Thomas Paine reads creation as a book](THOMAS-PAINE-READS-CREATION-AS-A-BOOK.md) · What evidence for a creator did Paine think people could share across languages?

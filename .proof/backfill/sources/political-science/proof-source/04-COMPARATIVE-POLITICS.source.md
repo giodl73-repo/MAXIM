@@ -383,3 +383,9 @@ and lower inequality. The VoC framework is analytical, not normative.
 many variables. Germany's low inequality isn't just because of its electoral system —
 it's because of the full institutional complementarities of the CME (unions, works
 councils, training system). Transplanting one element doesn't replicate the outcome.
+
+## Related encyclopedia entries
+
+- [Electoral District Magnitude and Representation](07-ELECTORAL-DISTRICT-MAGNITUDE.md)
+- [Coalition Agreements and Cabinet Formation](08-COALITION-AGREEMENTS-CABINET-FORMATION.md)
+- [Comparative Constitutional Amendment Procedures](09-CONSTITUTIONAL-AMENDMENT-PROCEDURES.md)

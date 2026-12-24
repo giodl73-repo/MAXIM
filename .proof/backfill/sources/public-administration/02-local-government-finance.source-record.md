@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: .proof/backfill/sources/public-administration/02-local-government-finance.source-record.md
 canonical_path: .proof/backfill/sources/public-administration/02-local-government-finance.source-record.md
-backsource_ids: []
+backsource_ids: [git-history:public-administration:02-local-government-finance]
 concepts: [local, government, finance]
 root_concepts: [local, government]
 index_roles: [source-map]
@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `1` markdown tables, `1` visual/block candidates |
-| Git provenance | pending |
+| Git provenance | `7b802fd78`, `3d2e6eff1`, `219268fb0`, `b9bf5489c`, `d9f631c15`, `1231d111b`, `316cb84fe` |
 
 ## Custody note
 

@@ -304,3 +304,5 @@ ORAL TRADITION TRANSMISSION CHAIN
 | **Myth** | Explain origins, cosmology, sacred order | Variable | Ritual specialist, priest | High in sacred context; drift in secular retelling |
 | **Legend** | Explain local features, recent events, moral exemplars | 1-5 min narrative | Anyone; conversational | Low — adapts to local context rapidly |
 | **Gossip / rumor** | Social regulation, reputation management, norm enforcement | Seconds to minutes | Anyone | Very low — maximum drift, maximum speed |
+
+See also [Te Rangikāheke in Māori Narrative Editions](../literature/TE-RANGIKAHEKE-IN-MAORI-NARRATIVE-EDITIONS.md).

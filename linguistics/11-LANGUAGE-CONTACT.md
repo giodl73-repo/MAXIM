@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: linguistics/11-LANGUAGE-CONTACT.md
 canonical_path: linguistics/11-LANGUAGE-CONTACT.md
-backsource_ids: [proof-backfill:linguistics:11-language-contact]
+backsource_ids: [proof-backfill:linguistics:11-language-contact, git-history:linguistics:11-language-contact]
 concepts: [language, contact]
 root_concepts: [language, contact]
 index_roles: [guide, root-concept]

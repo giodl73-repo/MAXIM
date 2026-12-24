@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: .proof/backfill/sources/cartography/11-map-uncertainty.source-record.md
 canonical_path: .proof/backfill/sources/cartography/11-map-uncertainty.source-record.md
-backsource_ids: []
+backsource_ids: [git-history:cartography:11-map-uncertainty]
 concepts: ["thematic-maps", "uncertainty", "missing-data"]
 root_concepts: ["thematic-maps", "uncertainty", "missing-data"]
 index_roles: [source-map]
@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `2` markdown tables, `1` visual/block candidates |
-| Git provenance | pending |
+| Git provenance | `3606a6b71`, `316cb84fe` |
 
 ## Custody note
 

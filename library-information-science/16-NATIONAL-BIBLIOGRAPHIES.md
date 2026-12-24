@@ -9,6 +9,13 @@ status: in-review
 source_custody: partial
 current_path: library-information-science/16-NATIONAL-BIBLIOGRAPHIES.md
 canonical_path: library-information-science/16-NATIONAL-BIBLIOGRAPHIES.md
+backsource_ids: [proof-backfill:library-information-science:16-national-bibliographies, git-history:library-information-science:16-national-bibliographies]
+concepts: [national, bibliographies]
+root_concepts: [national, bibliographies]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
 ---
 # 16 — National Bibliographies
 
@@ -33,3 +40,11 @@ See also [Legal deposit libraries](25-LEGAL-DEPOSIT-LIBRARIES.md).
 ## Related articles
 
 - [The British National Bibliography as linked data](THE-BRITISH-NATIONAL-BIBLIOGRAPHY-AS-LINKED-DATA.md)
+
+## National publishing records
+
+- [A school reader in the New Zealand National Bibliography](A-SCHOOL-READER-IN-THE-NEW-ZEALAND-NATIONAL-BIBLIOGRAPHY.md) · Why did a Māori primer need a second bibliographical entry even if it taught the same lessons?
+- [A French map in the national bibliography](A-FRENCH-MAP-IN-THE-NATIONAL-BIBLIOGRAPHY.md) · Where would a reader look for a separately issued map missing from a search of the books series?
+- [Five titles on the cover of The Swiss Book](FIVE-TITLES-ON-THE-COVER-OF-THE-SWISS-BOOK.md) · When do a French title and a German title describe the same issue?
+- [An online serial beside its printed counterpart](AN-ONLINE-SERIAL-BESIDE-ITS-PRINTED-COUNTERPART.md) · Why might an online publication appear in Germany’s catalogue yet be missing from Series O?
+- [Tracing an Australian title through a change of service](TRACING-AN-AUSTRALIAN-TITLE-THROUGH-A-CHANGE-OF-SERVICE.md) · Where does the printed Australian National Bibliography leave off and later catalog coverage begin?

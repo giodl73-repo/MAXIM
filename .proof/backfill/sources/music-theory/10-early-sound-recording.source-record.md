@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: .proof/backfill/sources/music-theory/10-early-sound-recording.source-record.md
 canonical_path: .proof/backfill/sources/music-theory/10-early-sound-recording.source-record.md
-backsource_ids: []
+backsource_ids: [git-history:music-theory:10-early-sound-recording]
 concepts: [early, sound, recording]
 root_concepts: [early, sound]
 index_roles: [source-map]
@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `1` markdown tables, `0` visual/block candidates |
-| Git provenance | pending |
+| Git provenance | `3606a6b71`, `316cb84fe` |
 
 ## Custody note
 

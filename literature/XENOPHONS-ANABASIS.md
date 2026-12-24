@@ -14,3 +14,7 @@ Put the deliberations that precede the march beside such scenes of surprise. Spe
 
 - [Attic public oratory](ATTIC-PUBLIC-ORATORY.md)
 - [Thucydides and the Plague Narrative](178-THUCYDIDES-AND-THE-PLAGUE-NARRATIVE.md)
+
+## History and observation in Greek prose
+
+- [The household tour in Xenophon’s Oeconomicus](THE-HOUSEHOLD-TOUR-IN-XENOPHONS-OECONOMICUS.md) · How does a conversation about arranging rooms become an argument about knowledge and authority?

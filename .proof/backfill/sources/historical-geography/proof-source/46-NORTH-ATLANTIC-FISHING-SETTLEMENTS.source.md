@@ -60,3 +60,7 @@ See also [Baltic port cities and commercial law](43-BALTIC-PORTS-COMMERCIAL-LAW.
 - Map fishing grounds, landing, and processing as one chain.
 - Separate seasonal arrivals from year-round residence.
 - Compare how products left the site and how supplies arrived.
+
+## Northern seas and settlements
+
+- [The Norwegian stockfish trade through Bergen](THE-NORWEGIAN-STOCKFISH-TRADE-THROUGH-BERGEN.md) · How did a seasonal catch in the north support merchants far down the coast?

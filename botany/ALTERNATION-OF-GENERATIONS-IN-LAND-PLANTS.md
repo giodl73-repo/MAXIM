@@ -22,3 +22,9 @@ In seed plants such as pines and flowering plants, the visible plant is also the
 
 - [Lycophytes and the evolution of leaves](LYCOPHYTES-AND-THE-EVOLUTION-OF-LEAVES.md)
 - [Fern gametophytes beyond the range of adult plants](FERN-GAMETOPHYTES-BEYOND-THE-RANGE-OF-ADULT-PLANTS.md)
+
+## Small plants underfoot
+
+- [The capsule above a cushion of moss](THE-CAPSULE-ABOVE-A-CUSHION-OF-MOSS.md) · Which part of a moss plant belongs to a different generation from the green shoots beneath it?
+- [The cups on a thalloid liverwort](THE-CUPS-ON-A-THALLOID-LIVERWORT.md) · What do the tiny green discs inside a splash cup tell us about the spread of the plant?
+- [The long green horn of a hornwort](THE-LONG-GREEN-HORN-OF-A-HORNWORT.md) · What lets an old tip and a young base occur along the same slender structure?

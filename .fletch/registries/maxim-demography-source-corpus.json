@@ -112,6 +112,26 @@
             "guide": "demography/09-DEMOGRAPHIC-DIVIDEND.md",
             "custody": "partial"
           }
+        },
+        {
+          "to": "maxim.demography.migration-stocks-and-flows.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "demography",
+            "guide": "demography/12-MIGRATION-STOCKS-AND-FLOWS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.demography.immigration-policy.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "demography",
+            "guide": "demography/24-IMMIGRATION-POLICY.md",
+            "custody": "partial"
+          }
         }
       ],
       "format": {
@@ -2344,6 +2364,448 @@
         "source_repo": "MAXIM",
         "module": "demography",
         "guide": "demography/09-DEMOGRAPHIC-DIVIDEND.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.demography.migration-stocks-and-flows.view",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".mdcrop/views/maxim-demography-migration-stocks-and-flows.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.demography.migration-stocks-and-flows.proof-source",
+          "kind": "derived-from",
+          "label": "View over canonical guide source",
+          "metadata": {
+            "module": "demography",
+            "guide": "demography/12-MIGRATION-STOCKS-AND-FLOWS.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "mdcrop.view.v1",
+        "record_shape": "view-recipe",
+        "preferred_local": ".mdcrop/views/maxim-demography-migration-stocks-and-flows.json"
+      },
+      "tags": [
+        "source-corpus",
+        "mdcrop",
+        "view",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "demography",
+        "guide": "demography/12-MIGRATION-STOCKS-AND-FLOWS.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.demography.migration-stocks-and-flows.mdport",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".mdport/packs/maxim-demography-migration-stocks-and-flows.mdport.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.demography.migration-stocks-and-flows.proof-source",
+          "kind": "derived-from",
+          "label": "Full guide PROOF publication",
+          "metadata": {
+            "module": "demography",
+            "guide": "demography/12-MIGRATION-STOCKS-AND-FLOWS.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "mdport.v1",
+        "record_shape": "document",
+        "preferred_local": ".mdport/packs/maxim-demography-migration-stocks-and-flows.mdport.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "mdport",
+        "full-guide",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "demography",
+        "guide": "demography/12-MIGRATION-STOCKS-AND-FLOWS.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.demography.migration-stocks-and-flows.proof-source",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/demography/proof-source/12-MIGRATION-STOCKS-AND-FLOWS.source.md"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.demography.migration-stocks-and-flows.view",
+          "kind": "derived-from",
+          "label": "Literal PROOF source for guide view",
+          "metadata": {
+            "module": "demography",
+            "guide": "demography/12-MIGRATION-STOCKS-AND-FLOWS.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "text/markdown",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.source.literal_markdown.v1",
+        "record_shape": "literal-source",
+        "preferred_local": ".proof/backfill/sources/demography/proof-source/12-MIGRATION-STOCKS-AND-FLOWS.source.md"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "source",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "demography",
+        "guide": "demography/12-MIGRATION-STOCKS-AND-FLOWS.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.demography.migration-stocks-and-flows.tables",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/demography/proof-source/12-MIGRATION-STOCKS-AND-FLOWS.tables.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.demography.migration-stocks-and-flows.proof-source",
+          "kind": "derived-from",
+          "label": "PROOF markdown table sidecar",
+          "metadata": {
+            "module": "demography",
+            "guide": "demography/12-MIGRATION-STOCKS-AND-FLOWS.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.backfill.tables.v1",
+        "record_shape": "table-sidecar",
+        "preferred_local": ".proof/backfill/sources/demography/proof-source/12-MIGRATION-STOCKS-AND-FLOWS.tables.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "tables",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "demography",
+        "guide": "demography/12-MIGRATION-STOCKS-AND-FLOWS.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.demography.migration-stocks-and-flows.blocks",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/demography/proof-source/12-MIGRATION-STOCKS-AND-FLOWS.blocks.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.demography.migration-stocks-and-flows.proof-source",
+          "kind": "derived-from",
+          "label": "PROOF structured block sidecar",
+          "metadata": {
+            "module": "demography",
+            "guide": "demography/12-MIGRATION-STOCKS-AND-FLOWS.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.backfill.blocks.v1",
+        "record_shape": "structured-block-sidecar",
+        "preferred_local": ".proof/backfill/sources/demography/proof-source/12-MIGRATION-STOCKS-AND-FLOWS.blocks.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "blocks",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "demography",
+        "guide": "demography/12-MIGRATION-STOCKS-AND-FLOWS.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.demography.immigration-policy.view",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".mdcrop/views/maxim-demography-immigration-policy.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.demography.immigration-policy.proof-source",
+          "kind": "derived-from",
+          "label": "View over canonical guide source",
+          "metadata": {
+            "module": "demography",
+            "guide": "demography/24-IMMIGRATION-POLICY.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "mdcrop.view.v1",
+        "record_shape": "view-recipe",
+        "preferred_local": ".mdcrop/views/maxim-demography-immigration-policy.json"
+      },
+      "tags": [
+        "source-corpus",
+        "mdcrop",
+        "view",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "demography",
+        "guide": "demography/24-IMMIGRATION-POLICY.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.demography.immigration-policy.mdport",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".mdport/packs/maxim-demography-immigration-policy.mdport.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.demography.immigration-policy.proof-source",
+          "kind": "derived-from",
+          "label": "Full guide PROOF publication",
+          "metadata": {
+            "module": "demography",
+            "guide": "demography/24-IMMIGRATION-POLICY.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "mdport.v1",
+        "record_shape": "document",
+        "preferred_local": ".mdport/packs/maxim-demography-immigration-policy.mdport.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "mdport",
+        "full-guide",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "demography",
+        "guide": "demography/24-IMMIGRATION-POLICY.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.demography.immigration-policy.proof-source",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/demography/proof-source/24-IMMIGRATION-POLICY.source.md"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.demography.immigration-policy.view",
+          "kind": "derived-from",
+          "label": "Literal PROOF source for guide view",
+          "metadata": {
+            "module": "demography",
+            "guide": "demography/24-IMMIGRATION-POLICY.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "text/markdown",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.source.literal_markdown.v1",
+        "record_shape": "literal-source",
+        "preferred_local": ".proof/backfill/sources/demography/proof-source/24-IMMIGRATION-POLICY.source.md"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "source",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "demography",
+        "guide": "demography/24-IMMIGRATION-POLICY.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.demography.immigration-policy.tables",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/demography/proof-source/24-IMMIGRATION-POLICY.tables.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.demography.immigration-policy.proof-source",
+          "kind": "derived-from",
+          "label": "PROOF markdown table sidecar",
+          "metadata": {
+            "module": "demography",
+            "guide": "demography/24-IMMIGRATION-POLICY.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.backfill.tables.v1",
+        "record_shape": "table-sidecar",
+        "preferred_local": ".proof/backfill/sources/demography/proof-source/24-IMMIGRATION-POLICY.tables.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "tables",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "demography",
+        "guide": "demography/24-IMMIGRATION-POLICY.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.demography.immigration-policy.blocks",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/demography/proof-source/24-IMMIGRATION-POLICY.blocks.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.demography.immigration-policy.proof-source",
+          "kind": "derived-from",
+          "label": "PROOF structured block sidecar",
+          "metadata": {
+            "module": "demography",
+            "guide": "demography/24-IMMIGRATION-POLICY.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.backfill.blocks.v1",
+        "record_shape": "structured-block-sidecar",
+        "preferred_local": ".proof/backfill/sources/demography/proof-source/24-IMMIGRATION-POLICY.blocks.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "blocks",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "demography",
+        "guide": "demography/24-IMMIGRATION-POLICY.md",
         "publication_state": "partial-source-custody"
       }
     }

@@ -9,6 +9,13 @@ status: in-review
 source_custody: partial
 current_path: urban-planning/08-LAND-REGISTRATION-CUSTOMARY-TENURE.md
 canonical_path: urban-planning/08-LAND-REGISTRATION-CUSTOMARY-TENURE.md
+backsource_ids: [proof-backfill:urban-planning:08-land-registration-customary-tenure, git-history:urban-planning:08-land-registration-customary-tenure]
+concepts: [land, registration, customary, tenure]
+root_concepts: [land, registration]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
 ---
 # 08 — Land Registration and Customary Tenure
 
@@ -39,3 +46,7 @@ Rwanda piloted systematic land tenure registration before scaling it nationally.
 Imagine that several households cultivate their own plots and share access to a common grazing area. Surveying the plots answers where cultivation occurs. The register also needs a way to describe the shared rights if it is to represent the whole tenure arrangement. The FAO guidelines recommend recording individual and collective rights and using recording approaches suited to communities with customary tenure. They also point to the risk of recording competing rights where customary claims cannot readily be recorded. [@r3FaoTenure, sections 17.1–17.2]
 
 See also [land use and zoning](01-LAND-USE.md) for the separate question of how governments regulate the uses allowed on land.
+
+## Local power in Italy
+
+- [Land claims after the end of feudal rule in Sicily](../historical-geography/LAND-CLAIMS-AFTER-THE-END-OF-FEUDAL-RULE-IN-SICILY.md) · Why could an old dispute over common pasture survive the abolition of feudal privileges?

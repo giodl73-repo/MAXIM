@@ -9,6 +9,13 @@ status: in-review
 source_custody: partial
 current_path: historical-geography/118-EASTERN-MEDITERRANEAN-ISLAND-SHIPPING.md
 canonical_path: historical-geography/118-EASTERN-MEDITERRANEAN-ISLAND-SHIPPING.md
+backsource_ids: [proof-backfill:historical-geography:118-eastern-mediterranean-island-shipping, git-history:historical-geography:118-eastern-mediterranean-island-shipping]
+concepts: [eastern, mediterranean, island, shipping]
+root_concepts: [eastern, mediterranean]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
 ---
 # 118 — Eastern Mediterranean Islands and Shipping Regions
 
@@ -21,3 +28,7 @@ Draw a direct line between two ports, then compare it with a path that uses an i
 ## Distinguish geography from observed trade
 
 An island’s position changes little relative to nearby coasts. A shipping region can change quickly when ports gain or lose traffic. To describe an island’s role, identify the period and type of traffic and explain whether the argument rests on navigational potential or contemporary evidence of exchange. [@r35AncientSailing]
+
+## Ancient island and Anatolian cities
+
+- [A copper shipment from Bronze Age Cyprus](A-COPPER-SHIPMENT-FROM-BRONZE-AGE-CYPRUS.md) · What links a coastal production center such as Enkomi to traders across the sea?

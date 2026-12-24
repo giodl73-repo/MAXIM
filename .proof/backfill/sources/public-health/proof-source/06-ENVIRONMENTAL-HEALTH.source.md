@@ -292,3 +292,8 @@ CUMULATIVE RISK:
 **IARC classification ≠ dose matters**: IARC Group 1 = sufficient evidence of carcinogenicity, not "extremely dangerous at any dose." Red meat is Group 2A (probably carcinogenic); processed meat is Group 1. This does not mean processed meat is as dangerous as asbestos — classification reflects evidence quality, not magnitude of risk.
 
 **Hormesis**: Some toxins show J-curve dose-response: low doses protective, high doses harmful. Low-dose radiation hormesis is actively debated but not widely accepted as regulatory basis. Don't conflate the possibility of hormesis with evidence sufficient to abandon protective precautionary standards.
+
+## Related Public Service Entries
+
+- [Water Utility Governance](WATER-UTILITY-GOVERNANCE.md)
+- [Public Oversight of Drinking-Water Services](PUBLIC-OVERSIGHT-OF-DRINKING-WATER-SERVICES.md)

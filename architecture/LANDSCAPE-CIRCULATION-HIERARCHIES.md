@@ -9,3 +9,7 @@ A visitor coming from a main entrance may need a clear route to a play area or g
 ## See also
 
 - [Landscape architecture](LANDSCAPE-ARCHITECTURE.md)
+
+## Trees and shrubs in designed spaces
+
+- [A hedge with a deliberate gap](A-HEDGE-WITH-A-DELIBERATE-GAP.md) · How can a break in a hedge direct attention toward a second garden?

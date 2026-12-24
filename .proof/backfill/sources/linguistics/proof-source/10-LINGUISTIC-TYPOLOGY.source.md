@@ -18,7 +18,7 @@ status: in-review
 source_custody: partial
 current_path: linguistics/10-LINGUISTIC-TYPOLOGY.md
 canonical_path: linguistics/10-LINGUISTIC-TYPOLOGY.md
-backsource_ids: [proof-backfill:linguistics:10-linguistic-typology]
+backsource_ids: [proof-backfill:linguistics:10-linguistic-typology, git-history:linguistics:10-linguistic-typology]
 concepts: [linguistic, typology]
 root_concepts: [linguistic, typology]
 index_roles: [guide, root-concept]
@@ -70,3 +70,19 @@ Four of five rows have SOV order. Keeping one language per family gives two SOV 
 | A language has a given alignment | Treatment of S, A, and P in the stated domain |
 | A pattern is frequent | Denominator, missing observations, family, and region |
 | A pattern is universal | Counterexamples under the same coding |
+
+See also [Evidentiality and Information Source](13-EVIDENTIALITY-INFORMATION-SOURCE.md).
+
+See also [Switch-Reference in Clause Chains](15-SWITCH-REFERENCE-CLAUSE-CHAINS.md).
+
+See also [Differential Object Marking](17-DIFFERENTIAL-OBJECT-MARKING.md).
+
+See also [Nominal Classifiers and Agreement](NOMINAL-CLASSIFIERS-AND-AGREEMENT.md).
+
+See also [Relativization and the Accessibility Hierarchy](RELATIVIZATION-AND-THE-ACCESSIBILITY-HIERARCHY.md).
+
+See also [Inclusive and Exclusive Pronouns](INCLUSIVE-AND-EXCLUSIVE-PRONOUNS.md).
+
+## Related Entry
+
+- [Numeral Systems in Languages](NUMERAL-SYSTEMS-IN-LANGUAGES.md)

@@ -9,6 +9,13 @@ status: in-review
 source_custody: partial
 current_path: historical-geography/121-MIDDLE-KINGDOM-NILE-FORTS.md
 canonical_path: historical-geography/121-MIDDLE-KINGDOM-NILE-FORTS.md
+backsource_ids: [proof-backfill:historical-geography:121-middle-kingdom-nile-forts, git-history:historical-geography:121-middle-kingdom-nile-forts]
+concepts: [middle, kingdom, nile, forts]
+root_concepts: [middle, kingdom]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
 ---
 # 121 — Middle Kingdom Egypt and Nile Frontier Forts
 
@@ -27,3 +34,9 @@ See also [Old Kingdom Egypt and provincial administration](104-OLD-KINGDOM-EGYPT
 See also [Buhen Through Fortress Plans and Excavations](172-BUHEN-FORTRESS-PLANS-AND-EXCAVATIONS.md).
 
 See also [Urartian Fortress Settlements at Erebuni and Teishebaini](URARTIAN-FORTRESS-SETTLEMENTS.md).
+
+## Stories from the Nile Valley
+
+- [The homecoming of Sinuhe](../literature/THE-HOMECOMING-OF-SINUHE.md) · Why does the story devote so much attention to changing clothes at the end of an exile?
+- [The petitions of the Eloquent Peasant](../literature/THE-PETITIONS-OF-THE-ELOQUENT-PEASANT.md) · Why does a ruler who admires a complaint allow it to be repeated?
+- [The debating trees in an Egyptian love song](../literature/THE-DEBATING-TREES-IN-AN-EGYPTIAN-LOVE-SONG.md) · How does a garden become a participant in a meeting between lovers?

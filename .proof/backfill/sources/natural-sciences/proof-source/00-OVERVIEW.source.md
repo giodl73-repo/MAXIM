@@ -344,3 +344,11 @@ it depends on whether collective effects govern dynamics.
 Weather = specific atmospheric state at a time/place (chaotic, predictable ~2 weeks).
 Climate = statistical distribution of weather over decades (predictable trends despite weather chaos).
 CO₂ forcing changes the distribution, not individual events — but shifts the probability of extremes.
+
+See also [Thermodynamic equilibrium](19-THERMODYNAMIC-EQUILIBRIUM.md).
+
+See also [Quantum measurement](20-QUANTUM-MEASUREMENT.md).
+
+See also [The hydrogen spectrum and atomic energy levels](21-HYDROGEN-SPECTRUM-AND-ATOMIC-ENERGY-LEVELS.md).
+
+See also [Conservation of energy and system boundaries](CONSERVATION-OF-ENERGY-AND-SYSTEM-BOUNDARIES.md).

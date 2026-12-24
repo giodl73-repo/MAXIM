@@ -443,3 +443,8 @@ See also [Conversational repair](CONVERSATIONAL-REPAIR.md).
 ## Related Entry
 
 - [Demonstratives and Spatial Reference](DEMONSTRATIVES-AND-SPATIAL-REFERENCE.md)
+
+## Meaning between speakers
+
+- [The shifting meaning of here](THE-SHIFTING-MEANING-OF-HERE.md) · How can a listener locate here in a recorded message played far from the speaker?
+- [The promise inside an ordinary sentence](THE-PROMISE-INSIDE-AN-ORDINARY-SENTENCE.md) · How can the same words make a commitment in one conversation and a prediction in another?

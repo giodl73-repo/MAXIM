@@ -1,3 +1,22 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:religious-studies:christian-liturgical-processions
+kind: guide
+module: religious-studies
+section: religious-studies
+title: Christian liturgical processions
+status: source-custody
+source_custody: partial
+current_path: religious-studies/193-CHRISTIAN-LITURGICAL-PROCESSIONS.md
+canonical_path: religious-studies/193-CHRISTIAN-LITURGICAL-PROCESSIONS.md
+backsource_ids: [proof-backfill:religious-studies:193-christian-liturgical-processions, git-history:religious-studies:193-christian-liturgical-processions]
+concepts: [christian, liturgical, processions]
+root_concepts: [christian, liturgical]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
+---
 # Christian liturgical processions
 
 A Christian procession makes movement part of worship. Its route, the things participants carry, and the transition at its destination give the movement a place in a particular rite. The Latin Catholic Corpus Christi procession and the Orthodox Church in America's Paschal procession illustrate different uses of this form. [@vatican-popular-piety-wave2] [@oca-pascha-procession-wave2]
@@ -18,3 +37,7 @@ In the Paschal service described by the Orthodox Church in America, clergy and p
 ## Related Religious Studies
 
 - [Holy Week Processions in Guatemala](HOLY-WEEK-PROCESSIONS-IN-GUATEMALA.md)
+
+## Sacred times and places
+
+- [A temporary altar on a processional route](A-TEMPORARY-ALTAR-ON-A-PROCESSIONAL-ROUTE.md) · How can an ordinary street become a place of observance for part of one day?

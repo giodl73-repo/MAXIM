@@ -66,3 +66,7 @@ See also [North Atlantic Fishing Settlements](46-NORTH-ATLANTIC-FISHING-SETTLEME
 See also [Danish Sound Toll Administration and Its Registers](DANISH-SOUND-TOLL-REGISTERS.md).
 
 See also [Vistula Grain and the Port of Gdańsk](VISTULA-GRAIN-AND-THE-PORT-OF-GDANSK.md).
+
+## Northern seas and settlements
+
+- [The merchants of medieval Visby](THE-MERCHANTS-OF-MEDIEVAL-VISBY.md) · How did the walled town’s access to Baltic trade affect its relationship with the farmers of Gotland?

@@ -15,3 +15,7 @@ William Blake's “London,” published in *Songs of Experience* in 1794, also u
 ## See also
 
 - [Epic and lyric](02-EPIC-AND-LYRIC.md)
+
+## Voice in English verse
+
+- [The opening question in Blake’s The Tyger](THE-OPENING-QUESTION-IN-BLAKES-THE-TYGER.md) · Does the repeated question at the end ask exactly what the first stanza asked?

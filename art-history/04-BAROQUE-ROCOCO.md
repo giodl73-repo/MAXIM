@@ -543,3 +543,7 @@ mere decorators. But Rococo is a coherent visual ideology: pleasure as virtue,
 the rejection of Protestant and Counter-Reformation earnestness, the surface as
 itself a value. Its politics (aristocratic, pre-Revolutionary) became untenable
 after 1789, which is why David's Neoclassicism displaced it so thoroughly.
+
+## Religious scenes in paint
+
+- [The light in Caravaggio’s Calling of Saint Matthew](THE-LIGHT-IN-CARAVAGGIOS-CALLING-OF-SAINT-MATTHEW.md) · How can the direction of a painted beam leave the identity of the person being called open to debate?

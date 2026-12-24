@@ -507,3 +507,7 @@ In a Petrarchan sonnet, the volta (turn) typically falls between the octave and 
 ## Related Italian literature
 
 - [The Sicilian School and the early Italian sonnet](THE-SICILIAN-SCHOOL-AND-THE-EARLY-ITALIAN-SONNET.md)
+
+## French poetry across places
+
+- [The returning refrain in Apollinaire’s Le Pont Mirabeau](THE-RETURNING-REFRAIN-IN-APOLLINAIRES-LE-PONT-MIRABEAU.md) · Why does the same line feel different after each account of time passing?

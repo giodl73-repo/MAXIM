@@ -13,3 +13,7 @@ A system of halls and passages gave the market repeated units with routes betwee
 ## See also
 
 - [Architecture History — Overview: Frozen Technology](00-OVERVIEW.md)
+
+## Buildings for shared services
+
+- [The covered market’s loading edge](../architecture/THE-COVERED-MARKETS-LOADING-EDGE.md) · How does a market hall let deliveries arrive while shoppers use the same block?

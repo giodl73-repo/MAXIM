@@ -18,7 +18,7 @@ status: in-review
 source_custody: partial
 current_path: music-theory/10-EARLY-SOUND-RECORDING.md
 canonical_path: music-theory/10-EARLY-SOUND-RECORDING.md
-backsource_ids: [proof-backfill:music-theory:10-early-sound-recording]
+backsource_ids: [proof-backfill:music-theory:10-early-sound-recording, git-history:music-theory:10-early-sound-recording]
 concepts: [early, sound, recording]
 root_concepts: [early, sound]
 index_roles: [guide, root-concept]
@@ -60,3 +60,5 @@ See also [orchestration](08-ORCHESTRATION.md).
 - Identify the particular take and the date of recording.
 - Read the technology and performance context before interpreting balance.
 - Separate what can be heard from claims that require production or transfer records.
+
+See also [Kroncong and Urban Recording](24-KRONCONG-AND-URBAN-RECORDING.md).

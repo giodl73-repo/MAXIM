@@ -9,3 +9,7 @@ A student who moves around midyear may arrive with evidence of work in a course 
 ## See also
 
 - [Education — Landscape and Taxonomy](00-OVERVIEW.md)
+
+## Routes through secondary school
+
+- [Changing secondary school tracks in Berlin](CHANGING-SECONDARY-SCHOOL-TRACKS-IN-BERLIN.md) · Why might a pupil in Berlin have to wait to transfer even when a Gymnasium has a place?

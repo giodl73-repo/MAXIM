@@ -1,3 +1,22 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:historical-geography:sudanese-independence
+kind: guide
+module: historical-geography
+section: historical-geography
+title: Sudanese Independence
+status: source-custody
+source_custody: partial
+current_path: historical-geography/259-SUDANESE-INDEPENDENCE.md
+canonical_path: historical-geography/259-SUDANESE-INDEPENDENCE.md
+backsource_ids: [proof-backfill:historical-geography:259-sudanese-independence, git-history:historical-geography:259-sudanese-independence]
+concepts: [sudanese, independence]
+root_concepts: [sudanese, independence]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
+---
 # Sudanese Independence
 
 Sudan became independent on 1 January 1956, ending the Anglo-Egyptian condominium under which Britain and Egypt had governed it jointly. Sudan's Parliament had declared independence on 19 December 1955. The declaration and the date of independence mark distinct steps: the domestic decision and the effective change in international status. [@r55SudanIndependence] [@r55SudanRecognition]
@@ -14,3 +33,7 @@ On 1 January 1956 foreign governments could address the new state as independent
 
 - [South Sudanese Independence](260-SOUTH-SUDANESE-INDEPENDENCE.md)
 - [Decolonization in Africa](242-DECOLONIZATION-IN-AFRICA.md)
+
+## Egypt and the Nile corridor
+
+- [The Mahdist capital at Omdurman](THE-MAHDIST-CAPITAL-AT-OMDURMAN.md) · Why did a new center of government grow across the Nile from Khartoum?

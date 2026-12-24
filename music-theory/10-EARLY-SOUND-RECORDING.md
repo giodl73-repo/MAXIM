@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: music-theory/10-EARLY-SOUND-RECORDING.md
 canonical_path: music-theory/10-EARLY-SOUND-RECORDING.md
-backsource_ids: [proof-backfill:music-theory:10-early-sound-recording]
+backsource_ids: [proof-backfill:music-theory:10-early-sound-recording, git-history:music-theory:10-early-sound-recording]
 concepts: [early, sound, recording]
 root_concepts: [early, sound]
 index_roles: [guide, root-concept]

@@ -508,3 +508,7 @@ Cephalopods are semelparous — one reproductive event, then death. The octopus 
 
 **Oysters change sex.**
 Most bivalves are dioecious. Oysters (Crassostrea) are protandric hermaphrodites: start male, switch to female as they get larger. A single oyster may switch multiple times over its life.
+
+## The histories inside fossil shells
+
+- [A belemnite without its soft parts](../paleontology/A-BELEMNITE-WITHOUT-ITS-SOFT-PARTS.md) · How does a bullet-shaped fossil fit into a reconstruction of a squid-like animal?

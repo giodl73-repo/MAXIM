@@ -9,3 +9,7 @@ Suppose three historical sources report an extraordinary recovery. If the later 
 ## See also
 
 - [Philosophy of Religion](05-PHILOSOPHY-RELIGION.md)
+
+## Science and religious explanation
+
+- [A disputed healing in Hume’s essay on miracles](A-DISPUTED-HEALING-IN-HUMES-ESSAY-ON-MIRACLES.md) · How could both sides in a dispute about a miracle claim the same physician’s evidence?

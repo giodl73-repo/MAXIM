@@ -11,3 +11,7 @@ The church is evidence of the brotherhood's presence and investment in the city.
 ## See also
 
 - [Marian rosary confraternities](MARIAN-ROSARY-CONFRATERNITIES.md)
+
+## Associations and voluntary service
+
+- [Who arranged a member’s burial in Florianópolis?](WHO-ARRANGED-A-MEMBERS-BURIAL-IN-FLORIANOPOLIS.md) · How did a lay brotherhood make its promise of a funeral effective?

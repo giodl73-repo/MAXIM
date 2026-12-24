@@ -9,6 +9,13 @@ status: in-review
 source_custody: partial
 current_path: literature/117-DECAMERON-NOVELLA-FRAME.md
 canonical_path: literature/117-DECAMERON-NOVELLA-FRAME.md
+backsource_ids: [proof-backfill:literature:117-decameron-novella-frame, git-history:literature:117-decameron-novella-frame]
+concepts: [decameron, novella, frame]
+root_concepts: [decameron, novella]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
 ---
 # 117 — The Decameron and the Italian Novella Collection
 
@@ -23,3 +30,7 @@ Find who presides and the kind of story requested. Then compare that request wit
 A story excerpt can demonstrate a plot or narrative technique. The full collection makes it possible to compare how one telling follows another and how the group responds. Identify the day and position of a tale before using it to describe the program of the collection. The narrative frame can illuminate variety as well as similarities among the tales. [@r35DecameronWeb]
 
 See also [Dioneo’s Exception in the Decameron](DIONEOS-EXCEPTION-IN-THE-DECAMERON.md).
+
+## Stories told in Italian
+
+- [A cook and a crane in the Decameron](A-COOK-AND-A-CRANE-IN-THE-DECAMERON.md) · How does a quick answer at the river turn a servant’s danger into a joke shared with his master?

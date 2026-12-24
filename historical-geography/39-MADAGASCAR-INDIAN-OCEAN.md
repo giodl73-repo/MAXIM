@@ -51,3 +51,11 @@ See also [Swahili Coast ports](19-SWAHILI-COAST-PORTS.md).
 - Date each coastal site's evidence before drawing links.
 - Keep settlement, production, and exchange visible as different questions.
 - Treat a shared import as a lead to investigate routes and intermediaries.
+
+## Islands in the western Indian Ocean
+
+- [Mauritius after the cyclone of 1892](MAURITIUS-AFTER-THE-CYCLONE-OF-1892.md) · What can the first relief appeal and pictures of Port Louis tell us about the work of recovery?
+- [Runaway communities in the highlands of Réunion](RUNAWAY-COMMUNITIES-IN-THE-HIGHLANDS-OF-REUNION.md) · How did mountain refuges shape resistance to slavery on the island?
+- [The clove trade in the Comoros](THE-CLOVE-TRADE-IN-THE-COMOROS.md) · How much of the price of exported cloves reached a grower on Anjouan in 2015?
+- [The Seychelles after emancipation](THE-SEYCHELLES-AFTER-EMANCIPATION.md) · What do land and labor records reveal about freedom on the islands after slavery?
+- [The 1947 uprising in Madagascar](THE-1947-UPRISING-IN-MADAGASCAR.md) · Why do railway towns and rural districts enter different accounts of the revolt?

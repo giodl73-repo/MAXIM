@@ -9,6 +9,13 @@ status: in-review
 source_custody: partial
 current_path: literature/89-LETTERS-DIARIES-PUBLISHED-LITERATURE.md
 canonical_path: literature/89-LETTERS-DIARIES-PUBLISHED-LITERATURE.md
+backsource_ids: [proof-backfill:literature:89-letters-diaries-published-literature, git-history:literature:89-letters-diaries-published-literature]
+concepts: [letters, diaries, published, literature]
+root_concepts: [letters, diaries]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
 ---
 # 89 — Letters and Diaries as Published Literature
 
@@ -36,3 +43,11 @@ The Emily Dickinson Museum describes Mabel Loomis Todd’s 1894 edition of Dicki
 
 - [Canon and Institutions](09-CANON-INSTITUTIONS.md)
 - [Reading Frankenstein Across the 1818 and 1831 Editions](86-READING-FRANKENSTEIN-1818-1831.md)
+
+## Life writing in the United States
+
+- [Two dates for a scene in Mary Chesnut’s Civil War diary](TWO-DATES-FOR-A-SCENE-IN-MARY-CHESNUTS-CIVIL-WAR-DIARY.md) · Can the date of the bombardment tell us when Chesnut wrote the sentences that describe it?
+
+## Letters in Spanish
+
+- [The imagined reader of Bolívar’s Jamaica Letter](THE-IMAGINED-READER-OF-BOLIVARS-JAMAICA-LETTER.md) · Which parts of the reply seem aimed at a wider audience than the original questioner?

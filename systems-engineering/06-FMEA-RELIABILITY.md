@@ -468,3 +468,7 @@ After allocation:
 **FTA independence assumption**: FTA probability calculation (P_top = P_A × P_B for AND gate) assumes statistical independence. For software faults (two implementations of same algorithm by same team), they may correlate. For environmental failures (power surge, shock), they almost certainly correlate. Document independence assumptions explicitly.
 
 **λ constant = exponential distribution assumption**: Reliability analysis almost always assumes constant failure rate (exponential distribution) for component-level calculations. This is only valid in the useful-life regime (post infant mortality, pre wear-out). Components near end of useful life need Weibull analysis, not exponential.
+
+## Systems at different scales
+
+- [A shared engine in two backup systems](A-SHARED-ENGINE-IN-TWO-BACKUP-SYSTEMS.md) · When do two routes still depend on the same vulnerable connection?

@@ -360,3 +360,16 @@ His major philosophical work addresses a crisis: educated Jews who know Aristotl
 **Averroes' "double truth" doctrine** — This is largely a misreading promoted by his critics. Averroes argued that philosophy and religion address the same truth at different levels (demonstrative, dialectical, rhetorical). The "two truths can contradict" reading was attributed to him to justify condemnation.
 
 **Scholasticism as sterile logic-chopping** — This is the Renaissance humanist caricature. Scholastic disputation (quaestio format: objections → response → replies to objections) is a rigorous method for exposing conceptual difficulties. Aquinas' Summa Theologiae is one of the most systematically organized philosophical works in any tradition.
+
+## Related encyclopedia entries
+
+- [Al-Farabi on the Virtuous City](../philosophy/21-AL-FARABI-VIRTUOUS-CITY.md)
+
+See also [Ibn Rushd on Demonstrative Reasoning](../philosophy/46-IBN-RUSHD-DEMONSTRATIVE-REASONING.md).
+
+## Medieval arguments in context
+
+- [Abelard on what universal words name](../philosophy/ABELARD-ON-WHAT-UNIVERSAL-WORDS-NAME.md) · What do two different horses share if a universal is no additional thing in the field?
+- [Hildegard on the world in miniature](../philosophy/HILDEGARD-ON-THE-WORLD-IN-MINIATURE.md) · What kind of knowledge about a human being does a diagram of the cosmos claim to give?
+- [Ockham and a term that stands for itself](../philosophy/OCKHAM-AND-A-TERM-THAT-STANDS-FOR-ITSELF.md) · How can the same word refer to people in one sentence and to a word in another?
+- [Scotus on what makes this stone this one](../philosophy/SCOTUS-ON-WHAT-MAKES-THIS-STONE-THIS-ONE.md) · What makes a particular stone indivisible into several instances when its describable nature is shared by others?

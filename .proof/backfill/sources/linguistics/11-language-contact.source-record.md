@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: .proof/backfill/sources/linguistics/11-language-contact.source-record.md
 canonical_path: .proof/backfill/sources/linguistics/11-language-contact.source-record.md
-backsource_ids: []
+backsource_ids: [git-history:linguistics:11-language-contact]
 concepts: [language, contact]
 root_concepts: [language, contact]
 index_roles: [source-map]
@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `2` markdown tables, `1` visual/block candidates |
-| Git provenance | pending |
+| Git provenance | `219268fb0`, `c22566457`, `3ce72a0a7`, `d214b9929`, `9de3aa6c2`, `316cb84fe` |
 
 ## Custody note
 

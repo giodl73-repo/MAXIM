@@ -365,3 +365,5 @@ HORTICULTURE CONNECTS TO:
 **Post-harvest is as important as production**: fresh strawberries at 15°C deteriorate in hours; at 0°C they last 7–10 days. Temperature management from harvest to retail is responsible for 30–40% of fresh produce losses globally. Post-harvest physiology is a discipline with as much economic impact as growing practice.
 
 **C3 vs. C4 matters for controlled environment design**: C4 plants (corn) have higher light saturation points and are less responsive to supplemental CO₂ enrichment. Most greenhouse crops are C3 and benefit significantly from elevated CO₂ (up to ~1,000ppm) in the growing environment.
+
+See also [Botanic Garden Layouts and Collection Access](10-BOTANIC-GARDEN-LAYOUTS.md).

@@ -413,3 +413,8 @@ RECENT DISRUPTION:
 **"Penguin invented the paperback."** Paperback books existed before Penguin — German "Tauchnitz Edition" paperbacks from the 1840s served English-language readers in Europe. What Penguin invented was the mass-market paperback at impulse-buy pricing through non-specialist distribution. The innovation was business model, not format.
 
 **"The conglomerate era improved publishing."** Mixed. Consolidation created resources for major marketing campaigns and international distribution. It also created pressure for bestseller-driven acquisitions, shortened timescales, and reduced investment in literary midlist books. The "Big 5" reject approximately 99% of manuscripts submitted — most from agents who rejected the other 95% of submissions first.
+
+## A book changes hands
+
+- [Reading aloud in the Pepys household](READING-ALOUD-IN-THE-PEPYS-HOUSEHOLD.md) · Whose reading appears in a diary when one person holds the book and another listens?
+- [A cheap edition in a railway bookstall](A-CHEAP-EDITION-IN-A-RAILWAY-BOOKSTALL.md) · What changed about the expected reader when a long work became a pocket volume for travelers?

@@ -9,6 +9,13 @@ status: in-review
 source_custody: partial
 current_path: philosophy/38-ENVIRONMENTAL-ETHICS-FUTURE-SPECIES.md
 canonical_path: philosophy/38-ENVIRONMENTAL-ETHICS-FUTURE-SPECIES.md
+backsource_ids: [proof-backfill:philosophy:38-environmental-ethics-future-species, git-history:philosophy:38-environmental-ethics-future-species]
+concepts: [environmental, ethics, future, species]
+root_concepts: [environmental, ethics]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
 ---
 # 38 — Environmental Ethics and Future Species
 
@@ -40,3 +47,7 @@ It is usually impossible to specify which new species might evolve at a particul
 ## Related entries
 
 - [Intergenerational Justice](37-INTERGENERATIONAL-JUSTICE.md) examines duties to future people.
+
+## Scandinavian philosophical disputes
+
+- [Arne Næss and the larger self](ARNE-NAESS-AND-THE-LARGER-SELF.md) · How does identification with a river change the reason someone gives for protecting it?

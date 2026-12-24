@@ -13,3 +13,7 @@ Nitrogen taken up in the carpet need not become immediately available in the soi
 ## See also
 
 - [Trees and Forests — Structure, Succession, and Old Growth](06-TREES-FORESTS.md)
+
+## Small plants underfoot
+
+- [The unfolding teeth of a moss capsule](THE-UNFOLDING-TEETH-OF-A-MOSS-CAPSULE.md) · Why can the opening above a patch of moss appear different on a dry afternoon and a damp morning?

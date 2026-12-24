@@ -1,3 +1,22 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:historical-geography:habsburg-military-frontier
+kind: guide
+module: historical-geography
+section: historical-geography
+title: The Habsburg Military Frontier
+status: source-custody
+source_custody: partial
+current_path: historical-geography/140-HABSBURG-MILITARY-FRONTIER.md
+canonical_path: historical-geography/140-HABSBURG-MILITARY-FRONTIER.md
+backsource_ids: [proof-backfill:historical-geography:140-habsburg-military-frontier, git-history:historical-geography:140-habsburg-military-frontier]
+concepts: [habsburg, military, frontier]
+root_concepts: [habsburg, military]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
+---
 # The Habsburg Military Frontier
 
 The Habsburg Military Frontier was a group of border districts administered to support defense along parts of the Ottoman frontier. Its boundaries and organization changed over time. In Croatian and Slavonian areas, people moved across the frontier for settlement and other purposes, even as officers sought to regulate the movement of people and resources. [@r35FrontierMigrate]
@@ -11,3 +30,7 @@ A map of the frontier helps locate districts and crossings. Administrative and m
 ## See also
 
 - [historical geography](00-OVERVIEW.md)
+
+## Changing states in southeastern Europe
+
+- [The railway that reached Sarajevo under Habsburg rule](THE-RAILWAY-THAT-REACHED-SARAJEVO-UNDER-HABSBURG-RULE.md) · Why did a new connection alter the city’s commercial ties after 1878?

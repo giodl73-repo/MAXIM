@@ -18,7 +18,7 @@ status: in-review
 source_custody: partial
 current_path: public-administration/02-LOCAL-GOVERNMENT-FINANCE.md
 canonical_path: public-administration/02-LOCAL-GOVERNMENT-FINANCE.md
-backsource_ids: [proof-backfill:public-administration:02-local-government-finance]
+backsource_ids: [proof-backfill:public-administration:02-local-government-finance, git-history:public-administration:02-local-government-finance]
 concepts: [local, government, finance]
 root_concepts: [local, government]
 index_roles: [guide, root-concept]
@@ -67,3 +67,26 @@ See also [Disaster Recovery Administration](04-DISASTER-RECOVERY-ADMINISTRATION.
 See also [Public Libraries as Civic Institutions](05-PUBLIC-LIBRARY-INSTITUTIONS.md).
 
 See also [Public Utilities and Tariff Setting](07-PUBLIC-UTILITY-TARIFFS.md).
+
+## Related encyclopedia entries
+
+- [Municipal Boundary Changes and Service Districts](08-MUNICIPAL-BOUNDARY-CHANGES.md)
+- [Participatory Budgeting and Project Selection](09-PARTICIPATORY-BUDGETING.md)
+- [Federal Grants and Intergovernmental Bargaining](16-FEDERAL-GRANTS-BARGAINING.md)
+
+## Further reading in MAXIM
+
+- [Port Authorities and Terminal Governance](23-PORT-AUTHORITIES-TERMINAL-GOVERNANCE.md)
+- [Postal Networks as Universal Services](25-POSTAL-NETWORKS-UNIVERSAL-SERVICES.md)
+
+See also [Municipal capital improvement plans](61-MUNICIPAL-CAPITAL-IMPROVEMENT-PLANS.md).
+
+See also [Public asset registers](64-PUBLIC-ASSET-REGISTERS.md).
+
+## Related articles
+
+- [Municipal capital asset accounting](MUNICIPAL-CAPITAL-ASSET-ACCOUNTING.md)
+
+## Related administrative procedures and measures
+
+- [Municipal budget amendments during the fiscal year](MUNICIPAL-BUDGET-AMENDMENTS-DURING-THE-FISCAL-YEAR.md)

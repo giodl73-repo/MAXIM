@@ -9,3 +9,7 @@ Begin a movement by noting which instrument presents a theme. Listen for a later
 ## See also
 
 - [Chamber Music and Small Ensembles](11-CHAMBER-MUSIC-SMALL-ENSEMBLES.md)
+
+## One player on each part
+
+- [The clarinet and strings in Mozart’s K. 581](THE-CLARINET-AND-STRINGS-IN-MOZARTS-K-581.md) · When does the clarinet sound like a guest soloist and when like a fifth partner?

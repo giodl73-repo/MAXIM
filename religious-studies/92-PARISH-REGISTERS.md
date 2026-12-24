@@ -9,6 +9,13 @@ status: in-review
 source_custody: partial
 current_path: religious-studies/92-PARISH-REGISTERS.md
 canonical_path: religious-studies/92-PARISH-REGISTERS.md
+backsource_ids: [proof-backfill:religious-studies:92-parish-registers, git-history:religious-studies:92-parish-registers]
+concepts: [parish, registers]
+root_concepts: [parish, registers]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
 ---
 # 92 — Parish Registers and Pastoral Administration
 
@@ -29,3 +36,11 @@ See also [Nonconformist Registers in England and Wales](139-NONCONFORMIST-REGIST
 ## Related parish life and ministry
 
 - [Christian congregational membership rolls](CHRISTIAN-CONGREGATIONAL-MEMBERSHIP-ROLLS.md)
+
+## Families in surviving records
+
+- [Two baptisms for children named Samuel White](../social-history/TWO-BAPTISMS-FOR-CHILDREN-NAMED-SAMUEL-WHITE.md) · How can a marriage date test a proposed link between two baptism registers?
+- [A boundary change in a family search](../social-history/A-BOUNDARY-CHANGE-IN-A-FAMILY-SEARCH.md) · How can a household appear in two counties without anyone moving?
+- [The second surname on a Spanish marriage record](../social-history/THE-SECOND-SURNAME-ON-A-SPANISH-MARRIAGE-RECORD.md) · What can the order of names suggest about a family line, and what needs a separate record?
+- [A witness in the margin of a family tree](../social-history/A-WITNESS-IN-THE-MARGIN-OF-A-FAMILY-TREE.md) · When can a witness’s name on a marriage record point to a possible sister?
+- [An age that changes between two censuses](../social-history/AN-AGE-THAT-CHANGES-BETWEEN-TWO-CENSUSES.md) · How can a researcher compare possible birth years without inventing a precise birthday?

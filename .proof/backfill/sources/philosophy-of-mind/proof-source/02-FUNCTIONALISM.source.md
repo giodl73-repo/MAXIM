@@ -384,3 +384,5 @@ The Systems Reply is a serious response, and many philosophers find it compellin
 
 **"If functionalism is true and LLMs have the right functional organization, they have minds — but we'd know."**
 We would not necessarily know. The hard problem means that even a fully conscious system cannot demonstrate its consciousness to outside observers by any behavioral test. Functional states can be present without any observable difference from a zombie system. Consciousness, if it requires something beyond function, is in principle unverifiable from the outside.
+
+See also [Ned Block’s Chinese nation thought experiment](BLOCKS-CHINESE-NATION-THOUGHT-EXPERIMENT.md).

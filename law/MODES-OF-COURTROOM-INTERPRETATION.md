@@ -13,3 +13,7 @@ Sight translation involves reading a written text in one language and conveying 
 ## See also
 
 - [11 — Court Interpreters and Procedural Access](11-COURT-INTERPRETERS-PROCEDURAL-ACCESS.md)
+
+## Buildings for shared services
+
+- [Separate approaches to the courtroom](../architecture/SEPARATE-APPROACHES-TO-THE-COURTROOM.md) · Which routes on a courthouse plan keep participants apart until a hearing begins?

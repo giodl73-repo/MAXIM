@@ -493,3 +493,7 @@ is genuine and influential (it directly feeds Fauvism and Expressionism). His
 treatment of Polynesian subjects as fantasy objects of Western desire is a documented
 harm. These are not mutually exclusive — the formal innovation was enabled in part
 by the colonial relationship that allowed him to operate there.
+
+## Objects and places in paint
+
+- [A harbor at several hours in Monet’s paintings](A-HARBOR-AT-SEVERAL-HOURS-IN-MONETS-PAINTINGS.md) · Which details let a viewer recognize the same anchorage after the light changes?

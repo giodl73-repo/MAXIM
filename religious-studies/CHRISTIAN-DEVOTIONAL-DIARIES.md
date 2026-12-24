@@ -9,3 +9,7 @@ A daily narrative can dwell on an episode, such as a conversation that prompted 
 ## See also
 
 - [Christianity](09-CHRISTIANITY.md)
+
+## Private Christian reading
+
+- [A week with John Keble’s Christian Year](A-WEEK-WITH-JOHN-KEBLES-CHRISTIAN-YEAR.md) · How could a book of poems bring a church calendar into a household?

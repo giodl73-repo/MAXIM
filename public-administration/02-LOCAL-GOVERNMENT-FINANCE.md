@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: public-administration/02-LOCAL-GOVERNMENT-FINANCE.md
 canonical_path: public-administration/02-LOCAL-GOVERNMENT-FINANCE.md
-backsource_ids: [proof-backfill:public-administration:02-local-government-finance]
+backsource_ids: [proof-backfill:public-administration:02-local-government-finance, git-history:public-administration:02-local-government-finance]
 concepts: [local, government, finance]
 root_concepts: [local, government]
 index_roles: [guide, root-concept]

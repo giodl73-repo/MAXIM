@@ -69,7 +69,7 @@ Navigation answers four questions:
 
 ```
   ┌──────────────────────────────────────────────────────┐
-  │  1. WHERE AM I?       → Position (latitude, longitude)│
+  │  1. WHERE AM I?       → Position (lat. and long.)    │
   │  2. WHICH WAY?        → Heading (compass bearing)    │
   │  3. HOW FAR?          → Distance traveled            │
   │  4. WHERE IS THE GOAL?→ Chart (map of destinations)  │
@@ -515,13 +515,13 @@ HULL CONSTRUCTION: TWO TRADITIONS
   ┌──────────────────┐     ┌──────────────────┐
   │  SHELL-FIRST     │     │  FRAME-FIRST     │
   │                  │     │                  │
-  │   ╭────────╮     │     │      │ │ │       │
-  │  ╭┤ planks ├╮    │     │   ┌──┤ ├─┤──┐    │
-  │  │╰────────╯│    │     │   │  │ │ │  │    │
-  │  │  (hull   │    │     │   │ frames  │    │
-  │  │  shape   │    │     │   │  (ribs) │    │
+  │  ╭──────────╮    │     │   ┌─────────┐    │
+  │  │  planks  │    │     │   │ frames  │    │
+  │  │ ──────── │    │     │   │  (ribs) │    │
+  │  │  (hull   │    │     │   │  │ │ │  │    │
+  │  │  shape   │    │     │   │  │ │ │  │    │
   │  │  first)  │    │     │   │  (then  │    │
-  │  │          │    │     │   │ planked) │   │
+  │  │          │    │     │   │ planked)│    │
   │  ╰──────────╯    │     │   └─────────┘    │
   │  frames added    │     │  planks nailed   │
   │  inside later    │     │  to frames       │
@@ -785,13 +785,13 @@ HULL SHAPE: BEAM-TO-LENGTH RATIO AND SPEED
   CROSS-SECTION COMPARISON:
 
    Carrack (beamy)      Galleon          Clipper (sharp)
-    ╭────────────╮      ╭──────────╮      ╭──────╮
-   ╱              ╲    ╱            ╲    ╱        ╲
-  │                │  │              │  │        │
-  │    wide beam   │  │   moderate   │  │  narrow  │
-  │                │  │              │  │        │
-   ╲              ╱    ╲            ╱    ╲        ╱
-    ╰────────────╯      ╰──────────╯      ╰──────╯
+    ──────────────       ──────────       ──────
+   ╱              ╲     ╱          ╲     ╱      ╲
+  │                │   │            │   │        │
+  │   wide beam    │   │  moderate  │   │ narrow │
+  │                │   │            │   │        │
+   ╲              ╱     ╲          ╱     ╲      ╱
+    ──────────────       ──────────       ──────
     ← 8–12 m →          ← 7–10 m →        ← 5–7 m →
 ```
 
@@ -1170,3 +1170,7 @@ The cure (citrus fruit) was documented in 1601 (James Lancaster), described in s
 
 **"Knots and nautical miles are arbitrary."**
 A nautical mile = 1 arcminute of latitude (by definition). This links distance directly to the coordinate system: 60 nautical miles = 1 degree of latitude. A knot = 1 nautical mile per hour. The chip log's knot spacing was calculated to make this conversion automatic. The system is not arbitrary — it is the natural unit system for spherical navigation.
+
+## Standards people can share
+
+- [The international nautical mile](../history-of-science/THE-INTERNATIONAL-NAUTICAL-MILE.md) · Why did seafarers need an agreed length for a mile if charts already showed minutes of latitude?

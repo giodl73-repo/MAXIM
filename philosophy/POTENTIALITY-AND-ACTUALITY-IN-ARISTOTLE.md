@@ -13,3 +13,7 @@ Aristotle gives actuality priority in several senses. One is priority in account
 ## See also
 
 - [17 — Aristotle on Form and Substance](17-ARISTOTLE-FORM-SUBSTANCE.md)
+
+## Life after Socrates
+
+- [The Megarians and an unused capacity](THE-MEGARIANS-AND-AN-UNUSED-CAPACITY.md) · What difficulty arises if a builder can build only while already building?

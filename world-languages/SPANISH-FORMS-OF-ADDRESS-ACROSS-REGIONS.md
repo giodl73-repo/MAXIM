@@ -14,3 +14,9 @@ A form can convey closeness, distance, courtesy, or an established local habit. 
 
 - [Spanish language reference](02-SPANISH.md)
 - [Spanish seseo and distinción](SPANISH-SESEO-AND-DISTINCI-N.md)
+
+## Spanish in daily use
+
+- [The sound of final s around the Caribbean](THE-SOUND-OF-FINAL-S-AROUND-THE-CARIBBEAN.md) · When does a listener hear a breath where the written word ends in s?
+- [Two words for a city bus](TWO-WORDS-FOR-A-CITY-BUS.md) · Where and in what settings would a passenger ask for a guagua or a colectivo?
+- [Past tenses on the page and in three Spanish-speaking cities](PAST-TENSES-ON-THE-PAGE-AND-IN-THREE-SPANISH-SPEAKING-CITIES.md) · How closely do translations match the past tenses local readers choose?

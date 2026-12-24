@@ -9,3 +9,7 @@ Imagine a 100-seat chamber where two parties with 32 and 14 seats form a ministr
 ## See also
 
 - [Minority Governments and Confidence Agreements](13-MINORITY-GOVERNMENTS-CONFIDENCE-SUPPLY.md)
+
+## Who forms a government
+
+- [A government replaced in a single vote](A-GOVERNMENT-REPLACED-IN-A-SINGLE-VOTE.md) · Why does a constructive vote of no confidence require agreement on a successor?

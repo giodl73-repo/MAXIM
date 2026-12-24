@@ -9,7 +9,7 @@ status: "in-review"
 source_custody: "partial"
 current_path: "public-administration/00-OVERVIEW.md"
 canonical_path: "public-administration/00-OVERVIEW.md"
-backsource_ids: [proof-backfill:public-administration:00-overview]
+backsource_ids: [proof-backfill:public-administration:00-overview, git-history:public-administration:00-overview]
 concepts: ["public-budgeting", "procurement", "performance-audit"]
 root_concepts: ["public-budgeting", "procurement", "performance-audit"]
 index_roles: [guide, root-concept]

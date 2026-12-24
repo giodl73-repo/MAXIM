@@ -18,7 +18,7 @@ status: in-review
 source_custody: partial
 current_path: public-administration/01-PUBLIC-PROCUREMENT.md
 canonical_path: public-administration/01-PUBLIC-PROCUREMENT.md
-backsource_ids: [proof-backfill:public-administration:01-public-procurement]
+backsource_ids: [proof-backfill:public-administration:01-public-procurement, git-history:public-administration:01-public-procurement]
 concepts: [public, procurement]
 root_concepts: [public, procurement]
 index_roles: [guide, root-concept]
@@ -69,3 +69,7 @@ After award, the city considers adding a fourth box. The contract owner checks w
 See also [Local Government Finance](02-LOCAL-GOVERNMENT-FINANCE.md).
 
 See also [Public Records and Administrative Transparency](03-PUBLIC-RECORDS-TRANSPARENCY.md).
+
+## Related administrative procedures and measures
+
+- [Public procurement needs assessments](PUBLIC-PROCUREMENT-NEEDS-ASSESSMENTS.md)

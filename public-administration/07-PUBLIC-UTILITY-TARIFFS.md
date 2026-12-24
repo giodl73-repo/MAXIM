@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: public-administration/07-PUBLIC-UTILITY-TARIFFS.md
 canonical_path: public-administration/07-PUBLIC-UTILITY-TARIFFS.md
-backsource_ids: [proof-backfill:public-administration:07-public-utility-tariffs]
+backsource_ids: [proof-backfill:public-administration:07-public-utility-tariffs, git-history:public-administration:07-public-utility-tariffs]
 concepts: [public, utility, tariffs]
 root_concepts: [public, utility]
 index_roles: [guide, root-concept]

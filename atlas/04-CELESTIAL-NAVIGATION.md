@@ -1,3 +1,22 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:atlas:celestial-navigation
+kind: guide
+module: atlas
+section: atlas
+title: 04 - Celestial Navigation Chart
+status: source-custody
+source_custody: partial
+current_path: atlas/04-CELESTIAL-NAVIGATION.md
+canonical_path: atlas/04-CELESTIAL-NAVIGATION.md
+backsource_ids: [proof-backfill:atlas:04-celestial-navigation, git-history:atlas:04-celestial-navigation]
+concepts: [celestial, navigation]
+root_concepts: [celestial, navigation]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
+---
 # 04 — Celestial Navigation Chart
 
 *3♠ The Voyager — stars that guide the traveler home.*
@@ -488,7 +507,7 @@ WHAT'S VISIBLE WHEN — NORTHERN HEMISPHERE
   SUMMER (Jun-Aug):
   ┌────────────────────────────────────────┐
   │  SUMMER TRIANGLE dominates overhead:   │
-  │    Vega (Lyra) + Deneb (Cygnus)       │
+  │    Vega (Lyra) + Deneb (Cygnus)        │
   │    + Altair (Aquila)                   │
   │  Scorpius + Antares low in south       │
   │  Milky Way visible in dark skies       │
@@ -500,7 +519,7 @@ WHAT'S VISIBLE WHEN — NORTHERN HEMISPHERE
   │  Summer Triangle sinking in west       │
   │  Cassiopeia (W-shape) high in north    │
   │  Fomalhaut lonely in south             │
-  │  Andromeda Galaxy visible (fuzzy patch)│
+  │  Andromeda Galaxy as a fuzzy patch     │
   │  Orion rising in east (winter coming)  │
   └────────────────────────────────────────┘
 ```
@@ -566,3 +585,11 @@ This connects Map 01 (Earth's rotation drives the 15-degrees-per-hour relationsh
 - [Magnetic declination](../cartography/02-PORTOLAN-CHARTS.md#the-magnetic-declination-problem)
 - [Exploration routes](../explorers/02-AGE-OF-EXPLORATION.md)
 - **Cartography** → [cartography/](../cartography/00-OVERVIEW.md)
+
+## A ship under the stars
+
+- [One star and a circle of possible positions](../astronomy/ONE-STAR-AND-A-CIRCLE-OF-POSSIBLE-POSITIONS.md) · How can a star at 60° above the horizon put a ship anywhere on a circle, and why does the chart show a line?
+- [From the Sun’s rim to its center](../astronomy/FROM-THE-SUNS-RIM-TO-ITS-CENTER.md) · Why do the angle in a sextant log and the corrected altitude of the Sun differ?
+- [The altitude intercept on a plotting sheet](../astronomy/THE-ALTITUDE-INTERCEPT-ON-A-PLOTTING-SHEET.md) · If a star appears two arcminutes higher than predicted, which side of the assumed position fits?
+- [Two sights and two possible crossings](../astronomy/TWO-SIGHTS-AND-TWO-POSSIBLE-CROSSINGS.md) · How can two perfect observations still leave two places on the globe to choose between?
+- [Reading a predicted sky at sea](../astronomy/READING-A-PREDICTED-SKY-AT-SEA.md) · Why can the same star switch from blue to black in the observatory’s table when the assumed time changes?

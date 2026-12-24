@@ -17,3 +17,7 @@ Kant treats the judgment that seven plus five equals twelve as an example. In hi
 - [Kant on appearances and things in themselves](KANT-ON-APPEARANCES-AND-THINGS-IN-THEMSELVES.md)
 - [Schemata in Kant’s account of causation](SCHEMATA-IN-KANTS-ACCOUNT-OF-CAUSATION.md)
 - [Shared validity in Kant’s judgments of taste](SHARED-VALIDITY-IN-KANTS-JUDGMENTS-OF-TASTE.md)
+
+## German philosophy in public
+
+- [Kant and the public use of reason](KANT-AND-THE-PUBLIC-USE-OF-REASON.md) · Why can the person carrying out an office have less freedom to argue than the same person writing for readers?

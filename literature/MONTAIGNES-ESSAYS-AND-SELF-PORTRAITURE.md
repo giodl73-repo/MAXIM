@@ -15,3 +15,7 @@ The Bordeaux Copy preserves revisions to a printed text. Reading those revisions
 ## French essays and public argument
 
 - [The visitors’ questions in Montaigne’s Of Cannibals](THE-VISITORS-QUESTIONS-IN-MONTAIGNES-OF-CANNIBALS.md)
+
+## Philosophy in France
+
+- [Montaigne and the force of custom](../philosophy/MONTAIGNE-AND-THE-FORCE-OF-CUSTOM.md) · Why does a familiar practice look natural to the people who learned it?

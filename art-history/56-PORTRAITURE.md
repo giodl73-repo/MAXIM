@@ -1,3 +1,22 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:art-history:portraiture
+kind: guide
+module: art-history
+section: art-history
+title: Portraiture
+status: source-custody
+source_custody: partial
+current_path: art-history/56-PORTRAITURE.md
+canonical_path: art-history/56-PORTRAITURE.md
+backsource_ids: [proof-backfill:art-history:56-portraiture, git-history:art-history:56-portraiture]
+concepts: [portraiture]
+root_concepts: [portraiture]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
+---
 # Portraiture
 
 Portraiture depicts an individual while shaping how that person is seen. A sitter's face can suggest a likeness, and pose, clothing, objects, and format can present a role or public identity. In Renaissance and Baroque Europe, artists used recurring formats such as the half-length or standing portrait and varied them to suit different sitters and settings. [@r42MetPortraitEssay]
@@ -18,3 +37,12 @@ Velázquez's standing portrait of Philip IV shows the king in black court dress 
 ## Related works and painting traditions
 
 - [Dutch civic group portraiture](DUTCH-CIVIC-GROUP-PORTRAITURE.md)
+
+## Clay as a visual art
+
+- [A portrait on a Moche vessel](../ceramics/A-PORTRAIT-ON-A-MOCHE-VESSEL.md) · How does a modeled face change when a viewer turns the pot to the side?
+
+## A sitter meets the viewer
+
+- [The turned shoulder in a self-portrait by Rembrandt](THE-TURNED-SHOULDER-IN-A-SELF-PORTRAIT-BY-REMBRANDT.md) · How can a small turn of the body make a posed figure seem to have just noticed us?
+- [The changing scale of a court portrait](THE-CHANGING-SCALE-OF-A-COURT-PORTRAIT.md) · How does a full-length figure communicate rank differently from a miniature meant to be held?

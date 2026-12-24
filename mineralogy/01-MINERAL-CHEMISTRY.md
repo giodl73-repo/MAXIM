@@ -291,3 +291,7 @@ The size/charge matching logic is the same physics underlying semiconductor dopi
 **Variable formula minerals**: Many minerals have formulas with parentheses indicating solid solution. The IMA species definition allows a certain compositional range. A mineral name like "actinolite" implies a composition range, not a single compound.
 
 **Al in silicates**: Al³⁺ is unusual — it can substitute for Si⁴⁺ in tetrahedral sites (AlSi substitution), requiring charge compensation elsewhere. This creates the entire aluminum silicate/aluminosilicate family (feldspars, micas, zeolites, clays). Al can also occupy octahedral sites when not replacing Si.
+
+## Common inorganic materials
+
+- [Water in a gypsum crystal](../chemistry/WATER-IN-A-GYPSUM-CRYSTAL.md) · What does a dot in the mineral’s chemical formula tell us that a damp surface cannot?

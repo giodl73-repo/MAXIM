@@ -346,3 +346,8 @@ Beyond common calcite speleothems:
 **Phosphorus cycle is not like carbon cycle**: Carbon cycles between atmosphere, ocean, and biomass relatively quickly. Phosphorus released from rocks enters the ocean and largely settles into sediment — it returns to the atmosphere/biosphere only through tectonic uplift and weathering. There's no atmospheric phosphorus gas phase. This is why phosphate rock is a genuinely non-renewable fertilizer resource.
 
 **Monazite is radioactive**: Thorium content in monazite is substantial (~5–10% ThO₂). Beach sands concentrated in monazite (e.g., Kerala coast, India) are measurably radioactive. Handling regulations apply to monazite ore concentrates. This doesn't make the rock dangerous — the Th is embedded in the crystal lattice and insoluble — but dust and processing require precautions.
+
+## Common inorganic materials
+
+- [The two common minerals in a shell](../chemistry/THE-TWO-COMMON-MINERALS-IN-A-SHELL.md) · Why can calcite and aragonite share a chemical formula yet behave differently under pressure?
+- [The color of a copper mineral](../chemistry/THE-COLOR-OF-A-COPPER-MINERAL.md) · How can the atoms surrounding copper change the light a mineral absorbs?

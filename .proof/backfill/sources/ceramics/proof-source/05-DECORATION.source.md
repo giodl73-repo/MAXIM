@@ -429,3 +429,7 @@ Western raku (Soldner's adaptation): post-firing reduction; dramatic carbon effe
 | Whether a carbon-reduction traditional look is intended | Burnished coil build plus carbon reduction | Cultural form should not be reduced to surface style alone. |
 | Whether photo-quality tile graphics are required | Digital ceramic inkjet | Resolution depends on pigment chemistry, glaze layer, and firing schedule. |
 | Whether narrative vessel scenes are the goal | Istoriato majolica technique | Narrative clarity depends on glaze timing, pigment control, and vessel geometry. |
+
+## Clay as a visual art
+
+- [Combed and marbled lines on slipware](COMBED-AND-MARBLED-LINES-ON-SLIPWARE.md) · Which changes in a drawn line suggest that the pot turned while the maker decorated it?

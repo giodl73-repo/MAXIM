@@ -1,3 +1,22 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:linguistics:lexical-borrowing
+kind: guide
+module: linguistics
+section: linguistics
+title: Lexical borrowing
+status: source-custody
+source_custody: partial
+current_path: linguistics/49-LEXICAL-BORROWING.md
+canonical_path: linguistics/49-LEXICAL-BORROWING.md
+backsource_ids: [proof-backfill:linguistics:49-lexical-borrowing, git-history:linguistics:49-lexical-borrowing]
+concepts: [lexical, borrowing]
+root_concepts: [lexical, borrowing]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
+---
 # Lexical borrowing
 
 **Lexical borrowing** occurs when contact with another language contributes a word, a model for forming a word, or a new sense for a word that already exists. The World Loanword Database records proposed sources and degrees of certainty, because the pathway can be better documented for some words than for others. [@wold-loanwords-wave2]
@@ -14,3 +33,10 @@ A resemblance can result from a shared ancestor or coincide by chance. Evidence 
 
 - [14 — Loanword Adaptation and Sound Systems](14-LOANWORD-SOUND-ADAPTATION.md)
 - [Semantic change](43-SEMANTIC-CHANGE.md)
+
+## Following a word backward
+
+- [The family resemblance between shirt and skirt](THE-FAMILY-RESEMBLANCE-BETWEEN-SHIRT-AND-SKIRT.md) · How did the related words skirt and shirt end up as distinct English nouns?
+- [A loan translated piece by piece](A-LOAN-TRANSLATED-PIECE-BY-PIECE.md) · How can two languages share a word’s structure without sharing its sound?
+- [The return journey of a borrowed word](THE-RETURN-JOURNEY-OF-A-BORROWED-WORD.md) · What path connects English riding coat to French redingote and its later English use?
+- [Tracing tea along different trade routes](TRACING-TEA-ALONG-DIFFERENT-TRADE-ROUTES.md) · What can the forms cha and tea tell us about borrowing, and where does the route story break down?

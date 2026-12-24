@@ -14,3 +14,9 @@ Research in basic emotion theory has identified patterns in how people interpret
 
 - [Social psychology](01-SOCIAL-PSYCHOLOGY.md)
 - [Persuasion and influence](05-PERSUASION-INFLUENCE.md)
+
+## Feeling, movement and perception
+
+- [Does a pleasant scene draw us forward?](DOES-A-PLEASANT-SCENE-DRAW-US-FORWARD.md) · What would distinguish a tendency to approach from a simple shift of weight?
+- [Feeling a heartbeat after a climb](FEELING-A-HEARTBEAT-AFTER-A-CLIMB.md) · What evidence would separate awareness of bodily arousal from a label such as excitement?
+- [The startle response during a frightening scene](THE-STARTLE-RESPONSE-DURING-A-FRIGHTENING-SCENE.md) · How does a blink help researchers compare a reported feeling with a visible response?

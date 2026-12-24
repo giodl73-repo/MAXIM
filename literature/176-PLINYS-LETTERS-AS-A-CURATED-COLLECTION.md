@@ -1,3 +1,22 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:literature:plinys-letters-as-a-curated-collection
+kind: guide
+module: literature
+section: literature
+title: Pliny's Letters as a Curated Collection
+status: source-custody
+source_custody: partial
+current_path: literature/176-PLINYS-LETTERS-AS-A-CURATED-COLLECTION.md
+canonical_path: literature/176-PLINYS-LETTERS-AS-A-CURATED-COLLECTION.md
+backsource_ids: [proof-backfill:literature:176-plinys-letters-as-a-curated-collection, git-history:literature:176-plinys-letters-as-a-curated-collection]
+concepts: [plinys, letters, as, a, curated]
+root_concepts: [plinys, letters]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
+---
 # Pliny's Letters as a Curated Collection
 
 Pliny the Younger opens his published collection of letters by addressing Septicius Clarus, who had urged him to select and publish them. In letter 1.1 Pliny says he has not arranged the letters in order of composition. The opening tells readers to expect a collection assembled from individual exchanges, each still marked by its own occasion and addressee. [@r40PlinyFirth1, letter 1.1]
@@ -16,3 +35,7 @@ The pair shows how a letter can answer one person's request and take on another 
 
 - [Tacitus's Annals](TACITUSS-ANNALS.md)
 - [Roman literary biography and Suetonius](ROMAN-LITERARY-BIOGRAPHY-AND-SUETONIUS.md)
+
+## Persuasion in Latin prose
+
+- [Thanking an emperor in Pliny’s Panegyric](THANKING-AN-EMPEROR-IN-PLINYS-PANEGYRIC.md) · How does praise of one ruler become an indirect criticism of another?

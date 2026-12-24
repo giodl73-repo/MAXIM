@@ -9,6 +9,13 @@ status: in-review
 source_custody: partial
 current_path: library-information-science/13-RARE-BOOK-PROVENANCE-OWNERSHIP-MARKS.md
 canonical_path: library-information-science/13-RARE-BOOK-PROVENANCE-OWNERSHIP-MARKS.md
+backsource_ids: [proof-backfill:library-information-science:13-rare-book-provenance-ownership-marks, git-history:library-information-science:13-rare-book-provenance-ownership-marks]
+concepts: [rare, book, provenance, ownership, marks]
+root_concepts: [rare, book]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
 ---
 # 13 — Rare Book Provenance and Ownership Marks
 
@@ -38,3 +45,7 @@ Record the position of the mark, such as the pastedown or a particular leaf. If 
 See also [authority files for personal names](12-AUTHORITY-FILES-PERSONAL-NAMES.md).
 
 See also [Watermarks in Early Printed Books](WATERMARKS-IN-EARLY-PRINTED-BOOKS.md).
+
+## A book changes hands
+
+- [The public life of a circulating-library novel](../printing-publishing/THE-PUBLIC-LIFE-OF-A-CIRCULATING-LIBRARY-NOVEL.md) · Can a loan record tell us who wrote in the margin of a shared novel?

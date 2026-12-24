@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: .proof/backfill/sources/public-administration/01-public-procurement.source-record.md
 canonical_path: .proof/backfill/sources/public-administration/01-public-procurement.source-record.md
-backsource_ids: []
+backsource_ids: [git-history:public-administration:01-public-procurement]
 concepts: [public, procurement]
 root_concepts: [public, procurement]
 index_roles: [source-map]
@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `2` markdown tables, `1` visual/block candidates |
-| Git provenance | pending |
+| Git provenance | `7b802fd78`, `3d2e6eff1`, `316cb84fe` |
 
 ## Custody note
 

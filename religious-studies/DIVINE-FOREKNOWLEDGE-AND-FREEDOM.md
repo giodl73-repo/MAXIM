@@ -11,3 +11,7 @@ An approach associated with Ockham keeps the temporal description but questions 
 ## See also
 
 - [Philosophy of Religion](05-PHILOSOPHY-RELIGION.md)
+
+## Medieval arguments in context
+
+- [Boethius and a choice known in advance](../philosophy/BOETHIUS-AND-A-CHOICE-KNOWN-IN-ADVANCE.md) · Why does the difference between foreseeing an event and causing it matter to a prisoner’s freedom?

@@ -9,6 +9,13 @@ status: in-review
 source_custody: partial
 current_path: philosophy/44-DEFEASIBLE-REASONING.md
 canonical_path: philosophy/44-DEFEASIBLE-REASONING.md
+backsource_ids: [proof-backfill:philosophy:44-defeasible-reasoning, git-history:philosophy:44-defeasible-reasoning]
+concepts: [defeasible, reasoning]
+root_concepts: [defeasible, reasoning]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
 ---
 # 44 — Defeasible Reasoning and Exceptions
 
@@ -32,3 +39,7 @@ See also [logic](01-LOGIC.md) and [induction and underdetermination](29-INDUCTIO
 See also [Free Logic and Empty Names](50-FREE-LOGIC-EMPTY-NAMES.md).
 
 See also [Relevant Logic and Implication](57-RELEVANT-LOGIC-IMPLICATION.md).
+
+## What makes an analogy work
+
+- [The case that tests a precedent](../logic/THE-CASE-THAT-TESTS-A-PRECEDENT.md) · How can changing one fact weaken an argument that two fictional cases deserve the same result?

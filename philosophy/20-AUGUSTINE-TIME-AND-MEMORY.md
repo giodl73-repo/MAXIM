@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: philosophy/20-AUGUSTINE-TIME-AND-MEMORY.md
 canonical_path: philosophy/20-AUGUSTINE-TIME-AND-MEMORY.md
-backsource_ids: [proof-backfill:philosophy:20-augustine-time-and-memory]
+backsource_ids: [proof-backfill:philosophy:20-augustine-time-and-memory, git-history:philosophy:20-augustine-time-and-memory]
 concepts: [augustine, time, and, memory]
 root_concepts: [augustine, time]
 index_roles: [guide, root-concept]
@@ -50,3 +50,7 @@ See also [philosophy of mind](../philosophy-of-mind/00-OVERVIEW.md).
 - Identify the past event and its present trace in memory.
 - Follow the same recitation as the balance between expectation and memory changes.
 - Distinguish the argument about measurement from the account of divine eternity.
+
+## Time and experience
+
+- [Bergson’s melody and measured time](BERGSONS-MELODY-AND-MEASURED-TIME.md) · What is lost if a tune becomes a row of instants on a clock face?

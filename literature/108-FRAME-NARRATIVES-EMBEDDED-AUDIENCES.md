@@ -9,6 +9,13 @@ status: in-review
 source_custody: partial
 current_path: literature/108-FRAME-NARRATIVES-EMBEDDED-AUDIENCES.md
 canonical_path: literature/108-FRAME-NARRATIVES-EMBEDDED-AUDIENCES.md
+backsource_ids: [proof-backfill:literature:108-frame-narratives-embedded-audiences, git-history:literature:108-frame-narratives-embedded-audiences]
+concepts: [frame, narratives, embedded, audiences]
+root_concepts: [frame, narratives]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
 ---
 # 108 — Frame Narratives and Embedded Audiences
 
@@ -29,3 +36,7 @@ See also [Tales as Replies in Chaucer](156-TALES-AS-REPLIES-IN-CHAUCER.md).
 See also [Three Voices in The Way to Rainy Mountain](THREE-VOICES-IN-THE-WAY-TO-RAINY-MOUNTAIN.md).
 
 See also [Interruption in Jacques le fataliste](INTERRUPTION-IN-JACQUES-LE-FATALISTE.md).
+
+## Stories from the Nile Valley
+
+- [A sailor before the serpent king](A-SAILOR-BEFORE-THE-SERPENT-KING.md) · How does the story inside The Shipwrecked Sailor prepare the listener for an uncertain return?

@@ -1,3 +1,22 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:historiography:city-directories-evidence
+kind: guide
+module: historiography
+section: historiography
+title: City Directories as Historical Evidence
+status: source-custody
+source_custody: partial
+current_path: historiography/11-CITY-DIRECTORIES-EVIDENCE.md
+canonical_path: historiography/11-CITY-DIRECTORIES-EVIDENCE.md
+backsource_ids: [proof-backfill:historiography:11-city-directories-evidence, git-history:historiography:11-city-directories-evidence]
+concepts: [city, directories, evidence]
+root_concepts: [city, directories]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
+---
 # City Directories as Historical Evidence
 
 A city directory can connect a name with an address, occupation or business at the time its information was gathered. Successive editions make it possible to follow a shop, resident or building across years for which other sources may be sparse. The Library of Congress guide documents how to find historical directories and understand their range. [@r35LOCCityDir]
@@ -11,3 +30,7 @@ Directories are shaped by who was listed and what the publisher considered usefu
 ## See also
 
 - [historiography](00-OVERVIEW.md)
+
+## Public life in France
+
+- [Tracing an address through the rebuilding of Paris](../historical-geography/TRACING-AN-ADDRESS-THROUGH-THE-REBUILDING-OF-PARIS.md) · How far can the records of a Paris street clearance take us toward tracing a displaced household?

@@ -1,3 +1,22 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:art-history:arts-and-crafts-design
+kind: guide
+module: art-history
+section: art-history
+title: Arts and Crafts design
+status: source-custody
+source_custody: partial
+current_path: art-history/61-ARTS-AND-CRAFTS-DESIGN.md
+canonical_path: art-history/61-ARTS-AND-CRAFTS-DESIGN.md
+backsource_ids: [proof-backfill:art-history:61-arts-and-crafts-design, git-history:art-history:61-arts-and-crafts-design]
+concepts: [arts, and, crafts, design]
+root_concepts: [arts, and]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
+---
 # Arts and Crafts design
 
 The **Arts and Crafts movement** linked design to the conditions under which objects were made. Its British advocates argued that everyday things could give pleasure through their materials and workmanship, and that makers should have a meaningful role in production. Firms working under that banner still had to decide how to divide labor, repeat a design, and sell the result. [@vam-arts-crafts-wave2]
@@ -11,3 +30,7 @@ The Sussex chair sold by Morris & Co. adapts a vernacular chair form with a turn
 ## See also
 
 - [Art History — Overview: Art as Evidence of Mind and Society](00-OVERVIEW.md)
+
+## Design in everyday things
+
+- [A repeat in a block-printed wallpaper](../industrial-design/A-REPEAT-IN-A-BLOCK-PRINTED-WALLPAPER.md) · Where did the designer hide the join that lets a branch continue across the wall?

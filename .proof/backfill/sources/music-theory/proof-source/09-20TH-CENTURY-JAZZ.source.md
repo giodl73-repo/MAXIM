@@ -471,3 +471,5 @@ JAZZ VOICING PRINCIPLES:
 **Tritone substitution and enharmonics:** D♭7 is the tritone sub for G7 because the tritone from G is D♭ (6 semitones). The key is that D♭7 and G7 share the same tritone interval (F–B = F–C♭ enharmonically). In performance, many jazz players "play outside" before resolving — the triSub is the most common "outside" move.
 
 **"Giant Steps" tempo:** The harmonic rhythm of Giant Steps is very fast (one chord per beat at quarter = 286 BPM). The challenge for improvisers isn't just learning the scales — it's navigating three different keys in the time of one normal ii-V-I. Coltrane practiced this by playing arpeggios through the changes at various speeds — a technical approach, not just theoretical knowledge.
+
+[Jazz Big Band Arrangement and Section Roles](18-JAZZ-BIG-BAND-ARRANGEMENT-SECTION-ROLES.md) follows individual solos and ensemble riffs in a Count Basie recording.

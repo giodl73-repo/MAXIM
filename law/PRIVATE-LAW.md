@@ -14,3 +14,8 @@ Public institutions define and enforce private rights, and legislation can regul
 
 - [Law](00-OVERVIEW.md)
 - [Public law](PUBLIC-LAW.md)
+
+## Everyday objects in private law
+
+- [The watch left at a repair shop](THE-WATCH-LEFT-AT-A-REPAIR-SHOP.md) · How did a court describe the difference between having custody of an object and owning it?
+- [A right of way in a missing deed](A-RIGHT-OF-WAY-IN-A-MISSING-DEED.md) · How could a historical right of way survive a change in the owner of the land?

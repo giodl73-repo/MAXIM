@@ -15,3 +15,7 @@ Both passages also commend enjoyment amid ordinary activity. The advice follows 
 ## Related readings
 
 - [The narrative frame of Ecclesiastes](THE-NARRATIVE-FRAME-OF-ECCLESIASTES.md)
+
+## Human identity and mortality
+
+- [Qoheleth’s finite “portion” of life](QOHELETHS-FINITE-PORTION-OF-LIFE.md) · Why might a thinker regard a limited lifetime as a condition of a meaningful life?

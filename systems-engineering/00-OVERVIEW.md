@@ -238,3 +238,10 @@ the same detail level as requirements in Development.
 **Requirements vs design**: Requirements state WHAT the system must do (behavior, constraints, performance). Design states HOW it will do it (architecture, mechanisms, implementation). A requirement that specifies implementation is a design decision masquerading as a requirement — it prematurely constrains design space.
 
 **INCOSE vs ISO 15288**: INCOSE (International Council on Systems Engineering) publishes a handbook that is a best practices guide. ISO 15288 is a formal standard defining system lifecycle process categories. They align but serve different purposes — ISO 15288 is the "what" to certify against, INCOSE handbook is the "how."
+
+## Systems at different scales
+
+- [The stock of ships waiting offshore](THE-STOCK-OF-SHIPS-WAITING-OFFSHORE.md) · How can a queue grow on a day when the port unloads more cargo than usual?
+- [A delayed response in a water tank](A-DELAYED-RESPONSE-IN-A-WATER-TANK.md) · Why can a correction arrive too late and send a level past its target?
+- [Where a ferry system ends](WHERE-A-FERRY-SYSTEM-ENDS.md) · How does a measure of reliability change when the last bus home counts as part of the trip?
+- [Reinforcing feedback in a busy market](REINFORCING-FEEDBACK-IN-A-BUSY-MARKET.md) · What could make both traders and customers keep choosing the same meeting place?

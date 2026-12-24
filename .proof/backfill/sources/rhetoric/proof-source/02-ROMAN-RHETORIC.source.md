@@ -423,3 +423,9 @@ SIGNIFICANCE FOR MEDIEVAL RHETORIC:
 
 **Roman rhetoric was not just academic**
 Cicero was executed because his speeches worked. Political rhetoric in Rome was not a decorative art — it was a survival skill with life-or-death consequences. The power that Gorgias's Encomium of Helen attributed to logos was, in Rome, real and demonstrable.
+
+## Persuasion in Latin prose
+
+- [The opening questions of Cicero’s First Catilinarian](../literature/THE-OPENING-QUESTIONS-OF-CICEROS-FIRST-CATILINARIAN.md) · How can a speech addressed to one man ask a roomful of senators to take a side?
+- [The literary education of a defendant in Pro Archia](../literature/THE-LITERARY-EDUCATION-OF-A-DEFENDANT-IN-PRO-ARCHIA.md) · Why does Cicero spend part of a citizenship case praising the value of poetry?
+- [The Sicilians’ appeal in Cicero’s case against Verres](../literature/THE-SICILIANS-APPEAL-IN-CICEROS-CASE-AGAINST-VERRES.md) · How can a written speech make a distant provincial audience seem present in Rome?

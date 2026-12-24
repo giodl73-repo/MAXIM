@@ -2,18 +2,18 @@
   "schema_version": "1",
   "generated_by": "proof backfill",
   "summary": {
-    "files_scanned": 2,
-    "files_generated": 2,
-    "roundtrip_checked": 2,
-    "roundtrip_passed": 2,
+    "files_scanned": 3,
+    "files_generated": 3,
+    "roundtrip_checked": 3,
+    "roundtrip_passed": 3,
     "roundtrip_failed": 0,
-    "tables_extracted": 4,
+    "tables_extracted": 5,
     "structured_blocks_extracted": 2,
     "blocks": {
-      "total": 45,
-      "prose": 39,
-      "fenced": 2,
-      "markdown_tables": 4,
+      "total": 61,
+      "prose": 53,
+      "fenced": 3,
+      "markdown_tables": 5,
       "ascii_table_candidates": 2,
       "chart_like": 0,
       "diagram_like": 0,
@@ -142,6 +142,48 @@
           "rows": 3,
           "notes": [
             "fenced visual/source block"
+          ]
+        }
+      ],
+      "roundtrip": {
+        "passed": true,
+        "diff_summary": "identical"
+      },
+      "notes": [
+        "preserved literal markdown body"
+      ]
+    },
+    {
+      "original_path": "museum-studies\\02-SMALL-MUSEUM-GOVERNANCE-PUBLIC-TRUST.md",
+      "generated_path": ".proof\\backfill\\sources\\museum-studies\\proof-source\\02-SMALL-MUSEUM-GOVERNANCE-PUBLIC-TRUST.source.md",
+      "generated_status": "generated_candidate",
+      "safe_edit_path": "edit 02-SMALL-MUSEUM-GOVERNANCE-PUBLIC-TRUST.md or promote .proof/backfill/sources/museum-studies/proof-source/02-SMALL-MUSEUM-GOVERNANCE-PUBLIC-TRUST.source.md after review",
+      "repair_command": "proof backfill 02-SMALL-MUSEUM-GOVERNANCE-PUBLIC-TRUST.md --output-source .proof/backfill/sources/museum-studies/proof-source --literal-first --check-roundtrip",
+      "classification": "literal_markdown",
+      "confidence": "high",
+      "blocks": {
+        "total": 16,
+        "prose": 14,
+        "fenced": 1,
+        "markdown_tables": 1,
+        "ascii_table_candidates": 0,
+        "chart_like": 0,
+        "diagram_like": 0,
+        "ambiguous": 0
+      },
+      "evidence": [
+        "line 32: markdown table candidate"
+      ],
+      "extractions": [
+        {
+          "kind": "markdown_table",
+          "generated_path": ".proof\\backfill\\sources\\museum-studies\\proof-source\\02-SMALL-MUSEUM-GOVERNANCE-PUBLIC-TRUST.tables.json",
+          "confidence": "high",
+          "line": 32,
+          "columns": 2,
+          "rows": 4,
+          "notes": [
+            "extracted from markdown pipe table"
           ]
         }
       ],

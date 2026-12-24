@@ -382,3 +382,14 @@ CLIMATE MIGRATION — PROJECTIONS:
 **Immigration and wages — the economics is contested**: Borjas (Harvard) finds immigration suppresses wages for low-skill native workers, especially among competing groups (prior immigrants). Card (Berkeley, Nobel 2021) finds minimal wage effects using Mariel Boatlift natural experiment. Disagreement reflects methodological differences in comparison group construction. Most economists find aggregate GDP gains from immigration; distributional effects vary.
 
 **Brain drain is not a permanent loss**: Diaspora networks, return migration, remittances, and technology transfer partially offset the direct human capital loss. The net assessment depends on country size, skill intensity of emigration, diaspora engagement, and receiving country policies. Binary "drain" framing misses the complexity.
+
+
+## Further reading in MAXIM
+
+- [Migration Stocks and Flows in Official Statistics](12-MIGRATION-STOCKS-AND-FLOWS.md)
+
+- [Internal Migration and Usual Residence Rules](13-INTERNAL-MIGRATION-USUAL-RESIDENCE.md)
+
+- [Return Migration and Household Decisions](15-RETURN-MIGRATION-HOUSEHOLD-DECISIONS.md)
+
+See also [Temporary labor migration](TEMPORARY-LABOR-MIGRATION.md).

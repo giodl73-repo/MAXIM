@@ -631,3 +631,12 @@ postmodernism: a self-conscious late style.
 ## Related works and painting traditions
 
 - [Venetian color in Renaissance painting](VENETIAN-COLOR-IN-RENAISSANCE-PAINTING.md)
+
+## Religious scenes in paint
+
+- [A continuous story in Masaccio’s Tribute Money](A-CONTINUOUS-STORY-IN-MASACCIOS-TRIBUTE-MONEY.md) · How does a viewer follow one figure through three moments on the same wall?
+
+## A sitter meets the viewer
+
+- [Two friends in a Renaissance double portrait](TWO-FRIENDS-IN-A-RENAISSANCE-DOUBLE-PORTRAIT.md) · What can a shared book suggest about the relationship between two sitters that a costume cannot?
+- [A mirror in a painter’s self-portrait](A-MIRROR-IN-A-PAINTERS-SELF-PORTRAIT.md) · Which clues can suggest how an artist arranged a sitting without proving the exact location of the mirror?

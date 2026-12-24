@@ -1,3 +1,22 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:literature:competing-accounts-in-herodotus
+kind: guide
+module: literature
+section: literature
+title: Competing Accounts in Herodotus
+status: source-custody
+source_custody: partial
+current_path: literature/171-COMPETING-ACCOUNTS-IN-HERODOTUS.md
+canonical_path: literature/171-COMPETING-ACCOUNTS-IN-HERODOTUS.md
+backsource_ids: [proof-backfill:literature:171-competing-accounts-in-herodotus, git-history:literature:171-competing-accounts-in-herodotus]
+concepts: [competing, accounts, in, herodotus]
+root_concepts: [competing, accounts]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
+---
 # Competing Accounts in Herodotus
 
 Herodotus opens the *Histories* with competing accounts of how hostility between Greeks and peoples of Asia began. In the account he attributes to Persian informants, the seizure of Io belongs to a chain of abductions and reprisals. He then reports that the Phoenicians tell Io’s story differently. They say she left with them voluntarily. Attribution keeps the disagreement visible within the narrative. [@r40HerodotusGodley1, Book 1 chapters 1–5]
@@ -11,3 +30,11 @@ These opening chapters establish several voices with different responsibilities 
 ## See also
 
 - [Literature](00-OVERVIEW.md)
+
+## Memory and testimony in Rome
+
+- [Livy and the stories before Rome’s foundation](LIVY-AND-THE-STORIES-BEFORE-ROMES-FOUNDATION.md) · Why does a historian mark a limit to his certainty and then tell the story anyway?
+
+## History and observation in Greek prose
+
+- [Pausanias stops beside a ruined sanctuary](PAUSANIAS-STOPS-BESIDE-A-RUINED-SANCTUARY.md) · Why does a guide to a visible place sometimes spend more time on the absent object than on the surviving one?

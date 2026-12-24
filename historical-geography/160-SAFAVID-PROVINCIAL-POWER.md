@@ -1,3 +1,22 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:historical-geography:safavid-provincial-power
+kind: guide
+module: historical-geography
+section: historical-geography
+title: Safavid Iran and Provincial Power
+status: source-custody
+source_custody: partial
+current_path: historical-geography/160-SAFAVID-PROVINCIAL-POWER.md
+canonical_path: historical-geography/160-SAFAVID-PROVINCIAL-POWER.md
+backsource_ids: [proof-backfill:historical-geography:160-safavid-provincial-power, git-history:historical-geography:160-safavid-provincial-power]
+concepts: [safavid, provincial, power]
+root_concepts: [safavid, provincial]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
+---
 # Safavid Iran and Provincial Power
 
 The Safavid rulers of Iran governed provinces through officials whose duties included raising revenue, maintaining troops and representing royal authority. Early Safavid power relied on the Qizilbash confederates, whose leaders held important positions. The court later reshaped the balance among provincial rulers, royal officials and military groups. [@r35IranSafAdmin]
@@ -11,3 +30,8 @@ The arrangements varied by province and reign. An appointment, revenue account a
 ## See also
 
 - [Historical geography](00-OVERVIEW.md)
+
+## Iran in an age of change
+
+- [The royal marketplace of Safavid Isfahan](THE-ROYAL-MARKETPLACE-OF-SAFAVID-ISFAHAN.md) · How did a new square bring court ceremonial and commercial life into the same view?
+- [Who supplied a Safavid courier’s horse?](WHO-SUPPLIED-A-SAFAVID-COURIERS-HORSE.md) · Who provided fresh mounts for a royal dispatch in Safavid Iran, and how did an animal get home?

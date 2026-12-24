@@ -1,3 +1,22 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:philosophy:du-bois-double-consciousness
+kind: guide
+module: philosophy
+section: philosophy
+title: W. E. B. Du Bois on Double Consciousness
+status: source-custody
+source_custody: partial
+current_path: philosophy/65-DU-BOIS-DOUBLE-CONSCIOUSNESS.md
+canonical_path: philosophy/65-DU-BOIS-DOUBLE-CONSCIOUSNESS.md
+backsource_ids: [proof-backfill:philosophy:65-du-bois-double-consciousness, git-history:philosophy:65-du-bois-double-consciousness]
+concepts: [du, bois, double, consciousness]
+root_concepts: [du, bois]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
+---
 # W. E. B. Du Bois on Double Consciousness
 
 In *The Souls of Black Folk*, W. E. B. Du Bois describes double consciousness as an experience shaped by the color line. It involves having to apprehend oneself through the judgment of a society that devalues Black people while also maintaining a sense of one's own life and capacities. Du Bois situates the experience in the history of Black Americans after emancipation. [@r35DuBoisSouls] [@r35SEPDouble]
@@ -11,3 +30,7 @@ Later interpretations ask how double consciousness relates to self-knowledge, po
 ## See also
 
 - [philosophy](00-OVERVIEW.md)
+
+## Life writing in the United States
+
+- [A chapter’s two openings in The Souls of Black Folk](../literature/A-CHAPTERS-TWO-OPENINGS-IN-THE-SOULS-OF-BLACK-FOLK.md) · How do a literary epigraph and a musical phrase prepare different ways of hearing the prose?

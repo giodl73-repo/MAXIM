@@ -495,3 +495,7 @@ They are contrived — that's the point of thought experiments. The question is 
 
 **"Compatibilism was Kant's view."**
 Kant held a complex position. He believed in transcendental freedom (the noumenal self is free in a sense not subject to natural causation) and empirical determinism (the phenomenal self is subject to natural laws). This is sometimes called Kantian compatibilism, but it's closer to a two-levels view (noumenal/phenomenal) than standard compatibilism. Contemporary compatibilists mostly work within a naturalistic framework without noumenal selves.
+
+## Time and experience
+
+- [The open future and tomorrow’s sea battle](../philosophy/THE-OPEN-FUTURE-AND-TOMORROWS-SEA-BATTLE.md) · Does a statement about tomorrow have to be true or false already?

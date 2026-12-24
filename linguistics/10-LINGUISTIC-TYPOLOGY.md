@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: linguistics/10-LINGUISTIC-TYPOLOGY.md
 canonical_path: linguistics/10-LINGUISTIC-TYPOLOGY.md
-backsource_ids: [proof-backfill:linguistics:10-linguistic-typology]
+backsource_ids: [proof-backfill:linguistics:10-linguistic-typology, git-history:linguistics:10-linguistic-typology]
 concepts: [linguistic, typology]
 root_concepts: [linguistic, typology]
 index_roles: [guide, root-concept]

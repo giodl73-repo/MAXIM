@@ -11,3 +11,7 @@ Some agreements also coordinate services, investment, or movement of workers. Tw
 ## See also
 
 - [Trade policy](TRADE-POLICY.md)
+
+## Central European life and government
+
+- [A customs frontier disappears in the Zollverein](../historical-geography/A-CUSTOMS-FRONTIER-DISAPPEARS-IN-THE-ZOLLVEREIN.md) · What changed for a trader who crossed the boundaries of two German states in the 1830s?

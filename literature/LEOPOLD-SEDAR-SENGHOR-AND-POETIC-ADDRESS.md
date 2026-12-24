@@ -11,3 +11,11 @@ The Académie française places *Chants d’ombre* among Senghor's early works i
 ## See also
 
 - [Senegalese Literature in French and Wolof](42-SENEGALESE-LITERATURE-FRENCH-WOLOF.md)
+
+## Voice in English verse
+
+- [A speaker who interrupts himself in Donne’s The Sun Rising](A-SPEAKER-WHO-INTERRUPTS-HIMSELF-IN-DONNES-THE-SUN-RISING.md) · Why does a complaint addressed to the Sun turn into an invitation?
+
+## Reading German verse
+
+- [The turn at the end of Rilke’s Archaic Torso of Apollo](THE-TURN-AT-THE-END-OF-RILKES-ARCHAIC-TORSO-OF-APOLLO.md) · Why does a poem about looking at a statue suddenly ask something of the person looking?

@@ -13,3 +13,7 @@ The poem can be read aloud to hear the contrast between its two phrases. The sec
 - [Modernism](../writers-poets/06-MODERNISM.md)
 
 See also [Literary manifestos](LITERARY-MANIFESTOS.md).
+
+## French poetry across places
+
+- [An ordinary object in Ponge’s The Crate](AN-ORDINARY-OBJECT-IN-PONGES-THE-CRATE.md) · How does the shape of a brief prose poem make a disposable object worth a second look?

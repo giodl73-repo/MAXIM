@@ -9,6 +9,13 @@ status: in-review
 source_custody: partial
 current_path: literature/69-MODERN-GREEK-FICTION-LANGUAGE-QUESTION.md
 canonical_path: literature/69-MODERN-GREEK-FICTION-LANGUAGE-QUESTION.md
+backsource_ids: [proof-backfill:literature:69-modern-greek-fiction-language-question, git-history:literature:69-modern-greek-fiction-language-question]
+concepts: [modern, greek, fiction, language, question]
+root_concepts: [modern, greek]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
 ---
 # 69 — Modern Greek Fiction and the Language Question
 
@@ -41,3 +48,8 @@ An English translator can distinguish narrative and speech through rhythm, word 
 
 - [Greek Katharevousa and Demotic](../world-languages/30-GREEK-KATHAREVOUSA-DEMOTIC.md) explains the wider language question.
 - [Reading the Meghaduta](62-READING-THE-MEGHADUTA.md) considers how translation carries literary form.
+
+## Places in modern Greek writing
+
+- [Two narrow crossings in Papadiamantis’s The Murderess](TWO-NARROW-CROSSINGS-IN-PAPADIAMANTISS-THE-MURDERESS.md) · How does the uneven map of an island shape the reader’s sense of pursuit?
+- [Two accounts of freedom in Zorba the Greek](TWO-ACCOUNTS-OF-FREEDOM-IN-ZORBA-THE-GREEK.md) · How does the narrator’s attempt to record his companion’s life complicate their disagreement about books?

@@ -9,3 +9,7 @@ Participants can learn matched material and be retested after an interval includ
 ## See also
 
 - [Episodic memory](58-EPISODIC-MEMORY.md)
+
+## Understanding everyday health information
+
+- [Time in bed and time asleep](../public-health/TIME-IN-BED-AND-TIME-ASLEEP.md) · Why can a sleep diary and a wrist device report different lengths for the same night?

@@ -9,6 +9,13 @@ status: in-review
 source_custody: partial
 current_path: demography/12-MIGRATION-STOCKS-AND-FLOWS.md
 canonical_path: demography/12-MIGRATION-STOCKS-AND-FLOWS.md
+backsource_ids: [proof-backfill:demography:12-migration-stocks-and-flows, git-history:demography:12-migration-stocks-and-flows]
+concepts: [migration, stocks, and, flows]
+root_concepts: [migration, stocks]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
 ---
 # 12 — Migration Stocks and Flows in Official Statistics
 
@@ -41,3 +48,7 @@ Check whether the stock uses country of birth or citizenship and which reference
 
 - [Migration](04-MIGRATION.md) introduces why people move and how migration changes populations.
 - [Internal Migration and Usual Residence Rules](13-INTERNAL-MIGRATION-USUAL-RESIDENCE.md) applies residence definitions to moves within a country.
+
+## Patterns of migration
+
+- [A migration survey’s missing children](A-MIGRATION-SURVEYS-MISSING-CHILDREN.md) · Why might a count of people born abroad describe a very different community from one based on family migration history?

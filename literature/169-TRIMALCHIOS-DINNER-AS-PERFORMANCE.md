@@ -1,3 +1,22 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:literature:trimalchios-dinner-as-performance
+kind: guide
+module: literature
+section: literature
+title: Trimalchio’s Dinner as Performance
+status: source-custody
+source_custody: partial
+current_path: literature/169-TRIMALCHIOS-DINNER-AS-PERFORMANCE.md
+canonical_path: literature/169-TRIMALCHIOS-DINNER-AS-PERFORMANCE.md
+backsource_ids: [proof-backfill:literature:169-trimalchios-dinner-as-performance, git-history:literature:169-trimalchios-dinner-as-performance]
+concepts: [trimalchios, dinner, as, performance]
+root_concepts: [trimalchios, dinner]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
+---
 # Trimalchio’s Dinner as Performance
 
 In Petronius’s *Satyricon*, Trimalchio serves a course on a round tray marked with signs of the zodiac. Foods match the signs through names, shapes, or associations. Beef accompanies Taurus, for example, and a balance represents Libra. The display asks the guests to interpret what they see before deciding what they want to eat. [@r40Petronius35]
@@ -11,3 +30,7 @@ The scene continues with a verbal display. Trimalchio repeats a word that sounds
 ## See also
 
 - [Literature](00-OVERVIEW.md)
+
+## Narrative experiments in Latin
+
+- [The shipwreck in Petronius’s Satyricon](THE-SHIPWRECK-IN-PETRONIUSS-SATYRICON.md) · How does a survivor’s discovery on the shore briefly change the comic narrator’s tone?

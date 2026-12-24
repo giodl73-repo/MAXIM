@@ -407,3 +407,5 @@ Mathematical concepts (prime number, triangle) have classical definitions with n
 
 **Lambda calculus here is not computation:**
 In semantics, λ-terms are meaning representations — mathematical objects, not running programs. β-reduction is a modeling tool for compositionality, not an algorithm being executed (though in computational semantics, that distinction blurs).
+
+See also [Lexical meaning](LEXICAL-MEANING.md).

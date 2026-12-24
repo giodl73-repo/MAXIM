@@ -1,0 +1,272 @@
+{
+  "schema_version": "fletch.registry.v1",
+  "generated_by": "MAXIM source-corpus backfill",
+  "registry_id": "maxim-atlas-source-corpus",
+  "fletches": [
+    {
+      "id": "maxim.atlas.source-corpus.mdport",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".mdport/packs/maxim-atlas-source-corpus.mdport.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.atlas.celestial-navigation.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "atlas",
+            "guide": "atlas/04-CELESTIAL-NAVIGATION.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "mdport.v1",
+        "record_shape": "corpus-slice",
+        "preferred_local": ".mdport/packs/maxim-atlas-source-corpus.mdport.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "mdport",
+        "full-module",
+        "partial-custody"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "atlas",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.atlas.celestial-navigation.view",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".mdcrop/views/maxim-atlas-celestial-navigation.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.atlas.celestial-navigation.proof-source",
+          "kind": "derived-from",
+          "label": "View over canonical guide source",
+          "metadata": {
+            "module": "atlas",
+            "guide": "atlas/04-CELESTIAL-NAVIGATION.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "mdcrop.view.v1",
+        "record_shape": "view-recipe",
+        "preferred_local": ".mdcrop/views/maxim-atlas-celestial-navigation.json"
+      },
+      "tags": [
+        "source-corpus",
+        "mdcrop",
+        "view",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "atlas",
+        "guide": "atlas/04-CELESTIAL-NAVIGATION.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.atlas.celestial-navigation.mdport",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".mdport/packs/maxim-atlas-celestial-navigation.mdport.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.atlas.celestial-navigation.proof-source",
+          "kind": "derived-from",
+          "label": "Full guide PROOF publication",
+          "metadata": {
+            "module": "atlas",
+            "guide": "atlas/04-CELESTIAL-NAVIGATION.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "mdport.v1",
+        "record_shape": "document",
+        "preferred_local": ".mdport/packs/maxim-atlas-celestial-navigation.mdport.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "mdport",
+        "full-guide",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "atlas",
+        "guide": "atlas/04-CELESTIAL-NAVIGATION.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.atlas.celestial-navigation.proof-source",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/atlas/proof-source/04-CELESTIAL-NAVIGATION.source.md"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.atlas.celestial-navigation.view",
+          "kind": "derived-from",
+          "label": "Literal PROOF source for guide view",
+          "metadata": {
+            "module": "atlas",
+            "guide": "atlas/04-CELESTIAL-NAVIGATION.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "text/markdown",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.source.literal_markdown.v1",
+        "record_shape": "literal-source",
+        "preferred_local": ".proof/backfill/sources/atlas/proof-source/04-CELESTIAL-NAVIGATION.source.md"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "source",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "atlas",
+        "guide": "atlas/04-CELESTIAL-NAVIGATION.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.atlas.celestial-navigation.tables",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/atlas/proof-source/04-CELESTIAL-NAVIGATION.tables.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.atlas.celestial-navigation.proof-source",
+          "kind": "derived-from",
+          "label": "PROOF markdown table sidecar",
+          "metadata": {
+            "module": "atlas",
+            "guide": "atlas/04-CELESTIAL-NAVIGATION.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.backfill.tables.v1",
+        "record_shape": "table-sidecar",
+        "preferred_local": ".proof/backfill/sources/atlas/proof-source/04-CELESTIAL-NAVIGATION.tables.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "tables",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "atlas",
+        "guide": "atlas/04-CELESTIAL-NAVIGATION.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.atlas.celestial-navigation.blocks",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/atlas/proof-source/04-CELESTIAL-NAVIGATION.blocks.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.atlas.celestial-navigation.proof-source",
+          "kind": "derived-from",
+          "label": "PROOF structured block sidecar",
+          "metadata": {
+            "module": "atlas",
+            "guide": "atlas/04-CELESTIAL-NAVIGATION.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.backfill.blocks.v1",
+        "record_shape": "structured-block-sidecar",
+        "preferred_local": ".proof/backfill/sources/atlas/proof-source/04-CELESTIAL-NAVIGATION.blocks.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "blocks",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "atlas",
+        "guide": "atlas/04-CELESTIAL-NAVIGATION.md",
+        "publication_state": "partial-source-custody"
+      }
+    }
+  ]
+}

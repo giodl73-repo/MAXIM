@@ -397,3 +397,33 @@ The software discipline borrowed the vocabulary because the cognitive challenge 
 **The client is not the user**: In commercial development, the building owner is the client. The tenants are the users. In healthcare, the hospital administration is the client. The patients and clinical staff are the users. The design process that does not solicit user input early produces buildings that work for the client's business model but fail the people who actually inhabit them.
 
 **Scale confusion**: Architecture operates simultaneously at 1"=1/16" (site plan at 1:200) and full scale (door hardware detail at 1:1). The same project requires decisions at both ends. The VP who thinks only at the macro scale and delegates all the details will be surprised when the details fail.
+
+See also [Public Square Design and Market Circulation](08-MARKET-SQUARE-CIRCULATION.md).
+
+See also [Building Envelope Commissioning](09-BUILDING-ENVELOPE-COMMISSIONING.md).
+
+See also [Commons Landscapes and Access Paths](10-COMMONS-ACCESS-PATHS.md).
+
+See also [Terraced Paths at Villa d’Este](11-TERRACED-PATHS-AT-VILLA-DESTE.md).
+
+See also [Industrial Landscape Reuse at Duisburg-Nord](12-DUISBURG-NORD-INDUSTRIAL-LANDSCAPE.md).
+
+See also [Roof Drainage Inspection](20-ROOF-DRAINAGE-INSPECTION.md).
+
+See also [Window Flashing and Water Paths](WINDOW-FLASHING-AND-WATER-PATHS.md).
+
+See also [Paris Oasis Schoolyards as Designed Landscapes](PARIS-OASIS-SCHOOLYARD-LANDSCAPES.md).
+
+See also [Timber Townhouses in Old Rauma](TIMBER-TOWNHOUSES-IN-OLD-RAUMA.md).
+
+See also [Water in the Generalife Courtyards](WATER-IN-GENERALIFE-COURTYARDS.md).
+
+- [Building enclosure control layers](BUILDING-ENCLOSURE-CONTROL-LAYERS.md)
+
+- [Building insulation and thermal bridging](BUILDING-INSULATION-AND-THERMAL-BRIDGING.md)
+
+See also [Landscape architecture](LANDSCAPE-ARCHITECTURE.md).
+
+## Related reading
+
+- [The building condition survey](THE-BUILDING-CONDITION-SURVEY.md)

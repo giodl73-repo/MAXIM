@@ -18,7 +18,7 @@ status: in-review
 source_custody: partial
 current_path: public-administration/06-CIVIL-SERVICE-MERIT.md
 canonical_path: public-administration/06-CIVIL-SERVICE-MERIT.md
-backsource_ids: [proof-backfill:public-administration:06-civil-service-merit]
+backsource_ids: [proof-backfill:public-administration:06-civil-service-merit, git-history:public-administration:06-civil-service-merit]
 concepts: [civil, service, merit]
 root_concepts: [civil, service]
 index_roles: [guide, root-concept]
@@ -60,3 +60,5 @@ See also [public records and administrative transparency](03-PUBLIC-RECORDS-TRAN
 - Read the advertised role and eligibility rules.
 - Trace assessment criteria through the documented decision.
 - Identify the authority and available review procedures.
+
+See also [Civil Service Recruitment Examinations in France](33-FRENCH-CIVIL-SERVICE-CONCOURS.md).

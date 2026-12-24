@@ -440,3 +440,10 @@ The verge escapement was indeed being superseded by the lever escapement (invent
 
 **"Marine chronometers were available off the shelf after 1759."**
 H4 was a prototype — one instrument, hand-made over 19 years. The transition to production chronometers required Earnshaw and Arnold developing methods to make the detent escapement and compensation balance reproducibly. The first mass-produced chronometers came in the 1790s–1810s. By 1815, the Royal Navy had equipped most capital ships; merchant vessels followed over the next 20–30 years.
+
+## Precise instruments in motion
+
+- [Reading a chronometer rate book](READING-A-CHRONOMETER-RATE-BOOK.md) · Why might a navigator prefer a clock that gains predictably to one that usually seems right?
+- [The hands on a regulator dial](THE-HANDS-ON-A-REGULATOR-DIAL.md) · Why did some precision clockmakers give the hour, minute and second separate circles?
+- [The vernier on a sextant arc](THE-VERNIER-ON-A-SEXTANT-ARC.md) · How can two coarse sets of tick marks report a fraction of a division?
+- [The paper trace of a barograph](THE-PAPER-TRACE-OF-A-BAROGRAPH.md) · How does a clock inside a recording instrument give a pressure change its time?

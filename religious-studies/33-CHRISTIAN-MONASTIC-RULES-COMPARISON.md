@@ -9,6 +9,13 @@ status: in-review
 source_custody: partial
 current_path: religious-studies/33-CHRISTIAN-MONASTIC-RULES-COMPARISON.md
 canonical_path: religious-studies/33-CHRISTIAN-MONASTIC-RULES-COMPARISON.md
+backsource_ids: [proof-backfill:religious-studies:33-christian-monastic-rules-comparison, git-history:religious-studies:33-christian-monastic-rules-comparison]
+concepts: [christian, monastic, rules, comparison]
+root_concepts: [christian, monastic]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
 ---
 # 33 — Christian Monastic Rules in Comparative Reading
 
@@ -52,3 +59,7 @@ See also [Gelati Monastery in Medieval Georgia](GELATI-MONASTERY-IN-MEDIEVAL-GEO
 ## Related parish life and ministry
 
 - [Christian religious orders and lay associates](CHRISTIAN-RELIGIOUS-ORDERS-AND-LAY-ASSOCIATES.md)
+
+## Life in religious communities
+
+- [The guesthouse in a Benedictine abbey](THE-GUESTHOUSE-IN-A-BENEDICTINE-ABBEY.md) · How could an order welcome travelers while protecting the rhythm of the cloister?

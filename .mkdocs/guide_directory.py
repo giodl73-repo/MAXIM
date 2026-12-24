@@ -72,14 +72,18 @@ def on_files(files, config):
     cards = deck(files.get_file_from_path("BILL-OF-MATERIALS.md").content_string)
     delivered_topics = {}
     delivered_titles = {}
+    extra_topics = defaultdict(dict)
     for file in files:
-        if re.fullmatch(r"context/waves/road-to-(?:6000|6500|7000)/BATCH-\d{2}-DELIVERY.tsv", file.src_uri):
+        if re.fullmatch(r"context/waves/road-to-(?:6000|6500|7000|7500)/BATCH-\d{2}-DELIVERY.tsv", file.src_uri):
             for row in csv.DictReader(file.content_string.splitlines(), delimiter="\t"):
                 if row["topic"]:
                     delivered_topics[row["entry_path"]] = row["topic"]
+                    if "/road-to-7500/" in file.src_uri:
+                        module = PurePosixPath(row["entry_path"]).parent.name
+                        extra_topics[module][row["topic"]] = None
                 # Slugs lose accents, punctuation and capitalization. The new
                 # guides have a plain H1 as their first line.
-                if "/road-to-7000/" in file.src_uri:
+                if "/road-to-7000/" in file.src_uri or "/road-to-7500/" in file.src_uri:
                     guide = files.get_file_from_path(row["entry_path"])
                     if guide is not None:
                         heading = guide.content_string.partition("\n")[0].strip()
@@ -154,16 +158,19 @@ def on_files(files, config):
         code = owners[module]
         page = [f"# {title}", "", f"[{titles[code]}](../cards/{code}.md) · [All modules](modules.md)", ""]
         rules = navigation["topics"].get(module, {})
-        groups = module_topics(guides, rules, delivered_topics, delivered_titles)
+        # Explicit editorial groups need no filename pattern. Keep every
+        # previous rule and its ordering for the established guides.
+        extra = extra_topics[module]
+        groups = module_topics(guides, rules, delivered_topics, delivered_titles, extra)
         for topic, links in groups.items():
             if not links:
                 continue
-            if rules:
+            if rules or extra:
                 page.extend([f"## {topic}", ""])
             page.extend(links)
             page.append("")
         add_page(files, config, f"guides/{module}.md", page)
-        if rules:
+        if rules or extra:
             topic_coverage.extend(["", f"### {title}", "", f"[Browse {title}]({module}.md)", ""])
             topic_coverage.extend(f"- {topic} · {len(links)} articles" for topic, links in groups.items())
 
@@ -173,9 +180,11 @@ def on_files(files, config):
     return files
 
 
-def module_topics(guides, rules, delivered_topics, delivered_titles):
+def module_topics(guides, rules, delivered_topics, delivered_titles, extra=()):
     patterns = [(topic, re.compile(pattern, re.IGNORECASE)) for topic, pattern in rules.items()]
     groups = {topic: [] for topic in rules}
+    for topic in extra:
+        groups.setdefault(topic, [])
     groups["Other articles"] = []
     for source in sorted(guides, key=guide_order):
         kind, number, slug = guide_order(source)

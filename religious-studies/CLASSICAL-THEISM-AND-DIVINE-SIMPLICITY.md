@@ -9,3 +9,8 @@ An ordinary person can become more knowledgeable while retaining other traits. T
 ## See also
 
 - [Philosophy of Religion](05-PHILOSOPHY-RELIGION.md)
+
+## Different accounts of the divine
+
+- [Panentheism keeps God and the world distinct](PANENTHEISM-KEEPS-GOD-AND-THE-WORLD-DISTINCT.md) · What does it mean to say that everything is in God while God exceeds the world?
+- [How a God who responds can also remain constant](HOW-A-GOD-WHO-RESPONDS-CAN-ALSO-REMAIN-CONSTANT.md) · How can a thinker describe divine responsiveness without treating every divine feature as changeable?

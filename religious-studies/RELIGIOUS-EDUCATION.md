@@ -13,3 +13,10 @@ The Roman Catholic Order of Christian Initiation of Adults includes a catechumen
 ## See also
 
 - [Early Christian catechesis and initiation](34-EARLY-CHRISTIAN-CATECHESIS-INITIATION.md)
+
+## Passing on a tradition
+
+- [A child retells the story of the Good Shepherd](A-CHILD-RETELLS-THE-STORY-OF-THE-GOOD-SHEPHERD.md) · What can a teacher notice in a retelling besides the words a child remembers?
+- [Grandparents and the transmission of churchgoing](GRANDPARENTS-AND-THE-TRANSMISSION-OF-CHURCHGOING.md) · What does a three-generation survey show about family influence on church attendance?
+- [An Armenian primer joins literacy and Christian instruction](AN-ARMENIAN-PRIMER-JOINS-LITERACY-AND-CHRISTIAN-INSTRUCTION.md) · How did an Armenian primer connect learning to read with Christian teaching?
+- [An assignment can teach about religion through evidence](AN-ASSIGNMENT-CAN-TEACH-ABOUT-RELIGION-THROUGH-EVIDENCE.md) · How does assignment wording change when students study religious practice academically?

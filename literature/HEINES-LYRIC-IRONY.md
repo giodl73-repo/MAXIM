@@ -13,3 +13,7 @@ Compare the poem's repeated relations with the way it ends. The work can appear 
 ## See also
 
 - [The lyric speaker](185-THE-LYRIC-SPEAKER.md)
+
+## Reading German verse
+
+- [The divided journey in Heine’s The Lorelei](THE-DIVIDED-JOURNEY-IN-HEINES-THE-LORELEI.md) · How does a speaker who begins by confessing uncertainty become the teller of a boatman’s fate?

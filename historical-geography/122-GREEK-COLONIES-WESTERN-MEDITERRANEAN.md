@@ -9,6 +9,13 @@ status: in-review
 source_custody: partial
 current_path: historical-geography/122-GREEK-COLONIES-WESTERN-MEDITERRANEAN.md
 canonical_path: historical-geography/122-GREEK-COLONIES-WESTERN-MEDITERRANEAN.md
+backsource_ids: [proof-backfill:historical-geography:122-greek-colonies-western-mediterranean, git-history:historical-geography:122-greek-colonies-western-mediterranean]
+concepts: [greek, colonies, western, mediterranean]
+root_concepts: [greek, colonies]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
 ---
 # 122 — Greek Colonies in the Western Mediterranean
 
@@ -25,3 +32,7 @@ Two settlements linked to the same center can differ in layout, relations with n
 See also [Phoenician Settlement at Motya](PHOENICIAN-SETTLEMENT-AT-MOTYA.md).
 
 See also [Archaic Greek Settlement at Pithekoussai and Cumae](PITHEKOUSSAI-AND-CUMAE.md).
+
+## Ancient island and Anatolian cities
+
+- [A storeroom at Knossos](A-STOREROOM-AT-KNOSSOS.md) · What can a row of large storage jars establish about the movement of goods through a Cretan palace?

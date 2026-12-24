@@ -12,3 +12,11 @@ A count of volunteer hours can show the scale of the activity. Its civic reach a
 
 - [Sociology of religion](06-SOCIOLOGY-RELIGION.md)
 - [Religious pluralism](RELIGIOUS-PLURALISM.md)
+
+## Christian thought in public life
+
+- [The family wage in Rerum Novarum](THE-FAMILY-WAGE-IN-RERUM-NOVARUM.md) · What reason does the encyclical give for questioning a wage both parties accepted?
+- [The Social Gospel and a city tenement](THE-SOCIAL-GOSPEL-AND-A-CITY-TENEMENT.md) · How did Walter Rauschenbusch connect a household’s hardship to responsibility beyond the individual?
+- [Public responsibility in the Belhar Confession](PUBLIC-RESPONSIBILITY-IN-THE-BELHAR-CONFESSION.md) · How does the text join a claim about Christian unity to a challenge to racial separation?
+- [The common good in a debate on property](THE-COMMON-GOOD-IN-A-DEBATE-ON-PROPERTY.md) · Why might a Christian defense of ownership also put duties on owners toward neighbors?
+- [Care for a shared home in Laudato Si’](CARE-FOR-A-SHARED-HOME-IN-LAUDATO-SI.md) · How does the encyclical link an environmental loss with the circumstances of people living nearby?

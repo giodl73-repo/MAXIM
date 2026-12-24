@@ -14,3 +14,10 @@ A teaching chart may list four nasal vowel categories, including those represent
 
 - [French language reference](04-FRENCH.md)
 - [Subject pronouns in spoken French](SUBJECT-PRONOUNS-IN-SPOKEN-FRENCH.md)
+
+## Sound and spelling in French
+
+- [The linking consonant in les amis](THE-LINKING-CONSONANT-IN-LES-AMIS.md) · Why do French speakers pronounce a sound before amis that disappears before livres?
+- [Two kinds of initial h in French](TWO-KINDS-OF-INITIAL-H-IN-FRENCH.md) · Why can the article contract before homme yet remain separate before héros?
+- [The reduced vowel in conversational demain](THE-REDUCED-VOWEL-IN-CONVERSATIONAL-DEMAIN.md) · What happens to the consonants when a speaker leaves out the first vowel?
+- [The French letter c before different vowels](THE-FRENCH-LETTER-C-BEFORE-DIFFERENT-VOWELS.md) · What work does the cedilla do in the alternation between nous lançons and lancer?

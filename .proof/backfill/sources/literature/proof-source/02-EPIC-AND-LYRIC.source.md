@@ -495,3 +495,7 @@ See also [Epic similes in the Iliad’s battle scenes](EPIC-SIMILES-IN-THE-ILIAD
 ## Related Spanish-language literature
 
 - [Machado's Campos de Castilla](MACHADOS-CAMPOS-DE-CASTILLA.md)
+
+## Old English voices
+
+- [The guest’s story in Beowulf](THE-GUESTS-STORY-IN-BEOWULF.md) · Why does the hero describe his Danish exploits again when he gets home?

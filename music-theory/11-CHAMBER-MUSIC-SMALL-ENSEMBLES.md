@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: music-theory/11-CHAMBER-MUSIC-SMALL-ENSEMBLES.md
 canonical_path: music-theory/11-CHAMBER-MUSIC-SMALL-ENSEMBLES.md
-backsource_ids: [proof-backfill:music-theory:11-chamber-music-small-ensembles]
+backsource_ids: [proof-backfill:music-theory:11-chamber-music-small-ensembles, git-history:music-theory:11-chamber-music-small-ensembles]
 concepts: [chamber, music, small, ensembles]
 root_concepts: [chamber, music]
 index_roles: [guide, root-concept]
@@ -55,3 +55,8 @@ See also [orchestration](08-ORCHESTRATION.md).
 ## Related forms and performance practices
 
 - [The string quartet as a genre](THE-STRING-QUARTET-AS-A-GENRE.md)
+
+## One player on each part
+
+- [The horn in Beethoven’s Quintet for Piano and Winds](THE-HORN-IN-BEETHOVENS-QUINTET-FOR-PIANO-AND-WINDS.md) · How does the return of the piano tune help you find the horn’s song in the Andante?
+- [The extra bass in Schubert’s Trout Quintet](THE-EXTRA-BASS-IN-SCHUBERTS-TROUT-QUINTET.md) · What can the cello do when a double bass takes the lowest line?

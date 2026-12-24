@@ -544,3 +544,10 @@ real. The cognitive mechanism for forming a belief does not determine the belief
 genuinely have them and find them transformative). Whether they provide evidence
 for survival of consciousness is a separate question. The AWARE study designed to
 test the OBE claim found no verified cases of seeing hidden targets from above.
+
+## Science and religious explanation
+
+- [Katrina’s weather and religious meaning](KATRINAS-WEATHER-AND-RELIGIOUS-MEANING.md) · If a weather model explains a storm, what further question could a religious interpretation of the event be asking?
+- [Probability does not settle a question of purpose](PROBABILITY-DOES-NOT-SETTLE-A-QUESTION-OF-PURPOSE.md) · What extra argument would take a reader from probabilistic predictions to a conclusion about purpose?
+- [Galileo on reading scripture after looking through a telescope](GALILEO-ON-READING-SCRIPTURE-AFTER-LOOKING-THROUGH-A-TELESCOPE.md) · When an observation contradicts a literal reading, which assumptions let a reader decide what to reconsider?
+- [A prayer trial measures one kind of outcome](A-PRAYER-TRIAL-MEASURES-ONE-KIND-OF-OUTCOME.md) · What can a measured outcome say about the significance a community assigns to prayer?

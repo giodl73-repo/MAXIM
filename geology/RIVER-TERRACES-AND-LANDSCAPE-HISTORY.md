@@ -17,3 +17,7 @@ A terrace’s height gives its position relative to the present channel. Dating 
 ## Related field evidence and processes
 
 - [Knickpoints and river profile adjustment](KNICKPOINTS-AND-RIVER-PROFILE-ADJUSTMENT.md)
+
+## Routes through Asian terrain
+
+- [The bend of the Brahmaputra](../geography/THE-BEND-OF-THE-BRAHMAPUTRA.md) · How can a river curve around the end of the Himalaya and still cut such a deep gorge?

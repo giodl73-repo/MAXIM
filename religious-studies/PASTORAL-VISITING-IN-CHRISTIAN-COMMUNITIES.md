@@ -9,3 +9,7 @@ Consider an adult who welcomes visits while recovering at home. The visitor can 
 ## See also
 
 - [Christianity](09-CHRISTIANITY.md)
+
+## The work of a minister
+
+- [How Spurgeon addressed disagreement in a sermon](HOW-SPURGEON-ADDRESSED-DISAGREEMENT-IN-A-SERMON.md) · What can a minister do in a single address when two groups in the pews hear the same words as competing claims?

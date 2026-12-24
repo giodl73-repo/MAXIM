@@ -13,3 +13,7 @@ A second agricultural image answers a different question. A seed goes into the g
 ## See also
 
 - [34 — Early Christian Catechesis and Initiation](34-EARLY-CHRISTIAN-CATECHESIS-INITIATION.md)
+
+## Human identity and mortality
+
+- [Paul’s image of a transformed body](PAULS-IMAGE-OF-A-TRANSFORMED-BODY.md) · How much of a body must survive for the person raised from the dead to be the same person?

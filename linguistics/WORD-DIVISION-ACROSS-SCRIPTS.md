@@ -13,3 +13,7 @@ The Unicode text segmentation annex defines default word-boundary behavior and a
 ## See also
 
 - [Orthography](50-ORTHOGRAPHY.md)
+
+## The Latin page and the Latin voice
+
+- [A Roman inscription with no spaces](../world-languages/A-ROMAN-INSCRIPTION-WITH-NO-SPACES.md) · How can a reader test two possible word divisions in a carved line?

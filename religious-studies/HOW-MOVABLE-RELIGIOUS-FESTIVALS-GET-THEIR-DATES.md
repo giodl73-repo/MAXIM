@@ -13,3 +13,7 @@ Churches using Julian and Gregorian Easter tables can produce different results 
 ## See also
 
 - [21 — Religious Calendars and Observance](21-RELIGIOUS-CALENDARS.md)
+
+## Sacred times and places
+
+- [A saint’s day moved to Monday](A-SAINTS-DAY-MOVED-TO-MONDAY.md) · How can a clash between observances change a local Christian calendar?

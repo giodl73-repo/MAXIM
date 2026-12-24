@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: public-administration/03-PUBLIC-RECORDS-TRANSPARENCY.md
 canonical_path: public-administration/03-PUBLIC-RECORDS-TRANSPARENCY.md
-backsource_ids: [proof-backfill:public-administration:03-public-records-transparency]
+backsource_ids: [proof-backfill:public-administration:03-public-records-transparency, git-history:public-administration:03-public-records-transparency]
 concepts: [public, records, transparency]
 root_concepts: [public, records]
 index_roles: [guide, root-concept]

@@ -9,6 +9,13 @@ status: in-review
 source_custody: partial
 current_path: literature/82-READING-ODYSSEY-TWO-TRANSLATIONS.md
 canonical_path: literature/82-READING-ODYSSEY-TWO-TRANSLATIONS.md
+backsource_ids: [proof-backfill:literature:82-reading-odyssey-two-translations, git-history:literature:82-reading-odyssey-two-translations]
+concepts: [reading, odyssey, two, translations]
+root_concepts: [reading, odyssey]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
 ---
 # 82 — Reading The Odyssey Across Two Translations
 
@@ -35,3 +42,11 @@ Read through Greek lines 1–10 in both translations. The opening moves from the
 ## Related articles
 
 - [Epic and Lyric](02-EPIC-AND-LYRIC.md)
+
+## Voice in English verse
+
+- [The listeners at the end of Tennyson’s Ulysses](THE-LISTENERS-AT-THE-END-OF-TENNYSONS-ULYSSES.md) · How does the speaker’s turn toward his mariners alter what a reader has heard about his son?
+
+## Journeys in Greek narrative
+
+- [The scar in the Odyssey](THE-SCAR-IN-THE-ODYSSEY.md) · Why does the narrator stop a moment of recognition to tell the story of a long-ago hunt?

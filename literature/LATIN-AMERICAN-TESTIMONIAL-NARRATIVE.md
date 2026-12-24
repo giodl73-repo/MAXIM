@@ -20,3 +20,7 @@ Rigoberta Menchú's testimony was recorded in interviews with Elisabeth Burgos i
 - [Editing Domitila Barrios de Chungara’s testimony](EDITING-DOMITILA-BARRIOS-DE-CHUNGARAS-TESTIMONY.md)
 - [The edited report in Senselessness](THE-EDITED-REPORT-IN-SENSELESSNESS.md)
 - [A day’s accounting in Carolina Maria de Jesus’s Child of the Dark](A-DAYS-ACCOUNTING-IN-CAROLINA-MARIA-DE-JESUSS-CHILD-OF-THE-DARK.md)
+
+## Mixed forms in Spanish prose
+
+- [A collection box in Elena Poniatowska’s La noche de Tlatelolco](A-COLLECTION-BOX-IN-ELENA-PONIATOWSKAS-LA-NOCHE-DE-TLATELOLCO.md) · How can the arrangement of voices and images affect whose memories a reader trusts?

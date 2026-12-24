@@ -1,3 +1,22 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:literature:the-latin-american-boom
+kind: guide
+module: literature
+section: literature
+title: The Latin American Boom
+status: source-custody
+source_custody: partial
+current_path: literature/195-THE-LATIN-AMERICAN-BOOM.md
+canonical_path: literature/195-THE-LATIN-AMERICAN-BOOM.md
+backsource_ids: [proof-backfill:literature:195-the-latin-american-boom, git-history:literature:195-the-latin-american-boom]
+concepts: [the, latin, american, boom]
+root_concepts: [the, latin]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
+---
 # The Latin American Boom
 
 The Latin American Boom names the period when a group of Spanish American novelists gained unusually wide international readership, especially in the 1960s and early 1970s. Publishers, agents, translators, and critics helped works circulate across national and language markets. The writers grouped under the label used different forms, and the boundaries of the group remain a matter of critical debate. [@r42BoomCambridgeHistory] [@r42BoomTranslationBook]
@@ -18,3 +37,7 @@ The shared publishing route made two formally different novels visible to reader
 ## Related language reference articles
 
 - [The forged decree in I the Supreme](THE-FORGED-DECREE-IN-I-THE-SUPREME.md)
+
+## Mixed forms in Spanish prose
+
+- [The miniature essay in Monterroso’s Perpetual Motion](THE-MINIATURE-ESSAY-IN-MONTERROSOS-PERPETUAL-MOTION.md) · How does the repetition of a fly between pieces connect texts that seem to belong to different genres?

@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: theater-performance/11-TEXTILE-ARTS-IN-PERFORMANCE.md
 canonical_path: theater-performance/11-TEXTILE-ARTS-IN-PERFORMANCE.md
-backsource_ids: [proof-backfill:theater-performance:11-textile-arts-in-performance]
+backsource_ids: [proof-backfill:theater-performance:11-textile-arts-in-performance, git-history:theater-performance:11-textile-arts-in-performance]
 concepts: [textile, arts, in, performance]
 root_concepts: [textile, arts]
 index_roles: [guide, root-concept]

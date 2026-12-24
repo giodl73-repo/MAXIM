@@ -486,3 +486,9 @@ The Académie Française rails against "le weekend" and "le email." People say t
 
 **Women leading change is not the same as women innovating:**
 "Women lead change" means they adopt incoming variants faster and spread them. It doesn't mean women are the source of changes (though they may be). Labov's gender paradox reflects the position of women in social networks and prestige dynamics, not an intrinsic creativity difference.
+
+See also [Bilingualism](BILINGUALISM.md).
+
+See also [Language choice in multilingual schooling](LANGUAGE-CHOICE-IN-MULTILINGUAL-SCHOOLING.md).
+
+See also [Minority-language media](MINORITY-LANGUAGE-MEDIA.md).

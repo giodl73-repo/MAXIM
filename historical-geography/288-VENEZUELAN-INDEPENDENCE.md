@@ -1,3 +1,22 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:historical-geography:venezuelan-independence
+kind: guide
+module: historical-geography
+section: historical-geography
+title: Venezuelan Independence
+status: source-custody
+source_custody: partial
+current_path: historical-geography/288-VENEZUELAN-INDEPENDENCE.md
+canonical_path: historical-geography/288-VENEZUELAN-INDEPENDENCE.md
+backsource_ids: [proof-backfill:historical-geography:288-venezuelan-independence, git-history:historical-geography:288-venezuelan-independence]
+concepts: [venezuelan, independence]
+root_concepts: [venezuelan, independence]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
+---
 # Venezuelan Independence
 
 On 5 July 1811 representatives of seven Venezuelan provinces declared independence from the Spanish monarchy. The act referred back to the political change of 19 April 1810 in Caracas and to the crisis following Napoleon's intervention in Spain. The representatives used those events to explain why they claimed authority to found a new political order. [@r55VenezuelaAct]
@@ -14,3 +33,7 @@ After further campaigning, Venezuela joined New Granada in the republic later kn
 
 - [The Making of Bolívar's Gran Colombia](THE-MAKING-OF-BOLIVARS-GRAN-COLOMBIA.md)
 - [The Dissolution of Gran Colombia](286-DISSOLUTION-OF-GRAN-COLOMBIA.md)
+
+## Venezuela after independence
+
+- [The Federal War and the Venezuelan countryside](THE-FEDERAL-WAR-AND-THE-VENEZUELAN-COUNTRYSIDE.md) · Why did an argument over the organization of the state attract rural supporters with different aims?

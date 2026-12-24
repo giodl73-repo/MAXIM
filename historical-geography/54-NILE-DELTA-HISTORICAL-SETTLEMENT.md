@@ -9,6 +9,13 @@ status: in-review
 source_custody: partial
 current_path: historical-geography/54-NILE-DELTA-HISTORICAL-SETTLEMENT.md
 canonical_path: historical-geography/54-NILE-DELTA-HISTORICAL-SETTLEMENT.md
+backsource_ids: [proof-backfill:historical-geography:54-nile-delta-historical-settlement, git-history:historical-geography:54-nile-delta-historical-settlement]
+concepts: [nile, delta, historical, settlement]
+root_concepts: [nile, delta]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
 ---
 # 54 — The Nile Delta as a Historical Settlement Region
 
@@ -41,3 +48,7 @@ See also [Lake Chad Basin settlements](48-LAKE-CHAD-BASIN-SETTLEMENTS.md).
 - Date the waterways and sites separately.
 - Draw the map for the period in question.
 - Check transport, water access, and other evidence before attributing settlement change to one cause.
+
+## Egypt and the Nile corridor
+
+- [Workers on the Suez Canal in the 1860s](WORKERS-ON-THE-SUEZ-CANAL-IN-THE-1860S.md) · How did the shift away from compulsory labor change the construction camps?

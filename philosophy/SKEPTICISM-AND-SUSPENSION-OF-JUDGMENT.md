@@ -16,3 +16,7 @@ Imagine a surface that looks bright outdoors and dim under another light. Each r
 - [The four guides to action in Pyrrhonian skepticism](THE-FOUR-GUIDES-TO-ACTION-IN-PYRRHONIAN-SKEPTICISM.md)
 - [Carneades and persuasive impressions](CARNEADES-AND-PERSUASIVE-IMPRESSIONS.md)
 - [Sextus Empiricus on the criterion of truth](SEXTUS-EMPIRICUS-ON-THE-CRITERION-OF-TRUTH.md)
+
+## Philosophy beyond the usual centers
+
+- [Erasmus on the limits of learned certainty](ERASMUS-ON-THE-LIMITS-OF-LEARNED-CERTAINTY.md) · What reason does Erasmus give for holding back in a dispute over free will?

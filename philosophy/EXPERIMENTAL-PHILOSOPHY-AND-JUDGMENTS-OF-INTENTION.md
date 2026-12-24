@@ -11,3 +11,7 @@ The asymmetry persisted even after the corporation and the environmental issue d
 ## See also
 
 - [Experimental philosophy and the use of intuitions](39-EXPERIMENTAL-PHILOSOPHY-INTUITIONS.md)
+
+## Arguments from the British Isles
+
+- [Elizabeth Anscombe on intentional action](ELIZABETH-ANSCOMBE-ON-INTENTIONAL-ACTION.md) · How many actions is a person performing while moving a pump handle and supplying a house with water?

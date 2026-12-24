@@ -9,3 +9,7 @@ Suppose each generation of a family can be explained by the preceding generation
 ## See also
 
 - [Philosophy of Religion](05-PHILOSOPHY-RELIGION.md)
+
+## What an argument for God can establish
+
+- [Kant’s moral argument starts with a duty](KANTS-MORAL-ARGUMENT-STARTS-WITH-A-DUTY.md) · Why does Kant bring God into a moral argument if reason already tells us what we ought to do?

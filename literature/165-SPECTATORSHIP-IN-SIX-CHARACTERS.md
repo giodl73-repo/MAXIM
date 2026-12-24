@@ -1,3 +1,22 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:literature:spectatorship-in-six-characters
+kind: guide
+module: literature
+section: literature
+title: Spectatorship in Six Characters in Search of an Author
+status: source-custody
+source_custody: partial
+current_path: literature/165-SPECTATORSHIP-IN-SIX-CHARACTERS.md
+canonical_path: literature/165-SPECTATORSHIP-IN-SIX-CHARACTERS.md
+backsource_ids: [proof-backfill:literature:165-spectatorship-in-six-characters, git-history:literature:165-spectatorship-in-six-characters]
+concepts: [spectatorship, in, six, characters]
+root_concepts: [spectatorship, in]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
+---
 # Spectatorship in Six Characters in Search of an Author
 
 Luigi Pirandello’s *Six Characters in Search of an Author* opens on a stage set up for a rehearsal. The company is preparing to work when the characters arrive and ask for their story to be enacted. The audience first sees the practical work of theatre, then watches the company try to decide what counts as a performance and who should give it shape. [@r40PirandelloSix, opening stage directions] [@r40SixYale]
@@ -11,3 +30,7 @@ The opening rehearsal makes the company an audience before turning it into a cas
 ## See also
 
 - [Modern Drama](../theater-performance/04-MODERN-DRAMA.md)
+
+## Italian plays and public selves
+
+- [A question that cannot be settled in Pirandello’s Right You Are](A-QUESTION-THAT-CANNOT-BE-SETTLED-IN-PIRANDELLOS-RIGHT-YOU-ARE.md) · Why does inviting the last witness to speak fail to end a neighborhood dispute about identity?

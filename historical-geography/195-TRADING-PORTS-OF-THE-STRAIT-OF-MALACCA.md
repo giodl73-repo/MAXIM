@@ -1,3 +1,22 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:historical-geography:trading-ports-of-the-strait-of-malacca
+kind: guide
+module: historical-geography
+section: historical-geography
+title: Trading ports of the Strait of Malacca
+status: source-custody
+source_custody: partial
+current_path: historical-geography/195-TRADING-PORTS-OF-THE-STRAIT-OF-MALACCA.md
+canonical_path: historical-geography/195-TRADING-PORTS-OF-THE-STRAIT-OF-MALACCA.md
+backsource_ids: [proof-backfill:historical-geography:195-trading-ports-of-the-strait-of-malacca, git-history:historical-geography:195-trading-ports-of-the-strait-of-malacca]
+concepts: [trading, ports, of, the, strait]
+root_concepts: [trading, ports]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
+---
 # Trading ports of the Strait of Malacca
 
 The Strait of Malacca runs between the Malay Peninsula and Sumatra, linking routes from the Indian Ocean with waters leading toward the South China Sea. Its ports served as places where merchants could exchange goods between voyages. Melaka and George Town occupied that same maritime passage but rose to prominence under different institutions and at different times. [@r42MalaccaUnesco] [@r42MalaccaIcomos]
@@ -19,3 +38,7 @@ Location gave both ports access to passing shipping. Their usefulness as places 
 ## Comparisons across ocean routes
 
 - [Fortified ports at Melaka and Mozambique Island](FORTIFIED-PORTS-AT-MELAKA-AND-MOZAMBIQUE-ISLAND.md)
+
+## Routes through Asian terrain
+
+- [The narrows of the Malacca and Singapore straits](../geography/THE-NARROWS-OF-THE-MALACCA-AND-SINGAPORE-STRAITS.md) · Where do islands and shoals leave less room for shipping than a regional map suggests?

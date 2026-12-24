@@ -12,3 +12,10 @@ A prior judgment can explain how a court identified or applied a rule. Article 5
 
 - [Law](00-OVERVIEW.md)
 - [Overruling and distinguishing precedent](OVERRULING-AND-DISTINGUISHING-PRECEDENT.md)
+
+## Reading public international law
+
+- [The authentic languages of a treaty](THE-AUTHENTIC-LANGUAGES-OF-A-TREATY.md) · How did interpreters handle two authoritative versions that pointed to different readings of a clause?
+- [A reservation at the moment of ratification](A-RESERVATION-AT-THE-MOMENT-OF-RATIFICATION.md) · What can the depositary record show about the promise a state understood itself to be making?
+- [The separate opinion in an international judgment](THE-SEPARATE-OPINION-IN-AN-INTERNATIONAL-JUDGMENT.md) · How can readers tell whether a judge writing separately supported the court’s decision?
+- [A river boundary after the channel moves](A-RIVER-BOUNDARY-AFTER-THE-CHANNEL-MOVES.md) · How did a named tribunal distinguish a slow shift of the bank from a sudden change of course?

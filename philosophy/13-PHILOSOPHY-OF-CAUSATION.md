@@ -65,3 +65,7 @@ See also [Counterfactual theories of causation](COUNTERFACTUAL-THEORIES-OF-CAUSA
 - [Omissions as causes](OMISSIONS-AS-CAUSES.md)
 - [Probability raising and common causes](PROBABILITY-RAISING-AND-COMMON-CAUSES.md)
 - [Contrast classes in causal questions](CONTRAST-CLASSES-IN-CAUSAL-QUESTIONS.md)
+
+## Arguments from the British Isles
+
+- [Mary Shepherd and the beginning of a change](MARY-SHEPHERD-AND-THE-BEGINNING-OF-A-CHANGE.md) · Why does Shepherd think a new event needs a cause even before we have seen a similar event twice?

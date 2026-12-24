@@ -649,3 +649,7 @@ For large-scale compute facilities (data centers, HPC centers), these structural
 **Mass timber fire**: The common intuition is wrong. Mass timber chars slowly and predictably. Light-frame timber (2×4 studs) is dangerous in fire because small sections burn through quickly. Mass timber (100mm+ sections) retains structural integrity far longer. The char layer is an insulator.
 
 **Shear wall vs moment frame choice**: Shear walls are stiff (small deflections under lateral load) but consume floor plan. Moment frames are flexible (larger deflections) but allow open plans. High-rise buildings in seismic zones often use both — core shear walls for stiffness plus moment frames at perimeter for ductility.
+
+## Buildings for study
+
+- [The independent pier beneath an observatory dome](THE-INDEPENDENT-PIER-BENEATH-AN-OBSERVATORY-DOME.md) · Why did Mount Wilson’s builders give the telescope a support separate from the dome?

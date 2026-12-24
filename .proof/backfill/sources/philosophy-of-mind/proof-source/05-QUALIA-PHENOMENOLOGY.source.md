@@ -480,3 +480,5 @@ They are empirically dissociable: body schema can be updated (tool use extends b
 
 **"The inverted spectrum is empirically testable."**
 No. By definition, inverted spectrum subjects behave identically and report identically to non-inverted subjects. Any test you could run is a behavioral or functional test. The scenario is precisely designed so that no behavioral test can distinguish it. This is why it's a philosophical argument about the independence of qualia from function, not an empirical prediction.
+
+See also [Phenomenology](../philosophy/PHENOMENOLOGY.md).

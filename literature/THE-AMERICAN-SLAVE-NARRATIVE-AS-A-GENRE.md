@@ -11,3 +11,7 @@ Jacobs opens with a childhood in which she did not initially understand her lega
 ## See also
 
 - [---](00-OVERVIEW.md)
+
+## Life writing in the United States
+
+- [The double audience of Jacobs’s preface](THE-DOUBLE-AUDIENCE-OF-JACOBSS-PREFACE.md) · What does Harriet Jacobs ask a reader to believe about her account before beginning the events of her life?

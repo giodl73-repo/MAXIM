@@ -1,3 +1,22 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:religious-studies:episcopal-pastoral-letters-in-march-2020
+kind: guide
+module: religious-studies
+section: religious-studies
+title: Episcopal Pastoral Letters in March 2020
+status: source-custody
+source_custody: partial
+current_path: religious-studies/138-EPISCOPAL-PASTORAL-LETTERS-IN-MARCH-2020.md
+canonical_path: religious-studies/138-EPISCOPAL-PASTORAL-LETTERS-IN-MARCH-2020.md
+backsource_ids: [proof-backfill:religious-studies:138-episcopal-pastoral-letters-in-march-2020, git-history:religious-studies:138-episcopal-pastoral-letters-in-march-2020]
+concepts: [episcopal, pastoral, letters, in, march]
+root_concepts: [episcopal, pastoral]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
+---
 # Episcopal Pastoral Letters in March 2020
 
 A pastoral letter can tell a church community how its leaders understand a disruption and what they expect congregations to do. On March 12, 2020, Episcopal Bishop Morris K. Thompson Jr. told the Diocese of Louisiana that he was keeping services open at the diocesan level at that point and directed readers who stayed home to the cathedral’s broadcast. On March 16, Bishop Andrew Dietsche announced an immediate suspension of public worship in the Diocese of New York. [@r40ThompsonMarch] [@r40DietscheMarch]
@@ -11,3 +30,7 @@ The letters establish the decisions their authors announced and the alternatives
 ## See also
 
 - [Christianity](09-CHRISTIANITY.md)
+
+## The work of a minister
+
+- [A parish letter to absent members](A-PARISH-LETTER-TO-ABSENT-MEMBERS.md) · What could ministers maintain through correspondence when an in-person visit was impossible?

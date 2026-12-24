@@ -9,3 +9,7 @@ A theory could hold that keeping promises is valuable and that divine commands e
 ## See also
 
 - [Philosophy of Religion](05-PHILOSOPHY-RELIGION.md)
+
+## Ethical choices in religious life
+
+- [Stewardship toward people yet to come](STEWARDSHIP-TOWARD-PEOPLE-YET-TO-COME.md) · Which reasons do religious writers offer for protecting resources that the present generation could use?

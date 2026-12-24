@@ -9,3 +9,7 @@ Euthyphro agrees that the gods love the pious because it is pious. Something is 
 ## See also
 
 - [Epistemology](02-EPISTEMOLOGY.md)
+
+## Life after Socrates
+
+- [The Cyrenaics and a present pleasure](THE-CYRENAICS-AND-A-PRESENT-PLEASURE.md) · Why might a follower of Aristippus hesitate to exchange a pleasure now for a happy life in prospect?

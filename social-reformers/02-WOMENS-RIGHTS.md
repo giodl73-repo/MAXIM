@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: social-reformers/02-WOMENS-RIGHTS.md
 canonical_path: social-reformers/02-WOMENS-RIGHTS.md
-backsource_ids: [proof-backfill:social-reformers:02-womens-rights, git-history:social-reformers:02-womens-rights]
+backsource_ids: [proof-backfill:social-reformers:02-womens-rights-suffrage, git-history:social-reformers:02-womens-rights-suffrage]
 concepts: [womens, rights]
 root_concepts: [womens, rights]
 index_roles: [guide, root-concept]

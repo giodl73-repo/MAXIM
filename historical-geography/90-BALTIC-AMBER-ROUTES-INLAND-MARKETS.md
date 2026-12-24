@@ -9,6 +9,13 @@ status: in-review
 source_custody: partial
 current_path: historical-geography/90-BALTIC-AMBER-ROUTES-INLAND-MARKETS.md
 canonical_path: historical-geography/90-BALTIC-AMBER-ROUTES-INLAND-MARKETS.md
+backsource_ids: [proof-backfill:historical-geography:90-baltic-amber-routes-inland-markets, git-history:historical-geography:90-baltic-amber-routes-inland-markets]
+concepts: [baltic, amber, routes, inland, markets]
+root_concepts: [baltic, amber]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
 ---
 # 90 — The Baltic Amber Routes and Inland Markets
 
@@ -37,3 +44,7 @@ Pliny describes a traveler sent from Carnuntum to obtain amber during Nero’s r
 
 - [Silesia and Central European Borderlands](06-SILESIA-BORDERLANDS.md)
 - [Medieval Archaeology](../archaeology/07-MEDIEVAL-ARCHAEOLOGY.md)
+
+## Life north of Roman Italy
+
+- [Salt and trade at Iron Age Hallstatt](SALT-AND-TRADE-AT-IRON-AGE-HALLSTATT.md) · Which finds connect a mountain settlement with communities far beyond its valley?

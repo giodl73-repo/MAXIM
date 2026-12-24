@@ -92,6 +92,26 @@
             "guide": "architecture/07-URBAN-ARCHITECTURE.md",
             "custody": "partial"
           }
+        },
+        {
+          "to": "maxim.architecture.market-square-circulation.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "architecture",
+            "guide": "architecture/08-MARKET-SQUARE-CIRCULATION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.architecture.terraced-paths-at-villa-deste.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "architecture",
+            "guide": "architecture/11-TERRACED-PATHS-AT-VILLA-DESTE.md",
+            "custody": "partial"
+          }
         }
       ],
       "format": {
@@ -1882,6 +1902,448 @@
         "source_repo": "MAXIM",
         "module": "architecture",
         "guide": "architecture/07-URBAN-ARCHITECTURE.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.architecture.market-square-circulation.view",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".mdcrop/views/maxim-architecture-market-square-circulation.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.architecture.market-square-circulation.proof-source",
+          "kind": "derived-from",
+          "label": "View over canonical guide source",
+          "metadata": {
+            "module": "architecture",
+            "guide": "architecture/08-MARKET-SQUARE-CIRCULATION.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "mdcrop.view.v1",
+        "record_shape": "view-recipe",
+        "preferred_local": ".mdcrop/views/maxim-architecture-market-square-circulation.json"
+      },
+      "tags": [
+        "source-corpus",
+        "mdcrop",
+        "view",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "architecture",
+        "guide": "architecture/08-MARKET-SQUARE-CIRCULATION.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.architecture.market-square-circulation.mdport",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".mdport/packs/maxim-architecture-market-square-circulation.mdport.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.architecture.market-square-circulation.proof-source",
+          "kind": "derived-from",
+          "label": "Full guide PROOF publication",
+          "metadata": {
+            "module": "architecture",
+            "guide": "architecture/08-MARKET-SQUARE-CIRCULATION.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "mdport.v1",
+        "record_shape": "document",
+        "preferred_local": ".mdport/packs/maxim-architecture-market-square-circulation.mdport.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "mdport",
+        "full-guide",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "architecture",
+        "guide": "architecture/08-MARKET-SQUARE-CIRCULATION.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.architecture.market-square-circulation.proof-source",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/architecture/proof-source/08-MARKET-SQUARE-CIRCULATION.source.md"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.architecture.market-square-circulation.view",
+          "kind": "derived-from",
+          "label": "Literal PROOF source for guide view",
+          "metadata": {
+            "module": "architecture",
+            "guide": "architecture/08-MARKET-SQUARE-CIRCULATION.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "text/markdown",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.source.literal_markdown.v1",
+        "record_shape": "literal-source",
+        "preferred_local": ".proof/backfill/sources/architecture/proof-source/08-MARKET-SQUARE-CIRCULATION.source.md"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "source",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "architecture",
+        "guide": "architecture/08-MARKET-SQUARE-CIRCULATION.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.architecture.market-square-circulation.tables",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/architecture/proof-source/08-MARKET-SQUARE-CIRCULATION.tables.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.architecture.market-square-circulation.proof-source",
+          "kind": "derived-from",
+          "label": "PROOF markdown table sidecar",
+          "metadata": {
+            "module": "architecture",
+            "guide": "architecture/08-MARKET-SQUARE-CIRCULATION.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.backfill.tables.v1",
+        "record_shape": "table-sidecar",
+        "preferred_local": ".proof/backfill/sources/architecture/proof-source/08-MARKET-SQUARE-CIRCULATION.tables.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "tables",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "architecture",
+        "guide": "architecture/08-MARKET-SQUARE-CIRCULATION.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.architecture.market-square-circulation.blocks",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/architecture/proof-source/08-MARKET-SQUARE-CIRCULATION.blocks.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.architecture.market-square-circulation.proof-source",
+          "kind": "derived-from",
+          "label": "PROOF structured block sidecar",
+          "metadata": {
+            "module": "architecture",
+            "guide": "architecture/08-MARKET-SQUARE-CIRCULATION.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.backfill.blocks.v1",
+        "record_shape": "structured-block-sidecar",
+        "preferred_local": ".proof/backfill/sources/architecture/proof-source/08-MARKET-SQUARE-CIRCULATION.blocks.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "blocks",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "architecture",
+        "guide": "architecture/08-MARKET-SQUARE-CIRCULATION.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.architecture.terraced-paths-at-villa-deste.view",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".mdcrop/views/maxim-architecture-terraced-paths-at-villa-deste.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.architecture.terraced-paths-at-villa-deste.proof-source",
+          "kind": "derived-from",
+          "label": "View over canonical guide source",
+          "metadata": {
+            "module": "architecture",
+            "guide": "architecture/11-TERRACED-PATHS-AT-VILLA-DESTE.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "mdcrop.view.v1",
+        "record_shape": "view-recipe",
+        "preferred_local": ".mdcrop/views/maxim-architecture-terraced-paths-at-villa-deste.json"
+      },
+      "tags": [
+        "source-corpus",
+        "mdcrop",
+        "view",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "architecture",
+        "guide": "architecture/11-TERRACED-PATHS-AT-VILLA-DESTE.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.architecture.terraced-paths-at-villa-deste.mdport",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".mdport/packs/maxim-architecture-terraced-paths-at-villa-deste.mdport.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.architecture.terraced-paths-at-villa-deste.proof-source",
+          "kind": "derived-from",
+          "label": "Full guide PROOF publication",
+          "metadata": {
+            "module": "architecture",
+            "guide": "architecture/11-TERRACED-PATHS-AT-VILLA-DESTE.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "mdport.v1",
+        "record_shape": "document",
+        "preferred_local": ".mdport/packs/maxim-architecture-terraced-paths-at-villa-deste.mdport.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "mdport",
+        "full-guide",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "architecture",
+        "guide": "architecture/11-TERRACED-PATHS-AT-VILLA-DESTE.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.architecture.terraced-paths-at-villa-deste.proof-source",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/architecture/proof-source/11-TERRACED-PATHS-AT-VILLA-DESTE.source.md"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.architecture.terraced-paths-at-villa-deste.view",
+          "kind": "derived-from",
+          "label": "Literal PROOF source for guide view",
+          "metadata": {
+            "module": "architecture",
+            "guide": "architecture/11-TERRACED-PATHS-AT-VILLA-DESTE.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "text/markdown",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.source.literal_markdown.v1",
+        "record_shape": "literal-source",
+        "preferred_local": ".proof/backfill/sources/architecture/proof-source/11-TERRACED-PATHS-AT-VILLA-DESTE.source.md"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "source",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "architecture",
+        "guide": "architecture/11-TERRACED-PATHS-AT-VILLA-DESTE.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.architecture.terraced-paths-at-villa-deste.tables",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/architecture/proof-source/11-TERRACED-PATHS-AT-VILLA-DESTE.tables.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.architecture.terraced-paths-at-villa-deste.proof-source",
+          "kind": "derived-from",
+          "label": "PROOF markdown table sidecar",
+          "metadata": {
+            "module": "architecture",
+            "guide": "architecture/11-TERRACED-PATHS-AT-VILLA-DESTE.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.backfill.tables.v1",
+        "record_shape": "table-sidecar",
+        "preferred_local": ".proof/backfill/sources/architecture/proof-source/11-TERRACED-PATHS-AT-VILLA-DESTE.tables.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "tables",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "architecture",
+        "guide": "architecture/11-TERRACED-PATHS-AT-VILLA-DESTE.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.architecture.terraced-paths-at-villa-deste.blocks",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/architecture/proof-source/11-TERRACED-PATHS-AT-VILLA-DESTE.blocks.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.architecture.terraced-paths-at-villa-deste.proof-source",
+          "kind": "derived-from",
+          "label": "PROOF structured block sidecar",
+          "metadata": {
+            "module": "architecture",
+            "guide": "architecture/11-TERRACED-PATHS-AT-VILLA-DESTE.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.backfill.blocks.v1",
+        "record_shape": "structured-block-sidecar",
+        "preferred_local": ".proof/backfill/sources/architecture/proof-source/11-TERRACED-PATHS-AT-VILLA-DESTE.blocks.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "blocks",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "architecture",
+        "guide": "architecture/11-TERRACED-PATHS-AT-VILLA-DESTE.md",
         "publication_state": "partial-source-custody"
       }
     }

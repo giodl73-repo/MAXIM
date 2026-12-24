@@ -14,3 +14,10 @@ Start by reading the consonant and its following letters together. Then check a 
 
 - [Standard Italian](STANDARD-ITALIAN.md)
 - [Italian articles and agreement](ITALIAN-ARTICLES-AND-AGREEMENT.md)
+
+## An Italian page read aloud
+
+- [Single and double consonants in Italian](SINGLE-AND-DOUBLE-CONSONANTS-IN-ITALIAN.md) · What timing difference lets a listener hear a contrast between pala and palla?
+- [The two readings of Italian pesca](THE-TWO-READINGS-OF-ITALIAN-PESCA.md) · Why can the same spelling refer to a peach or to fishing depending on a vowel?
+- [The sound behind Italian gli](THE-SOUND-BEHIND-ITALIAN-GLI.md) · How does a reader know when the letter group in famiglia sounds different from the one in glicine?
+- [The written accent in Italian città](THE-WRITTEN-ACCENT-IN-ITALIAN-CITTA.md) · When does a stressed final syllable require a visible mark on the page?

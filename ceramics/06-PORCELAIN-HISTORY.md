@@ -412,3 +412,7 @@ Kraak (from "carrack" ships) is a specific type of late Ming blue-and-white with
 | Whether a chicken cup design is Chenghua doucai | Motif, enamels, body, foot, and reign context | Famous designs are among the most copied. |
 | Whether orange peel/heaping-piling indicates Xuande | Surface texture and cobalt pooling | These are clues, not proof; later revival wares imitate them. |
 | Whether a dragon vase is Wanli kraak or earlier Yuan | Form, panel layout, cobalt, body, and kiln context | "Dragon" is generic; style periodization needs multiple features. |
+
+## Clay as a visual art
+
+- [The reserved white of a blue-and-white dish](THE-RESERVED-WHITE-OF-A-BLUE-AND-WHITE-DISH.md) · How can the unpainted surface become the main figure in a porcelain design?

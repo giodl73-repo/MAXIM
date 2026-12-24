@@ -65,3 +65,7 @@ See also [border river communities](35-BORDER-RIVER-COMMUNITIES.md), which exami
 [The Danube Delta’s Fishing Villages and Border Changes](91-DANUBE-DELTA-FISHING-VILLAGES-BORDER-CHANGES.md) follows this relationship through the fishing grounds used by Vylkove.
 
 See also [Mainland Southeast Asia](MAINLAND-SOUTHEAST-ASIA.md).
+
+## Routes through Asian terrain
+
+- [Seasonal crossings on Tonlé Sap](../geography/SEASONAL-CROSSINGS-ON-TONLE-SAP.md) · How does a changing shoreline move the practical landing point for a lakeside village?

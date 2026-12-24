@@ -316,3 +316,7 @@ Ethos (character/credibility as perceived in the speech) is related to ethics (m
 
 **The five canons are not a sequence**
 They can be treated as a temporal sequence (invent first, arrange second, etc.) but in practice they are interdependent. How you arrange material affects what arguments you discover (dispositio influencing inventio). How you phrase something affects what argument it makes (elocutio influencing logos). The five canons are five dimensions of the rhetorical task, not five chronological steps.
+
+## Related Latin literature
+
+- [Roman declamation as literature](../literature/ROMAN-DECLAMATION-AS-LITERATURE.md)

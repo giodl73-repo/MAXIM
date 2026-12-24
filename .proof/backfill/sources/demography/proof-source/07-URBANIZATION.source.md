@@ -303,3 +303,9 @@ RURAL HEALTH CHALLENGES:
 **Agglomeration vs. congestion**: Agglomeration economies make cities productive. Congestion costs (land prices, commute time, crime, pollution) grow with density. Optimal city size is where marginal agglomeration benefit = marginal congestion cost. No city is exactly at this optimum; most large cities in developing countries are growing through their optimum (congestion >> agglomeration for late arrivals).
 
 **Slum ≠ static**: Successful slums are dynamic. Dharavi has ~$1B/year economic output. Residents are often 2nd/3rd generation. Many slums have been upgraded over decades. Treating them as purely pathological misses their economic function as affordable entry points to urban economies.
+
+See also [Urban primacy](URBAN-PRIMACY.md).
+
+See also [Suburbanization](SUBURBANIZATION.md).
+
+See also [Latin American urbanization](LATIN-AMERICAN-URBANIZATION.md).

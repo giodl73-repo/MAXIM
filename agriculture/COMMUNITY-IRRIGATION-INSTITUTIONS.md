@@ -14,3 +14,7 @@ A rotation identifies the order in which irrigators receive water. Gate operatio
 
 - [Irrigated agriculture](23-IRRIGATED-AGRICULTURE.md)
 - [Irrigation](03-IRRIGATION.md)
+
+## Managing shared resources
+
+- [Assigning drought duties across a river basin](../public-administration/ASSIGNING-DROUGHT-DUTIES-ACROSS-A-RIVER-BASIN.md) · Which decisions can a basin authority coordinate when several local agencies run the canals?

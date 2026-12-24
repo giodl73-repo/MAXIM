@@ -1,3 +1,22 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:library-information-science:subject-bibliographies
+kind: guide
+module: library-information-science
+section: library-information-science
+title: Subject bibliographies
+status: source-custody
+source_custody: partial
+current_path: library-information-science/34-SUBJECT-BIBLIOGRAPHIES.md
+canonical_path: library-information-science/34-SUBJECT-BIBLIOGRAPHIES.md
+backsource_ids: [proof-backfill:library-information-science:34-subject-bibliographies, git-history:library-information-science:34-subject-bibliographies]
+concepts: [subject, bibliographies]
+root_concepts: [subject, bibliographies]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
+---
 # Subject bibliographies
 
 A subject bibliography lists works selected for a topic. It can include a book held elsewhere if the work serves the bibliography's purpose. A holdings catalog answers where a participating library can provide access. A national bibliography records a country's publishing output according to its stated scope. Any one book might appear in all three, for different reasons. [@r46LOCRevolutionPrint]
@@ -12,3 +31,9 @@ The same research guide separately points to collections at other institutions. 
 
 - [Bibliographies as Research Tools](10-BIBLIOGRAPHIES-AS-RESEARCH-TOOLS.md)
 - [National Bibliographies](16-NATIONAL-BIBLIOGRAPHIES.md)
+
+## Building subject reading lists
+
+- [Finding natural philosophy in a history of science bibliography](FINDING-NATURAL-PHILOSOPHY-IN-A-HISTORY-OF-SCIENCE-BIBLIOGRAPHY.md) · Which routes into a bibliography connect an older subject name with modern disciplines?
+- [Book chapters in the MLA International Bibliography](BOOK-CHAPTERS-IN-THE-MLA-INTERNATIONAL-BIBLIOGRAPHY.md) · Why might a search find a chapter even when its collection title omits the search term?
+- [Finding Hawaiian koa under an earlier botanical name](FINDING-HAWAIIAN-KOA-UNDER-AN-EARLIER-BOTANICAL-NAME.md) · How can an old name reopen a search in a modern botanical bibliography?

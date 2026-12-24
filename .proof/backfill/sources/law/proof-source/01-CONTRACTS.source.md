@@ -463,3 +463,7 @@ DUAL LICENSING:
 **Promissory estoppel vs contract:** Promissory estoppel is not a contract; it's an equitable substitute for consideration when strict contract formation fails. Damages may be limited to reliance interest (not full expectation). Courts use it to prevent injustice, not to enforce every oral promise.
 
 **Liquidated damages vs penalty:** Courts ask: at time of contracting, was it a genuine attempt to pre-estimate actual damages? If it looks like a punishment (wildly disproportionate to likely harm), it's a void penalty. Modern trend: enforce unless clearly punitive.
+
+## Everyday objects in private law
+
+- [A promise made for someone else’s benefit](A-PROMISE-MADE-FOR-SOMEONE-ELSES-BENEFIT.md) · Why did an absent third person’s role matter to the outcome of a contract dispute?

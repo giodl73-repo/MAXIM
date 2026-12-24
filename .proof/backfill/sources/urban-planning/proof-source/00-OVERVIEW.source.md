@@ -593,3 +593,28 @@ The boulevards had multiple functions: military (troop movement, cannot be barri
 | Why is US planning fragmented? | Constitutional structure: land use = local police power; no national planning system |
 | What is path dependency in cities? | Early investments (grids, transit lines, sewer systems, freeways) constrain all future options at enormous reversal cost |
 | What is the software architecture analog to zoning? | API contract / interface spec: defines what can be built, enforced through a review process |
+
+[Environmental Justice Mapping and Cumulative Burdens](11-ENVIRONMENTAL-JUSTICE-MAPPING-CUMULATIVE-BURDENS.md) explains how screening maps combine pollution and vulnerability indicators.
+
+See also [Land Value Capture and Transit Finance](12-LAND-VALUE-CAPTURE-TRANSIT.md).
+
+See also [Cemetery Landscape Design](13-CEMETERY-LANDSCAPE-DESIGN.md).
+
+See also [Community Land Trusts and Stewardship](14-COMMUNITY-LAND-TRUST-STEWARDSHIP.md).
+
+See also [Urban Waterfront Promenades](15-URBAN-WATERFRONT-PROMENADES.md).
+
+See also [Canal Towpaths and Public Access](20-CANAL-TOWPATHS-AND-PUBLIC-ACCESS.md).
+
+See also [Urban Tree Pits and Streetscape Design](URBAN-TREE-PITS-AND-STREETSCAPE-DESIGN.md).
+
+## Related public space and access topics
+
+- [Green belts and metropolitan growth](GREEN-BELTS-AND-METROPOLITAN-GROWTH.md)
+- [Neighborhood open-space standards](NEIGHBORHOOD-OPEN-SPACE-STANDARDS.md)
+- [Public squares and municipal programming](PUBLIC-SQUARES-AND-MUNICIPAL-PROGRAMMING.md)
+- [Street networks and pedestrian permeability](STREET-NETWORKS-AND-PEDESTRIAN-PERMEABILITY.md)
+- [Public easements through private developments](PUBLIC-EASEMENTS-THROUGH-PRIVATE-DEVELOPMENTS.md)
+- [Housing estates and public open space](HOUSING-ESTATES-AND-PUBLIC-OPEN-SPACE.md)
+- [Parks and school shared-use agreements](PARKS-AND-SCHOOL-SHARED-USE-AGREEMENTS.md)
+- [The public realm in station-area plans](THE-PUBLIC-REALM-IN-STATION-AREA-PLANS.md)

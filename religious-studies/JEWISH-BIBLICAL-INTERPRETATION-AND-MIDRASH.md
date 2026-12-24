@@ -9,3 +9,8 @@ The biblical verse says that Moses saw the burdens. One interpretation specifies
 ## See also
 
 - [The Torah](161-THE-TORAH.md)
+
+## Ethical choices in religious life
+
+- [Hospitality interrupts sacred attention](HOSPITALITY-INTERRUPTS-SACRED-ATTENTION.md) · Why do rabbinic readers treat Abraham’s welcome to three visitors as a priority?
+- [Repair before worship](REPAIR-BEFORE-WORSHIP.md) · What do Jewish and Christian texts ask a worshipper to do before religious observance can be complete?

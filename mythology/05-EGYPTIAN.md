@@ -405,3 +405,7 @@ chaotic-disruptive-dissolving (isfet).
 **The Book of the Dead is not one canonical text**: Individual copies were commissioned for the wealthy and varied considerably. "Spell 125" (the weighing of the heart) appears in nearly all copies; other spells are optional. It's more like a spell library than a bible.
 
 **Mummification ≠ superstition**: The elaborate mummification process (70 days, organ removal, canopic jars, natron drying, linen wrapping) was a re-enactment of Isis and Anubis preparing Osiris's body. It was the ritual technology of resurrection — theologically necessary, not merely preservationist. The physical body (khat) was one of several "souls": the ka (vital double), ba (personality-bird), ib (heart), ren (name), shut (shadow), and akh (transfigured spirit) all needed to be maintained.
+
+## Stories from the Nile Valley
+
+- [The rivals in the Contendings of Horus and Seth](../literature/THE-RIVALS-IN-THE-CONTENDINGS-OF-HORUS-AND-SETH.md) · What does the repeated interruption of judgment do to the tale’s humor?

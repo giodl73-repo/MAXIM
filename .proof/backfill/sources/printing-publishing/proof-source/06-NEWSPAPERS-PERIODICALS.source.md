@@ -431,3 +431,11 @@ PHASE 4: DIGITAL ADVERTISING COLLAPSE (2000s-2010s)
 **"Yellow journalism was fringe."** At peak, Hearst and Pulitzer together dominated New York newspaper circulation, which was the largest market in the US. Yellow journalism was mainstream, not fringe. The quality press (New York Times, founded 1851) was a minority of the market by circulation.
 
 **"Wire services are neutral."** Wire services are written to be usable by all subscribers regardless of politics, which creates an appearance of neutrality. But the selection of what to transmit (and what not to), story framing, and sourcing all embed perspectives. The AP "objectivity" norm constrains form, not essence.
+
+## Inside a general magazine
+
+- [A magazine assembled from other periodicals](A-MAGAZINE-ASSEMBLED-FROM-OTHER-PERIODICALS.md) · What problem did a monthly collection solve for someone trying to follow hundreds of newspaper sheets?
+- [A monthly issue inside an annual volume](A-MONTHLY-ISSUE-INSIDE-AN-ANNUAL-VOLUME.md) · Which parts of a magazine can vanish when a library binds a year together?
+- [The separate life of an illustrated supplement](THE-SEPARATE-LIFE-OF-AN-ILLUSTRATED-SUPPLEMENT.md) · Which clues put a loose engraving back into a particular magazine supplement?
+- [When a magazine announces a new series](WHEN-A-MAGAZINE-ANNOUNCES-A-NEW-SERIES.md) · Does a change of series always send a magazine’s volume count back to one?
+- [Two covers for one date in TIME](TWO-COVERS-FOR-ONE-DATE-IN-TIME.md) · How could two readers remember different cover stories for the very same date?

@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: .proof/backfill/sources/public-administration/04-disaster-recovery-administration.source-record.md
 canonical_path: .proof/backfill/sources/public-administration/04-disaster-recovery-administration.source-record.md
-backsource_ids: []
+backsource_ids: [git-history:public-administration:04-disaster-recovery-administration]
 concepts: [disaster, recovery, administration]
 root_concepts: [disaster, recovery]
 index_roles: [source-map]
@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `1` markdown tables, `0` visual/block candidates |
-| Git provenance | pending |
+| Git provenance | `7b802fd78`, `316cb84fe` |
 
 ## Custody note
 

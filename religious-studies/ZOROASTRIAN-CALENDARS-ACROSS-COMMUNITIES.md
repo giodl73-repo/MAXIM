@@ -9,3 +9,7 @@ A festival name can identify the same place in a religious calendar while the co
 ## See also
 
 - [Zoroastrianism](16-ZOROASTRIANISM.md)
+
+## Zoroastrian community life
+
+- [Remembering the departed at Muktad](REMEMBERING-THE-DEPARTED-AT-MUKTAD.md) · How do families and temples share the work of remembrance in one documented community?

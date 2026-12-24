@@ -403,3 +403,7 @@ RANGE CONFIDENCE INTERVALS:
 
 - [Why Burgess Shale-type deposits preserve soft tissues](WHY-BURGESS-SHALE-TYPE-DEPOSITS-PRESERVE-SOFT-TISSUES.md)
 - [How petrified forests preserve or rearrange a landscape](HOW-PETRIFIED-FORESTS-PRESERVE-OR-REARRANGE-A-LANDSCAPE.md)
+
+## The histories inside fossil shells
+
+- [The coiled shell inside a rock mold](THE-COILED-SHELL-INSIDE-A-ROCK-MOLD.md) · How can a filling preserve the inside of a vanished snail shell while losing details of the outside?

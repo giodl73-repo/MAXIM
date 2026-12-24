@@ -342,3 +342,17 @@ Shade adaptation in rainforest understory:
 **Shade plants are not less efficient — they're adapted differently.** Shade-adapted plants can achieve light saturation at much lower intensities than sun plants. Their photosynthetic machinery is tuned for low light, not high throughput.
 
 **CAM plants don't "close up" during the day — they metabolically compartmentalize.** Stomata close, but the Calvin cycle runs full-speed on CO₂ released from malate stored overnight. The inside of the leaf is very busy during the day.
+
+## Related plant structure and development
+
+- [Companion cells and phloem loading](COMPANION-CELLS-AND-PHLOEM-LOADING.md)
+- [Cutin and wax in plant cuticles](CUTIN-AND-WAX-IN-PLANT-CUTICLES.md)
+- [Leaf vein hierarchy and transport](LEAF-VEIN-HIERARCHY-AND-TRANSPORT.md)
+
+## Related plant diversity
+
+- [Succulence across flowering plant lineages](SUCCULENCE-ACROSS-FLOWERING-PLANT-LINEAGES.md)
+
+## Small plants underfoot
+
+- [The water-holding cells of Sphagnum](THE-WATER-HOLDING-CELLS-OF-SPHAGNUM.md) · Where does a carpet of Sphagnum hold water besides the empty cells of its leaves?

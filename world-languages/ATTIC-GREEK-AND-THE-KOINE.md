@@ -16,3 +16,10 @@ A Roman-period writer cultivating the style of classical Athens gives evidence o
 
 - [Ancient Greek language and its written varieties](ANCIENT-GREEK-LANGUAGE-AND-ITS-WRITTEN-VARIETIES.md)
 - [Koine Greek and Documentary Papyri](69-KOINE-GREEK-DOCUMENTARY-PAPYRI.md)
+
+## Greek across centuries
+
+- [Two calendars in a Greek land lease](TWO-CALENDARS-IN-A-GREEK-LAND-LEASE.md) · Why does a lease from Ptolemaic Egypt give two different days for one contract?
+- [The missing augment in Homeric Greek](THE-MISSING-AUGMENT-IN-HOMERIC-GREEK.md) · Why can two forms of the same past verb fit different places in a verse?
+- [Vowels that trade places in Greek papyri](VOWELS-THAT-TRADE-PLACES-IN-GREEK-PAPYRI.md) · What can a recurring spelling substitution reveal about pronunciation in Roman Egypt?
+- [Two ways to complete a verb in the history of Greek](TWO-WAYS-TO-COMPLETE-A-VERB-IN-THE-HISTORY-OF-GREEK.md) · How can one sentence show both the infinitive and a construction that took over many of its jobs?

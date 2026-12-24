@@ -9,6 +9,13 @@ status: in-review
 source_custody: partial
 current_path: political-science/08-COALITION-AGREEMENTS-CABINET-FORMATION.md
 canonical_path: political-science/08-COALITION-AGREEMENTS-CABINET-FORMATION.md
+backsource_ids: [proof-backfill:political-science:08-coalition-agreements-cabinet-formation, git-history:political-science:08-coalition-agreements-cabinet-formation]
+concepts: [coalition, agreements, cabinet, formation]
+root_concepts: [coalition, agreements]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
 ---
 # 08 — Coalition Agreements and Cabinet Formation
 
@@ -46,3 +53,7 @@ See also [comparative politics](04-COMPARATIVE-POLITICS.md).
 See also [Informateurs and Formateurs in Dutch Cabinet Formation](15-DUTCH-CABINET-FORMATION.md).
 
 See also [Caretaker Governments](16-CARETAKER-GOVERNMENTS.md).
+
+## Venezuela after independence
+
+- [The Venezuelan transition of 1958](../historical-geography/THE-VENEZUELAN-TRANSITION-OF-1958.md) · What did parties agree to share after the dictatorship fell, and which voices remained outside the pact?

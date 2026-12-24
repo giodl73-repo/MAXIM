@@ -15,3 +15,9 @@ A count of Ontario Core French pupils and a count of pupils whose classes are ta
 ## See also
 
 - [French](04-FRENCH.md)
+
+## French across regions
+
+- [Breakfast and lunch in regional French](BREAKFAST-AND-LUNCH-IN-REGIONAL-FRENCH.md) · Why can déjeuner name different meals in Lausanne and Paris?
+- [The sound of tu in Laurentian French](THE-SOUND-OF-TU-IN-LAURENTIAN-FRENCH.md) · Which neighboring sounds bring out a brief hiss after the first consonant?
+- [Belgian and Swiss counting words](BELGIAN-AND-SWISS-COUNTING-WORDS.md) · What do septante and nonante reveal about the geography of French numbers?

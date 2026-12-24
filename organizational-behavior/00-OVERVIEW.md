@@ -357,3 +357,8 @@ Meta-analyses aggregate multiple studies. If the input studies all have the same
 | 04-ORG-DESIGN.md | Mintzberg, matrix/hierarchy, Conway's Law, coordination mechanisms |
 | 05-STRATEGY.md | Porter, RBV, OKRs, balanced scorecard, platform strategy |
 | 06-CHANGE.md | Kotter, Lewin, ADKAR, sensemaking, Argyris, learning org |
+
+## Entering the world of work
+
+- [A first résumé after unpaid work](A-FIRST-RESUME-AFTER-UNPAID-WORK.md) · Which details can show a new graduate’s responsibilities without inflating a job title?
+- [An informational interview before a career change](AN-INFORMATIONAL-INTERVIEW-BEFORE-A-CAREER-CHANGE.md) · What can an account of one working day tell a newcomer that an occupational summary leaves open?

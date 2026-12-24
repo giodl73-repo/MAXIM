@@ -13,3 +13,11 @@ A response to 600 Hz could reflect similarity to the trained tone. It would take
 ## See also
 
 - [Transfer of learning](TRANSFER-OF-LEARNING.md)
+
+## What animals notice
+
+- [A scrub jay’s memory of a hidden meal](A-SCRUB-JAYS-MEMORY-OF-A-HIDDEN-MEAL.md) · What could show that a bird remembers what it hid, where it hid it and how long ago?
+- [A dog follows a pointing hand](A-DOG-FOLLOWS-A-POINTING-HAND.md) · How can we tell whether the dog attends to a person’s gesture or to the place nearest the hand?
+- [Number judgments in guppies](NUMBER-JUDGMENTS-IN-GUPPIES.md) · When a fish joins a larger group, how can observers separate number from the space the group occupies?
+- [The mirror mark in great apes](THE-MIRROR-MARK-IN-GREAT-APES.md) · Which behavior can a mirror study document, and how far does that take a claim about self-recognition?
+- [A crow chooses a tool for later](A-CROW-CHOOSES-A-TOOL-FOR-LATER.md) · When does choosing an object in advance support an inference about planning?

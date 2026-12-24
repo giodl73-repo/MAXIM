@@ -11,3 +11,11 @@ The return to the robbers’ den restores the difference between the myth and th
 ## See also
 
 - [Literature](00-OVERVIEW.md)
+
+## Narrative experiments in Latin
+
+- [The opening of Apuleius’s Golden Ass](THE-OPENING-OF-APULEIUSS-GOLDEN-ASS.md) · How does the narrator’s promise of a change of language prepare a reader for transformations in the story?
+
+## Journeys in Greek narrative
+
+- [The opening puzzle of Heliodorus’s Aethiopica](THE-OPENING-PUZZLE-OF-HELIODORUSS-AETHIOPICA.md) · What must a reader infer from a beach scene presented before the identities of its survivors?

@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: literature/35-AKAN-PROVERB-COLLECTIONS.md
 canonical_path: literature/35-AKAN-PROVERB-COLLECTIONS.md
-backsource_ids: [proof-backfill:literature:35-akan-proverb-collections]
+backsource_ids: [proof-backfill:literature:35-akan-proverb-collections, git-history:literature:35-akan-proverb-collections]
 concepts: [akan, proverb, collections]
 root_concepts: [akan, proverb]
 index_roles: [guide, root-concept]
@@ -50,3 +50,7 @@ See also [African literary traditions](12-AFRICAN-LITERARY-TRADITIONS.md).
 ## Related language reference articles
 
 - [Akan drum praise poetry](AKAN-DRUM-PRAISE-POETRY.md)
+
+## Stories in circulation
+
+- [A proverb that asks for interpretation](../oral-tradition/A-PROVERB-THAT-ASKS-FOR-INTERPRETATION.md) · Why might the preface to a book of translated proverbs make a reader hesitate to ask for an explanation?

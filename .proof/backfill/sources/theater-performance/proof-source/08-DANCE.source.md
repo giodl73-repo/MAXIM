@@ -537,3 +537,12 @@ Butoh is a specific form that emerged in Japan in the late 1950s (Tatsumi Hijika
 Cunningham and John Cage were long-term artistic and personal collaborators. The separation was a principled aesthetic position: music and movement both exist in time, and their independent composition produces an unpredicted relationship in performance. This is not hostility to music but a different way of relating art forms — not hierarchy (music serves dance or dance serves music) but autonomous co-presence.
 
 See also [Dance Notation and Reconstruction](13-DANCE-NOTATION-RECONSTRUCTION.md).
+
+
+## Further reading in MAXIM
+
+- [South Asian Classical Dance Recital Structure](19-SOUTH-ASIAN-CLASSICAL-DANCE-RECITAL.md)
+
+## Related articles
+
+- [Dance interludes in Gluck’s Orpheus and Eurydice](DANCE-INTERLUDES-IN-GLUCKS-ORPHEUS-AND-EURYDICE.md)

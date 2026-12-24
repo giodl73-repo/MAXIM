@@ -425,3 +425,12 @@ The Theatre of the Absurd (Esslin's label) depicts a world without inherent mean
 Pinter's famous pauses and silences are a technique, not the substance. His plays are about menace, power, and the way language is used to dominate and exclude. The Birthday Party (1958), The Homecoming (1965) are political dramas of power and humiliation in which the pauses are the moments where power shifts.
 
 See also [Brecht’s 1949 Berlin staging of Mother Courage](BRECHTS-1949-BERLIN-STAGING-OF-MOTHER-COURAGE.md).
+
+## American plays in English
+
+- [The audience addressed in Our Town](../literature/THE-AUDIENCE-ADDRESSED-IN-OUR-TOWN.md) · How does the Stage Manager’s welcome alter the way we watch an ordinary morning?
+- [The fence promised in August Wilson’s Fences](../literature/THE-FENCE-PROMISED-IN-AUGUST-WILSONS-FENCES.md) · Why does a job repeatedly left unfinished matter to more than one member of the household?
+
+## French drama and the audience
+
+- [Who delivers the message in Waiting for Godot?](../literature/WHO-DELIVERS-THE-MESSAGE-IN-WAITING-FOR-GODOT.md) · Why does the boy need so few words to deliver his message the second time?

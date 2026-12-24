@@ -9,3 +9,10 @@ Two people may become friends because they share a pleasurable activity. If one 
 ## See also
 
 - [Ethics](05-ETHICS.md)
+
+## Aristotle’s practical questions
+
+- [Aristotle on voluntary action in a storm](ARISTOTLE-ON-VOLUNTARY-ACTION-IN-A-STORM.md) · Is throwing cargo overboard a choice when a sailor would never do it in calm weather?
+- [Practical wisdom and a general rule](PRACTICAL-WISDOM-AND-A-GENERAL-RULE.md) · Why does knowing a rule leave Aristotle’s inexperienced decision maker at a disadvantage?
+- [Equity and the flexible rule in Aristotle](EQUITY-AND-THE-FLEXIBLE-RULE-IN-ARISTOTLE.md) · When can a fair judgment correct the literal wording of a law while honoring its purpose?
+- [Weakness of will in the Nicomachean Ethics](WEAKNESS-OF-WILL-IN-THE-NICOMACHEAN-ETHICS.md) · In what sense can a person know what to do and still act against that knowledge?

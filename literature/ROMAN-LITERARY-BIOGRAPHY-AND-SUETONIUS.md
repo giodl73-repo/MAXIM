@@ -14,3 +14,7 @@ When an anecdote appears under a topic, ask what trait it is being used to show 
 
 - [Pliny’s letters as a curated collection](176-PLINYS-LETTERS-AS-A-CURATED-COLLECTION.md)
 - [Tacitus's Annals](TACITUSS-ANNALS.md)
+
+## History and observation in Greek prose
+
+- [The opening pair of Plutarch’s Alexander and Caesar](THE-OPENING-PAIR-OF-PLUTARCHS-ALEXANDER-AND-CAESAR.md) · What difference does a small gesture make to a biographer who could describe a battle?

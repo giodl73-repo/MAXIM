@@ -369,3 +369,8 @@ The eastern traders/settlers are usually called Varangians (derived from the wor
 
 **Danelaw**
 The Danelaw was not a separate kingdom — it was a region of England where Danish customs, law, and land tenure prevailed after settlement. It included roughly everything north and east of the line Watling Street. York (Jorvik) was its major city. Absorbing the Danelaw into a unified England took Alfred's dynasty a century.
+
+## Northern seas and settlements
+
+- [The Icelandic Commonwealth at Þingvellir](THE-ICELANDIC-COMMONWEALTH-AT-INGVELLIR.md) · What brought scattered households to a single assembly site each summer?
+- [The border through Sámi grazing country in 1751](THE-BORDER-THROUGH-SAMI-GRAZING-COUNTRY-IN-1751.md) · How did a treaty try to account for a reindeer route that crossed a new state line?

@@ -372,3 +372,7 @@ He was personally hostile to Black inclusion, yes. The AFL's structural exclusio
 
 **"Chavez was only about farm workers."**
 He was a major figure in the broader civil rights movement, allied with the Black civil rights movement (SNCC, SCLC), and addressed immigration, pesticide regulation, and environmental justice. The UFW was a Mexican American civil rights organization as much as a labor union.
+
+## Public life in France
+
+- [The silk workers of Lyon in 1831](../historical-geography/THE-SILK-WORKERS-OF-LYON-IN-1831.md) · Why did an argument over a rate for weaving lead to control of city streets?

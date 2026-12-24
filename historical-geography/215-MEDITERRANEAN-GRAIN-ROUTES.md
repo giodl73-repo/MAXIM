@@ -1,3 +1,22 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:historical-geography:mediterranean-grain-routes
+kind: guide
+module: historical-geography
+section: historical-geography
+title: Mediterranean grain routes
+status: source-custody
+source_custody: partial
+current_path: historical-geography/215-MEDITERRANEAN-GRAIN-ROUTES.md
+canonical_path: historical-geography/215-MEDITERRANEAN-GRAIN-ROUTES.md
+backsource_ids: [proof-backfill:historical-geography:215-mediterranean-grain-routes, git-history:historical-geography:215-mediterranean-grain-routes]
+concepts: [mediterranean, grain, routes]
+root_concepts: [mediterranean, grain]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
+---
 # Mediterranean grain routes
 
 In the Roman imperial period, grain reaching Rome passed through a chain of procurement, sea carriage, storage, and inland distribution. Egypt was one source region. Grain assembled in the Nile valley could reach Alexandria before crossing the Mediterranean toward Italy. [@ostia-grain-bread-wave2] [@portus-project-wave2]
@@ -11,3 +30,7 @@ The **annona**, or imperial supply administration, helped organize grain provisi
 ## See also
 
 - [Venetian trade with Alexandria](192-VENETIAN-TRADE-WITH-ALEXANDRIA.md)
+
+## Local power in Italy
+
+- [The Venetian grain office in a year of shortage](THE-VENETIAN-GRAIN-OFFICE-IN-A-YEAR-OF-SHORTAGE.md) · How did officials weigh the needs of the lagoon city against supplies from the mainland?

@@ -9,3 +9,8 @@ The tragic hero can appeal to a public duty in explaining the sacrifice being as
 ## See also
 
 - [Philosophy: Landscape & Field Taxonomy](00-OVERVIEW.md)
+
+## Scandinavian philosophical disputes
+
+- [Kierkegaard’s rotation of crops](KIERKEGAARDS-ROTATION-OF-CROPS.md) · Why does the aesthete in Either/Or recommend changing the way one enjoys a place before changing places?
+- [Løgstrup and the trust in an ordinary request](LOGSTRUP-AND-THE-TRUST-IN-AN-ORDINARY-REQUEST.md) · What responsibility can arise before either person has made a promise?

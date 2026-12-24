@@ -13,3 +13,7 @@ The National Park Service uses a park identifier as part of its catalogue number
 ## See also
 
 - [Collection Management — The Collection as a Managed Asset](07-COLLECTION-MANAGEMENT.md)
+
+## Institutions and their collections
+
+- [An accession number after a museum merger](../museum-studies/AN-ACCESSION-NUMBER-AFTER-A-MUSEUM-MERGER.md) · How can staff keep two collections intelligible when the old numbers collide?

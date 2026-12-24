@@ -457,3 +457,7 @@ See also [Verse–chorus form in popular song](VERSE-CHORUS-FORM-IN-POPULAR-SONG
 
 - [The classical concerto and solo–tutti form](THE-CLASSICAL-CONCERTO-AND-SOLO-TUTTI-FORM.md)
 - [The passacaglia and chaconne](THE-PASSACAGLIA-AND-CHACONNE.md)
+
+## Large instrumental forces
+
+- [The extra bar in Brahms’s Variations on a Theme by Haydn](THE-EXTRA-BAR-IN-BRAHMSS-VARIATIONS-ON-A-THEME-BY-HAYDN.md) · How can counting the opening phrase help a listener hear the design of the finale?

@@ -1,3 +1,22 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:music-theory:the-recurring-theme-in-berliozs-symphonie-fantastique
+kind: guide
+module: music-theory
+section: music-theory
+title: The recurring theme in Berlioz's Symphonie fantastique
+status: source-custody
+source_custody: partial
+current_path: music-theory/29-THE-RECURRING-THEME-IN-BERLIOZS-SYMPHONIE-FANTASTIQUE.md
+canonical_path: music-theory/29-THE-RECURRING-THEME-IN-BERLIOZS-SYMPHONIE-FANTASTIQUE.md
+backsource_ids: [proof-backfill:music-theory:29-the-recurring-theme-in-berliozs-symphonie-fantastique, git-history:music-theory:29-the-recurring-theme-in-berliozs-symphonie-fantastique]
+concepts: [the, recurring, theme, in, berliozs]
+root_concepts: [the, recurring]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
+---
 # The recurring theme in Berlioz's Symphonie fantastique
 
 In Hector Berlioz's *Symphonie fantastique*, a melody associated with the artist's beloved returns in all five movements. Berlioz called it an *idée fixe*, or fixed idea. The theme gives listeners something to recognize as the orchestral sound and dramatic situation change. [@r42BerliozCurran] [@r42LAPhilFantastique]
@@ -14,3 +33,7 @@ Berlioz supplied a written programme connecting the theme with the beloved. In t
 
 - [Form Analysis](07-FORM-ANALYSIS.md)
 - [Binary and ternary musical forms](25-BINARY-AND-TERNARY-MUSICAL-FORMS.md)
+
+## Large instrumental forces
+
+- [The four brass groups in Berlioz’s Requiem](THE-FOUR-BRASS-GROUPS-IN-BERLIOZS-REQUIEM.md) · How does the placement of the brass groups turn musical force into a sense of distance?

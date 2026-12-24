@@ -9,6 +9,13 @@ status: in-review
 source_custody: partial
 current_path: religious-studies/88-THEODICY-NATURAL-EVIL.md
 canonical_path: religious-studies/88-THEODICY-NATURAL-EVIL.md
+backsource_ids: [proof-backfill:religious-studies:88-theodicy-natural-evil, git-history:religious-studies:88-theodicy-natural-evil]
+concepts: [theodicy, natural, evil]
+root_concepts: [theodicy, natural]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
 ---
 # 88 — Theodicy and Natural Evil
 
@@ -25,3 +32,11 @@ A logical argument asks whether the relevant claims can all be true together. An
 See also [divine hiddenness and religious belief](81-DIVINE-HIDDENNESS.md).
 
 See also [The Problem of Apparently Gratuitous Suffering](APPARENTLY-GRATUITOUS-SUFFERING.md).
+
+## Arguments about suffering
+
+- [Augustine treats evil as a loss in something good](AUGUSTINE-TREATS-EVIL-AS-A-LOSS-IN-SOMETHING-GOOD.md) · If evil consists in an absence of good, how can a loss still be something terribly real?
+- [Leibniz compares whole possible worlds](LEIBNIZ-COMPARES-WHOLE-POSSIBLE-WORLDS.md) · Would imagining one improvement to a painful world settle whether a better whole was possible?
+- [Can a defense of free will account for an earthquake?](CAN-A-DEFENSE-OF-FREE-WILL-ACCOUNT-FOR-AN-EARTHQUAKE.md) · Which kinds of harm does an appeal to human choice leave unexplained?
+- [Soul-making meets unequal suffering](SOUL-MAKING-MEETS-UNEQUAL-SUFFERING.md) · What happens to an argument from character development when suffering destroys a person’s opportunities?
+- [Ivan refuses a harmony bought with children’s tears](IVAN-REFUSES-A-HARMONY-BOUGHT-WITH-CHILDRENS-TEARS.md) · Why might a critic reject an offered reconciliation even while granting the possibility of an explanation?

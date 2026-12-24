@@ -11,3 +11,8 @@ When reading a play shaped by this practice, record what the audience knows at e
 ## See also
 
 - [Reading The Aleph Through Catalogues and Scale](03-DRAMA.md)
+
+## The public and the private on the Spanish stage
+
+- [A village gives one answer in Fuenteovejuna](A-VILLAGE-GIVES-ONE-ANSWER-IN-FUENTEOVEJUNA.md) · How does the repeated reply turn individual testimony into a collective act?
+- [The exchanged identities in Tirso’s Don Gil of the Green Breeches](THE-EXCHANGED-IDENTITIES-IN-TIRSOS-DON-GIL-OF-THE-GREEN-BREECHES.md) · What lets the audience keep track of a name that several characters are using at once?

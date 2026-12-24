@@ -9,3 +9,7 @@ In Year 3 pupils use diagrams to recognize and show equivalent fractions with sm
 ## See also
 
 - [Curriculum Design and Learning Objectives](04-CURRICULUM.md)
+
+## What a curriculum promises
+
+- [The lesson that vanishes from the timetable](THE-LESSON-THAT-VANISHES-FROM-THE-TIMETABLE.md) · Where can a topic be named in a curriculum yet receive no time in a school week?

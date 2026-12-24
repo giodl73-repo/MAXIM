@@ -504,3 +504,7 @@ The 4π appears because Ampere's law is written without a 4π (unlike Coulomb's
 law which has 1/4πε₀). Consistent convention: the 4π lives in ε₀/μ₀
 or it lives in the law — not both. SI puts it in μ₀, Gaussian units
 distribute it differently.
+
+## Reading electricity in the world
+
+- [What a compass misses above a buried wire](WHAT-A-COMPASS-MISSES-ABOVE-A-BURIED-WIRE.md) · Which part of the magnetic field reverses on crossing the line of a straight buried wire?

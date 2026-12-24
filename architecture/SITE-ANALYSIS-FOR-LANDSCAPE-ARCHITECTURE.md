@@ -9,3 +9,7 @@ Suppose a survey shows an existing low area and an observation map shows a pedes
 ## See also
 
 - [Landscape architecture](LANDSCAPE-ARCHITECTURE.md)
+
+## Trees and shrubs in designed spaces
+
+- [Trees framing a historic façade](TREES-FRAMING-A-HISTORIC-FACADE.md) · What happens to a designed view when replacement trees grow to different heights?

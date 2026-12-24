@@ -11,3 +11,7 @@ Track her movement from an objection to an example she thinks the objection cann
 ## See also
 
 - [Sor Juana’s Reply and Intellectual Autobiography](166-SOR-JUANA-REPLY-INTELLECTUAL-AUTOBIOGRAPHY.md)
+
+## Letters in Spanish
+
+- [News from a convent in a letter by Teresa of Ávila](NEWS-FROM-A-CONVENT-IN-A-LETTER-BY-TERESA-OF-AVILA.md) · How does a practical request for help reveal the writer’s judgment of her correspondent?

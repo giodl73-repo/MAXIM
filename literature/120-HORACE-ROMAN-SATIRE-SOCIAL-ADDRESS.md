@@ -9,6 +9,13 @@ status: in-review
 source_custody: partial
 current_path: literature/120-HORACE-ROMAN-SATIRE-SOCIAL-ADDRESS.md
 canonical_path: literature/120-HORACE-ROMAN-SATIRE-SOCIAL-ADDRESS.md
+backsource_ids: [proof-backfill:literature:120-horace-roman-satire-social-address, git-history:literature:120-horace-roman-satire-social-address]
+concepts: [horace, roman, satire, social, address]
+root_concepts: [horace, roman]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
 ---
 # 120 — Roman Satire and Social Address in Horace
 
@@ -29,3 +36,7 @@ The poem can illuminate tensions around introduction, patronage, and reputation 
 ## Reading Latin verse
 
 - [The moneylender’s country estate in Horace’s second Epode](THE-MONEYLENDERS-COUNTRY-ESTATE-IN-HORACES-SECOND-EPODE.md)
+
+## The voices of Roman satire
+
+- [A winter holiday in Horace’s Satires](A-WINTER-HOLIDAY-IN-HORACES-SATIRES.md) · Why can an enslaved speaker criticize his master during Saturnalia, and who decides when the license ends?

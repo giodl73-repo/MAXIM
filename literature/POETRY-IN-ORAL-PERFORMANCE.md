@@ -19,3 +19,7 @@ A microphone, a live audience and the conventions of a reading affect a recordin
 
 - [Marui in Sindhi Sufi poetry](MARUI-IN-SINDHI-SUFI-POETRY.md)
 - [Aymara song and print in Elvira Espejo’s Kirki Qhañi](AYMARA-SONG-AND-PRINT-IN-ELVIRA-ESPEJOS-KIRKI-QHANI.md)
+
+## An American poem on the page
+
+- [The last word on the line in Gwendolyn Brooks’s We Real Cool](THE-LAST-WORD-ON-THE-LINE-IN-GWENDOLYN-BROOKSS-WE-REAL-COOL.md) · What happens to the group’s voice each time the reader reaches a line ending?

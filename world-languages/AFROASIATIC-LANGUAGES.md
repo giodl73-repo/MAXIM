@@ -19,3 +19,9 @@ The membership of Semitic, Chadic, Berber, Cushitic, and Egyptian is widely reco
 - [Chadic Languages](CHADIC-LANGUAGES.md)
 - [Cushitic Languages](CUSHITIC-LANGUAGES.md)
 - [Omotic Languages and Classification](OMOTIC-LANGUAGES-AND-CLASSIFICATION.md)
+
+## Languages across northern and eastern Africa
+
+- [Do Somali nouns change gender in the plural?](DO-SOMALI-NOUNS-CHANGE-GENDER-IN-THE-PLURAL.md) · What does a change in the definite article tell us about gender in Somali?
+- [The two noun states in Kabyle](THE-TWO-NOUN-STATES-IN-KABYLE.md) · Why can the opening vowel of the same noun change after a preposition?
+- [A focus marker in Hausa](A-FOCUS-MARKER-IN-HAUSA.md) · What changes when the speaker shifts the focus from the time of arrival to the visitor’s name?
