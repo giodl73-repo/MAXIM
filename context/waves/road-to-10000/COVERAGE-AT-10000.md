@@ -67,6 +67,13 @@ The [six disputed classifications](../road-to-7500/CLASSIFICATION-REVIEW.tsv) re
 
 ## How to check the Markdown
 
+The five expansion waves are complete. For a guide correction, work in the
+guide’s Markdown file. Keep the citation locator tied to the claim it
+supports and preserve the links readers use to reach the guide and continue
+the path. For a Dewey correction, update the catalog record with the guide
+and run the inventory check below. The classification cases above and the
+source-access cases at the end of this report are the remaining review queues.
+
 Batches 01–20 record the last four waves in groups of 100. Each delivery row has a Dewey section, a reader question, scope, purpose, route into the guide and next reading. The guides carry 4,399 citations pointing to 1,522 distinct URLs in the shared bibliography. Links from 1,672 earlier guides reach all 2,000 additions.
 
 A link check retrieved content directly for 1,209 URLs and through a separate web check for 298 more. For [15 sources used by 19 guides](#sources-to-recheck), the check could read indexed text only. The automated checks test structure and coverage. They cannot settle every factual claim.

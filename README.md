@@ -7,9 +7,6 @@ subject well enough to ask a better question. Its **10,000 Markdown guides**
 range from introductions to entire fields to close readings of a map, a
 museum object or a page from a public record.
 
-Try one of the [96 new five-stop reading paths](context/waves/road-to-10000/READING-PATHS.md)
-or [browse the collection by Dewey class](context/waves/road-to-10000/COVERAGE-AT-10000.md).
-
 ## Take a reading path
 
 Start with [Volume 0](read-this-first/00-OVERVIEW.md) for water, fire, shelter,
@@ -18,7 +15,8 @@ a topic across fields, try [The Naturalist](READING-MAPS.md#path-1--the-naturali
 It begins with how we name elements and species, then moves through food,
 fermentation, ecology, soils, and freshwater life. For a single topic, use
 the [guide search](https://giodl73-repo.github.io/MAXIM/explore/) or browse
-the [subject index](index.md).
+the [subject index](index.md). The [96 five-stop reading paths](context/waves/road-to-10000/READING-PATHS.md)
+lead through individual guides around a single question.
 
 The library is arranged as 13 sections and 52 volumes, like a deck of cards.
 Its subjects run from mathematics and computing to history, art, and the
@@ -157,9 +155,11 @@ directories. The author directed the structure, style, audience and scope.
 AI assisted with drafting, review and revision. [`HISTORY.md`](HISTORY.md)
 records that work, and the [foreword](FOREWORD.md) explains the philosophy.
 
-The [expansion from 7,500 to 10,000 guides](context/waves/road-to-10000/PLAN.md)
-added five waves of 500. The [coverage report](context/waves/road-to-10000/COVERAGE-AT-10000.md)
-explains how we chose subjects, checked citations and counted guides.
+The [expansion plan](context/waves/road-to-10000/PLAN.md) is complete at
+10,000 guides. Ongoing editorial work focuses on corrections, source access,
+and Dewey assignments that still use a directory default. The
+[coverage report](context/waves/road-to-10000/COVERAGE-AT-10000.md) records
+the remaining cases and how to verify the catalog after edits.
 
 ---
 
