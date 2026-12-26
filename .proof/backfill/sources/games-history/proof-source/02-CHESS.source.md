@@ -724,3 +724,7 @@ HANS NIEMANN CHEATING SCANDAL (2022):
 **"Stalemate is the same in all chess variants"**: In Shatranj, stalemate was a WIN for the player who achieved it. In modern chess, it's a draw. This is a known historical change that new players sometimes don't realize was a deliberate rule modification.
 
 **"Magnus Carlsen is world champion"**: Carlsen declined to defend his classical title in 2023. Ding Liren won the vacant championship match in 2023; Gukesh Dommaraju became classical World Champion in 2024. Carlsen remains one of the strongest players and continued to dominate many rating and rapid/blitz contexts, but "world champion" depends on format and title cycle.
+
+## Details that identify a work
+
+- [The backs of the Lewis chess pieces](../art-history/THE-BACKS-OF-THE-LEWIS-CHESS-PIECES.md) · Who would get the best view of the carving on the back of a chess throne?

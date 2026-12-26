@@ -11,3 +11,7 @@ A coalition might bring together the school, a disability advocacy group, a neig
 ## See also
 
 - [Neighborhood social networks](11-NEIGHBORHOOD-SOCIAL-NETWORKS.md)
+
+## The origins of a social service
+
+- [The children in the hallway at Hull-House](THE-CHILDREN-IN-THE-HALLWAY-AT-HULL-HOUSE.md) · When did a recurring act of hospitality become an organized service?

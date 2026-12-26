@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: statistics-applied/10-HOW-INFLATION-INDICES-ARE-BUILT.md
 canonical_path: statistics-applied/10-HOW-INFLATION-INDICES-ARE-BUILT.md
-backsource_ids: [proof-backfill:statistics-applied:10-how-inflation-indices-are-built]
+backsource_ids: [proof-backfill:statistics-applied:10-how-inflation-indices-are-built, git-history:statistics-applied:10-how-inflation-indices-are-built]
 concepts: [how, inflation, indices, are, built]
 root_concepts: [how, inflation]
 index_roles: [guide, root-concept]

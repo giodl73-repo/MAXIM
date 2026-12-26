@@ -11,3 +11,7 @@ A route map identifies which places a voyage connected. A council record can sho
 ## See also
 
 - [Historical Geography](00-OVERVIEW.md)
+
+## South Atlantic island communities
+
+- [The naval settlement that became Georgetown on Ascension](../political-history/THE-NAVAL-SETTLEMENT-THAT-BECAME-GEORGETOWN-ON-ASCENSION.md) · Why did Ascension Island have a permanent settlement before its main town acquired its name?

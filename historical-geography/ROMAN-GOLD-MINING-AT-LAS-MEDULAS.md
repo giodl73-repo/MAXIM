@@ -12,3 +12,7 @@ UNESCO relates the landscape to Pliny’s account of *ruina montium*, a techniqu
 
 - [Roman North Africa and Timgad](139-ROMAN-NORTH-AFRICAN-TIMGAD.md)
 - [Historical Geography](00-OVERVIEW.md)
+
+## Markets in Roman Italy
+
+- [The elephant beside the name of Sabratha at Ostia](../economic-history/THE-ELEPHANT-BESIDE-THE-NAME-OF-SABRATHA-AT-OSTIA.md) · Can a floor mosaic at Ostia tell us what a particular ship carried from North Africa?

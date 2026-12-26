@@ -9,3 +9,7 @@ Caravans carried salt out of a mining district where extraction took place. At T
 ## See also
 
 - [Caravan Stages from Sijilmasa to Taghaza](170-SIJILMASA-TAGHAZA-CARAVAN-STAGES.md)
+
+## Moroccan cities and changes of rule
+
+- [Why Essaouira was called the port of Timbuktu](WHY-ESSAOUIRA-WAS-CALLED-THE-PORT-OF-TIMBUKTU.md) · What did the name of an inland city tell merchants about a Moroccan Atlantic port?

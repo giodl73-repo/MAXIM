@@ -1,3 +1,22 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:education:school-funding-sources
+kind: guide
+module: education
+section: education
+title: School funding sources
+status: source-custody
+source_custody: partial
+current_path: education/37-SCHOOL-FUNDING-SOURCES.md
+canonical_path: education/37-SCHOOL-FUNDING-SOURCES.md
+backsource_ids: [proof-backfill:education:37-school-funding-sources, git-history:education:37-school-funding-sources]
+concepts: [school, funding, sources]
+root_concepts: [school, funding]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
+---
 # School funding sources
 
 Public school revenue is money received to support schools. Expenditure is money spent, for example on salaries, supplies, or buildings. A district may receive funding from local taxes, a regional government, and a national government. Its revenue accounts tell where the funds came from. Spending accounts tell how those funds were used. [@r42SchoolRevenue]
@@ -18,3 +37,7 @@ Two districts may have different property tax bases, receive different amounts o
 ## Related education policies and practices
 
 - [School funding for small rural systems](SCHOOL-FUNDING-FOR-SMALL-RURAL-SYSTEMS.md)
+
+## Laws governing work and welfare
+
+- [A school board before compulsory attendance](../law/A-SCHOOL-BOARD-BEFORE-COMPULSORY-ATTENDANCE.md) · Why might a town have a new public school in 1875 and still be debating compulsory attendance?

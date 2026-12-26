@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: statistics-applied/07-CENSUS-FIELDWORK.md
 canonical_path: statistics-applied/07-CENSUS-FIELDWORK.md
-backsource_ids: [proof-backfill:statistics-applied:07-census-fieldwork]
+backsource_ids: [proof-backfill:statistics-applied:07-census-fieldwork, git-history:statistics-applied:07-census-fieldwork]
 concepts: [census, fieldwork]
 root_concepts: [census, fieldwork]
 index_roles: [guide, root-concept]

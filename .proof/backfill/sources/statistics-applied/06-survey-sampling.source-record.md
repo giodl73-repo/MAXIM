@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: .proof/backfill/sources/statistics-applied/06-survey-sampling.source-record.md
 canonical_path: .proof/backfill/sources/statistics-applied/06-survey-sampling.source-record.md
-backsource_ids: []
+backsource_ids: [git-history:statistics-applied:06-survey-sampling]
 concepts: [survey, sampling]
 root_concepts: [survey, sampling]
 index_roles: [source-map]
@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `2` markdown tables, `1` visual/block candidates |
-| Git provenance | pending |
+| Git provenance | `219268fb0`, `adb6a448e`, `d9f631c15`, `316cb84fe` |
 
 ## Custody note
 

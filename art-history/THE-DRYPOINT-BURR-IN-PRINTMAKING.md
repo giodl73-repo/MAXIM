@@ -13,3 +13,7 @@ The Met catalogs its impression of Mary Cassatt’s *Gathering Fruit* as drypoin
 ## See also
 
 - [Mezzotint Tonal Printing](48-MEZZOTINT-TONAL-PRINTING.md)
+
+## Work and leisure in painting
+
+- [Sharing the view into Mary Cassatt’s washbasin](SHARING-THE-VIEW-INTO-MARY-CASSATTS-WASHBASIN.md) · How does Cassatt give a standing viewer a place in a seated pair’s routine?

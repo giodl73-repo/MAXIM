@@ -11,3 +11,7 @@ The U.S. National Transit Database distinguishes guideways from facilities such 
 ## See also
 
 - [Urban transit](06-URBAN-TRANSIT.md)
+
+## Travel diaries
+
+- [A journey that changes its main mode on the way home](A-JOURNEY-THAT-CHANGES-ITS-MAIN-MODE-ON-THE-WAY-HOME.md) · What breaks a tie between a bus and a train in a travel survey?

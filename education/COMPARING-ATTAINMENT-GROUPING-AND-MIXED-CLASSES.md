@@ -9,3 +9,7 @@ A school comparing a grouped class with a mixed class should record pupils’ st
 ## See also
 
 - [Curricular Tracking and Course Placement](23-CURRICULAR-TRACKING-COURSE-PLACEMENT.md)
+
+## School staffing
+
+- [Fifteen pupils per teacher and twenty in a class](FIFTEEN-PUPILS-PER-TEACHER-AND-TWENTY-IN-A-CLASS.md) · Can a staffing table and a classroom register disagree even when both are accurate?

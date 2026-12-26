@@ -11,3 +11,7 @@ Writing in English also developed in contact with Irish-language traditions and 
 ## See also
 
 - [Modern Irish-language literature](70-MODERN-IRISH-LANGUAGE-LITERATURE.md)
+
+## Records of Scotland and Ireland
+
+- [The two printings on a single Easter proclamation](../political-history/THE-TWO-PRINTINGS-ON-A-SINGLE-EASTER-PROCLAMATION.md) · Why do the two halves of the 1916 Proclamation differ in ink density?

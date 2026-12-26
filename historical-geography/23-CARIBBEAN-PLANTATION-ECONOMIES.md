@@ -55,3 +55,7 @@ See also [the Haitian Revolution](18-HAITIAN-REVOLUTION.md).
 See also [Mexican Revolution and Regional Land Reform](45-MEXICAN-REVOLUTION-LAND-REFORM.md).
 
 See also [Caribbean history](CARIBBEAN-HISTORY.md).
+
+## Caribbean histories of freedom and displacement
+
+- [Who gained freedom in Jamaica’s Leeward Maroon treaty?](WHO-GAINED-FREEDOM-IN-JAMAICAS-LEEWARD-MAROON-TREATY.md) · How could the same treaty recognise a free community and require it to return people fleeing slavery?

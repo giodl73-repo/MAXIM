@@ -45,3 +45,7 @@ In co-management, authorities and local groups share some responsibilities. A pl
 ## Managing shared resources
 
 - [Measuring a forest concession](MEASURING-A-FOREST-CONCESSION.md) · Why might an agency inspect both harvested volume and the condition of the land left behind?
+
+## South Atlantic island communities
+
+- [The decline of shore whaling on South Georgia](../economic-history/THE-DECLINE-OF-SHORE-WHALING-ON-SOUTH-GEORGIA.md) · Why did the fortunes of South Georgia’s shore stations become less reliable as a measure of whaling?

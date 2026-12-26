@@ -12,3 +12,7 @@ The word’s consonant and vowel are useful comparative evidence. They do not pr
 
 - [Lexical borrowing](49-LEXICAL-BORROWING.md)
 - [The family resemblance between shirt and skirt](THE-FAMILY-RESEMBLANCE-BETWEEN-SHIRT-AND-SKIRT.md) · How did the related words skirt and shirt end up as distinct English nouns?
+
+## Siberia under imperial rule and in civil war
+
+- [The Siberia a tea company showed to railway travelers](../historical-geography/THE-SIBERIA-A-TEA-COMPANY-SHOWED-TO-RAILWAY-TRAVELERS.md) · What kind of journey did the Tsine-Louine postcards offer along the Trans-Siberian Railway?

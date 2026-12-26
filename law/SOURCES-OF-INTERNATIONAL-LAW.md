@@ -19,3 +19,7 @@ A prior judgment can explain how a court identified or applied a rule. Article 5
 - [A reservation at the moment of ratification](A-RESERVATION-AT-THE-MOMENT-OF-RATIFICATION.md) · What can the depositary record show about the promise a state understood itself to be making?
 - [The separate opinion in an international judgment](THE-SEPARATE-OPINION-IN-AN-INTERNATIONAL-JUDGMENT.md) · How can readers tell whether a judge writing separately supported the court’s decision?
 - [A river boundary after the channel moves](A-RIVER-BOUNDARY-AFTER-THE-CHANNEL-MOVES.md) · How did a named tribunal distinguish a slow shift of the bank from a sudden change of course?
+
+## Settlements and stations in the polar regions
+
+- [The Antarctic claims left open in 1959](../political-history/THE-ANTARCTIC-CLAIMS-LEFT-OPEN-IN-1959.md) · How could countries with overlapping Antarctic claims agree to cooperate at research stations?

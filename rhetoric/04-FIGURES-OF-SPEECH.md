@@ -404,3 +404,7 @@ The classical tradition was clear: figures are functional, not ornamental. Anaph
 
 **Overuse is as bad as non-use**
 A speech with an anaphora every sentence is exhausting. A metaphor mixed with another metaphor becomes confused ("We need to run the playbook on this minefield" — athletic + warfare metaphors clashing). The figures are most effective when they arrive at the moments of maximum purpose, against a background of plainer expression.
+
+## How a sentence changes direction
+
+- [A repeated opening that delays the verb](../literature/A-REPEATED-OPENING-THAT-DELAYS-THE-VERB.md) · How can a writer use anaphora to make a single verb carry the weight of a paragraph?

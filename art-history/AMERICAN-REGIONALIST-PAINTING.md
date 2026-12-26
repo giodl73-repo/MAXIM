@@ -9,3 +9,7 @@ The vertical tines of the pitchfork echo lines in the figures and building. The 
 ## See also
 
 - [Early Modernism](07-EARLY-MODERNISM.md)
+
+## Work and leisure in painting
+
+- [A pause in the working day in Claude Clark’s Resting](A-PAUSE-IN-THE-WORKING-DAY-IN-CLAUDE-CLARKS-RESTING.md) · How much of a working day can a painter suggest without showing the work?

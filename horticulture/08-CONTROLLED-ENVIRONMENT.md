@@ -456,3 +456,7 @@ The critical engineering challenge in CEA is multi-variable interaction: opening
 **CO₂ enrichment has diminishing returns**: increasing CO₂ from 400ppm to 1000ppm in a closed greenhouse increases photosynthesis significantly at adequate light. But if light is the limiting factor (winter greenhouse), CO₂ enrichment has minimal effect. Check light first.
 
 **Recirculating systems require active disease management**: unlike run-to-waste, a recirculating system can propagate waterborne pathogens (Pythium, viruses) through the entire crop via the shared solution. Ultraviolet sterilization of the recirculating solution is standard practice in large commercial operations to prevent this.
+
+## Seasons in a vegetable garden
+
+- [Two onions on the same Oregon calendar](TWO-ONIONS-ON-THE-SAME-OREGON-CALENDAR.md) · Why could the onion that starts swelling later give a grower the larger bulb?

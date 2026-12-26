@@ -348,3 +348,7 @@ His goal (first Antarctic crossing) was not achieved. His survival leadership wa
 
 **"The Northwest Passage is now commercially viable."**
 Annually navigable, without icebreaker, since roughly 2007 (first season possible). Commercial transit remains challenging (insurance, thin window, diversion from major shipping lanes). Arctic sea ice decline is making it more accessible each decade.
+
+## Settlements and stations in the polar regions
+
+- [Where the Discovery expedition spent the winter](../social-history/WHERE-THE-DISCOVERY-EXPEDITION-SPENT-THE-WINTER.md) · Why would a party build a large Antarctic hut and sleep aboard ship?

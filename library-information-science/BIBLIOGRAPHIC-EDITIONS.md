@@ -14,3 +14,11 @@ MARC 21, a format for exchanging bibliographic records, places the edition state
 
 - [Cataloging and metadata](02-CATALOGING-AND-METADATA.md)
 - [Bibliographies as research tools](10-BIBLIOGRAPHIES-AS-RESEARCH-TOOLS.md)
+
+## Reading The Harvard Classics
+
+- [A comma and a heading in two editions of Franklin](A-COMMA-AND-A-HEADING-IN-TWO-EDITIONS-OF-FRANKLIN.md) · How can you tell which differences belong to Franklin’s printed sentences and which frame them for a reader?
+
+## Reading a historical encyclopedia
+
+- [Which version of the Swiss historical dictionary?](../historiography/WHICH-VERSION-OF-THE-SWISS-HISTORICAL-DICTIONARY.md) · Why might a link to the right historical dictionary entry take a reader to a different text?

@@ -63,3 +63,7 @@ See also [Zanzibar’s nineteenth-century clove economy](ZANZIBARS-NINETEENTH-CE
 
 - [Carved Swahili doors in Lamu](../art-history/CARVED-SWAHILI-DOORS-IN-LAMU.md)
 - [Kilwa after Portuguese intervention](KILWA-AFTER-PORTUGUESE-INTERVENTION.md)
+
+## Local records of African history
+
+- [The changing rulers of Fort Jesus in Mombasa](THE-CHANGING-RULERS-OF-FORT-JESUS-IN-MOMBASA.md) · Why is the shape of Fort Jesus a poor guide to who controlled Mombasa at a particular date?

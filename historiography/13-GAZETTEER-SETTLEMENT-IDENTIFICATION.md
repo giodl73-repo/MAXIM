@@ -1,3 +1,22 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:historiography:gazetteer-settlement-identification
+kind: guide
+module: historiography
+section: historiography
+title: Identifying Settlements with Historical Gazetteers
+status: source-custody
+source_custody: partial
+current_path: historiography/13-GAZETTEER-SETTLEMENT-IDENTIFICATION.md
+canonical_path: historiography/13-GAZETTEER-SETTLEMENT-IDENTIFICATION.md
+backsource_ids: [proof-backfill:historiography:13-gazetteer-settlement-identification, git-history:historiography:13-gazetteer-settlement-identification]
+concepts: [gazetteer, settlement, identification]
+root_concepts: [gazetteer, settlement]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
+---
 # Identifying Settlements with Historical Gazetteers
 
 A historical gazetteer can help locate a settlement named in an old letter, register or map. The name alone sometimes matches several places. The researcher can use dates, neighboring settlements and the jurisdiction named in the source to narrow the candidates. The process of linking records that describe the same place is often called reconciliation. [@r35WHGRecon]
@@ -11,3 +30,7 @@ A record of the identification can preserve the original wording and cite the cl
 ## See also
 
 - [historiography](00-OVERVIEW.md)
+
+## Reading a historical encyclopedia
+
+- [A missing source in the Handbook of Texas](A-MISSING-SOURCE-IN-THE-HANDBOOK-OF-TEXAS.md) · Where can a reader find sources that a historical handbook leaves out of an individual town entry?

@@ -9,6 +9,13 @@ status: in-review
 source_custody: partial
 current_path: photography/12-CONTACT-SHEETS-EDITORIAL-SELECTION.md
 canonical_path: photography/12-CONTACT-SHEETS-EDITORIAL-SELECTION.md
+backsource_ids: [proof-backfill:photography:12-contact-sheets-editorial-selection, git-history:photography:12-contact-sheets-editorial-selection]
+concepts: [contact, sheets, editorial, selection]
+root_concepts: [contact, sheets]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
 ---
 # 12 — Photographic Contact Sheets and Editorial Selection
 
@@ -44,3 +51,7 @@ Locate the published frame, compare it with its neighbors, and then compare the 
 - [Photographic Books](10-PHOTOGRAPHIC-BOOKS.md) discusses selection and sequence in a finished publication.
 
 See also [Robert Frank’s New Orleans Contact Sheet](ROBERT-FRANK-NEW-ORLEANS-CONTACT-SHEET.md).
+
+## Reading a photographic print
+
+- [Twelve positions of a horse on one sheet](TWELVE-POSITIONS-OF-A-HORSE-ON-ONE-SHEET.md) · How can a reader separate the horse’s forward travel from changes in the position of its legs?

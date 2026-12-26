@@ -1,3 +1,22 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:ceramics:firing-and-sintering-ceramics
+kind: guide
+module: ceramics
+section: ceramics
+title: Firing and sintering ceramics
+status: source-custody
+source_custody: partial
+current_path: ceramics/13-FIRING-AND-SINTERING-CERAMICS.md
+canonical_path: ceramics/13-FIRING-AND-SINTERING-CERAMICS.md
+backsource_ids: [proof-backfill:ceramics:13-firing-and-sintering-ceramics, git-history:ceramics:13-firing-and-sintering-ceramics]
+concepts: [firing, and, sintering, ceramics]
+root_concepts: [firing, and]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
+---
 # Firing and sintering ceramics
 
 **Sintering** bonds particles in a shaped powder compact through heating. In solid-state sintering, material can move at particle contacts even while the body remains predominantly solid. This can enlarge the contacts between particles and reduce pore volume. [@keramverband-ceramic-firing-wave2]
@@ -11,3 +30,7 @@ Sintering can reduce porosity without melting and recasting the whole part. Some
 ## See also
 
 - [Industrial Ceramics — Technical Ceramics, Refractories, Bioceramics](08-INDUSTRIAL-CERAMICS.md)
+
+## Industrial ceramic production
+
+- [Two cutting steps on a ceramic tile line](TWO-CUTTING-STEPS-ON-A-CERAMIC-TILE-LINE.md) · Why would a factory cut a tile to shape before firing and square its edges again afterward?

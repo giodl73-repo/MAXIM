@@ -1,3 +1,22 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:historical-geography:old-babylonian-city-networks
+kind: guide
+module: historical-geography
+section: historical-geography
+title: Old Babylonian Kingdoms and City Networks
+status: source-custody
+source_custody: partial
+current_path: historical-geography/138-OLD-BABYLONIAN-CITY-NETWORKS.md
+canonical_path: historical-geography/138-OLD-BABYLONIAN-CITY-NETWORKS.md
+backsource_ids: [proof-backfill:historical-geography:138-old-babylonian-city-networks, git-history:historical-geography:138-old-babylonian-city-networks]
+concepts: [old, babylonian, city, networks]
+root_concepts: [old, babylonian]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
+---
 # Old Babylonian Kingdoms and City Networks
 
 In the Old Babylonian period, cities including Babylon, Mari and others served as seats of regional kingdoms. Royal power depended on ties among centers, provincial settlements and the towns connected by river and overland travel. Archives from administrative and court settings provide one way to trace these relationships. [@r35BALT] [@r35BabylonWorld]
@@ -11,3 +30,7 @@ Contacts could persist through changing alliances and conquests. A city that was
 ## See also
 
 - [historical geography](00-OVERVIEW.md)
+
+## Records of ancient Mesopotamia and Iran
+
+- [The rejected copper in an Old Babylonian letter](../economic-history/THE-REJECTED-COPPER-IN-AN-OLD-BABYLONIAN-LETTER.md) · Why did Nanni insist on choosing copper ingots himself?

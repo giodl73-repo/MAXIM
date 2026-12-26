@@ -12,3 +12,7 @@ Challenged about Telč, Vilém Slavata denied compulsion. He said dissenting res
 
 - [Holy Roman Empire — The Bewildering Fragmentation](04-HOLY-ROMAN-EMPIRE.md)
 - [A customs frontier disappears in the Zollverein](A-CUSTOMS-FRONTIER-DISAPPEARS-IN-THE-ZOLLVEREIN.md) · What changed for a trader who crossed the boundaries of two German states in the 1830s?
+
+## Who could exercise a right in central Europe?
+
+- [A hundred households under Joseph II’s toleration patent](../political-history/A-HUNDRED-HOUSEHOLDS-UNDER-JOSEPH-IIS-TOLERATION-PATENT.md) · Could eighty Lutheran households in one Austrian village qualify for a place of worship in 1781?

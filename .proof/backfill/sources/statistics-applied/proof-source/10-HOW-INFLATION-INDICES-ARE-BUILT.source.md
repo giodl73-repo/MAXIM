@@ -18,7 +18,7 @@ status: in-review
 source_custody: partial
 current_path: statistics-applied/10-HOW-INFLATION-INDICES-ARE-BUILT.md
 canonical_path: statistics-applied/10-HOW-INFLATION-INDICES-ARE-BUILT.md
-backsource_ids: [proof-backfill:statistics-applied:10-how-inflation-indices-are-built]
+backsource_ids: [proof-backfill:statistics-applied:10-how-inflation-indices-are-built, git-history:statistics-applied:10-how-inflation-indices-are-built]
 concepts: [how, inflation, indices, are, built]
 root_concepts: [how, inflation]
 index_roles: [guide, root-concept]
@@ -60,3 +60,7 @@ See also [survey sampling](06-SURVEY-SAMPLING.md).
 - State whose purchases and which items the index represents.
 - Confirm what the weights and aggregation method describe.
 - Specify the time interval and whether adjustment was applied.
+
+## Further reading in MAXIM
+
+- [Price Collection in Informal Markets](14-PRICE-COLLECTION-INFORMAL-MARKETS.md)

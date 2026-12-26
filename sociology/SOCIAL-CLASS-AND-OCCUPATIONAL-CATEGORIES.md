@@ -9,3 +9,7 @@ Two respondents can report a similar trade while one owns a business employing o
 ## See also
 
 - [Occupational prestige](OCCUPATIONAL-PRESTIGE.md)
+
+## Social origins in workforce surveys
+
+- [Whose occupation belongs in the box?](WHOSE-OCCUPATION-BELONGS-IN-THE-BOX.md) · Why might two nurses report quite different occupational backgrounds?

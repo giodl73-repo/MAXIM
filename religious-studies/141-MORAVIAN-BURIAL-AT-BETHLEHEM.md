@@ -1,3 +1,22 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:religious-studies:moravian-burial-at-bethlehem
+kind: guide
+module: religious-studies
+section: religious-studies
+title: Moravian Burial at Bethlehem’s God’s Acre
+status: source-custody
+source_custody: partial
+current_path: religious-studies/141-MORAVIAN-BURIAL-AT-BETHLEHEM.md
+canonical_path: religious-studies/141-MORAVIAN-BURIAL-AT-BETHLEHEM.md
+backsource_ids: [proof-backfill:religious-studies:141-moravian-burial-at-bethlehem, git-history:religious-studies:141-moravian-burial-at-bethlehem]
+concepts: [moravian, burial, at, bethlehem]
+root_concepts: [moravian, burial]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
+---
 # Moravian Burial at Bethlehem’s God’s Acre
 
 God’s Acre in Bethlehem, Pennsylvania, was a burial ground of the Moravian congregation. The Moravian Archives dates its first burial to 1742 and identifies the person as Johannes Müller, who had come from New York to join the church. A surviving plan shows graves from 1742 through 1749, giving readers a record of the cemetery during the congregation’s early years. [@r40MoravianGodsAcre] [@r40BethlehemPlan]
@@ -11,3 +30,7 @@ The early plan gives the positions and arrangement recorded at the time. The sto
 ## See also
 
 - [Moravian Congregations and Missions](86-MORAVIAN-CONGREGATIONS-MISSIONS.md)
+
+## Moravian settlement history
+
+- [The earlier residents of Bethlehem’s Single Sisters’ House](THE-EARLIER-RESIDENTS-OF-BETHLEHEMS-SINGLE-SISTERS-HOUSE.md) · Whose life would a visitor miss by projecting a building’s present name back to 1744?

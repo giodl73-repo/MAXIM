@@ -9,6 +9,13 @@ status: in-review
 source_custody: partial
 current_path: literature/83-SHAHNAMEH-ILLUSTRATED-EDITIONS.md
 canonical_path: literature/83-SHAHNAMEH-ILLUSTRATED-EDITIONS.md
+backsource_ids: [proof-backfill:literature:83-shahnameh-illustrated-editions, git-history:literature:83-shahnameh-illustrated-editions]
+concepts: [shahnameh, illustrated, editions]
+root_concepts: [shahnameh, illustrated]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
 ---
 # 83 — Reading the Shahnameh in Illustrated Editions
 
@@ -36,3 +43,7 @@ The Met’s Deccan catalogue compares the Suhrab folio with *The Death of Farud*
 
 - [Reading the Shahnameh](21-READING-THE-SHAHNAMEH.md)
 - [Persian Literary Traditions](18-PERSIAN-LITERARY-TRADITIONS.md)
+
+## Signs and stories in paintings
+
+- [A restored leg in the story of Rustam and the White Div](../art-history/A-RESTORED-LEG-IN-THE-STORY-OF-RUSTAM-AND-THE-WHITE-DIV.md) · Why would a repaired figure make a painted battle harder to recognize?

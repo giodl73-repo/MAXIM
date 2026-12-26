@@ -9,6 +9,13 @@ status: in-review
 source_custody: partial
 current_path: public-administration/24-RAILWAY-TIMETABLES-PUBLIC-SERVICE.md
 canonical_path: public-administration/24-RAILWAY-TIMETABLES-PUBLIC-SERVICE.md
+backsource_ids: [proof-backfill:public-administration:24-railway-timetables-public-service, git-history:public-administration:24-railway-timetables-public-service]
+concepts: [railway, timetables, public, service]
+root_concepts: [railway, timetables]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
 ---
 # 24 — Railway Timetables and Public Service Obligations
 
@@ -36,3 +43,11 @@ Suppose a contract requires a minimum number of daily branch trains. The timetab
 A comparison of two timetables should keep the day of the week, timetable period, and direction consistent. To evaluate whether an obligation was met, use the service specification and the timetable in effect at the time, then check the operating records for the same period. [@r3EuPassengerRail]
 
 See also [port authorities and terminal governance](23-PORT-AUTHORITIES-TERMINAL-GOVERNANCE.md) for another way that public authorities specify services delivered by operators.
+
+## Canadian routes and the communities they served
+
+- [A slower descent through Kicking Horse Pass](../historical-geography/A-SLOWER-DESCENT-THROUGH-KICKING-HORSE-PASS.md) · How could slower downhill trains help the Canadian Pacific keep to schedule?
+
+## Bus service reliability
+
+- [A longer wait for the same six buses](../transportation/A-LONGER-WAIT-FOR-THE-SAME-SIX-BUSES.md) · Why can the average passenger wait more than half the average gap between buses?

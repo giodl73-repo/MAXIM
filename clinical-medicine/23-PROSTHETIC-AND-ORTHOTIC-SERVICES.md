@@ -1,3 +1,22 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:clinical-medicine:prosthetic-and-orthotic-services
+kind: guide
+module: clinical-medicine
+section: clinical-medicine
+title: Prosthetic and Orthotic Services
+status: source-custody
+source_custody: partial
+current_path: clinical-medicine/23-PROSTHETIC-AND-ORTHOTIC-SERVICES.md
+canonical_path: clinical-medicine/23-PROSTHETIC-AND-ORTHOTIC-SERVICES.md
+backsource_ids: [proof-backfill:clinical-medicine:23-prosthetic-and-orthotic-services, git-history:clinical-medicine:23-prosthetic-and-orthotic-services]
+concepts: [prosthetic, and, orthotic, services]
+root_concepts: [prosthetic, and]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
+---
 # Prosthetic and Orthotic Services
 
 A prosthesis replaces a missing body part. An orthosis supports or changes the way an existing part of the body functions. Services for these products include assessment, design or selection, fitting, training, and follow-up. The service needs to account for how a person uses the device in daily life and how fit or needs might change over time. [@r52WhoProsthetics] [@r52WhoAssistive]
@@ -13,3 +32,7 @@ A prosthetic or orthotic product may need adjustment when a person grows, change
 ## See also
 
 - [Assistive Technology Provision](15-ASSISTIVE-TECHNOLOGY-PROVISION.md)
+
+## Prostheses in museum collections
+
+- [A knee and foot that moved together](A-KNEE-AND-FOOT-THAT-MOVED-TOGETHER.md) · Why would a wooden prosthetic leg lift the front of the foot when the knee bends?

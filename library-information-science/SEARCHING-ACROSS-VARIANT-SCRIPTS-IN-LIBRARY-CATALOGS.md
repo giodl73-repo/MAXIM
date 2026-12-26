@@ -9,3 +9,7 @@ Identify a record with a title in an original script and a corresponding romaniz
 ## See also
 
 - [Cataloguing Multilingual Editions](CATALOGUING-MULTILINGUAL-EDITIONS.md)
+
+## Finding a quotation across languages
+
+- [Two places to look up a cast die](TWO-PLACES-TO-LOOK-UP-A-CAST-DIE.md) · How can a single English gloss lead to two entries far apart in a multilingual collection?

@@ -112,6 +112,16 @@
             "guide": "hydrology/09-GLOBAL-FRESHWATER.md",
             "custody": "partial"
           }
+        },
+        {
+          "to": "maxim.hydrology.comparing-storm-hydrographs.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "hydrology",
+            "guide": "hydrology/13-COMPARING-STORM-HYDROGRAPHS.md",
+            "custody": "partial"
+          }
         }
       ],
       "format": {
@@ -2344,6 +2354,227 @@
         "source_repo": "MAXIM",
         "module": "hydrology",
         "guide": "hydrology/09-GLOBAL-FRESHWATER.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.hydrology.comparing-storm-hydrographs.view",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".mdcrop/views/maxim-hydrology-comparing-storm-hydrographs.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.hydrology.comparing-storm-hydrographs.proof-source",
+          "kind": "derived-from",
+          "label": "View over canonical guide source",
+          "metadata": {
+            "module": "hydrology",
+            "guide": "hydrology/13-COMPARING-STORM-HYDROGRAPHS.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "mdcrop.view.v1",
+        "record_shape": "view-recipe",
+        "preferred_local": ".mdcrop/views/maxim-hydrology-comparing-storm-hydrographs.json"
+      },
+      "tags": [
+        "source-corpus",
+        "mdcrop",
+        "view",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "hydrology",
+        "guide": "hydrology/13-COMPARING-STORM-HYDROGRAPHS.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.hydrology.comparing-storm-hydrographs.mdport",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".mdport/packs/maxim-hydrology-comparing-storm-hydrographs.mdport.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.hydrology.comparing-storm-hydrographs.proof-source",
+          "kind": "derived-from",
+          "label": "Full guide PROOF publication",
+          "metadata": {
+            "module": "hydrology",
+            "guide": "hydrology/13-COMPARING-STORM-HYDROGRAPHS.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "mdport.v1",
+        "record_shape": "document",
+        "preferred_local": ".mdport/packs/maxim-hydrology-comparing-storm-hydrographs.mdport.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "mdport",
+        "full-guide",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "hydrology",
+        "guide": "hydrology/13-COMPARING-STORM-HYDROGRAPHS.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.hydrology.comparing-storm-hydrographs.proof-source",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/hydrology/proof-source/13-COMPARING-STORM-HYDROGRAPHS.source.md"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.hydrology.comparing-storm-hydrographs.view",
+          "kind": "derived-from",
+          "label": "Literal PROOF source for guide view",
+          "metadata": {
+            "module": "hydrology",
+            "guide": "hydrology/13-COMPARING-STORM-HYDROGRAPHS.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "text/markdown",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.source.literal_markdown.v1",
+        "record_shape": "literal-source",
+        "preferred_local": ".proof/backfill/sources/hydrology/proof-source/13-COMPARING-STORM-HYDROGRAPHS.source.md"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "source",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "hydrology",
+        "guide": "hydrology/13-COMPARING-STORM-HYDROGRAPHS.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.hydrology.comparing-storm-hydrographs.tables",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/hydrology/proof-source/13-COMPARING-STORM-HYDROGRAPHS.tables.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.hydrology.comparing-storm-hydrographs.proof-source",
+          "kind": "derived-from",
+          "label": "PROOF markdown table sidecar",
+          "metadata": {
+            "module": "hydrology",
+            "guide": "hydrology/13-COMPARING-STORM-HYDROGRAPHS.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.backfill.tables.v1",
+        "record_shape": "table-sidecar",
+        "preferred_local": ".proof/backfill/sources/hydrology/proof-source/13-COMPARING-STORM-HYDROGRAPHS.tables.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "tables",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "hydrology",
+        "guide": "hydrology/13-COMPARING-STORM-HYDROGRAPHS.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.hydrology.comparing-storm-hydrographs.blocks",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/hydrology/proof-source/13-COMPARING-STORM-HYDROGRAPHS.blocks.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.hydrology.comparing-storm-hydrographs.proof-source",
+          "kind": "derived-from",
+          "label": "PROOF structured block sidecar",
+          "metadata": {
+            "module": "hydrology",
+            "guide": "hydrology/13-COMPARING-STORM-HYDROGRAPHS.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.backfill.blocks.v1",
+        "record_shape": "structured-block-sidecar",
+        "preferred_local": ".proof/backfill/sources/hydrology/proof-source/13-COMPARING-STORM-HYDROGRAPHS.blocks.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "blocks",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "hydrology",
+        "guide": "hydrology/13-COMPARING-STORM-HYDROGRAPHS.md",
         "publication_state": "partial-source-custody"
       }
     }

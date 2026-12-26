@@ -1,3 +1,22 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:historical-geography:magallanes-frontier-settlement
+kind: guide
+module: historical-geography
+section: historical-geography
+title: Patagonian Frontier Settlement in Magallanes
+status: source-custody
+source_custody: partial
+current_path: historical-geography/151-MAGALLANES-FRONTIER-SETTLEMENT.md
+canonical_path: historical-geography/151-MAGALLANES-FRONTIER-SETTLEMENT.md
+backsource_ids: [proof-backfill:historical-geography:151-magallanes-frontier-settlement, git-history:historical-geography:151-magallanes-frontier-settlement]
+concepts: [magallanes, frontier, settlement]
+root_concepts: [magallanes, frontier]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
+---
 # Patagonian Frontier Settlement in Magallanes
 
 Chile founded Fuerte Bulnes near the Strait of Magellan in 1843 and later established Punta Arenas as a settlement nearby. The strait gave the region importance for navigation. The military post and growing town represented different ways in which Chile established and maintained a presence in southern Patagonia. [@r35ChileBulnes] [@r35ChileMagallanes]
@@ -11,3 +30,7 @@ Descriptions of state expansion record official priorities and the placement of 
 ## See also
 
 - [Historical geography](00-OVERVIEW.md)
+
+## South Atlantic island communities
+
+- [The first six buildings at Stanley’s government dockyard](THE-FIRST-SIX-BUILDINGS-AT-STANLEYS-GOVERNMENT-DOCKYARD.md) · Which services could a new capital in the Falkland Islands provide from half a dozen buildings?

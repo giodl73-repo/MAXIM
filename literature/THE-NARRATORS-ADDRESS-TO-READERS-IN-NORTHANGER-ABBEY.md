@@ -15,3 +15,7 @@ The defense in chapter 5 and the joke at the abbey can sit in the same novel bec
 ## See also
 
 - [Gothic fiction](190-GOTHIC-FICTION.md)
+
+## How a sentence changes direction
+
+- [The sound of a falling pen in Persuasion](THE-SOUND-OF-A-FALLING-PEN-IN-PERSUASION.md) · How does Jane Austen let Anne Elliot hear that someone may be listening to her?

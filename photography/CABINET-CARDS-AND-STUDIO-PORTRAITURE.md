@@ -11,3 +11,7 @@ A studio imprint can help place a portrait in a town or in the period when the s
 ## See also
 
 - [Photography](00-OVERVIEW.md)
+
+## Reading a photographic print
+
+- [Sojourner Truth’s words beneath two portraits](SOJOURNER-TRUTHS-WORDS-BENEATH-TWO-PORTRAITS.md) · What remains the same when Sojourner Truth changes from a seated figure to a closely framed face on a portrait card?

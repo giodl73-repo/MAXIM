@@ -14,3 +14,7 @@ People can meet the survey definition even if they have never claimed an unemplo
 
 - [Labor markets](LABOR-MARKETS.md)
 - [Unemployment insurance](11-UNEMPLOYMENT-INSURANCE.md)
+
+## Power and participation in United States history
+
+- [Where a Civilian Conservation Corps wage went](../historical-geography/WHERE-A-CIVILIAN-CONSERVATION-CORPS-WAGE-WENT.md) · How could a job in a distant conservation camp provide immediate relief at home?

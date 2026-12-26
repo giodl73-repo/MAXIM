@@ -1,3 +1,22 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:historical-geography:1848-revolutions-in-vienna
+kind: guide
+module: historical-geography
+section: historical-geography
+title: The 1848 revolutions in Vienna
+status: source-custody
+source_custody: partial
+current_path: historical-geography/222-1848-REVOLUTIONS-IN-VIENNA.md
+canonical_path: historical-geography/222-1848-REVOLUTIONS-IN-VIENNA.md
+backsource_ids: [proof-backfill:historical-geography:222-1848-revolutions-in-vienna, git-history:historical-geography:222-1848-revolutions-in-vienna]
+concepts: [1848, revolutions, in, vienna]
+root_concepts: [1848, revolutions]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
+---
 # The 1848 revolutions in Vienna
 
 Vienna's March and October upheavals of **1848** brought different immediate demands and different responses from the Habsburg authorities. The Vienna City and Provincial Archives documents the two moments within a wider movement for constitutional government and civil rights. [@vienna-archives-1848-wave2]
@@ -13,3 +32,7 @@ In October, an attempt to send troops against the Hungarian revolution helped tr
 ## See also
 
 - [Eastern Europe — Poland, Bohemia, Hungary, Baltic](07-EASTERN-EUROPE.md)
+
+## Who could exercise a right in central Europe?
+
+- [Dividing a common bill between Austria and Hungary](../political-history/DIVIDING-A-COMMON-BILL-BETWEEN-AUSTRIA-AND-HUNGARY.md) · How would the financial terms of the 1867 Compromise affect a shared expense of a thousand florins?

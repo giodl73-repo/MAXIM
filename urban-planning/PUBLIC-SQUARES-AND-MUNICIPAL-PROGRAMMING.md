@@ -9,3 +9,7 @@ A public square can have an open seating layout in the morning and a permitted e
 ## See also
 
 - [Urban Planning — The Landscape](00-OVERVIEW.md)
+
+## Local records of the south central United States
+
+- [Finding Congo Square under another name](../historical-geography/FINDING-CONGO-SQUARE-UNDER-ANOTHER-NAME.md) · How can an 1819 account of a Sunday gathering in New Orleans be matched to a map that labels the square differently?

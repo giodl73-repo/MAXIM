@@ -1,3 +1,22 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:historical-geography:central-asian-independence-after-the-soviet-union
+kind: guide
+module: historical-geography
+section: historical-geography
+title: Central Asian Independence after the Soviet Union
+status: source-custody
+source_custody: partial
+current_path: historical-geography/270-CENTRAL-ASIAN-INDEPENDENCE-AFTER-THE-SOVIET-UNION.md
+canonical_path: historical-geography/270-CENTRAL-ASIAN-INDEPENDENCE-AFTER-THE-SOVIET-UNION.md
+backsource_ids: [proof-backfill:historical-geography:270-central-asian-independence-after-the-soviet-union, git-history:historical-geography:270-central-asian-independence-after-the-soviet-union]
+concepts: [central, asian, independence, after, the]
+root_concepts: [central, asian]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
+---
 # Central Asian Independence after the Soviet Union
 
 Kazakhstan, Kyrgyzstan, Tajikistan, Turkmenistan and Uzbekistan became independent in 1991 as the Soviet Union dissolved. They had been union republics with defined territories and republican institutions. Independence changed the international standing of those territories and made their governments responsible for functions previously handled at the union level, including diplomatic relations. [@r55AlmaAta] [@r55SovietCollapse]
@@ -21,3 +40,7 @@ At Alma-Ata the participating governments supported continuity of the Soviet Uni
 ## Settlement and government in Central Asia
 
 - [The provisional council of the Alash autonomy in 1917](THE-PROVISIONAL-COUNCIL-OF-THE-ALASH-AUTONOMY-IN-1917.md)
+
+## Records from eastern Europe
+
+- [Ukraine’s declaration in August and referendum in December](../political-history/UKRAINES-DECLARATION-IN-AUGUST-AND-REFERENDUM-IN-DECEMBER.md) · Why do two dates in 1991 figure in accounts of Ukrainian independence?

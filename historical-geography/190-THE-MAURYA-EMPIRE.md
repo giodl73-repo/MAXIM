@@ -1,3 +1,22 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:historical-geography:the-maurya-empire
+kind: guide
+module: historical-geography
+section: historical-geography
+title: The Maurya Empire
+status: source-custody
+source_custody: partial
+current_path: historical-geography/190-THE-MAURYA-EMPIRE.md
+canonical_path: historical-geography/190-THE-MAURYA-EMPIRE.md
+backsource_ids: [proof-backfill:historical-geography:190-the-maurya-empire, git-history:historical-geography:190-the-maurya-empire]
+concepts: [the, maurya, empire]
+root_concepts: [the, maurya]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
+---
 # The Maurya Empire
 
 The Maurya dynasty ruled a large part of the Indian subcontinent from the late fourth to the early second century BCE. Chandragupta Maurya established the dynasty in Magadha in the eastern Ganges plain, with its capital at Pataliputra, near present-day Patna. He extended Maurya authority to the northwest, and his successor Bindusara expanded it farther into central and southern India. The inscriptions of Ashoka, the third ruler, give direct evidence of how a later Maurya king addressed people across that territory. [@r42MauryaMet] [@r42MauryaReddy]
@@ -14,3 +33,7 @@ An inscription locates a royal message at a particular site. The choice of scrip
 
 - [South Asia Medieval — Post-Gupta to Mughals](14-SOUTH-ASIA-MEDIEVAL.md)
 - [Cities of the Indus civilization](186-CITIES-OF-THE-INDUS-CIVILIZATION.md)
+
+## Towns and rulers of ancient South Asia
+
+- [Household ties in Ashoka’s account of the Kalinga conquest](../political-history/HOUSEHOLD-TIES-IN-ASHOKAS-ACCOUNT-OF-THE-KALINGA-CONQUEST.md) · How far beyond the battlefield does Ashoka’s account of suffering in Kalinga extend?

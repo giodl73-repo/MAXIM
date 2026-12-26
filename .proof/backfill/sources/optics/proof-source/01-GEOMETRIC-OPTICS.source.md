@@ -510,3 +510,7 @@ Refractive index varies with wavelength (dispersion). Two types:
 **Distortion does not blur the image**: Barrel and pincushion distortion are geometric displacements, not focus errors. A scene with distortion can be perfectly sharp but geometrically warped. Correctable in software (lens distortion profiles in Lightroom, for example).
 
 **ABCD matrix order is reversed**: Light going M1 then M2 then M3 requires M_total = M3 * M2 * M1. The rightmost matrix operates first. This is identical to function composition: f(g(x)) means g first, then f.
+
+## Following light through a material
+
+- [The two red edges of a double rainbow](THE-TWO-RED-EDGES-OF-A-DOUBLE-RAINBOW.md) · Which colors face each other across the gap between a primary and a secondary rainbow?

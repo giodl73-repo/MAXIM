@@ -404,3 +404,7 @@ It addressed public accommodations and employment discrimination. It did not add
 
 **"Mandela chose forgiveness over justice."**
 The TRC was not forgiveness; it was structured accountability with amnesty as the incentive for disclosure. Full confession + public accountability in exchange for no prosecution. The model prioritized political stability (avoiding civil war) over retributive justice. Whether that was the correct tradeoff is a genuine ethical question.
+
+## Power and participation in United States history
+
+- [The Washington march called off in 1941](../historical-geography/THE-WASHINGTON-MARCH-CALLED-OFF-IN-1941.md) · What did A. Philip Randolph win by threatening a march before the United States entered World War II?

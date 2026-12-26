@@ -530,3 +530,7 @@ FASHION INDUSTRY STRUCTURE: THE TIER PYRAMID
 **Greenwashing is pervasive**: "Conscious collection" (H&M), "Sustainable" lines, recyclability claims — most lack independent verification and represent small fractions of total production. Third-party certification (GOTS, bluesign, Cradle to Cradle) provides more meaningful signals than brand self-description.
 
 **Resale market is not automatically sustainable**: Resale (Depop, ThredUp) is lower impact than new production. However, resale markets have been documented to displace low-income consumers from thrift stores by raising prices, and "haul culture" applied to secondhand creates its own overconsumption dynamic.
+
+## From cutting room to finished garment
+
+- [A pocket on the factory trim list](A-POCKET-ON-THE-FACTORY-TRIM-LIST.md) · What is a working pocket doing on the same supply list as decorative ribbon?

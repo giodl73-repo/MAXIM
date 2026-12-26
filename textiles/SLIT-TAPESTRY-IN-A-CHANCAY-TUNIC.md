@@ -13,3 +13,7 @@ The museum identifies alpaca fiber brought from the highlands as an important ma
 ## See also
 
 - [Andean Tapestry Structures](14-ANDEAN-TAPESTRY-STRUCTURES.md)
+
+## Reading woven patterns
+
+- [A checkerboard on both sides of an Inca tunic](A-CHECKERBOARD-ON-BOTH-SIDES-OF-AN-INCA-TUNIC.md) · Where can a viewer look for evidence of finishing on a tunic whose checks continue inside and out?

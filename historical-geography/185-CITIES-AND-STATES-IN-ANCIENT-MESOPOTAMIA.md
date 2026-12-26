@@ -1,3 +1,22 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:historical-geography:cities-and-states-in-ancient-mesopotamia
+kind: guide
+module: historical-geography
+section: historical-geography
+title: Cities and states in ancient Mesopotamia
+status: source-custody
+source_custody: partial
+current_path: historical-geography/185-CITIES-AND-STATES-IN-ANCIENT-MESOPOTAMIA.md
+canonical_path: historical-geography/185-CITIES-AND-STATES-IN-ANCIENT-MESOPOTAMIA.md
+backsource_ids: [proof-backfill:historical-geography:185-cities-and-states-in-ancient-mesopotamia, git-history:historical-geography:185-cities-and-states-in-ancient-mesopotamia]
+concepts: [cities, and, states, in, ancient]
+root_concepts: [cities, and]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
+---
 # Cities and states in ancient Mesopotamia
 
 In southern Mesopotamia, early cities such as Uruk grew in the river plains of what is now Iraq. By the third millennium BCE, a number of cities governed their own surrounding territories. The conquests of Sargon of Akkad in the later third millennium brought formerly independent cities under a single dynasty, changing the scale at which rulers exercised power. [@r42UrukMet] [@r42MesopotamiaGetty] [@r42AkkadMet]
@@ -14,3 +33,7 @@ Sargon and his successors took control of southern cities and extended their aut
 
 - [Ancient Near East: Cuneiform, Sumerian, Akkadian, Ugaritic](../epigraphy/01-ANCIENT-NEAR-EAST.md)
 - [Irrigation — Water Delivery, Efficiency, Salinization](../agriculture/03-IRRIGATION.md)
+
+## Records of ancient Mesopotamia and Iran
+
+- [The cities named in the Cyrus Cylinder](../political-history/THE-CITIES-NAMED-IN-THE-CYRUS-CYLINDER.md) · Which restorations does Cyrus actually claim after taking Babylon?

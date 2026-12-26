@@ -18,7 +18,7 @@ status: in-review
 source_custody: partial
 current_path: psychology/09-MOTIVATION-AND-EMOTION.md
 canonical_path: psychology/09-MOTIVATION-AND-EMOTION.md
-backsource_ids: [proof-backfill:psychology:09-motivation-and-emotion]
+backsource_ids: [proof-backfill:psychology:09-motivation-and-emotion, git-history:psychology:09-motivation-and-emotion]
 concepts: [motivation, and, emotion]
 root_concepts: [motivation, and]
 index_roles: [guide, root-concept]
@@ -59,3 +59,5 @@ In Gross’s experiment, participants were asked to reappraise a film, suppress 
 | Why did someone act or persist? | The goal, perceived options, and reasons the person gives |
 | Why did the event feel significant? | The person’s appraisal of what was at stake |
 | What changed after regulation? | Experience, expression, situation, and behavior assessed separately |
+
+See also [Self-Determination Theory in Motivation Research](23-SELF-DETERMINATION-THEORY.md).

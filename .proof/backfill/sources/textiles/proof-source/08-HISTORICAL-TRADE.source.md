@@ -476,3 +476,7 @@ TEXTILES DROVE WORLD HISTORY
 **Britain didn't discover cotton manufacture — it destroyed India's**: Britain's Industrial Revolution textile industry grew partly by dismantling the world's most sophisticated existing cotton industry through tariffs, colonial policy, and political coercion. The "Industrial Revolution" narrative often obscures this transfer of economic activity.
 
 **English wool merchants became more powerful by STOPPING raw export**: Paradoxically, English wealth from wool grew when England stopped exporting raw wool and started exporting finished cloth instead — keeping the value-adding steps (weaving, fulling, dyeing) in England rather than Flanders.
+
+## Pattern across a complete textile
+
+- [A bedcover that could hang on a wall](A-BEDCOVER-THAT-COULD-HANG-ON-A-WALL.md) · How much can the name palampore tell us about where a decorated Indian cotton was displayed?

@@ -1,3 +1,22 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:botany:fleshy-fruit-dispersal-syndromes
+kind: guide
+module: botany
+section: botany
+title: Fleshy Fruit Dispersal Syndromes
+status: source-custody
+source_custody: partial
+current_path: botany/10-FLESHY-FRUIT-DISPERSAL-SYNDROMES.md
+canonical_path: botany/10-FLESHY-FRUIT-DISPERSAL-SYNDROMES.md
+backsource_ids: [proof-backfill:botany:10-fleshy-fruit-dispersal-syndromes, git-history:botany:10-fleshy-fruit-dispersal-syndromes]
+concepts: [fleshy, fruit, dispersal, syndromes]
+root_concepts: [fleshy, fruit]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
+---
 # Fleshy Fruit Dispersal Syndromes
 
 A fruit dispersal syndrome is a proposed association between a set of fruit traits and the kinds of animals that disperse its seeds. Traits can include fruit diameter, seed mass, colour, odour, and chemical composition. For example, an animal that swallows fruits whole can handle only fruits within a range of sizes. The association gives ecologists a hypothesis to compare with observed interactions. [@r40RojasFruits, introduction]
@@ -15,3 +34,7 @@ An animal can consume pulp without carrying a viable seed away. Identifying a di
 ## Related plant structure and development
 
 - [How dry fruits open to release seeds](HOW-DRY-FRUITS-OPEN-TO-RELEASE-SEEDS.md)
+
+## Fruits of the rose family
+
+- [Why a raspberry has a hollow centre](WHY-A-RASPBERRY-HAS-A-HOLLOW-CENTRE.md) · Which part of the flower goes into the basket with a strawberry and stays behind when a raspberry is picked?

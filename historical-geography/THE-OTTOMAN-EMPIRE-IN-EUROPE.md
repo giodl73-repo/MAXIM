@@ -11,3 +11,7 @@ Putting this late example alongside earlier Ottoman expansion helps distinguish 
 ## See also
 
 - [Ottoman rise](17-OTTOMAN-RISE.md)
+
+## Communities and borders in Europe
+
+- [The bridge keepers who gave Mostar its name](THE-BRIDGE-KEEPERS-WHO-GAVE-MOSTAR-ITS-NAME.md) · How can a crossing in Bosnia be centuries older than the bridge visible today?

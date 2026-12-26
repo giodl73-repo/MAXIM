@@ -547,3 +547,7 @@ specific topic. Even experts process peripherally outside their domain.
 seek confirming information. Algorithms amplify and accelerate this tendency
 but did not create it. The fix is not only algorithmic; it requires addressing
 the underlying motivated reasoning.
+
+## Related studies in social psychology
+
+- [Psychological reactance](PSYCHOLOGICAL-REACTANCE.md)

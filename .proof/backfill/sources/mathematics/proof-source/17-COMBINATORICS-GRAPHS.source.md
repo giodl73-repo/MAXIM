@@ -1265,3 +1265,9 @@ graph transformers and higher-order GNNs exist.
 **Szemerédi vs. regularity**: The regularity lemma gives a structural decomposition;
 the counting lemma gives the quantitative statement about subgraph densities. Both are
 needed together to apply the framework. The tower bound on M(ε) is unavoidable (Gowers).
+
+## Related methods and examples
+
+- [The pigeonhole principle in counting proofs](THE-PIGEONHOLE-PRINCIPLE-IN-COUNTING-PROOFS.md)
+- [The method of invariants in puzzles](THE-METHOD-OF-INVARIANTS-IN-PUZZLES.md)
+- [Euler's formula for plane graphs](EULERS-FORMULA-FOR-PLANE-GRAPHS.md)

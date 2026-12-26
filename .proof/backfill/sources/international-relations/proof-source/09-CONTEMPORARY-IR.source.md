@@ -729,3 +729,7 @@ POLYCRISIS — COMPOUNDING SYSTEMIC RISKS
 **Green industrial policy creates alliance tensions**: The US Inflation Reduction Act's domestic content requirements for EV/battery subsidies violate WTO non-discrimination principles and put US allies (EU, South Korea, Japan) at competitive disadvantage. Climate policy and trade law are increasingly in conflict; the WTO dispute settlement paralysis (Appellate Body crisis) means no resolution mechanism is functioning.
 
 **AI in military applications is not science fiction**: Semi-autonomous systems are already deployed (CIWS, Iron Dome, loitering munitions). The debate is not about whether autonomous systems exist but about the conditions under which lethal decision-making can be fully delegated. The accountability gap is legal, not technical: military commanders remain responsible under international humanitarian law for effects of systems they deploy — how this applies to a fully autonomous system with unforeseeable behavior is unresolved.
+
+## Diplomatic negotiations
+
+- [Two voices in the Shanghai Communiqué](TWO-VOICES-IN-THE-SHANGHAI-COMMUNIQUE.md) · How did two governments issue a single document while describing their positions on Taiwan separately?

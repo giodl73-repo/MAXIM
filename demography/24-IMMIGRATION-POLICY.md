@@ -37,3 +37,7 @@ A policy can set selection criteria, documentary requirements, limits, and condi
 ## Patterns of migration
 
 - [What a port’s rejection figures leave out](WHAT-A-PORTS-REJECTION-FIGURES-LEAVE-OUT.md) · How can a historian separate a drop in departures from a rise in refused entry when a quota changes?
+
+## The changing American West
+
+- [How the walls at Angel Island survived demolition](../historical-geography/HOW-THE-WALLS-AT-ANGEL-ISLAND-SURVIVED-DEMOLITION.md) · What turned a deteriorating California detention barracks into a place where visitors could read immigrant testimony?

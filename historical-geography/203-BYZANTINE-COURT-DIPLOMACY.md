@@ -1,3 +1,22 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:historical-geography:byzantine-court-diplomacy
+kind: guide
+module: historical-geography
+section: historical-geography
+title: Byzantine court diplomacy
+status: source-custody
+source_custody: partial
+current_path: historical-geography/203-BYZANTINE-COURT-DIPLOMACY.md
+canonical_path: historical-geography/203-BYZANTINE-COURT-DIPLOMACY.md
+backsource_ids: [proof-backfill:historical-geography:203-byzantine-court-diplomacy, git-history:historical-geography:203-byzantine-court-diplomacy]
+concepts: [byzantine, court, diplomacy]
+root_concepts: [byzantine, court]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
+---
 # Byzantine court diplomacy
 
 The Byzantine court used audiences, meals, and gifts to express a visitor's rank. Book II, chapter 15 of *De Cerimoniis*, compiled under Constantine VII, records the reception of Olga of Rus'. It is evidence for how the palace arranged the encounter. [@featherstone-olga-visit-wave2]
@@ -13,3 +32,7 @@ The chapter names September and October dates for receptions. The year and the c
 ## See also
 
 - [The Byzantine Empire — Eastern Rome, 330–1453](08-BYZANTINE-EMPIRE.md)
+
+## Institutions and cities of Italy
+
+- [A bridge among the churches of Norman Palermo](A-BRIDGE-AMONG-THE-CHURCHES-OF-NORMAN-PALERMO.md) · What does the Admiral’s Bridge add to a history of Norman rule in Sicily?

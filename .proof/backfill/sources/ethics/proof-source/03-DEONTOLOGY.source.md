@@ -460,3 +460,18 @@ Nozick's entitlement theory is the philosophical foundation for libertarian poli
 
 **"The Humanity Formula means you can't use anyone as a means."**
 The formula says "never as a means ONLY." It's permissible to use someone as a means in the instrumental sense (paying a plumber to fix pipes). What's prohibited is treating them *only* as a means — overriding their rational agency, deceiving them, coercing them — without also respecting their status as a rational agent with their own ends.
+
+## Related ethics articles
+
+- [Associative duties](ASSOCIATIVE-DUTIES.md)
+
+## Related questions in normative ethics
+
+- [Doing harm and allowing harm](DOING-HARM-AND-ALLOWING-HARM.md)
+- [Contractualism and reasonable rejection](CONTRACTUALISM-AND-REASONABLE-REJECTION.md)
+- [Threshold deontology](THRESHOLD-DEONTOLOGY.md)
+- [Promises made under coercion](PROMISES-MADE-UNDER-COERCION.md)
+
+## The limits of disclosure
+
+- [What the grain merchant saw on the way to Rhodes](WHAT-THE-GRAIN-MERCHANT-SAW-ON-THE-WAY-TO-RHODES.md) · Does an honest seller owe buyers news of the ships on the horizon?

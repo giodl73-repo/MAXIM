@@ -423,3 +423,7 @@ The criminological interest in transitional justice lies in whether conventional
 
 **The ICC Is Not a World Government**
 The ICC has no enforcement power. It depends on states to arrest and transfer defendants. If the host country won't arrest, the ICC warrant is symbolic. This is why Putin can travel to some countries and not others. The ICC is an institution with normative force, not coercive power.
+
+## Following a release cohort
+
+- [Two release dates in one Scottish cohort](TWO-RELEASE-DATES-IN-ONE-SCOTTISH-COHORT.md) · How much calendar time can two people share if each receives a year of follow-up?

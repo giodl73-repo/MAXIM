@@ -14,3 +14,7 @@ Several questions survive a successful demonstration in miniature. How much lift
 
 - [02 — IP & Patent Law](../law/02-IP-PATENT.md)
 - [Matching a drawing to a specification](MATCHING-A-DRAWING-TO-A-SPECIFICATION.md) · What new motion becomes visible when a reader traces the same letter through two patent figures?
+
+## Reading a patent record
+
+- [Three dates on a toy brick patent](THREE-DATES-ON-A-TOY-BRICK-PATENT.md) · Which date belongs beside the filing of the United States application for a toy building brick?

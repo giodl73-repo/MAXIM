@@ -314,3 +314,7 @@ embeddings — is an attempt to estimate aboutness more faithfully than word cou
 allow.
 
 See also [Abstracting services](ABSTRACTING-SERVICES.md).
+
+## Reading The Harvard Classics
+
+- [A reading course that turns back thirty pages](A-READING-COURSE-THAT-TURNS-BACK-THIRTY-PAGES.md) · Where does the reading course in The Harvard Classics first break the order a reader could follow on the shelf?

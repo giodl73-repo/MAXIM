@@ -18,7 +18,7 @@ status: in-review
 source_custody: partial
 current_path: psychology/12-TIME-PERCEPTION.md
 canonical_path: psychology/12-TIME-PERCEPTION.md
-backsource_ids: [proof-backfill:psychology:12-time-perception]
+backsource_ids: [proof-backfill:psychology:12-time-perception, git-history:psychology:12-time-perception]
 concepts: [time, perception]
 root_concepts: [time, perception]
 index_roles: [guide, root-concept]

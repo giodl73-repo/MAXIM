@@ -73,3 +73,7 @@ See also [Civil Service Recruitment and Merit Systems](06-CIVIL-SERVICE-MERIT.md
 - [Local Elections and Ballot Design](15-LOCAL-ELECTIONS-BALLOT-DESIGN.md)
 
 See also [Administrative Records Retention Schedules](32-ADMINISTRATIVE-RECORDS-RETENTION.md).
+
+## Routing public records requests
+
+- [Three queues for public records requests](THREE-QUEUES-FOR-PUBLIC-RECORDS-REQUESTS.md) · How can a short request for one page enter the most complex processing queue?

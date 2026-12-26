@@ -21,3 +21,7 @@ See also [Accessible exhibition design](ACCESSIBLE-EXHIBITION-DESIGN.md).
 ## Related reading
 
 - [Study access to undisplayed museum collections](STUDY-ACCESS-TO-UNDISPLAYED-MUSEUM-COLLECTIONS.md)
+
+## How a collection hangs together
+
+- [An empty frame in the Gardner’s Dutch Room](AN-EMPTY-FRAME-IN-THE-GARDNERS-DUTCH-ROOM.md) · How do visitors learn what happened to a painting in a gallery without permanent labels?

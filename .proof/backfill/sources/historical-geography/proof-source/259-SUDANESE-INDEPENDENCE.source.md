@@ -46,3 +46,7 @@ On 1 January 1956 foreign governments could address the new state as independent
 ## Egypt and the Nile corridor
 
 - [The Mahdist capital at Omdurman](THE-MAHDIST-CAPITAL-AT-OMDURMAN.md) · Why did a new center of government grow across the Nile from Khartoum?
+
+## Local records of African history
+
+- [The statue of Gordon that left Khartoum](../political-history/THE-STATUE-OF-GORDON-THAT-LEFT-KHARTOUM.md) · What can a photograph of a monument tell us about political change in Sudan?

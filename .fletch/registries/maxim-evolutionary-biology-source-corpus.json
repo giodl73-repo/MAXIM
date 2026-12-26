@@ -112,6 +112,16 @@
             "guide": "evolutionary-biology/09-MACROEVOLUTION.md",
             "custody": "partial"
           }
+        },
+        {
+          "to": "maxim.evolutionary-biology.common-ancestry.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "evolutionary-biology",
+            "guide": "evolutionary-biology/15-COMMON-ANCESTRY.md",
+            "custody": "partial"
+          }
         }
       ],
       "format": {
@@ -2344,6 +2354,227 @@
         "source_repo": "MAXIM",
         "module": "evolutionary-biology",
         "guide": "evolutionary-biology/09-MACROEVOLUTION.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.evolutionary-biology.common-ancestry.view",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".mdcrop/views/maxim-evolutionary-biology-common-ancestry.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.evolutionary-biology.common-ancestry.proof-source",
+          "kind": "derived-from",
+          "label": "View over canonical guide source",
+          "metadata": {
+            "module": "evolutionary-biology",
+            "guide": "evolutionary-biology/15-COMMON-ANCESTRY.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "mdcrop.view.v1",
+        "record_shape": "view-recipe",
+        "preferred_local": ".mdcrop/views/maxim-evolutionary-biology-common-ancestry.json"
+      },
+      "tags": [
+        "source-corpus",
+        "mdcrop",
+        "view",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "evolutionary-biology",
+        "guide": "evolutionary-biology/15-COMMON-ANCESTRY.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.evolutionary-biology.common-ancestry.mdport",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".mdport/packs/maxim-evolutionary-biology-common-ancestry.mdport.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.evolutionary-biology.common-ancestry.proof-source",
+          "kind": "derived-from",
+          "label": "Full guide PROOF publication",
+          "metadata": {
+            "module": "evolutionary-biology",
+            "guide": "evolutionary-biology/15-COMMON-ANCESTRY.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "mdport.v1",
+        "record_shape": "document",
+        "preferred_local": ".mdport/packs/maxim-evolutionary-biology-common-ancestry.mdport.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "mdport",
+        "full-guide",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "evolutionary-biology",
+        "guide": "evolutionary-biology/15-COMMON-ANCESTRY.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.evolutionary-biology.common-ancestry.proof-source",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/evolutionary-biology/proof-source/15-COMMON-ANCESTRY.source.md"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.evolutionary-biology.common-ancestry.view",
+          "kind": "derived-from",
+          "label": "Literal PROOF source for guide view",
+          "metadata": {
+            "module": "evolutionary-biology",
+            "guide": "evolutionary-biology/15-COMMON-ANCESTRY.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "text/markdown",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.source.literal_markdown.v1",
+        "record_shape": "literal-source",
+        "preferred_local": ".proof/backfill/sources/evolutionary-biology/proof-source/15-COMMON-ANCESTRY.source.md"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "source",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "evolutionary-biology",
+        "guide": "evolutionary-biology/15-COMMON-ANCESTRY.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.evolutionary-biology.common-ancestry.tables",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/evolutionary-biology/proof-source/15-COMMON-ANCESTRY.tables.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.evolutionary-biology.common-ancestry.proof-source",
+          "kind": "derived-from",
+          "label": "PROOF markdown table sidecar",
+          "metadata": {
+            "module": "evolutionary-biology",
+            "guide": "evolutionary-biology/15-COMMON-ANCESTRY.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.backfill.tables.v1",
+        "record_shape": "table-sidecar",
+        "preferred_local": ".proof/backfill/sources/evolutionary-biology/proof-source/15-COMMON-ANCESTRY.tables.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "tables",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "evolutionary-biology",
+        "guide": "evolutionary-biology/15-COMMON-ANCESTRY.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.evolutionary-biology.common-ancestry.blocks",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/evolutionary-biology/proof-source/15-COMMON-ANCESTRY.blocks.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.evolutionary-biology.common-ancestry.proof-source",
+          "kind": "derived-from",
+          "label": "PROOF structured block sidecar",
+          "metadata": {
+            "module": "evolutionary-biology",
+            "guide": "evolutionary-biology/15-COMMON-ANCESTRY.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.backfill.blocks.v1",
+        "record_shape": "structured-block-sidecar",
+        "preferred_local": ".proof/backfill/sources/evolutionary-biology/proof-source/15-COMMON-ANCESTRY.blocks.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "blocks",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "evolutionary-biology",
+        "guide": "evolutionary-biology/15-COMMON-ANCESTRY.md",
         "publication_state": "partial-source-custody"
       }
     }

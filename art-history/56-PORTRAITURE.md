@@ -46,3 +46,7 @@ Velázquez's standing portrait of Philip IV shows the king in black court dress 
 
 - [The turned shoulder in a self-portrait by Rembrandt](THE-TURNED-SHOULDER-IN-A-SELF-PORTRAIT-BY-REMBRANDT.md) · How can a small turn of the body make a posed figure seem to have just noticed us?
 - [The changing scale of a court portrait](THE-CHANGING-SCALE-OF-A-COURT-PORTRAIT.md) · How does a full-length figure communicate rank differently from a miniature meant to be held?
+
+## Color across the canvas
+
+- [The green curtain behind Vermeer’s girl](THE-GREEN-CURTAIN-BEHIND-VERMEERS-GIRL.md) · What can a change of color tell us about a space that looks empty today?

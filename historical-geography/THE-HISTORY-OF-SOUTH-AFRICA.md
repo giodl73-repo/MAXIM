@@ -11,3 +11,7 @@ Opposition came from political organizations, unions, community groups, and inte
 ## See also
 
 - [Cape Colony frontier districts](130-CAPE-COLONY-FRONTIER-DISTRICTS.md)
+
+## Local records of African history
+
+- [The first walk in Alexandra’s 1957 bus boycott](../social-history/THE-FIRST-WALK-IN-ALEXANDRAS-1957-BUS-BOYCOTT.md) · Who organized the first day of the Alexandra bus boycott in South Africa?

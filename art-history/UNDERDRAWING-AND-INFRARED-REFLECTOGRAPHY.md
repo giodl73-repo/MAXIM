@@ -13,3 +13,7 @@ The result depends on whether the surface layers transmit the infrared wavelengt
 ## See also
 
 - [Verrocchio’s workshop and painting attribution](VERROCCHIOS-WORKSHOP-AND-PAINTING-ATTRIBUTION.md)
+
+## Work and leisure in painting
+
+- [The missing jug rack in Vermeer’s Milkmaid](THE-MISSING-JUG-RACK-IN-VERMEERS-MILKMAID.md) · What would happen to the act of pouring if the kitchen were more fully furnished?

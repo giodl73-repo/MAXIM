@@ -9,6 +9,13 @@ status: in-review
 source_custody: partial
 current_path: historical-geography/83-PANAMA-ISTHMUS-BEFORE-CANAL.md
 canonical_path: historical-geography/83-PANAMA-ISTHMUS-BEFORE-CANAL.md
+backsource_ids: [proof-backfill:historical-geography:83-panama-isthmus-before-canal, git-history:historical-geography:83-panama-isthmus-before-canal]
+concepts: [panama, isthmus, before, canal]
+root_concepts: [panama, isthmus]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
 ---
 # 83 — The Isthmus of Panama Before the Canal
 
@@ -43,3 +50,7 @@ The through railway opened in 1855, decades before ships could pass through the 
 - [Valparaíso and the Pacific Port Network](89-VALPARAISO-PACIFIC-PORT-NETWORK.md) traces steamship connections along the Pacific coast.
 
 See also [The history of Central America](THE-HISTORY-OF-CENTRAL-AMERICA.md).
+
+## Crossings in North America
+
+- [A southeast passage to the Pacific in Panama](../geography/A-SOUTHEAST-PASSAGE-TO-THE-PACIFIC-IN-PANAMA.md) · Why does a ship bound from the Caribbean to the Pacific finish farther east in Panama?

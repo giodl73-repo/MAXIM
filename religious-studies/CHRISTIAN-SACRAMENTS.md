@@ -13,3 +13,7 @@ Article XXV of the Thirty-Nine Articles identifies baptism and the Lord's Supper
 ## See also
 
 - [Christianity](09-CHRISTIANITY.md)
+
+## The order of worship
+
+- [When an Anglican baptismal service asks for witnesses](WHEN-AN-ANGLICAN-BAPTISMAL-SERVICE-ASKS-FOR-WITNESSES.md) · Why does the 1662 prayer book provide different words when a child comes to church after a private baptism?

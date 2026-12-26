@@ -1,3 +1,22 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:historical-geography:abolition-in-the-americas
+kind: guide
+module: historical-geography
+section: historical-geography
+title: Abolition in the Americas
+status: source-custody
+source_custody: partial
+current_path: historical-geography/217-ABOLITION-IN-THE-AMERICAS.md
+canonical_path: historical-geography/217-ABOLITION-IN-THE-AMERICAS.md
+backsource_ids: [proof-backfill:historical-geography:217-abolition-in-the-americas, git-history:historical-geography:217-abolition-in-the-americas]
+concepts: [abolition, in, the, americas]
+root_concepts: [abolition, in]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
+---
 # Abolition in the Americas
 
 Ending the transatlantic slave trade and ending slavery required different legal changes. An import ban could prohibit bringing enslaved people into a jurisdiction while leaving slavery and domestic sales in place. Emancipation changed legal status, while labor rules and access to land could still shape the terms of freedom. [@slavery-remembrance-abolition-wave2]
@@ -14,3 +33,7 @@ The Eusébio de Queirós law of 1850 strengthened suppression of the Atlantic tr
 
 - [Abolitionists: Wilberforce, Clarkson, Equiano, Tubman, Douglass, Garrison](../social-reformers/01-ABOLITIONISTS.md)
 - [Portuguese America](211-PORTUGUESE-AMERICA.md)
+
+## Canadian routes and the communities they served
+
+- [A congregation at the Amherstburg crossing](A-CONGREGATION-AT-THE-AMHERSTBURG-CROSSING.md) · What does the Baptist church at Amherstburg tell us about life after crossing the Detroit River?

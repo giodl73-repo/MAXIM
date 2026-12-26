@@ -13,3 +13,7 @@ The letter gives evidence of a purchase, a request for funds, and several goods 
 ## Life north of Roman Italy
 
 - [The Roman town beneath London’s waterfront](THE-ROMAN-TOWN-BENEATH-LONDONS-WATERFRONT.md) · How do successive timber quays reveal a changing edge to Londinium?
+
+## Lives in Roman Britain
+
+- [Counting the Tungrian soldiers at Vindolanda](../social-history/COUNTING-THE-TUNGRIAN-SOLDIERS-AT-VINDOLANDA.md) · Why does a report listing 752 soldiers leave only 265 fit for duty at their base?

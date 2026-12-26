@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: psychology/11-EYEWITNESS-MEMORY.md
 canonical_path: psychology/11-EYEWITNESS-MEMORY.md
-backsource_ids: [proof-backfill:psychology:11-eyewitness-memory]
+backsource_ids: [proof-backfill:psychology:11-eyewitness-memory, git-history:psychology:11-eyewitness-memory]
 concepts: [eyewitness, memory]
 root_concepts: [eyewitness, memory]
 index_roles: [guide, root-concept]
@@ -58,3 +58,7 @@ See also [psychological measurement](07-PSYCHOLOGICAL-MEASUREMENT.md).
 See also [Source Monitoring in Autobiographical Memory](25-SOURCE-MONITORING-AUTOBIOGRAPHICAL-MEMORY.md).
 
 See also [Children’s Use of Visual Access in Conflicting Testimony](CHILDREN-AND-CONFLICTING-TESTIMONY.md).
+
+## A source on the classroom table
+
+- [Two prints of the Boston Massacre in a source lesson](../historiography/TWO-PRINTS-OF-THE-BOSTON-MASSACRE-IN-A-SOURCE-LESSON.md) · When do similar pictures give a history class only one line of evidence?

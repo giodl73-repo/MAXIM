@@ -9,3 +9,11 @@ Suppose there are 10,000 eligible voters and 4,000 valid votes, with no other ba
 ## See also
 
 - [International Institutions](05-INSTITUTIONS.md)
+
+## Records of Scotland and Ireland
+
+- [Two ballots on the Good Friday Agreement](../political-history/TWO-BALLOTS-ON-THE-GOOD-FRIDAY-AGREEMENT.md) · Why did voters on either side of the Irish border see different questions in May 1998?
+
+## The changing American West
+
+- [Oregon’s two votes on race in 1857](../historical-geography/OREGONS-TWO-VOTES-ON-RACE-IN-1857.md) · How could Oregon enter the Union as a free state while excluding Black residents in its constitution?

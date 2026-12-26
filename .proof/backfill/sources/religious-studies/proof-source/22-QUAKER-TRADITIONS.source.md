@@ -61,3 +61,7 @@ See also [religion and society](06-SOCIOLOGY-RELIGION.md).
 - Distinguish gathered worship from governance responsibilities.
 - Read the minute for the action or deferment actually recorded.
 - [Religious silence as practice](RELIGIOUS-SILENCE-AS-PRACTICE.md)
+
+## Worship among Friends
+
+- [Who signs a Quaker marriage certificate?](WHO-SIGNS-A-QUAKER-MARRIAGE-CERTIFICATE.md) · Why might a meeting’s certificate carry many more names than the couple and two witnesses?

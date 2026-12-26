@@ -17,3 +17,7 @@ SlaveVoyages distinguishes the first place of landing from the principal place o
 ## See also
 
 - [Abolition in the Americas](217-ABOLITION-IN-THE-AMERICAS.md)
+
+## South Atlantic island communities
+
+- [The cemetery above Rupert’s Bay on Saint Helena](../social-history/THE-CEMETERY-ABOVE-RUPERTS-BAY-ON-SAINT-HELENA.md) · What happened to people brought to Saint Helena after the Royal Navy intercepted slave ships?

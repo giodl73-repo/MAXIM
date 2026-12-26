@@ -339,3 +339,7 @@ IBN KHALDUN'S THEORETICAL FRAMEWORK
 **Ibn Khaldun was not "ahead of his time" in isolation** -- The Muqaddimah is continuous with the Islamic scholarly tradition: Quran commentary, fiqh (jurisprudence), and earlier Islamic historians. His innovation was applying rational analysis systematically to social patterns rather than to divine will. He emerged from a specific intellectual context, not as a solitary anomaly.
 
 **Medieval historiography is not all providential** -- Bede is providentialist. But medieval historians ranged widely: Otto of Freising wrote a philosophy of history influenced by Augustine; Byzantine chronographers were often quite secular in focus; Arabic historians (al-Tabari) compiled extensive source-critical documentation. Medieval = uniformly credulous is false.
+
+## How historians explain a change
+
+- [Two promises in the history of Thucydides](TWO-PROMISES-IN-THE-HISTORY-OF-THUCYDIDES.md) · What does Thucydides ask us to believe about a speech he heard himself?

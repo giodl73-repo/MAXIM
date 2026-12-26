@@ -597,3 +597,7 @@ IMAGING APPROPRIATENESS:
 **D-dimer is not a rule-IN test:** D-dimer has high sensitivity (~99%) but very low specificity for PE. Almost any illness (infection, cancer, recent surgery, pregnancy) elevates D-dimer. A positive d-dimer means almost nothing. A NEGATIVE d-dimer in a low-probability patient means PE is very unlikely (LR- ~0.08). The test is only useful as a rule-out, not a rule-in.
 
 **Ultrasound posterior enhancement vs shadow:** Posterior acoustic enhancement = sound passes easily through a fluid-filled structure → tissues deep to it receive more sound → appear brighter. This confirms fluid. Acoustic shadow = dense structure (stone, bone) blocks sound → dark shadow deep to it. These two patterns are opposites and key to US interpretation.
+
+## Reading an anatomical drawing
+
+- [A section a little to one side](../human-biology/A-SECTION-A-LITTLE-TO-ONE-SIDE.md) · Does a vertical section through just one eye count as a sagittal section?

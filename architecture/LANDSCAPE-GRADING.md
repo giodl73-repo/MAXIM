@@ -15,3 +15,7 @@ The illustrative signed elevation change is −0.30 m. Dividing by 15.00 m and m
 ## See also
 
 - [Landscape architecture](LANDSCAPE-ARCHITECTURE.md)
+
+## Reading a designed landscape
+
+- [A temple on a former quarry in Paris](A-TEMPLE-ON-A-FORMER-QUARRY-IN-PARIS.md) · How did an open quarry and a tunnel entrance become two different scenes in the Parc des Buttes-Chaumont?

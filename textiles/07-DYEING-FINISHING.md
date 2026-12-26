@@ -503,3 +503,7 @@ Heat transfer    Low         Medium   Short   Dye sublimation; polyester only;
 ## See also
 
 - [Bògòlanfini mud-dyed cloth](BOGOLANFINI-MUD-DYED-CLOTH.md)
+
+## Color at the textile mill
+
+- [A blue mark on the white test square](A-BLUE-MARK-ON-THE-WHITE-TEST-SQUARE.md) · Why does a denim test report grade a piece of white cloth instead of the jeans?

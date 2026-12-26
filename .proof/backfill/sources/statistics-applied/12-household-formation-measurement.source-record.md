@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: .proof/backfill/sources/statistics-applied/12-household-formation-measurement.source-record.md
 canonical_path: .proof/backfill/sources/statistics-applied/12-household-formation-measurement.source-record.md
-backsource_ids: []
+backsource_ids: [git-history:statistics-applied:12-household-formation-measurement]
 concepts: [household, formation, measurement]
 root_concepts: [household, formation]
 index_roles: [source-map]
@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `1` markdown tables, `0` visual/block candidates |
-| Git provenance | pending |
+| Git provenance | `316cb84fe` |
 
 ## Custody note
 

@@ -439,3 +439,7 @@ PHASE 4: DIGITAL ADVERTISING COLLAPSE (2000s-2010s)
 - [The separate life of an illustrated supplement](THE-SEPARATE-LIFE-OF-AN-ILLUSTRATED-SUPPLEMENT.md) · Which clues put a loose engraving back into a particular magazine supplement?
 - [When a magazine announces a new series](WHEN-A-MAGAZINE-ANNOUNCES-A-NEW-SERIES.md) · Does a change of series always send a magazine’s volume count back to one?
 - [Two covers for one date in TIME](TWO-COVERS-FOR-ONE-DATE-IN-TIME.md) · How could two readers remember different cover stories for the very same date?
+
+## Recurring features in a monthly
+
+- [How to recognize a return visit to The Strand’s portrait gallery](HOW-TO-RECOGNIZE-A-RETURN-VISIT-TO-THE-STRANDS-PORTRAIT-GALLERY.md) · What makes Tennyson in January and Toole in June installments of the same feature?

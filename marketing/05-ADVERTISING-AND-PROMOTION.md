@@ -327,3 +327,7 @@ response (`09`).
 IMC means *coordinating* channels so every message reinforces one positioning —
 integration, not proliferation. Many channels saying inconsistent things is the
 opposite of IMC; it's the Frankenstein the principle exists to prevent.
+
+## How a print advertisement works
+
+- [Houdini caught in the middle of a promise](HOUDINI-CAUGHT-IN-THE-MIDDLE-OF-A-PROMISE.md) · Why would a film poster show an escape artist still wearing his chains?

@@ -362,3 +362,16 @@ The original position is a general device for deriving principles of justice. Th
 
 **"AI ethics is just compliance with regulations."**
 Compliance is the minimum floor. The substantive questions — what should AI systems be designed to do, how to handle tradeoffs between fairness and accuracy, what counts as harm, who should govern AI, what obligations exist to affected populations — are genuinely philosophical and require engaging with normative ethics, not just checking legal boxes.
+
+See also [Animal Agency and Moral Standing](10-ANIMAL-AGENCY-MORAL-STANDING.md).
+
+See also [Epistemic Injustice in Institutions](11-INSTITUTIONAL-EPISTEMIC-INJUSTICE.md).
+
+See also [Ethics of Intergenerational Restitution](12-INTERGENERATIONAL-RESTITUTION.md).
+
+See also [Confucian Ethics and Ritual Cultivation](13-CONFUCIAN-ETHICS-AND-RITUAL-CULTIVATION.md).
+
+## Related questions in normative ethics
+
+- [Complicity and shared wrongdoing](COMPLICITY-AND-SHARED-WRONGDOING.md)
+- [The ethics of forgiveness](THE-ETHICS-OF-FORGIVENESS.md)

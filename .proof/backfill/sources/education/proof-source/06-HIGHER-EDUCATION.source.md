@@ -383,3 +383,7 @@ At R1 institutions, tenure, promotion, and prestige are driven by research outpu
 ## Further reading in MAXIM
 
 - [Community Colleges and Transfer Institutions](12-COMMUNITY-COLLEGES-TRANSFER.md)
+
+## Siberia under imperial rule and in civil war
+
+- [The decade before the first classes at Tomsk University](../social-history/THE-DECADE-BEFORE-THE-FIRST-CLASSES-AT-TOMSK-UNIVERSITY.md) · Why did Siberia’s first university mark its founding ten years before students attended lectures?

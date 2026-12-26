@@ -316,3 +316,7 @@ Poverty correlates with crime. Poverty does not straightforwardly cause crime --
 
 **Punishment vs. Deterrence**
 Deterrence has two levers: *certainty* of punishment and *severity* of punishment. Research consistently shows certainty matters far more than severity. Mandatory minimums increase severity without increasing certainty -- limited deterrent effect.
+
+## Reading crime statistics
+
+- [How many people stand behind a victimization rate?](HOW-MANY-PEOPLE-STAND-BEHIND-A-VICTIMIZATION-RATE.md) · Why do 22.5 violent victimizations per thousand and a prevalence of 1.36 per cent belong in the same report?

@@ -21,3 +21,7 @@ The federal government's principles describe an inherent right of self-governmen
 ## Assemblies and government in Canada
 
 - [Famine relief in the negotiation of Treaty 6](FAMINE-RELIEF-IN-THE-NEGOTIATION-OF-TREATY-6.md)
+
+## Decisions about territory in Canada
+
+- [Where the 1752 treaty placed Mi’kmaw trade](WHERE-THE-1752-TREATY-PLACED-MIKMAW-TRADE.md) · Did a promise of a trading post on the Shubenacadie River require people to take all their goods there?

@@ -9,6 +9,13 @@ status: in-review
 source_custody: partial
 current_path: art-history/37-JAPANESE-WOODBLOCK-EDITION-STATES.md
 canonical_path: art-history/37-JAPANESE-WOODBLOCK-EDITION-STATES.md
+backsource_ids: [proof-backfill:art-history:37-japanese-woodblock-edition-states, git-history:art-history:37-japanese-woodblock-edition-states]
+concepts: [japanese, woodblock, edition, states]
+root_concepts: [japanese, woodblock]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
 ---
 # 37 — Japanese Woodblock Edition States
 
@@ -23,3 +30,7 @@ Studies of Hokusai’s *Under the Wave off Kanagawa* compare details visible in 
 Record the institution, accession number, and image conditions for each copy examined. A color-adjusted reproduction may conceal or exaggerate variation. The resulting sequence can help explain how the design was printed and changed while leaving other questions, such as the date of a particular impression, open where evidence is insufficient. [@r35KorenbergWave] [@r35MetGreatWave]
 
 See also [woodblock printmaking](12-WOODBLOCK-PRINTMAKING.md).
+
+## Details that identify a work
+
+- [Three heights in Hokusai’s Great Wave](THREE-HEIGHTS-IN-HOKUSAIS-GREAT-WAVE.md) · Which part of a flat print of the Great Wave stands highest above the sheet?

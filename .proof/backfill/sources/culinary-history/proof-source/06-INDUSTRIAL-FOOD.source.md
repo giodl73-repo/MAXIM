@@ -326,3 +326,7 @@ Ultra-processed food characteristics:
 - [How a retort pouch protects its contents](HOW-A-RETORT-POUCH-PROTECTS-ITS-CONTENTS.md)
 - [Why apple grading cameras can mistake stems for defects](WHY-APPLE-GRADING-CAMERAS-CAN-MISTAKE-STEMS-FOR-DEFECTS.md)
 - [Following a packaged food lot through its records](FOLLOWING-A-PACKAGED-FOOD-LOT-THROUGH-ITS-RECORDS.md)
+
+## Household recipes as evidence
+
+- [The tin of coconut in Mary Kennedy Core’s cookbook](THE-TIN-OF-COCONUT-IN-MARY-KENNEDY-CORES-COOKBOOK.md) · Whose kitchen did a shortcut with packaged coconut anticipate?

@@ -1,3 +1,22 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:art-history:chinese-handscroll-viewing
+kind: guide
+module: art-history
+section: art-history
+title: Chinese Handscrolls and Narrative Movement
+status: source-custody
+source_custody: partial
+current_path: art-history/41-CHINESE-HANDSCROLL-VIEWING.md
+canonical_path: art-history/41-CHINESE-HANDSCROLL-VIEWING.md
+backsource_ids: [proof-backfill:art-history:41-chinese-handscroll-viewing, git-history:art-history:41-chinese-handscroll-viewing]
+concepts: [chinese, handscroll, viewing]
+root_concepts: [chinese, handscroll]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
+---
 # Chinese Handscrolls and Narrative Movement
 
 A Chinese handscroll is usually viewed by unrolling one section while rolling up the part already seen. The viewer encounters successive portions at close range. A landscape can emerge as a sequence of changes in terrain, while a narrative scroll can reserve a later episode for a place farther along the roll. [@r35MetHandscroll]
@@ -11,3 +30,7 @@ Inscriptions, seals and colophons can extend the sequence or record later encoun
 ## See also
 
 - [art history](00-OVERVIEW.md)
+
+## Color across the canvas
+
+- [Two blue-green mountain ranges in Chinese painting](TWO-BLUE-GREEN-MOUNTAIN-RANGES-IN-CHINESE-PAINTING.md) · When does blue-green suggest a magical place, and when does it demonstrate how to paint a mountain?

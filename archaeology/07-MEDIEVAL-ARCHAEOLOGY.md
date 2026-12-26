@@ -305,3 +305,7 @@ STANDING BUILDING RECORDING:
 **Documentary record bias**: All medieval documents were written by literate people (clergy, royal administrators, merchants). Women, peasants, the enslaved, heretics, and Jews left few written records. The archaeological record partially corrects this — but also has its own biases toward durable materials.
 
 **Waterlogged sites preserve what dry sites lose**: Leather, wood, basketry, textile, seeds, insects, parasites all survive in anaerobic waterlogged conditions. The Jorvik site would be nearly invisible on a dry site — just post-holes and a few metal objects. Excavation conditions radically affect what survives, not just what existed.
+
+## Records of England and Wales
+
+- [The changing value of Patcham in Domesday Book](../economic-history/THE-CHANGING-VALUE-OF-PATCHAM-IN-DOMESDAY-BOOK.md) · Did the Sussex estate recover its former value after the Norman Conquest?

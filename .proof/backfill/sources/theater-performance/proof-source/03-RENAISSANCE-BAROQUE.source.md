@@ -397,3 +397,7 @@ The Camerata thought they were restoring Greek dramatic practice. They were wron
 
 **"Baroque" in theater means roughly 1600–1750, but the style varied enormously**
 Baroque theater includes both the restrained classicism of French neoclassical drama (Racine, Corneille) and the spectacular excess of Italian opera seria. The common thread is the increasing sophistication of theatrical machinery, scenic design, and the growing importance of music in theatrical performance.
+
+## The performer and the audience
+
+- [A rehearsed interruption in an improvised comedy](A-REHEARSED-INTERRUPTION-IN-AN-IMPROVISED-COMEDY.md) · How could a returning spectator recognize a favorite joke in a new commedia dell’arte plot?

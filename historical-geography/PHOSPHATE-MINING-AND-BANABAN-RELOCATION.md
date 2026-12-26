@@ -13,3 +13,7 @@ Records of phosphate shipments can show where producers sold the mineral. Banaba
 ## See also
 
 - [Kiribati's Independence](233-KIRIBATI-INDEPENDENCE.md)
+
+## South Atlantic island communities
+
+- [The vote to return to Tristan da Cunha](../social-history/THE-VOTE-TO-RETURN-TO-TRISTAN-DA-CUNHA.md) · What had to happen between the evacuation of Tristan da Cunha and the islanders’ return?

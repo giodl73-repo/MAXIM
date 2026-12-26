@@ -389,3 +389,5 @@ selected locus, but by different mechanisms. Selective sweeps drive a beneficial
 allele to fixation (positive selection). Background selection purges diversity
 near deleterious mutations (purifying selection). Both create similar genomic
 signatures — distinguishing them requires detailed analysis.
+
+See also [Darwin’s finches and changing selection on beak size](DARWINS-FINCHES-AND-CHANGING-SELECTION.md).

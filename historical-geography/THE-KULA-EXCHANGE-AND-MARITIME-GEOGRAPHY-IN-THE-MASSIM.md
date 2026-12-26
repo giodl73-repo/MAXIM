@@ -9,3 +9,7 @@ The ring diagram describes the combined movement of valuables across many relati
 ## See also
 
 - [Papua New Guinea's Independence](226-PAPUA-NEW-GUINEAS-INDEPENDENCE.md)
+
+## Obligations in gift exchange
+
+- [A small necklace that leaves a Kula obligation open](../anthropology/A-SMALL-NECKLACE-THAT-LEAVES-A-KULA-OBLIGATION-OPEN.md) · When does accepting a return gift leave a partnership waiting for another exchange?

@@ -12,3 +12,7 @@ Now Currado shouts. The birds put down their other legs and fly off. The cook re
 
 - [117 — The Decameron and the Italian Novella Collection](117-DECAMERON-NOVELLA-FRAME.md)
 - [The last cigarette in Svevo’s Zeno’s Conscience](THE-LAST-CIGARETTE-IN-SVEVOS-ZENOS-CONSCIENCE.md) · How can another failed attempt to quit give an autobiographical chapter its structure?
+
+## Reversals in European storytelling
+
+- [The corner of Geppetto’s table in Pinocchio](THE-CORNER-OF-GEPPETTOS-TABLE-IN-PINOCCHIO.md) · Why does Collodi keep the pear skins and cores in sight after Pinocchio rejects them?

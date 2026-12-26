@@ -410,3 +410,7 @@ In many traditions, the opposite is closer to true. The lead drummer's role is t
 
 **Muzak / background music is not what choreographers mean by "dancing to music."**
 When a dance work uses, say, Schubert's Death and the Maiden string quartet, the choreographer has engaged with the quartet's structure, its historical context, its emotional logic. The music is a full artistic partner, not wallpaper.
+
+## Hands at work on instruments
+
+- [One stick or two at a Korean janggu](../music-theory/ONE-STICK-OR-TWO-AT-A-KOREAN-JANGGU.md) · Why might two photographs of the same kind of drum show different tools in the player’s hands?

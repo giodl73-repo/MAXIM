@@ -18,7 +18,7 @@ status: in-review
 source_custody: partial
 current_path: psychology/13-PSYCHOLOGY-LANGUAGE-PROCESSING.md
 canonical_path: psychology/13-PSYCHOLOGY-LANGUAGE-PROCESSING.md
-backsource_ids: [proof-backfill:psychology:13-psychology-language-processing]
+backsource_ids: [proof-backfill:psychology:13-psychology-language-processing, git-history:psychology:13-psychology-language-processing]
 concepts: [psychology, language, processing]
 root_concepts: [psychology, language]
 index_roles: [guide, root-concept]

@@ -11,3 +11,11 @@ Other young diarists recorded different experiences across occupied Europe. Aski
 ## See also
 
 - [Primo levi and the order of testimony](PRIMO-LEVI-AND-THE-ORDER-OF-TESTIMONY.md)
+
+## Public authority in France
+
+- [The families held at the Vélodrome d’Hiver in July 1942](../social-history/THE-FAMILIES-HELD-AT-THE-VELODROME-DHIVER-IN-JULY-1942.md) · Why do accounts of the Paris roundup give different numbers for those arrested and those held in the arena?
+
+## European wars in civilian records
+
+- [The route the inspectors took through Terezín](../social-history/THE-ROUTE-THE-INSPECTORS-TOOK-THROUGH-TEREZIN.md) · What can the Red Cross delegation’s observations in June 1944 tell us about the people missing from its itinerary?

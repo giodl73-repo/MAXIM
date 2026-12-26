@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: .proof/backfill/sources/statistics-applied/09-disability-labor-force-measurement.source-record.md
 canonical_path: .proof/backfill/sources/statistics-applied/09-disability-labor-force-measurement.source-record.md
-backsource_ids: []
+backsource_ids: [git-history:statistics-applied:09-disability-labor-force-measurement]
 concepts: [disability, labor, force, measurement]
 root_concepts: [disability, labor]
 index_roles: [source-map]
@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `1` markdown tables, `0` visual/block candidates |
-| Git provenance | pending |
+| Git provenance | `9eb9e8414`, `316cb84fe` |
 
 ## Custody note
 

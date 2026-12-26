@@ -1,3 +1,22 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:geology:rock-cycle
+kind: guide
+module: geology
+section: geology
+title: The rock cycle
+status: source-custody
+source_custody: partial
+current_path: geology/17-ROCK-CYCLE.md
+canonical_path: geology/17-ROCK-CYCLE.md
+backsource_ids: [proof-backfill:geology:17-rock-cycle, git-history:geology:17-rock-cycle]
+concepts: [rock, cycle]
+root_concepts: [rock, cycle]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
+---
 # The rock cycle
 
 The **rock cycle** is the set of processes that transform material among igneous, sedimentary, and metamorphic rocks. Which processes occur depends on where a rock is exposed, buried, or heated. The same starting rock can follow several routes. [@nps-rock-cycle-wave2]
@@ -11,3 +30,7 @@ Granite carried deeper during tectonic burial can instead undergo metamorphism. 
 ## See also
 
 - [Geology — Overview](00-OVERVIEW.md)
+
+## Textures inherited and erased
+
+- [Where a shell outline goes when limestone becomes marble](WHERE-A-SHELL-OUTLINE-GOES-WHEN-LIMESTONE-BECOMES-MARBLE.md) · How can a rock retain much of its calcite and lose the shapes of the shells that supplied it?

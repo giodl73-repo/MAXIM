@@ -9,3 +9,7 @@ A vote on how to use a surplus, a membership share and a right to a payment are 
 ## See also
 
 - [Cooperative enterprises](COOPERATIVE-ENTERPRISES.md)
+
+## The purposes of a cooperative
+
+- [The opening stock of the Rochdale Pioneers](THE-OPENING-STOCK-OF-THE-ROCHDALE-PIONEERS.md) · Where would you look for the cooperative’s plans to build homes if the store inventory lists flour and butter?

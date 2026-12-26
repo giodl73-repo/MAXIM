@@ -34,3 +34,7 @@ Directories are shaped by who was listed and what the publisher considered usefu
 ## Public life in France
 
 - [Tracing an address through the rebuilding of Paris](../historical-geography/TRACING-AN-ADDRESS-THROUGH-THE-REBUILDING-OF-PARIS.md) · How far can the records of a Paris street clearance take us toward tracing a displaced household?
+
+## A source on the classroom table
+
+- [A yellow building in a neighborhood history lesson](A-YELLOW-BUILDING-IN-A-NEIGHBORHOOD-HISTORY-LESSON.md) · Which question about a yellow rectangle can a fire insurance map answer on its own?

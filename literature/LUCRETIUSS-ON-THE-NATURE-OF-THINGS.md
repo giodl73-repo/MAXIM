@@ -14,3 +14,7 @@ Book 3 argues that the mind and soul are mortal and uses that conclusion to conf
 
 - [Honey and wormwood in Lucretius](HONEY-AND-WORMWOOD-IN-LUCRETIUS.md)
 - [Virgil's Aeneid](VIRGILS-AENEID.md)
+
+## Turns in a poem’s argument
+
+- [The dust that ends a battle in the Georgics](THE-DUST-THAT-ENDS-A-BATTLE-IN-THE-GEORGICS.md) · How does Virgil change the size of a battle in the space of two lines?

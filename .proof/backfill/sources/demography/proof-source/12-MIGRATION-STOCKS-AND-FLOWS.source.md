@@ -61,3 +61,7 @@ Check whether the stock uses country of birth or citizenship and which reference
 ## Patterns of migration
 
 - [A migration survey’s missing children](A-MIGRATION-SURVEYS-MISSING-CHILDREN.md) · Why might a count of people born abroad describe a very different community from one based on family migration history?
+
+## Measuring migration
+
+- [A county line between two tax returns](A-COUNTY-LINE-BETWEEN-TWO-TAX-RETURNS.md) · Why can one family move appear in two county tables and leave the state totals untouched?

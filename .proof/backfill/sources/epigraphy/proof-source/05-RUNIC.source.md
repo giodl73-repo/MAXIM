@@ -239,15 +239,16 @@ Key: Christian and pagan elements mixed through 10th-11th c.
 Most runestones are CHRISTIAN memorial stones
 The "pagan" association of runes is largely a 19th c. myth
 
-JELLING STONES (Denmark, ~960-985 CE):
-  Harald Bluetooth's stones
-  Small Jelling stone: Harald commemorates his parents
-  Large Jelling stone: "Harald who won for himself all of
-    Denmark and Norway and made the Danes Christian"
-  -> First mention of "Denmark" as a unified entity
-  -> First definitive evidence of Danish Christianization
+JELLING STONES (Denmark, 10th century CE):
+  Small Jelling stone: commissioned by Gorm the Old
+  Large Jelling stone: raised by his son Harald Bluetooth
+    around 965 in memory of his parents, Gorm and Thyra
+  -> Harald claims rule over Denmark and Norway
+  -> He credits himself with converting the Danes
   -> The Bluetooth wireless logo is Harald Bluetooth's runic initials
 ```
+
+The [National Museum of Denmark](https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/the-monuments-at-jelling/) distinguishes the two kings’ stones. Its [translation of the larger stone](https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/the-monuments-at-jelling/the-jelling-stone/) shows where a family dedication turns into a statement of royal power.
 
 ---
 
@@ -365,3 +366,7 @@ MAGIC SPECIALISTS vs. MONUMENT CARVERS:
 **Not all runic inscriptions are meaningful text.** Some are collections of rune names (cryptic/magical). Some are alphabetic practice runs. Some are simply decorative. "Reading" a runic inscription requires distinguishing these categories.
 
 **The Ruthwell Cross is one of the oldest Old English literary texts.** It predates most Old English manuscripts. The poem "The Dream of the Rood" — where the cross narrates the Crucifixion — appears in runic form on the cross centuries before the manuscript version. This shows that runic was used for literary composition in the Anglo-Saxon tradition.
+
+## Evidence from Scandinavian kingdoms
+
+- [A family memorial and a royal claim at Jelling](../political-history/A-FAMILY-MEMORIAL-AND-A-ROYAL-CLAIM-AT-JELLING.md) · How did Harald Bluetooth attach a claim about Denmark to the memory of his parents?

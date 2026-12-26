@@ -265,3 +265,11 @@ KEY INSTRUMENTS:
 **Geostationary vs polar** — Geostationary provides *continuous* time resolution but fixed location (lower resolution at high latitudes). Polar provides better resolution/coverage at all latitudes but only visits any given location twice daily. Both are needed.
 
 **METAR vs TAF** — METAR is an *observation* (what's happening now). TAF is a *forecast* (Terminal Aerodrome Forecast, valid 24–30 hours). Both use similar coded format.
+
+## See also
+
+- [Saharan dust across the Atlantic](SAHARAN-DUST-ACROSS-THE-ATLANTIC.md)
+
+## Settlements and stations in the polar regions
+
+- [The change of hands at Laurie Island’s weather station](../history-of-science/THE-CHANGE-OF-HANDS-AT-LAURIE-ISLANDS-WEATHER-STATION.md) · Why do histories of the South Orkney observatory give both 1903 and 1904 as starting dates?

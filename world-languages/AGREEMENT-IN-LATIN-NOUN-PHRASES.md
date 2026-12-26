@@ -14,3 +14,7 @@ Identify the possible case and number of the noun, then check whether the modifi
 
 - [Latin language reference](14-LATIN-CONSTRUCTED.md)
 - [Latin relative clauses](LATIN-RELATIVE-CLAUSES.md)
+
+## Reading grammatical clues
+
+- [A Roman date with no verb](A-ROMAN-DATE-WITH-NO-VERB.md) · How can two personal names and the word for consuls give the time of a Latin sentence?

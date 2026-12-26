@@ -13,3 +13,7 @@ The American Association for State and Local History runs a self-paced assessmen
 ## See also
 
 - [Community Museums and Local History](../museum-studies/09-COMMUNITY-MUSEUMS-AND-LOCAL-HISTORY.md)
+
+## How historical societies work
+
+- [Who appears on a society’s roll of historians?](../historiography/WHO-APPEARS-ON-A-SOCIETYS-ROLL-OF-HISTORIANS.md) · What could a list of Associate Fellows tell us about where historical work takes place?

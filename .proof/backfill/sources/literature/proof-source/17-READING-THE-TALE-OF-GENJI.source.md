@@ -62,3 +62,11 @@ See also [Japanese literary traditions](14-JAPANESE-LITERARY-TRADITIONS.md).
 - Match episodes by chapter number and an identifiable moment.
 - Identify the observer, each speaker, and each intended listener.
 - Compare figure, tone, and translator notes after mapping who speaks.
+
+## Signs and stories in paintings
+
+- [The bridge a reader of Genji might recognize](../art-history/THE-BRIDGE-A-READER-OF-GENJI-MIGHT-RECOGNIZE.md) · What identifies a celebrated river in a screen painting without a named traveler?
+
+## The pause before the next action
+
+- [The fan that carries flowers to Genji](THE-FAN-THAT-CARRIES-FLOWERS-TO-GENJI.md) · How does a request for blossoms turn into a question about the household next door?

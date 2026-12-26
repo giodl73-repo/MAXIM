@@ -9,3 +9,7 @@ Suppose the second chamber adds a reporting requirement. The first chamber can a
 ## See also
 
 - [Selected and Elected Upper Chambers](14-UPPER-CHAMBER-SELECTION.md)
+
+## House of Commons divisions
+
+- [Two close votes and one casting vote in the Commons](TWO-CLOSE-VOTES-AND-ONE-CASTING-VOTE-IN-THE-COMMONS.md) · Why did the Speaker decide the fate of an amendment but leave the main motion to the House?

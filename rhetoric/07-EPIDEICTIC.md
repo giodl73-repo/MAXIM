@@ -593,3 +593,7 @@ Aristotle's definition is "praise and blame." Blame epideictic (vituperatio) inc
 ## Speakers before Greek audiences
 
 - [The imagined festival audience of Isocrates](../literature/THE-IMAGINED-FESTIVAL-AUDIENCE-OF-ISOCRATES.md) · How can a written address invite rival cities to hear themselves as a single community?
+
+## Turns in a poem’s argument
+
+- [The condition hidden in the fox’s compliment](../literature/THE-CONDITION-HIDDEN-IN-THE-FOXS-COMPLIMENT.md) · Why does the crow in La Fontaine’s fable need to demonstrate a voice the fox has barely mentioned?

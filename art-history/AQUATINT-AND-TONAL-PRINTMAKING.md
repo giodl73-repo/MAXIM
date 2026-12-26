@@ -13,3 +13,7 @@ The Metropolitan Museum of Art catalogs Francisco de Goya’s *Because she was s
 ## See also
 
 - [Mezzotint Tonal Printing](48-MEZZOTINT-TONAL-PRINTING.md)
+
+## Details that identify a work
+
+- [A title page that became plate 43](A-TITLE-PAGE-THAT-BECAME-PLATE-43.md) · How does moving one print into the middle of a series change the way a reader meets it?

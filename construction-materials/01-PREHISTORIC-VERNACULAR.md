@@ -571,3 +571,7 @@ continuous lime render maintenance — rain erosion. The material is correct for
 origin climate, not universally applicable.
 
 See [Durable Repair of Earthen Buildings](11-DURABLE-REPAIR-EARTHEN-BUILDINGS.md) for how preservation surveys trace moisture and assess compatibility.
+
+## Carpentry in historic buildings
+
+- [Light between the logs of a corncrib](LIGHT-BETWEEN-THE-LOGS-OF-A-CORNCRIB.md) · How can open joints in a log wall tell us what the building once held?

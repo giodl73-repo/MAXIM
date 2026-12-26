@@ -15,3 +15,7 @@ Keeping the hand pattern while listening helps track the cycle as a melodic phra
 ## Related articles
 
 - [Bell timelines and rhythmic orientation](BELL-TIMELINES-AND-RHYTHMIC-ORIENTATION.md)
+
+## Hands at work on instruments
+
+- [The off-center patch on the larger tabla drum](THE-OFF-CENTER-PATCH-ON-THE-LARGER-TABLA-DRUM.md) · How can a tabla player change pitch with one part of the hand while another part strikes the drum?

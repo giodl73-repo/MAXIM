@@ -9,3 +9,7 @@ Suppose an official makes a proposal and is assigned the means to carry it out. 
 ## See also
 
 - [Political Philosophy](08-POLITICAL-PHILOSOPHY.md)
+
+## Evidence from early Chinese courts and households
+
+- [Two shapes for the first Qin emperor’s measuring standard](../political-history/TWO-SHAPES-FOR-THE-FIRST-QIN-EMPERORS-MEASURING-STANDARD.md) · What could an imperial inspector learn from the same inscription on two differently shaped bronze measures?

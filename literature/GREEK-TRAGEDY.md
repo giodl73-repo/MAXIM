@@ -18,3 +18,7 @@ Track who occupies the stage, who learns what, and whether a development appears
 ## What an audience knows first
 
 - [The recognition tokens in Euripides’ Electra](THE-RECOGNITION-TOKENS-IN-EURIPIDES-ELECTRA.md) · Why does a character challenge clues an audience might remember from another version of the story?
+
+## What the audience has to supply
+
+- [The dust swept away in Antigone](THE-DUST-SWEPT-AWAY-IN-ANTIGONE.md) · Why does the guard have to tell Creon about the same body twice?

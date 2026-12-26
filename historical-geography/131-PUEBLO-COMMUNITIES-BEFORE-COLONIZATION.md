@@ -9,6 +9,13 @@ status: in-review
 source_custody: partial
 current_path: historical-geography/131-PUEBLO-COMMUNITIES-BEFORE-COLONIZATION.md
 canonical_path: historical-geography/131-PUEBLO-COMMUNITIES-BEFORE-COLONIZATION.md
+backsource_ids: [proof-backfill:historical-geography:131-pueblo-communities-before-colonization, git-history:historical-geography:131-pueblo-communities-before-colonization]
+concepts: [pueblo, communities, before, colonization]
+root_concepts: [pueblo, communities]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
 ---
 # 131 — Pueblo Communities Before Spanish Colonization
 
@@ -21,3 +28,7 @@ In the Rio Grande region, the Coalition Period saw changing settlement patterns 
 ## Match the evidence to the question
 
 A site plan gives spatial relationships among buildings. A date from a construction context can help identify when parts were occupied. Oral histories and consultation with descendant communities can address meanings and relationships that material remains alone do not disclose. Each type of evidence contributes to a fuller account of a named place. [@r35NpsPueblo] [@r35RioGrandePeriod]
+
+## Communities of the Plains and Mountain West
+
+- [A shared date for the Pueblo Revolt](A-SHARED-DATE-FOR-THE-PUEBLO-REVOLT.md) · Why did coordinating an uprising in New Mexico in 1680 require agreement across communities?

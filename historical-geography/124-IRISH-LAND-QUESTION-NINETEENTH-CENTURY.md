@@ -9,6 +9,13 @@ status: in-review
 source_custody: partial
 current_path: historical-geography/124-IRISH-LAND-QUESTION-NINETEENTH-CENTURY.md
 canonical_path: historical-geography/124-IRISH-LAND-QUESTION-NINETEENTH-CENTURY.md
+backsource_ids: [proof-backfill:historical-geography:124-irish-land-question-nineteenth-century, git-history:historical-geography:124-irish-land-question-nineteenth-century]
+concepts: [irish, land, question, nineteenth, century]
+root_concepts: [irish, land]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
 ---
 # 124 — The Nineteenth-Century Irish Land Question
 
@@ -23,3 +30,7 @@ When reading an account of the land struggle, identify whether a demand concerns
 An act states rules and establishes remedies or offices. To find what happened on one estate, compare tenancy or court records with the date the relevant provisions took effect. This keeps the history of political reform connected to the circumstances in which tenants and landlords used it. [@r35IrishLand]
 
 See also [Irish Land Purchase in the Mahon Estate Records](IRISH-ESTATE-PURCHASE-RECORDS.md).
+
+## Records of Scotland and Ireland
+
+- [Repeated stays in Irish workhouses during the Great Famine](../social-history/REPEATED-STAYS-IN-IRISH-WORKHOUSES-DURING-THE-GREAT-FAMINE.md) · How many people do a hundred workhouse admissions represent?

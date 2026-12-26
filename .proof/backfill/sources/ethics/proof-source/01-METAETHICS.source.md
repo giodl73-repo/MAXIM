@@ -419,3 +419,11 @@ Error theory is a metaethical position about the metaphysical status of moral fa
 
 **"Moral relativism means I should respect all cultures' practices."**
 This confuses descriptive relativism (moral beliefs vary) with normative relativism (each culture's morality is right for it). Even if normative relativism were true, "respect all practices" is a normative claim — which would also be relative! The enjoinder to respect all cultures is a universal normative claim inconsistent with thoroughgoing normative relativism.
+
+## Related ethics articles
+
+- [Thick ethical concepts](THICK-ETHICAL-CONCEPTS.md)
+
+## Related questions in normative ethics
+
+- [Defeasible generalizations in moral reasoning](DEFEASIBLE-GENERALIZATIONS-IN-MORAL-REASONING.md)

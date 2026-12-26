@@ -9,7 +9,7 @@ import sys
 from mkdocs.structure.files import File
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
-from guide_routes import guide_module
+from guide_routes import DELIVERY_WAVES, guide_module
 
 CARD_HEADING = re.compile(r"^### (0|(?:10|[2-9JQKA])[♣♦♥♠]) — (.+)$")
 MODULE_HEADING = re.compile(r"^\*\*`([a-z][a-z0-9-]*)/`\*\*")
@@ -74,16 +74,18 @@ def on_files(files, config):
     delivered_titles = {}
     extra_topics = defaultdict(dict)
     for file in files:
-        if re.fullmatch(r"context/waves/road-to-(?:6000|6500|7000|7500)/BATCH-\d{2}-DELIVERY.tsv", file.src_uri):
+        match = re.fullmatch(r"context/waves/road-to-(\d+)/BATCH-\d{2}-DELIVERY.tsv", file.src_uri)
+        milestone = int(match[1]) if match else 0
+        if milestone >= 6000 and milestone in DELIVERY_WAVES:
             for row in csv.DictReader(file.content_string.splitlines(), delimiter="\t"):
                 if row["topic"]:
                     delivered_topics[row["entry_path"]] = row["topic"]
-                    if "/road-to-7500/" in file.src_uri:
+                    if milestone >= 7500:
                         module = PurePosixPath(row["entry_path"]).parent.name
                         extra_topics[module][row["topic"]] = None
                 # Slugs lose accents, punctuation and capitalization. The new
                 # guides have a plain H1 as their first line.
-                if "/road-to-7000/" in file.src_uri or "/road-to-7500/" in file.src_uri:
+                if milestone >= 7000:
                     guide = files.get_file_from_path(row["entry_path"])
                     if guide is not None:
                         heading = guide.content_string.partition("\n")[0].strip()

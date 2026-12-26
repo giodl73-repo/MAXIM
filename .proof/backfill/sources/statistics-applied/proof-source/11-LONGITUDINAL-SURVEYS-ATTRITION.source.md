@@ -18,7 +18,7 @@ status: in-review
 source_custody: partial
 current_path: statistics-applied/11-LONGITUDINAL-SURVEYS-ATTRITION.md
 canonical_path: statistics-applied/11-LONGITUDINAL-SURVEYS-ATTRITION.md
-backsource_ids: [proof-backfill:statistics-applied:11-longitudinal-surveys-attrition]
+backsource_ids: [proof-backfill:statistics-applied:11-longitudinal-surveys-attrition, git-history:statistics-applied:11-longitudinal-surveys-attrition]
 concepts: [longitudinal, surveys, attrition]
 root_concepts: [longitudinal, surveys]
 index_roles: [guide, root-concept]
@@ -62,3 +62,5 @@ See also [survey sampling](06-SURVEY-SAMPLING.md).
 - Explain the assumptions behind weighting and any use of refreshment samples.
 
 See also [Household Formation and Demographic Measurement](12-HOUSEHOLD-FORMATION-MEASUREMENT.md).
+
+[School-to-Work Transition Surveys](17-SCHOOL-TO-WORK-TRANSITION-SURVEYS.md) examines how definitions and work histories shape transition rates.

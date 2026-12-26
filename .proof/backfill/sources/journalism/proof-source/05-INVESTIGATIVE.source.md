@@ -371,3 +371,5 @@ DEFAMATION LAW BASICS (US)
 **Confrontation is not ambush journalism.** Giving a subject opportunity to respond is not a "gotcha" tactic. It is a professional obligation and a legal protection. Subjects who refuse to respond are accurately reported as having refused; their refusal is itself often newsworthy.
 
 **Legal review does not guarantee protection.** A story vetted by media lawyers can still be sued. The point of legal review is to reduce avoidable exposure (identifying unverified factual claims, checking attribution of allegations) and prepare for potential litigation, not to eliminate all legal risk.
+
+See also [Solutions journalism](SOLUTIONS-JOURNALISM.md).

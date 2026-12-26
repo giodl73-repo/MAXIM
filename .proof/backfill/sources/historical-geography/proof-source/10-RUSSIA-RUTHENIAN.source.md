@@ -441,3 +441,7 @@ Alexander Nevsky (Ivan III's grandfather's grandfather) defeated the Swedes (Bat
 
 **Moscow vs Russia vs Muscovy**
 "Muscovy" is the Latin/Western name for the Principality of Moscow. It wasn't called "Russia" until after Ivan IV — and even then the name was contested. What expanded from the Principality of Moscow was not identical to "Russia" in any ethnic or geographic sense.
+
+## Siberia under imperial rule and in civil war
+
+- [The prison clothing that left Siberia with George Kennan](../social-history/THE-PRISON-CLOTHING-THAT-LEFT-SIBERIA-WITH-GEORGE-KENNAN.md) · How did garments belonging to Siberian exiles become evidence in a public lecture?

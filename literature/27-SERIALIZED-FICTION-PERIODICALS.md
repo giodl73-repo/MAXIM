@@ -57,3 +57,7 @@ See also [Literary Periodization Across Languages](29-LITERARY-PERIODIZATION.md)
 ## Further reading in MAXIM
 
 - [Bengali Fiction and Literary Periodicals](52-BENGALI-FICTION-LITERARY-PERIODICALS.md)
+
+## Monthly reading
+
+- [Where a story breaks off in the first Atlantic Monthly](../printing-publishing/WHERE-A-STORY-BREAKS-OFF-IN-THE-FIRST-ATLANTIC-MONTHLY.md) · What can someone with only the November 1857 issue finish reading?

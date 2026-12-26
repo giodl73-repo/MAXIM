@@ -17,3 +17,11 @@ In *Shelby County v. Holder* in 2013, the U.S. Supreme Court struck down the use
 ## Related political institutions and procedures
 
 - [Youth voting age and registration](YOUTH-VOTING-AGE-AND-REGISTRATION.md)
+
+## Who could exercise a right in central Europe?
+
+- [What a German suffragist asked of new voters in 1919](../political-history/WHAT-A-GERMAN-SUFFRAGIST-ASKED-OF-NEW-VOTERS-IN-1919.md) · Did Klara Reichmann’s demand that women vote describe a legal rule or an argument about citizenship?
+
+## Communities and borders in Europe
+
+- [More votes than voters in Belgium’s 1894 election](../political-history/MORE-VOTES-THAN-VOTERS-IN-BELGIUMS-1894-ELECTION.md) · How could an expansion of the Belgian electorate leave some men with three votes?

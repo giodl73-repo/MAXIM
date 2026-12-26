@@ -9,6 +9,13 @@ status: in-review
 source_custody: partial
 current_path: historical-geography/100-DYNASTIC-CHRONOLOGIES.md
 canonical_path: historical-geography/100-DYNASTIC-CHRONOLOGIES.md
+backsource_ids: [proof-backfill:historical-geography:100-dynastic-chronologies, git-history:historical-geography:100-dynastic-chronologies]
+concepts: [dynastic, chronologies]
+root_concepts: [dynastic, chronologies]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
 ---
 # 100 — Historical Periodization and Dynastic Chronologies
 
@@ -23,3 +30,7 @@ The Northern Song and Southern Song illustrate a division within the history of 
 The dates that organize a history of courts may be less useful for studying trade or settlement. For example, a researcher dating a change in the use of a port should start from evidence of port activity and ask whether it coincides with a dynastic boundary. This preserves the value of a common chronology while letting other evidence establish the timing of changes in its own domain. [@r35ChinaChron]
 
 See also [East Asia’s dynastic and political history](15-EAST-ASIA-FEUDAL.md).
+
+## The shape of an event collection
+
+- [An event that lasts longer than the next chapter](../historiography/AN-EVENT-THAT-LASTS-LONGER-THAN-THE-NEXT-CHAPTER.md) · Why does a chronological collection jump backward after a presidential farewell?

@@ -414,3 +414,5 @@ BIOSIGNATURE SEARCH
 **The radius gap is not a gap in planet existence**: Planets at 1.5-2.0 R⊕ do exist; the gap is a statistical underdensity in the Kepler sample — there are fewer of them than you'd expect from a smooth distribution. The gap is a diagnostic of atmospheric stripping physics.
 
 **Direct imaging sees very few planets**: Current direct imaging probes only young massive planets (>1 Jupiter mass) at wide separations (>5-10 AU). The "typical" planet found by Kepler (2-3 R⊕ at 0.1-0.5 AU) is completely inaccessible to current direct imaging.
+
+See also [Planetary systems](PLANETARY-SYSTEMS.md).

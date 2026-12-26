@@ -1,3 +1,22 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:historical-geography:railroad-land-grants-and-us-westward-expansion
+kind: guide
+module: historical-geography
+section: historical-geography
+title: Railroad land grants and US westward expansion
+status: source-custody
+source_custody: partial
+current_path: historical-geography/200-RAILROAD-LAND-GRANTS-AND-US-WESTWARD-EXPANSION.md
+canonical_path: historical-geography/200-RAILROAD-LAND-GRANTS-AND-US-WESTWARD-EXPANSION.md
+backsource_ids: [proof-backfill:historical-geography:200-railroad-land-grants-and-us-westward-expansion, git-history:historical-geography:200-railroad-land-grants-and-us-westward-expansion]
+concepts: [railroad, land, grants, and, us]
+root_concepts: [railroad, land]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
+---
 # Railroad land grants and US westward expansion
 
 The Pacific Railway Act of 1862 offered federal land and other aid for construction of a railroad and telegraph line to the Pacific. The law made the route a framework for distributing land. It gave the company a right of way for the track and facilities, and separately granted eligible parcels the company could sell. [@r42PacificRailAct] [@r42HouseLandRecords]
@@ -15,3 +34,7 @@ Section 2 directed the United States to extinguish Indigenous title to lands nee
 ## See also
 
 - [Great Plains Homesteading and Land Offices](113-GREAT-PLAINS-HOMESTEAD-LAND-OFFICES.md)
+
+## The changing American West
+
+- [Two railroad grades at Promontory Summit](TWO-RAILROAD-GRADES-AT-PROMONTORY-SUMMIT.md) · Why did workers prepare parallel routes for railroads meant to meet in Utah?

@@ -369,3 +369,7 @@ SpO₂ 98% looks fine. But if Hb = 4 g/dL (severe anemia), O₂ content = (4 × 
 
 **Dead space is additive**
 Total dead space = anatomical (airways, fixed ~150 mL) + alveolar (ventilated but not perfused, variable). Pulmonary embolism increases alveolar dead space → pCO₂ falls in exhaled gas (diluted by dead space air). Can use PaCO₂ − PetCO₂ gradient to detect.
+
+## Reading an anatomical drawing
+
+- [The missing middle lobe in a lung diagram](THE-MISSING-MIDDLE-LOBE-IN-A-LUNG-DIAGRAM.md) · How can the shape of a lung tell you which side of the chest it belongs on?

@@ -11,3 +11,7 @@ A person who spends years outside covered employment may accumulate less earning
 ## See also
 
 - [Comparative welfare states](../sociology/COMPARATIVE-WELFARE-STATES.md)
+
+## Laws governing work and welfare
+
+- [The thirty-dollar line in the original Social Security Act](../law/THE-THIRTY-DOLLAR-LINE-IN-THE-ORIGINAL-SOCIAL-SECURITY-ACT.md) · What did a monthly ceiling limit in the federal old-age assistance formula of 1935?

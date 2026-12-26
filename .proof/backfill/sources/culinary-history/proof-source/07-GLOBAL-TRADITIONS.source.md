@@ -390,3 +390,7 @@ Americas:      Chicha (fermented maize, Andean)
 **Soul food ≠ just unhealthy Southern food.** The "unhealthy" framing of soul food ignores its cultural significance and colonial economic history. Collard greens, black-eyed peas, sweet potatoes, and many soul food staples are nutritionally excellent. The pork fat/fried tradition emerged from poverty and waste-use of discarded animal parts, not from preference for unhealthy food.
 
 **Japanese cuisine is not primarily about sushi.** Sushi (vinegared rice + fish) is one subset of Japanese cuisine. Ramen, tempura, yakitori, shabu-shabu, tonkatsu, soba, udon, donburi are all equally "Japanese cuisine."
+
+## A place at the table
+
+- [Six dishes on a tray called one soup and three](SIX-DISHES-ON-A-TRAY-CALLED-ONE-SOUP-AND-THREE.md) · Why do rice and pickles sit outside the count in a familiar Japanese meal pattern?

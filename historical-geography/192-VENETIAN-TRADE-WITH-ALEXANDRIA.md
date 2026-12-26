@@ -1,3 +1,22 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:historical-geography:venetian-trade-with-alexandria
+kind: guide
+module: historical-geography
+section: historical-geography
+title: Venetian trade with Alexandria
+status: source-custody
+source_custody: partial
+current_path: historical-geography/192-VENETIAN-TRADE-WITH-ALEXANDRIA.md
+canonical_path: historical-geography/192-VENETIAN-TRADE-WITH-ALEXANDRIA.md
+backsource_ids: [proof-backfill:historical-geography:192-venetian-trade-with-alexandria, git-history:historical-geography:192-venetian-trade-with-alexandria]
+concepts: [venetian, trade, with, alexandria]
+root_concepts: [venetian, trade]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
+---
 # Venetian trade with Alexandria
 
 In the thirteenth century, Venice negotiated with Egyptian sultans over the conditions under which its merchants could trade at Alexandria. The agreements helped merchants arrange lodging, storage, and representation in a port governed by Egypt. As regimes changed, Venice sought recognition of those arrangements from the rulers in power. [@r42VenetianTreaties] [@r42Venice1254]
@@ -13,3 +32,7 @@ An agreement from 1238 was concluded under the Ayyubids. In 1254, after the Maml
 ## See also
 
 - [118 — Eastern Mediterranean Islands and Shipping Regions](118-EASTERN-MEDITERRANEAN-ISLAND-SHIPPING.md)
+
+## Institutions and cities of Italy
+
+- [The stores that kept Venice’s galleys at sea](../economic-history/THE-STORES-THAT-KEPT-VENICES-GALLEYS-AT-SEA.md) · What work kept the Venetian Arsenal busy between launches?

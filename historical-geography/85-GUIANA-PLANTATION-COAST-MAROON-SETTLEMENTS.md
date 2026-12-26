@@ -9,6 +9,13 @@ status: in-review
 source_custody: partial
 current_path: historical-geography/85-GUIANA-PLANTATION-COAST-MAROON-SETTLEMENTS.md
 canonical_path: historical-geography/85-GUIANA-PLANTATION-COAST-MAROON-SETTLEMENTS.md
+backsource_ids: [proof-backfill:historical-geography:85-guiana-plantation-coast-maroon-settlements, git-history:historical-geography:85-guiana-plantation-coast-maroon-settlements]
+concepts: [guiana, plantation, coast, maroon, settlements]
+root_concepts: [guiana, plantation]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
 ---
 # 85 — The Guiana Plantation Coast and Maroon Settlements
 
@@ -43,3 +50,7 @@ A colonial map may emphasize plantations, military posts, and routes important t
 
 - [Armenian Diaspora Settlements and Merchant Colonies](75-ARMENIAN-DIASPORA-MERCHANT-COLONIES.md) distinguishes migration histories from the networks that later linked settlements.
 - [The Cibao Valley and Dominican Market Towns](84-CIBAO-VALLEY-DOMINICAN-MARKET-TOWNS.md) examines an export economy elsewhere in the Caribbean region.
+
+## Records of the Guianas
+
+- [A mother’s name in Suriname’s registers of enslaved people](../social-history/A-MOTHERS-NAME-IN-SURINAMES-REGISTERS-OF-ENSLAVED-PEOPLE.md) · Why is a maternal relationship sometimes easier to trace after 1848?

@@ -14,3 +14,7 @@ Following one guest through those three rooms shows how much can change even wit
 
 - [33 — Christian Monastic Rules in Comparative Reading](33-CHRISTIAN-MONASTIC-RULES-COMPARISON.md)
 - [The shared silence of a Carthusian charterhouse](THE-SHARED-SILENCE-OF-A-CARTHUSIAN-CHARTERHOUSE.md) · Which features of the daily schedule joined solitary members into a community?
+
+## Monastic responsibilities
+
+- [A tool changes hands in the Rule of Benedict](A-TOOL-CHANGES-HANDS-IN-THE-RULE-OF-BENEDICT.md) · Why keep an inventory after choosing a trustworthy monk?

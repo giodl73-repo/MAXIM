@@ -18,7 +18,7 @@ status: in-review
 source_custody: partial
 current_path: psychology/08-LIFESPAN-DEVELOPMENT.md
 canonical_path: psychology/08-LIFESPAN-DEVELOPMENT.md
-backsource_ids: [proof-backfill:psychology:08-lifespan-development]
+backsource_ids: [proof-backfill:psychology:08-lifespan-development, git-history:psychology:08-lifespan-development]
 concepts: [lifespan, development]
 root_concepts: [lifespan, development]
 index_roles: [guide, root-concept]
@@ -66,3 +66,22 @@ If a one-time study finds older participants less successful at the booking task
 | Did the same people change? | Repeated observations and possible practice or dropout effects |
 | Does age stand in for different experience? | Cohort, schooling, environment, and task familiarity |
 | Can support change an outcome? | A comparison of performance under clearly described conditions |
+
+[Adolescent Peer Influence](18-ADOLESCENT-PEER-INFLUENCE.md) compares friendship selection, socialization, and immediate observation by peers.
+
+See also [Children’s Understanding of Testimony](22-CHILDRENS-TRUST-IN-TESTIMONY.md).
+
+See also [Executive Function in Middle Childhood](26-EXECUTIVE-FUNCTION-MIDDLE-CHILDHOOD.md).
+
+See also [Parenting styles](52-PARENTING-STYLES.md).
+
+See also [Moral development](MORAL-DEVELOPMENT.md).
+
+## Related Developmental Research
+
+- [Developmental Cascades](DEVELOPMENTAL-CASCADES.md)
+- [Sibling Relationships Across Development](SIBLING-RELATIONSHIPS-ACROSS-DEVELOPMENT.md)
+
+## Related lifespan development
+
+- [Socioemotional selectivity and later-life networks](SOCIOEMOTIONAL-SELECTIVITY-AND-LATER-LIFE-NETWORKS.md)

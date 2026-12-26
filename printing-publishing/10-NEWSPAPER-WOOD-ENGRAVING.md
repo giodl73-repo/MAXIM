@@ -1,3 +1,22 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:printing-publishing:newspaper-wood-engraving
+kind: guide
+module: printing-publishing
+section: printing-publishing
+title: Wood Engraving in Illustrated Newspapers
+status: source-custody
+source_custody: partial
+current_path: printing-publishing/10-NEWSPAPER-WOOD-ENGRAVING.md
+canonical_path: printing-publishing/10-NEWSPAPER-WOOD-ENGRAVING.md
+backsource_ids: [proof-backfill:printing-publishing:10-newspaper-wood-engraving, git-history:printing-publishing:10-newspaper-wood-engraving]
+concepts: [newspaper, wood, engraving]
+root_concepts: [newspaper, wood]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
+---
 # Wood Engraving in Illustrated Newspapers
 
 A wood engraving prints from the surface left standing after the engraver cuts lines into a block. Ink transfers from those raised areas. Fine cuts in end-grain wood allow narrow white lines and dense textures, which can be used for clothing, smoke or shadows. The image is printed in relief, making it compatible with raised letterpress type. [@r35LOCPrint]
@@ -11,3 +30,7 @@ The printed image is evidence of those decisions as well as of its depicted subj
 ## See also
 
 - [printing publishing](00-OVERVIEW.md)
+
+## The shape of an event collection
+
+- [How a frontispiece changes the first event](../historiography/HOW-A-FRONTISPIECE-CHANGES-THE-FIRST-EVENT.md) · Which scene meets a reader before the opening narrative of a collection of historical events?

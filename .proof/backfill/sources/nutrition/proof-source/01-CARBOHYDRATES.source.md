@@ -395,3 +395,7 @@ Recommended intake: 25g (women), 38g (men) per day. Average US intake: ~15g/day.
 
 **Insulin doesn't directly cause weight gain**
 Insulin inhibits lipolysis (fat breakdown) and promotes fat storage when calories are in surplus. But if you're in caloric deficit, high insulin doesn't cause fat accumulation — there's no substrate to store. The carbohydrate-insulin model of obesity (fat storage → hunger → overeat) remains scientifically debated; caloric balance is the primary driver.
+
+## Household recipes as evidence
+
+- [The flour in a pot of creamy cocoa](../culinary-history/THE-FLOUR-IN-A-POT-OF-CREAMY-COCOA.md) · How could a historical cookery course call one cocoa creamy when it used half as much milk as another?

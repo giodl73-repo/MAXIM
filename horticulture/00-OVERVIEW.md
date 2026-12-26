@@ -358,3 +358,7 @@ HORTICULTURE CONNECTS TO:
 **C3 vs. C4 matters for controlled environment design**: C4 plants (corn) have higher light saturation points and are less responsive to supplemental CO₂ enrichment. Most greenhouse crops are C3 and benefit significantly from elevated CO₂ (up to ~1,000ppm) in the growing environment.
 
 See also [Botanic Garden Layouts and Collection Access](10-BOTANIC-GARDEN-LAYOUTS.md).
+
+## Seasons in a vegetable garden
+
+- [The brief darkness of white asparagus](THE-BRIEF-DARKNESS-OF-WHITE-ASPARAGUS.md) · Why would a gardener who grows white asparagus want the bed covered in spring and green in summer?

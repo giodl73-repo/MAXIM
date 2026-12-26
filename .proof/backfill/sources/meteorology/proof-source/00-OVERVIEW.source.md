@@ -131,6 +131,10 @@ Climatic        Decades–       Global         ENSO, PDO, ice ages
 
 ## Global Circulation Cells
 
+The three-cell model describes average circulation by latitude. Seasonal
+heating and the uneven distribution of land and ocean shift the winds and
+pressure systems that occur in practice [@noaaGlobalAtmosphericCirculations].
+
 ```
 90°N  POLAR HIGH
       |
@@ -199,3 +203,5 @@ Meteorology is numerical PDE solving under chaos. The atmosphere obeys the Navie
 **Atmosphere thickness illusion** — The atmosphere looks thick in photos from orbit but is extremely thin relative to Earth: 99% of atmospheric mass is below 30 km altitude, yet Earth's radius is 6,371 km. The ratio is ~0.005. If Earth were a basketball, the weather-making atmosphere would be 0.1 mm thick.
 
 **Pressure decreases exponentially with altitude** — The pressure scale height is ~8 km (pressure halves every ~5.5 km). At Denver (1.6 km), pressure is ~83% of sea level. At Mt. Everest (8.8 km), it's ~33%. There's no abrupt "edge" — just exponential thinning.
+
+See also [Monsoon circulation](11-MONSOON-CIRCULATION.md).

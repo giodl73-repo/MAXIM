@@ -14,3 +14,7 @@ The urban population share divides all urban residents by the total population o
 
 - [Urbanization](07-URBANIZATION.md)
 - [Urban primacy](URBAN-PRIMACY.md)
+
+## Records of the Guianas
+
+- [The streets that followed shell ridges in Paramaribo](../historical-geography/THE-STREETS-THAT-FOLLOWED-SHELL-RIDGES-IN-PARAMARIBO.md) · How did builders extend the Dutch colonial capital of Suriname beyond naturally drained land?

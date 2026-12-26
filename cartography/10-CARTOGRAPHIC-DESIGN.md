@@ -543,3 +543,7 @@ If the map will guide a threshold decision, see [Showing Uncertainty on Maps](11
 | Italic labels | Water bodies (river, ocean) | Land features |
 | 8+ color classes | Never (cognitive limit) | — |
 | Ramer-Douglas-Peucker | Simplifying polylines for smaller scale | Maintaining detailed topology |
+
+## Following the clues on a map
+
+- [The view over Fort Atkinson in 1870](THE-VIEW-OVER-FORT-ATKINSON-IN-1870.md) · Which directions can you give from a bird’s-eye view of a town drawn without a uniform scale?

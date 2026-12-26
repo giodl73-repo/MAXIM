@@ -372,3 +372,11 @@ Longtermism is the philosophical thesis that future people matter morally equall
 
 **"The Repugnant Conclusion can be avoided by switching to average utilitarianism."**
 Average utilitarianism (maximize average welfare) avoids the Repugnant Conclusion but generates its own: adding a very happy person to a very happy world doesn't improve it (they're above average); adding a person just above average happiness improves it even if they are miserable by absolute standards. Parfit showed no simple modification avoids all problems. Population ethics is genuinely hard.
+
+## Related ethics articles
+
+- [Scalar consequentialism](SCALAR-CONSEQUENTIALISM.md)
+
+## Related questions in normative ethics
+
+- [Fair shares when others fail to help](FAIR-SHARES-WHEN-OTHERS-FAIL-TO-HELP.md)

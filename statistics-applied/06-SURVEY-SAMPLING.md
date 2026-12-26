@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: statistics-applied/06-SURVEY-SAMPLING.md
 canonical_path: statistics-applied/06-SURVEY-SAMPLING.md
-backsource_ids: [proof-backfill:statistics-applied:06-survey-sampling]
+backsource_ids: [proof-backfill:statistics-applied:06-survey-sampling, git-history:statistics-applied:06-survey-sampling]
 concepts: [survey, sampling]
 root_concepts: [survey, sampling]
 index_roles: [guide, root-concept]

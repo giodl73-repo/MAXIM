@@ -12,3 +12,7 @@ Try marking the journey on a rail map. A continuous line can tell you that a tra
 
 - [29 — Historical Geography of Divided Cities](29-HISTORICAL-GEOGRAPHY-DIVIDED-CITIES.md)
 - [The Prague defenestration in its Bohemian setting](THE-PRAGUE-DEFENESTRATION-IN-ITS-BOHEMIAN-SETTING.md) · What brought an argument over religious guarantees into a room in Prague Castle in 1618?
+
+## Who could exercise a right in central Europe?
+
+- [The last day to request a Christmas pass in Berlin](../political-history/THE-LAST-DAY-TO-REQUEST-A-CHRISTMAS-PASS-IN-BERLIN.md) · Could a West Berliner apply on January 4 for a family visit across the Wall on January 5, 1964?

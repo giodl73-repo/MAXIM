@@ -1,6 +1,8 @@
 # MAXIM from 7,500 to 10,000
 
-The working allocation is the [20% history and geography plan](DIVISION-PROPOSAL.md) and [100-division budget](DIVISION-BUDGET.tsv). Start with the [first wave commissioning brief](WAVE-01.md). The class and first-batch tables below document the earlier proposal.
+**Wave 1 delivered 500 guides.** [Read the new collection](../road-to-8000/PLAN.md) or [check the 8,000-guide results](../road-to-8000/COVERAGE-AT-8000.md). Use the [20% history and geography plan](DIVISION-PROPOSAL.md) and [remaining 100-division budget](../road-to-8000/DIVISIONS.tsv) for the next four waves.
+
+The rest of this page preserves the initial proposal. Its 700 history additions, 080 pilot and section targets were superseded by the working allocation, the [081 pilot review](BATCH-01-PILOT-REVIEW.md) and the [wave results](../road-to-8000/COVERAGE-AT-8000.md).
 
 Use five waves of 500 guides, delivered in batches of 100. The baseline is the [verified 7,500 ledger](../road-to-7500/COVERAGE-AT-7500.md) at commit `00676dcd1`. Aim for 99 occupied Dewey divisions and approximately 600 sections with five individually assessed guides. At baseline, 97 divisions are occupied and 458 sections meet the assessed threshold.
 

@@ -502,3 +502,7 @@ MODERN SYNTHETIC VARNISHES:
 **Anachronism detection is definitive; stylistic analysis is not:** Pigment anachronism ("this has titanium white, so it can't be 1650") is chemical fact. Connoisseurship ("the brushwork doesn't feel like Rembrandt") is expert opinion. Major forgeries have survived stylistic review but failed chemical analysis. Science > expertise for this specific question.
 
 **UV fluorescence ≠ X-ray radiography ≠ IRR:** Three different techniques revealing three different things. UV fluorescence: varnish/restoration distribution. X-ray radiography: dense materials (lead white underpaint, cracks). IRR: carbon underdrawing. All are routinely used together in major conservation examinations.
+
+## Color across the canvas
+
+- [Van Gogh’s violet bedroom walls](../art-history/VAN-GOGHS-VIOLET-BEDROOM-WALLS.md) · How does a faded wall change the color relationships in Van Gogh’s bedroom?

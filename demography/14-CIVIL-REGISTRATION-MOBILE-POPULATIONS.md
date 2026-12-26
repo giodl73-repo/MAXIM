@@ -9,6 +9,13 @@ status: in-review
 source_custody: partial
 current_path: demography/14-CIVIL-REGISTRATION-MOBILE-POPULATIONS.md
 canonical_path: demography/14-CIVIL-REGISTRATION-MOBILE-POPULATIONS.md
+backsource_ids: [proof-backfill:demography:14-civil-registration-mobile-populations, git-history:demography:14-civil-registration-mobile-populations]
+concepts: [civil, registration, mobile, populations]
+root_concepts: [civil, registration]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
 ---
 # 14 — Civil Registration for Mobile Populations
 
@@ -40,3 +47,7 @@ Mobile civil registration units or referrals from health facilities can reduce t
 
 - [Vital Registration and Completeness Assessment](10-VITAL-REGISTRATION-COMPLETENESS.md) explains how missing registrations are estimated.
 - [Internal Migration and Usual Residence Rules](13-INTERNAL-MIGRATION-USUAL-RESIDENCE.md) examines how census residence is assigned.
+
+## Public authority in France
+
+- [How Paris replaced the registers lost in 1871](../social-history/HOW-PARIS-REPLACED-THE-REGISTERS-LOST-IN-1871.md) · Why might a record of a Paris birth in 1840 have been created decades later?

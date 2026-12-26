@@ -416,3 +416,7 @@ After negation, partitive collapses to "de/d'":
 - [Ne omission in two corpora of spoken French from Tours](NE-OMISSION-IN-TWO-CORPORA-OF-SPOKEN-FRENCH-FROM-TOURS.md)
 - [Formal address in French correspondence](FORMAL-ADDRESS-IN-FRENCH-CORRESPONDENCE.md)
 - [Email openings in Québec French](EMAIL-OPENINGS-IN-QUEBEC-FRENCH.md)
+
+## Public authority in France
+
+- [The language of a royal judgment in France after 1539](../political-history/THE-LANGUAGE-OF-A-ROYAL-JUDGMENT-IN-FRANCE-AFTER-1539.md) · What changed for a French court clerk under the ordinance of Villers-Cotterêts?

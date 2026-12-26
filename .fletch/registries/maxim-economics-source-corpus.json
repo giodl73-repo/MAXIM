@@ -132,6 +132,16 @@
             "guide": "economics/11-UNEMPLOYMENT-INSURANCE.md",
             "custody": "partial"
           }
+        },
+        {
+          "to": "maxim.economics.labor-inspection-workplace-compliance.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "economics",
+            "guide": "economics/20-LABOR-INSPECTION-WORKPLACE-COMPLIANCE.md",
+            "custody": "partial"
+          }
         }
       ],
       "format": {
@@ -2806,6 +2816,227 @@
         "source_repo": "MAXIM",
         "module": "economics",
         "guide": "economics/11-UNEMPLOYMENT-INSURANCE.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.economics.labor-inspection-workplace-compliance.view",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".mdcrop/views/maxim-economics-labor-inspection-workplace-compliance.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.economics.labor-inspection-workplace-compliance.proof-source",
+          "kind": "derived-from",
+          "label": "View over canonical guide source",
+          "metadata": {
+            "module": "economics",
+            "guide": "economics/20-LABOR-INSPECTION-WORKPLACE-COMPLIANCE.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "mdcrop.view.v1",
+        "record_shape": "view-recipe",
+        "preferred_local": ".mdcrop/views/maxim-economics-labor-inspection-workplace-compliance.json"
+      },
+      "tags": [
+        "source-corpus",
+        "mdcrop",
+        "view",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "economics",
+        "guide": "economics/20-LABOR-INSPECTION-WORKPLACE-COMPLIANCE.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.economics.labor-inspection-workplace-compliance.mdport",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".mdport/packs/maxim-economics-labor-inspection-workplace-compliance.mdport.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.economics.labor-inspection-workplace-compliance.proof-source",
+          "kind": "derived-from",
+          "label": "Full guide PROOF publication",
+          "metadata": {
+            "module": "economics",
+            "guide": "economics/20-LABOR-INSPECTION-WORKPLACE-COMPLIANCE.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "mdport.v1",
+        "record_shape": "document",
+        "preferred_local": ".mdport/packs/maxim-economics-labor-inspection-workplace-compliance.mdport.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "mdport",
+        "full-guide",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "economics",
+        "guide": "economics/20-LABOR-INSPECTION-WORKPLACE-COMPLIANCE.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.economics.labor-inspection-workplace-compliance.proof-source",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/economics/proof-source/20-LABOR-INSPECTION-WORKPLACE-COMPLIANCE.source.md"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.economics.labor-inspection-workplace-compliance.view",
+          "kind": "derived-from",
+          "label": "Literal PROOF source for guide view",
+          "metadata": {
+            "module": "economics",
+            "guide": "economics/20-LABOR-INSPECTION-WORKPLACE-COMPLIANCE.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "text/markdown",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.source.literal_markdown.v1",
+        "record_shape": "literal-source",
+        "preferred_local": ".proof/backfill/sources/economics/proof-source/20-LABOR-INSPECTION-WORKPLACE-COMPLIANCE.source.md"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "source",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "economics",
+        "guide": "economics/20-LABOR-INSPECTION-WORKPLACE-COMPLIANCE.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.economics.labor-inspection-workplace-compliance.tables",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/economics/proof-source/20-LABOR-INSPECTION-WORKPLACE-COMPLIANCE.tables.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.economics.labor-inspection-workplace-compliance.proof-source",
+          "kind": "derived-from",
+          "label": "PROOF markdown table sidecar",
+          "metadata": {
+            "module": "economics",
+            "guide": "economics/20-LABOR-INSPECTION-WORKPLACE-COMPLIANCE.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.backfill.tables.v1",
+        "record_shape": "table-sidecar",
+        "preferred_local": ".proof/backfill/sources/economics/proof-source/20-LABOR-INSPECTION-WORKPLACE-COMPLIANCE.tables.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "tables",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "economics",
+        "guide": "economics/20-LABOR-INSPECTION-WORKPLACE-COMPLIANCE.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.economics.labor-inspection-workplace-compliance.blocks",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/economics/proof-source/20-LABOR-INSPECTION-WORKPLACE-COMPLIANCE.blocks.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.economics.labor-inspection-workplace-compliance.proof-source",
+          "kind": "derived-from",
+          "label": "PROOF structured block sidecar",
+          "metadata": {
+            "module": "economics",
+            "guide": "economics/20-LABOR-INSPECTION-WORKPLACE-COMPLIANCE.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.backfill.blocks.v1",
+        "record_shape": "structured-block-sidecar",
+        "preferred_local": ".proof/backfill/sources/economics/proof-source/20-LABOR-INSPECTION-WORKPLACE-COMPLIANCE.blocks.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "blocks",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "economics",
+        "guide": "economics/20-LABOR-INSPECTION-WORKPLACE-COMPLIANCE.md",
         "publication_state": "partial-source-custody"
       }
     }

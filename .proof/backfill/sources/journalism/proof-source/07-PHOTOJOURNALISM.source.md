@@ -489,3 +489,5 @@ CONSENT FRAMEWORK
 **Caption accuracy matters as much as image accuracy.** A real photograph with a false caption is misinformation. The image integrity and caption integrity are both required — they are jointly the photojournalistic record.
 
 **C2PA solves provenance, not ethics.** Technical solutions for tracking image origin tell you what camera made an image and what edits were applied. They do not tell you whether staging occurred, whether consent was obtained, or whether publication serves the public interest. Those remain editorial judgment calls.
+
+See also [Photographic captions in journalism](PHOTOGRAPHIC-CAPTIONS-IN-JOURNALISM.md).

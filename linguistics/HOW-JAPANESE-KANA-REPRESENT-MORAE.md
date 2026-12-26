@@ -13,3 +13,7 @@ A pronunciation can contain more morae than syllables. For example, a syllable w
 ## See also
 
 - [Orthography](50-ORTHOGRAPHY.md)
+
+## Time, quantity and comparison in everyday speech
+
+- [Counting pencils with three sounds for one Japanese counter](../world-languages/COUNTING-PENCILS-WITH-THREE-SOUNDS-FOR-ONE-JAPANESE-COUNTER.md) · Why does the final character in 一本, 二本 and 三本 sound different each time?

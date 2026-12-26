@@ -437,3 +437,37 @@ This is a modernist value projection. The Pantheon conceals its structure behind
 classical decoration. Wren's St. Paul's has three domes — the outer is theatrical
 fiction covering a structural brick cone. Gothic tracery is partly ornamental.
 Structural expression is a style choice, not a moral obligation.
+
+## Further reading in MAXIM
+
+- [Architectural Drawings as Exhibited Objects](12-ARCHITECTURAL-DRAWINGS-AS-EXHIBITED-OBJECTS.md)
+
+See also [Courtyard Houses in Fez](13-COURTYARD-HOUSES-FEZ.md).
+
+See also [Timber Framing in Japan’s Gasshō-zukuri Houses](14-JAPANESE-GASSHO-TIMBER-FRAMING.md).
+
+See also [Earthen Architecture in Djenné](15-DJENNE-EARTHEN-ARCHITECTURE.md).
+
+See also [Synagogue Architecture in Central Europe](16-CENTRAL-EUROPEAN-SYNAGOGUES.md).
+
+See also [Shotgun Houses and Urban Lot Patterns](17-SHOTGUN-HOUSES-LOT-PATTERNS.md).
+
+See also [Mudbrick Courtyard Houses in Harran](20-MUDBRICK-COURTYARD-HOUSES-IN-HARRAN.md).
+
+See also [Grain Warehouses and Dock Architecture](GRAIN-WAREHOUSES-AND-DOCK-ARCHITECTURE.md).
+
+See also [Housing typologies in architectural history](HOUSING-TYPOLOGIES-IN-ARCHITECTURAL-HISTORY.md).
+
+See also [South Asian temple architecture](SOUTH-ASIAN-TEMPLE-ARCHITECTURE.md).
+
+See also [Chinese garden design](CHINESE-GARDEN-DESIGN.md).
+
+## Related articles
+
+- [Covered market pavilions at Les Halles in Paris](COVERED-MARKET-PAVILIONS-AT-LES-HALLES-IN-PARIS.md)
+- [St Pancras station as a railway entrance to London](ST-PANCRAS-STATION-AS-A-RAILWAY-ENTRANCE-TO-LONDON.md)
+- [Manchester’s Victoria Baths and municipal bathing](MANCHESTERS-VICTORIA-BATHS-AND-MUNICIPAL-BATHING.md)
+- [CLASP prefabrication at Chilwell Lower School](CLASP-PREFABRICATION-AT-CHILWELL-LOWER-SCHOOL.md)
+- [Appliance bays and crew accommodation at Lambeth Fire Station](APPLIANCE-BAYS-AND-CREW-ACCOMMODATION-AT-LAMBETH-FIRE-STATION.md)
+- [Shade and airflow in Tropical Modernist schools](SHADE-AND-AIRFLOW-IN-TROPICAL-MODERNIST-SCHOOLS.md)
+- [Escalators and circulation in department stores](ESCALATORS-AND-CIRCULATION-IN-DEPARTMENT-STORES.md)

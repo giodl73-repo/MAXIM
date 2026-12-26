@@ -338,3 +338,7 @@ stuck in the middle.
 Parity points are *gating* — fail them and your brilliant differentiator never
 gets evaluated, because you're not in the frame of reference. Secure parity
 first, then differentiate.
+
+## How a print advertisement works
+
+- [A railway advertisement beside a highway](A-RAILWAY-ADVERTISEMENT-BESIDE-A-HIGHWAY.md) · Why would a passenger railway spend money on a sign facing road travelers?

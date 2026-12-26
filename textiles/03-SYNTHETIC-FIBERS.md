@@ -385,3 +385,7 @@ Silk           Mulberry cultivation;           Biodegradable;
 **Polyester recycling (rPET) doesn't solve microplastics**: rPET fleece made from bottles still sheds microplastics into waterways on every wash. It reduces virgin petroleum use but doesn't fix the end-of-life problem.
 
 **Nylon and polyester look similar but behave differently**: Nylon absorbs more moisture (4.5% vs 0.4%), has better abrasion resistance, and degrades with UV. Polyester is cheaper, more UV-stable, and dominates volume. The "is this nylon or polyester?" burn test: both melt; polyester drips and smells sweet; nylon drips and smells like celery.
+
+## From cutting room to finished garment
+
+- [A flat foot at the end of a sock line](A-FLAT-FOOT-AT-THE-END-OF-A-SOCK-LINE.md) · Why does a manufacturer press a three-dimensional sock into the outline of a flat foot?

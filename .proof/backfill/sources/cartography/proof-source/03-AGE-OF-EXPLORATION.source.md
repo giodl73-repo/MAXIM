@@ -470,3 +470,7 @@ The Dutch Republic (late 16th – 17th century) transformed cartography from a s
 | What settled the Terra Australis question? | Cook's second voyage crossed Antarctic Circle without finding a habitable continent |
 | How did Cook achieve accurate longitude? | Harrison's H4 chronometer (accurate time → longitude by celestial observation) |
 | Why did the Treaty of Tordesillas line remain disputed? | No one could accurately measure longitude at sea in 1494 |
+
+## Following the clues on a map
+
+- [North Africa on two maps by Waldseemüller](NORTH-AFRICA-ON-TWO-MAPS-BY-WALDSEEMULLER.md) · What else changed when Waldseemüller redrew the Mediterranean shore of Africa?

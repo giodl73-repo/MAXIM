@@ -1,3 +1,22 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:literature:french-classical-tragedy-stage
+kind: guide
+module: literature
+section: literature
+title: French Classical Tragedy and the Stage
+status: source-custody
+source_custody: partial
+current_path: literature/107-FRENCH-CLASSICAL-TRAGEDY-STAGE.md
+canonical_path: literature/107-FRENCH-CLASSICAL-TRAGEDY-STAGE.md
+backsource_ids: [proof-backfill:literature:107-french-classical-tragedy-stage, git-history:literature:107-french-classical-tragedy-stage]
+concepts: [french, classical, tragedy, stage]
+root_concepts: [french, classical]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
+---
 # French Classical Tragedy and the Stage
 
 Jean Racine's *Phèdre* is a French tragedy in five acts and verse. Its action turns on declarations made to particular listeners and their consequences. Phèdre's exchanges with Œnone and Hippolyte help determine how a desire first voiced in confidence becomes part of a crisis involving the household and the succession. [@r35RacinePhedre]
@@ -11,3 +30,7 @@ The play also brings offstage action into the theater through a messenger's acco
 ## See also
 
 - [Literature](00-OVERVIEW.md)
+
+## A French collection of quotations
+
+- [The count who speaks a famous line in Le Cid](../library-information-science/THE-COUNT-WHO-SPEAKS-A-FAMOUS-LINE-IN-LE-CID.md) · Which way does a famous challenge travel between two characters on a French quotation page?

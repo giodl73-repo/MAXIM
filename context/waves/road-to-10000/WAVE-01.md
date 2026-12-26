@@ -1,5 +1,7 @@
 # Wave 1 · 7,501–8,000
 
+**Delivered in five batches.** [Start reading](../road-to-8000/PLAN.md) · [Check all 100 divisions](../road-to-8000/DIVISIONS.tsv) · [Inspect the guide ledger](../road-to-8000/CANDIDATES.tsv). The first 100 met the division reservations. The full wave opened 40 sections, added 220 history and geography guides and brought the library to 8,000. The commissioning brief below records the decisions that preceded delivery.
+
 Use the [working division plan](DIVISION-PROPOSAL.md) and [wave budget](WAVE-01-DIVISION-BUDGET.tsv). The first batch reserves 100 slots by division. Batches 2–5 have 400 slots remaining. Their sections can be assigned after the first batch and classification review.
 
 ## What the first wave should build

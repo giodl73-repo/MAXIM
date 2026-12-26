@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: .proof/backfill/sources/psychology/10-learning-across-settings.source-record.md
 canonical_path: .proof/backfill/sources/psychology/10-learning-across-settings.source-record.md
-backsource_ids: []
+backsource_ids: [git-history:psychology:10-learning-across-settings]
 concepts: [learning, across, settings]
 root_concepts: [learning, across]
 index_roles: [source-map]
@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `2` markdown tables, `1` visual/block candidates |
-| Git provenance | pending |
+| Git provenance | `3ce72a0a7`, `264f92b30`, `c2b38cf16`, `316cb84fe` |
 
 ## Custody note
 

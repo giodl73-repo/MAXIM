@@ -469,3 +469,5 @@ Complex code with no direct patient safety connection = Class A.
 | Software as Medical Device | Define medical purpose, risk class, algorithm change control, cybersecurity, validation, and monitoring. | Software updates can become regulated design changes. |
 | Combination product | Identify primary mode of action, lead center or competent authority, device/drug/biologic evidence, and interfaces. | The hardest risks often live at the boundary between components. |
 | Design change to cleared device | Assess intended-use change, technology change, risk analysis, verification, labeling, and file update path. | "Same product" can still require a new submission if risk or claims shift. |
+
+See also [Medical Device Calibration in Clinical Workflows](09-CLINICAL-DEVICE-CALIBRATION.md).

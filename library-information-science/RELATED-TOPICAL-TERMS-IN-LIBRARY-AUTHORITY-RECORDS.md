@@ -9,3 +9,7 @@ If a library catalog displays an alternative spelling as a reference to a prefer
 ## See also
 
 - [Subject headings](35-SUBJECT-HEADINGS.md)
+
+## Finding a quotation across languages
+
+- [An index that leaves out its easiest answers](AN-INDEX-THAT-LEAVES-OUT-ITS-EASIEST-ANSWERS.md) · Why would the compiler of a quotation book leave readily available sayings about beauty out of his index?

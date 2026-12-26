@@ -122,6 +122,16 @@
             "guide": "geology/10-PLANETARY-GEOLOGY.md",
             "custody": "partial"
           }
+        },
+        {
+          "to": "maxim.geology.rock-cycle.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "geology",
+            "guide": "geology/17-ROCK-CYCLE.md",
+            "custody": "partial"
+          }
         }
       ],
       "format": {
@@ -2575,6 +2585,227 @@
         "source_repo": "MAXIM",
         "module": "geology",
         "guide": "geology/10-PLANETARY-GEOLOGY.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.geology.rock-cycle.view",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".mdcrop/views/maxim-geology-rock-cycle.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.geology.rock-cycle.proof-source",
+          "kind": "derived-from",
+          "label": "View over canonical guide source",
+          "metadata": {
+            "module": "geology",
+            "guide": "geology/17-ROCK-CYCLE.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "mdcrop.view.v1",
+        "record_shape": "view-recipe",
+        "preferred_local": ".mdcrop/views/maxim-geology-rock-cycle.json"
+      },
+      "tags": [
+        "source-corpus",
+        "mdcrop",
+        "view",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "geology",
+        "guide": "geology/17-ROCK-CYCLE.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.geology.rock-cycle.mdport",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".mdport/packs/maxim-geology-rock-cycle.mdport.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.geology.rock-cycle.proof-source",
+          "kind": "derived-from",
+          "label": "Full guide PROOF publication",
+          "metadata": {
+            "module": "geology",
+            "guide": "geology/17-ROCK-CYCLE.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "mdport.v1",
+        "record_shape": "document",
+        "preferred_local": ".mdport/packs/maxim-geology-rock-cycle.mdport.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "mdport",
+        "full-guide",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "geology",
+        "guide": "geology/17-ROCK-CYCLE.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.geology.rock-cycle.proof-source",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/geology/proof-source/17-ROCK-CYCLE.source.md"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.geology.rock-cycle.view",
+          "kind": "derived-from",
+          "label": "Literal PROOF source for guide view",
+          "metadata": {
+            "module": "geology",
+            "guide": "geology/17-ROCK-CYCLE.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "text/markdown",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.source.literal_markdown.v1",
+        "record_shape": "literal-source",
+        "preferred_local": ".proof/backfill/sources/geology/proof-source/17-ROCK-CYCLE.source.md"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "source",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "geology",
+        "guide": "geology/17-ROCK-CYCLE.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.geology.rock-cycle.tables",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/geology/proof-source/17-ROCK-CYCLE.tables.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.geology.rock-cycle.proof-source",
+          "kind": "derived-from",
+          "label": "PROOF markdown table sidecar",
+          "metadata": {
+            "module": "geology",
+            "guide": "geology/17-ROCK-CYCLE.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.backfill.tables.v1",
+        "record_shape": "table-sidecar",
+        "preferred_local": ".proof/backfill/sources/geology/proof-source/17-ROCK-CYCLE.tables.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "tables",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "geology",
+        "guide": "geology/17-ROCK-CYCLE.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.geology.rock-cycle.blocks",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/geology/proof-source/17-ROCK-CYCLE.blocks.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.geology.rock-cycle.proof-source",
+          "kind": "derived-from",
+          "label": "PROOF structured block sidecar",
+          "metadata": {
+            "module": "geology",
+            "guide": "geology/17-ROCK-CYCLE.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.backfill.blocks.v1",
+        "record_shape": "structured-block-sidecar",
+        "preferred_local": ".proof/backfill/sources/geology/proof-source/17-ROCK-CYCLE.blocks.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "blocks",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "geology",
+        "guide": "geology/17-ROCK-CYCLE.md",
         "publication_state": "partial-source-custody"
       }
     }

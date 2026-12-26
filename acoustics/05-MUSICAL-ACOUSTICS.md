@@ -309,3 +309,7 @@ changes the effective tube length and shifts resonances. Complete stopping raise
 - [The piano’s repeating action](../music-theory/THE-PIANOS-REPEATING-ACTION.md) · Why can a pianist play the same note twice before the key has returned all the way up?
 - [How a clavichord tangent keeps shaping the note](../music-theory/HOW-A-CLAVICHORD-TANGENT-KEEPS-SHAPING-THE-NOTE.md) · Why can a clavichord player alter a note after its string begins to sound?
 - [A piano chord after the fingers lift](../music-theory/A-PIANO-CHORD-AFTER-THE-FINGERS-LIFT.md) · How does the damper pedal let other strings join a sound the pianist no longer touches?
+
+## Hands at work on instruments
+
+- [Eighteen tongues and a set of rattling rings](../music-theory/EIGHTEEN-TONGUES-AND-A-SET-OF-RATTLING-RINGS.md) · Which parts of a Chokwe kisaanji give a player a ringing tone and which add a jingle?

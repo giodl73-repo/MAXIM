@@ -9,6 +9,13 @@ status: in-review
 source_custody: partial
 current_path: public-administration/25-POSTAL-NETWORKS-UNIVERSAL-SERVICES.md
 canonical_path: public-administration/25-POSTAL-NETWORKS-UNIVERSAL-SERVICES.md
+backsource_ids: [proof-backfill:public-administration:25-postal-networks-universal-services, git-history:public-administration:25-postal-networks-universal-services]
+concepts: [postal, networks, universal, services]
+root_concepts: [postal, networks]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
 ---
 # 25 — Postal Networks as Universal Services
 
@@ -39,3 +46,7 @@ Service networks may combine local collection with centralized sorting and contr
 See also [local government finance](02-LOCAL-GOVERNMENT-FINANCE.md) for the distinction between responsibility for a public service and its delivery.
 
 See also [Postal Money Orders and Remittances](POSTAL-MONEY-ORDERS-AND-REMITTANCES.md).
+
+## Organizing rural services
+
+- [A rural mail petition reaches an inspector](A-RURAL-MAIL-PETITION-REACHES-AN-INSPECTOR.md) · Why could bringing the mail closer to farms put a village post office at risk?

@@ -14,3 +14,7 @@ An assessment can lead to a referral for education, respite or other practical a
 
 - [Respite Care and Family Caregivers](RESPITE-CARE-AND-FAMILY-CAREGIVERS.md)
 - [Assessing Long-Term Care Needs](ASSESSING-LONG-TERM-CARE-NEEDS.md)
+
+## Services for older adults
+
+- [The lunch table at the senior centre](THE-LUNCH-TABLE-AT-THE-SENIOR-CENTRE.md) · What disappears from the service count when a shared lunch becomes a delivery?

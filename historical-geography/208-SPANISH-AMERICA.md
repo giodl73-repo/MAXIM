@@ -1,3 +1,22 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:historical-geography:spanish-america
+kind: guide
+module: historical-geography
+section: historical-geography
+title: Spanish America
+status: source-custody
+source_custody: partial
+current_path: historical-geography/208-SPANISH-AMERICA.md
+canonical_path: historical-geography/208-SPANISH-AMERICA.md
+backsource_ids: [proof-backfill:historical-geography:208-spanish-america, git-history:historical-geography:208-spanish-america]
+concepts: [spanish, america]
+root_concepts: [spanish, america]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
+---
 # Spanish America
 
 In **Spanish America**, viceroyalties, audiencias, and municipal councils operated at different scales. A viceroy represented the monarch and directed an extensive administration. An audiencia was a high court with a jurisdiction and often additional governing responsibilities. A municipal *cabildo* handled local matters in a city and its district. The areas and responsibilities could overlap. [@spain-archivo-quito-wave2] [@spain-viceroyalties-wave2]
@@ -16,3 +35,7 @@ A city's cabildo could continue dealing with municipal business while judicial a
 
 - [Towns along New Spain’s Camino Real de Tierra Adentro](TOWNS-ALONG-NEW-SPAINS-CAMINO-REAL-DE-TIERRA-ADENTRO.md)
 - [The Huancavelica–Potosí mercury corridor](THE-HUANCAVELICAPOTOSI-MERCURY-CORRIDOR.md)
+
+## Places and people in Iberian history
+
+- [The merchants’ hall that became Seville’s archive](../economic-history/THE-MERCHANTS-HALL-THAT-BECAME-SEVILLES-ARCHIVE.md) · Where in Seville did officials once oversee trade with the Americas?

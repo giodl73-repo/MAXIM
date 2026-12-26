@@ -1,3 +1,22 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:art-history:painting-genres
+kind: guide
+module: art-history
+section: art-history
+title: Painting genres
+status: source-custody
+source_custody: partial
+current_path: art-history/55-PAINTING-GENRES.md
+canonical_path: art-history/55-PAINTING-GENRES.md
+backsource_ids: [proof-backfill:art-history:55-painting-genres, git-history:art-history:55-painting-genres]
+concepts: [painting, genres]
+root_concepts: [painting, genres]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
+---
 # Painting genres
 
 A painting genre is a category based primarily on what a picture represents. A portrait presents a particular person, a landscape makes the setting its main subject, and a history painting depicts an event or story, often drawn from scripture, mythology, literature, or history. Still life centres on objects. The narrower term *genre painting* refers to scenes of everyday life. [@r42MauritshuisGenres] [@r42PAMMGenres]
@@ -13,3 +32,7 @@ European art academies ranked genres, placing history painting high because it w
 ## See also
 
 - [04 — Baroque and Rococo](04-BAROQUE-ROCOCO.md)
+
+## Signs and stories in paintings
+
+- [A market stall that stands for air](A-MARKET-STALL-THAT-STANDS-FOR-AIR.md) · Why does a poultry seller belong beside three other painted markets and kitchens?

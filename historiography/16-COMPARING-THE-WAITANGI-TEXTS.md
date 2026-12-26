@@ -1,3 +1,22 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:historiography:comparing-the-waitangi-texts
+kind: guide
+module: historiography
+section: historiography
+title: Comparing the Texts of Te Tiriti o Waitangi
+status: source-custody
+source_custody: partial
+current_path: historiography/16-COMPARING-THE-WAITANGI-TEXTS.md
+canonical_path: historiography/16-COMPARING-THE-WAITANGI-TEXTS.md
+backsource_ids: [proof-backfill:historiography:16-comparing-the-waitangi-texts, git-history:historiography:16-comparing-the-waitangi-texts]
+concepts: [comparing, the, waitangi, texts]
+root_concepts: [comparing, the]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
+---
 # Comparing the Texts of Te Tiriti o Waitangi
 
 Te Tiriti o Waitangi, first signed at Waitangi in 1840, survives in signed sheets bearing texts in te reo Māori and English. A historian comparing them needs to identify both the wording and the document that carries it. An archival image shows what appears on a particular sheet. A transcription makes those words easier to compare, and a later translation helps readers interpret them. The Waitangi Tribunal publishes the treaty texts and identifies Sir Hugh Kawharu’s English rendering of the Māori text separately. [@r40WaitangiArchives] [@r40WaitangiTexts]
@@ -11,3 +30,7 @@ Record the language, sheet or edition, and clause for each reading. Where the co
 ## See also
 
 - [Historiography](00-OVERVIEW.md)
+
+## Reading a historical encyclopedia
+
+- [The parenthesis in an encyclopedia transcription](THE-PARENTHESIS-IN-AN-ENCYCLOPEDIA-TRANSCRIPTION.md) · What qualification disappears when a proclamation is reduced to a one-sentence reference note?

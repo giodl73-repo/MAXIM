@@ -11,3 +11,7 @@ Distinguish the first physical copy, the later volume, and the effects documente
 ## See also
 
 - [Reading The Aleph Through Catalogues and Scale](119-BORGES-ALEPH-CATALOGUES-SCALE.md)
+
+## Reversals in European storytelling
+
+- [The scrap of paper that restarts Don Quixote](THE-SCRAP-OF-PAPER-THAT-RESTARTS-DON-QUIXOTE.md) · Why does a remark about salting pigs help the narrator recover a suspended sword fight?

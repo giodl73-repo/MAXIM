@@ -101,3 +101,7 @@ See also [The Epistemology of Maps](../philosophy/74-EPISTEMOLOGY-OF-MAPS.md).
 ## Standards people can share
 
 - [Two definitions of a foot in the same map archive](../history-of-science/TWO-DEFINITIONS-OF-A-FOOT-IN-THE-SAME-MAP-ARCHIVE.md) · Why do two maps using a unit called a foot need a date and a definition?
+
+## Following the clues on a map
+
+- [Four years in the margin of a topographic sheet](FOUR-YEARS-IN-THE-MARGIN-OF-A-TOPOGRAPHIC-SHEET.md) · What could distinguish two maps bearing the same year in their lower right corners?

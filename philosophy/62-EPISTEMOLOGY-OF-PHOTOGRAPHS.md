@@ -1,3 +1,22 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:philosophy:epistemology-of-photographs
+kind: guide
+module: philosophy
+section: philosophy
+title: The Epistemology of Photographs
+status: source-custody
+source_custody: partial
+current_path: philosophy/62-EPISTEMOLOGY-OF-PHOTOGRAPHS.md
+canonical_path: philosophy/62-EPISTEMOLOGY-OF-PHOTOGRAPHS.md
+backsource_ids: [proof-backfill:philosophy:62-epistemology-of-photographs, git-history:philosophy:62-epistemology-of-photographs]
+concepts: [epistemology, of, photographs]
+root_concepts: [epistemology, of]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
+---
 # The Epistemology of Photographs
 
 A photograph can give someone evidence about a place or event they never saw. The light that reached the camera constrains what the image records. Its evidential use also depends on choices about framing and timing and on what the viewer knows about the image's origin. A photograph of a crowded platform gives limited evidence about how long the platform stayed crowded. [@r35EpistemicPhotos] [@r35SEPDepiction]
@@ -11,3 +30,7 @@ Some philosophers describe photographs as transparent in a sense that depends on
 ## See also
 
 - [philosophy](00-OVERVIEW.md)
+
+## Spirit photography
+
+- [A short appearance in The Haunted Lane](../history-of-science/A-SHORT-APPEARANCE-IN-THE-HAUNTED-LANE.md) · How could a single exposure produce a transparent visitor?

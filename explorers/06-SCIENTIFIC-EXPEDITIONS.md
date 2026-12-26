@@ -312,3 +312,7 @@ The Linnean Society presentation gave both Darwin and Wallace joint credit. Wall
 
 **"Humboldt was primarily a traveler."**
 He was a systematic scientist who happened to do his fieldwork by traveling. The 30+ volumes he produced were mathematical, chemical, and biological analyses of his data. *Kosmos* (5 volumes, 1845–1862) was an attempt to synthesize all of natural science into a unified vision of the universe. Andrea Wulf's *The Invention of Nature* (2015) makes the argument that Humboldt is the most important scientific figure that most people have never heard of.
+
+## Settlements and stations in the polar regions
+
+- [The mining settlement that became a research station on Svalbard](../economic-history/THE-MINING-SETTLEMENT-THAT-BECAME-A-RESEARCH-STATION-ON-SVALBARD.md) · When did the work of Ny-Ålesund shift from coal to scientific research?

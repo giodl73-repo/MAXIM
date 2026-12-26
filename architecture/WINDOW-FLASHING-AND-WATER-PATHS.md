@@ -11,3 +11,7 @@ A detail also needs to account for water moving sideways or inward at the sill. 
 ## See also
 
 - [Architecture](00-OVERVIEW.md)
+
+## Carpentry in historic buildings
+
+- [Where a wooden window hides its weights](../construction-materials/WHERE-A-WOODEN-WINDOW-HIDES-ITS-WEIGHTS.md) · How can a moving sash be connected to something out of sight in the window frame?

@@ -541,3 +541,7 @@ Thomas and Turner are careful to distinguish classic style from plain style. Cla
 
 **Nominalizations are not always wrong**
 Williams identifies nominalizations as the primary cause of murky professional prose. But nominalizations are not always wrong. "The decision" is a nominalization of "to decide" — and sometimes the decision is what the sentence is about. The issue is when the nominalization hides the actor ("A decision was made" vs. "The committee decided"). The test: is the agent recoverable and visible?
+
+## How a sentence changes direction
+
+- [The work done by words in reverse](../literature/THE-WORK-DONE-BY-WORDS-IN-REVERSE.md) · How can I tell whether an antimetabole changes the argument or merely makes it sound finished?

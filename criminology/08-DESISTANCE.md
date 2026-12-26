@@ -474,3 +474,7 @@ Studies citing "67% recidivism rate" typically mean rearrest within 3 years. Rec
 
 **What Works Is Not "Soft on Crime"**
 CBT and education programs reduce recidivism -- they reduce future crime victims. That is the point of incarceration (or should be). The argument for evidence-based rehabilitation is not humanitarianism alone; it is crime reduction. Punitive measures that feel hard but don't reduce reoffending produce more future victims.
+
+## Following a release cohort
+
+- [Three years and nine years after release](THREE-YEARS-AND-NINE-YEARS-AFTER-RELEASE.md) · Can a cumulative arrest percentage rise while the annual percentage falls?

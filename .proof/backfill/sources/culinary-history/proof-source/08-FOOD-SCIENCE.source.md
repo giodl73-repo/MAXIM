@@ -379,3 +379,7 @@ UMAMI COMPOUNDS (see 07-GLOBAL-TRADITIONS.md for full treatment):
 
 - [Reading a two-compression food texture test](READING-A-TWO-COMPRESSION-FOOD-TEXTURE-TEST.md)
 - [Chocolate particles and the perception of grit](CHOCOLATE-PARTICLES-AND-THE-PERCEPTION-OF-GRIT.md)
+
+## Household recipes as evidence
+
+- [A level cup in Fannie Farmer’s kitchen](A-LEVEL-CUP-IN-FANNIE-FARMERS-KITCHEN.md) · Can two cooks using the same cup measure different amounts of flour?

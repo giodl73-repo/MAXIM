@@ -9,3 +9,11 @@ Warehouses and quays supported the transfer of goods, while shipsheds and arsena
 ## See also
 
 - [The Greek polis](188-THE-GREEK-POLIS.md)
+
+## Settlements and power in the ancient Levant
+
+- [The royal port Herod named for Augustus](THE-ROYAL-PORT-HEROD-NAMED-FOR-AUGUSTUS.md) · Why would a new port on the coast of Herod’s kingdom bear the Roman ruler’s name?
+
+## Public business in classical Athens
+
+- [Where an Athenian merchant could challenge a silver coin](../economic-history/WHERE-AN-ATHENIAN-MERCHANT-COULD-CHALLENGE-A-SILVER-COIN.md) · Who had authority to settle a dispute over silver at the port of Piraeus?

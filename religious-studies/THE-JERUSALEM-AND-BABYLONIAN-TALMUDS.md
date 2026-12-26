@@ -13,3 +13,7 @@ Early codifiers based in Baghdad relied on the Bavli in their legal writings, an
 ## See also
 
 - [-](40-RABBINIC-COMMENTARY-PRINTED-TALMUD.md)
+
+## Rabbinic debate about Hanukkah
+
+- [Two ways of counting the lights of Hanukkah](TWO-WAYS-OF-COUNTING-THE-LIGHTS-OF-HANUKKAH.md) · How could the same evening call for either two lights or seven?

@@ -17,3 +17,7 @@ Participation concerns whether people are employed or seeking work under the sur
 See also [Unemployment](UNEMPLOYMENT.md).
 
 See also [Worker cooperatives](WORKER-COOPERATIVES.md).
+
+## Jobs and workers
+
+- [Two paychecks and one employed person](TWO-PAYCHECKS-AND-ONE-EMPLOYED-PERSON.md) · When can a second job add to payroll employment without adding an employed person?

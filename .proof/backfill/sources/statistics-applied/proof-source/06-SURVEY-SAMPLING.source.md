@@ -18,7 +18,7 @@ status: in-review
 source_custody: partial
 current_path: statistics-applied/06-SURVEY-SAMPLING.md
 canonical_path: statistics-applied/06-SURVEY-SAMPLING.md
-backsource_ids: [proof-backfill:statistics-applied:06-survey-sampling]
+backsource_ids: [proof-backfill:statistics-applied:06-survey-sampling, git-history:statistics-applied:06-survey-sampling]
 concepts: [survey, sampling]
 root_concepts: [survey, sampling]
 index_roles: [guide, root-concept]
@@ -74,3 +74,13 @@ See also [Disability and Labor-Force Measurement](09-DISABILITY-LABOR-FORCE-MEAS
 See also [How Inflation Indices Are Built](10-HOW-INFLATION-INDICES-ARE-BUILT.md).
 
 See also [Longitudinal Surveys and Panel Attrition](11-LONGITUDINAL-SURVEYS-ATTRITION.md).
+
+## Further reading in MAXIM
+
+- [Household Wealth Surveys and Top-Tail Coverage](13-HOUSEHOLD-WEALTH-TOP-TAIL.md)
+
+- [Time-Use Diaries and Unpaid Work](15-TIME-USE-DIARIES-UNPAID-WORK.md)
+
+## Related articles
+
+- [Statistical business registers](STATISTICAL-BUSINESS-REGISTERS.md)

@@ -9,6 +9,13 @@ status: in-review
 source_custody: partial
 current_path: demography/11-CAUSE-OF-DEATH-CERTIFICATION.md
 canonical_path: demography/11-CAUSE-OF-DEATH-CERTIFICATION.md
+backsource_ids: [proof-backfill:demography:11-cause-of-death-certification, git-history:demography:11-cause-of-death-certification]
+concepts: [cause, of, death, certification]
+root_concepts: [cause, of]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
 ---
 # 11 — Cause-of-Death Certification as a Statistical System
 
@@ -43,3 +50,7 @@ A cause-specific count depends on which deaths were registered, how many had usa
 
 - [Vital Registration and Completeness Assessment](10-VITAL-REGISTRATION-COMPLETENESS.md) explains how the coverage of a death register is estimated.
 - [Mortality and Life Expectancy](03-MORTALITY-LIFE-EXPECTANCY.md) puts cause-specific statistics in the wider study of mortality.
+
+## Reading mortality reports
+
+- [A break in a cause-of-death series](../public-health/A-BREAK-IN-A-CAUSE-OF-DEATH-SERIES.md) · How can a change in classification shift a mortality curve in a single year?

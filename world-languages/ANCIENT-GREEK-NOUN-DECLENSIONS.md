@@ -13,3 +13,7 @@ Start by matching the form against its likely declension pattern. Then check the
 ## See also
 
 - [Ancient Greek language and its written varieties](ANCIENT-GREEK-LANGUAGE-AND-ITS-WRITTEN-VARIETIES.md)
+
+## Small changes in meaning and form
+
+- [The small mark that distinguishes a pair of wolves](THE-SMALL-MARK-THAT-DISTINGUISHES-A-PAIR-OF-WOLVES.md) · How can an ancient Greek text distinguish two wolves from a dative singular?

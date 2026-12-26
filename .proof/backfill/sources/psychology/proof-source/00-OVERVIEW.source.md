@@ -395,3 +395,107 @@ See also [Psychology of Language Processing](13-PSYCHOLOGY-LANGUAGE-PROCESSING.m
 See also [Psychology of Skill Expertise](14-PSYCHOLOGY-OF-SKILL-EXPERTISE.md).
 
 See also [Psychology of Category Learning](15-PSYCHOLOGY-OF-CATEGORY-LEARNING.md).
+
+See also [Attachment Assessment across Childhood](33-CHILDHOOD-ATTACHMENT-ASSESSMENT.md).
+
+See also [Effort Discounting in Decision-Making](34-EFFORT-DISCOUNTING.md).
+
+See also [Bystander Intervention and Ambiguity](35-BYSTANDER-INTERVENTION-AMBIGUITY.md).
+
+See also [Ecological Momentary Assessment in Psychology](36-ECOLOGICAL-MOMENTARY-ASSESSMENT.md).
+
+See also [Joint Attention in Early Development](37-JOINT-ATTENTION.md).
+
+See also [Appraisal Theories of Emotion](38-APPRAISAL-THEORIES-EMOTION.md).
+
+See also [Stereotype Threat and Experimental Design](39-STEREOTYPE-THREAT-DESIGN.md).
+
+See also [Within-Person Designs in Psychology](40-WITHIN-PERSON-DESIGNS.md).
+
+See also [Executive Function in Preschool](41-PRESCHOOL-EXECUTIVE-FUNCTION.md).
+
+See also [Identity Development in Adolescence](42-ADOLESCENT-IDENTITY-DEVELOPMENT.md).
+
+See also [Serial Position in Free Recall](43-SERIAL-POSITION-FREE-RECALL.md).
+
+See also [Age and Temporal Order Memory](47-AGE-AND-TEMPORAL-ORDER-MEMORY.md).
+
+See also [Cue Overload in Retrieval](48-CUE-OVERLOAD-IN-RETRIEVAL.md).
+
+See also [Social Buffering of Stress](49-SOCIAL-BUFFERING-OF-STRESS.md).
+
+See also [Attrition in Developmental Cohorts](50-ATTRITION-IN-DEVELOPMENTAL-COHORTS.md).
+
+See also [Infant Visual Habituation Experiments](INFANT-VISUAL-HABITUATION.md).
+
+See also [Tip-of-the-Tongue States](TIP-OF-THE-TONGUE-STATES.md).
+
+See also [Attentional Blink Experiments](ATTENTIONAL-BLINK-EXPERIMENTS.md).
+
+See also [Learned Helplessness and Controllability](LEARNED-HELPLESSNESS-AND-CONTROLLABILITY.md).
+
+See also [Scale Invariance in Interval Timing](SCALE-INVARIANCE-IN-INTERVAL-TIMING.md).
+
+See also [Object Permanence Task Design](OBJECT-PERMANENCE-TASK-DESIGN.md).
+
+See also [Temperament](55-TEMPERAMENT.md).
+
+See also [Personality traits across situations](53-PERSONALITY-TRAITS-ACROSS-SITUATIONS.md).
+
+See also [Domains and facets in Big Five measurement](51-DOMAINS-AND-FACETS-IN-BIG-FIVE-MEASUREMENT.md).
+
+See also [Self-concept](54-SELF-CONCEPT.md).
+
+See also [Self-esteem](57-SELF-ESTEEM.md).
+
+See also [Episodic memory](58-EPISODIC-MEMORY.md).
+
+See also [Attachment theory](59-ATTACHMENT-THEORY.md).
+
+See also [Procedural memory](60-PROCEDURAL-MEMORY.md).
+
+See also [Adolescent development](61-ADOLESCENT-DEVELOPMENT.md).
+
+See also [Priming](62-PRIMING.md).
+
+See also [Cognitive development in childhood](63-COGNITIVE-DEVELOPMENT-IN-CHILDHOOD.md).
+
+See also [Forgetting](64-FORGETTING.md).
+
+See also [Temperament and goodness of fit](65-TEMPERAMENT-AND-GOODNESS-OF-FIT.md).
+
+See also [Reward schedules](66-REWARD-SCHEDULES.md).
+
+See also [Piaget’s conservation tasks](67-PIAGETS-CONSERVATION-TASKS.md).
+
+See also [Ebbinghaus’s savings method](68-EBBINGHAUS-SAVINGS-METHOD.md).
+
+See also [Transfer of learning](TRANSFER-OF-LEARNING.md).
+
+See also [Adult development](ADULT-DEVELOPMENT.md).
+
+See also [Psychological resilience](PSYCHOLOGICAL-RESILIENCE.md).
+
+See also [Habituation](HABITUATION.md).
+
+See also [Emotion regulation](EMOTION-REGULATION.md).
+
+See also [Peer rejection](PEER-REJECTION.md).
+
+See also [Generalization and discrimination learning](GENERALIZATION-AND-DISCRIMINATION-LEARNING.md).
+
+See also [The Stroop color–word task](STROOP-COLOR-WORD-TASK.md).
+
+See also [Emotion recognition](EMOTION-RECOGNITION.md).
+
+See also [Psychological experiments](PSYCHOLOGICAL-EXPERIMENTS.md).
+
+## Related studies of attention and memory
+
+- [Working memory models](WORKING-MEMORY-MODELS.md)
+- [The vigilance decrement in sustained attention](THE-VIGILANCE-DECREMENT-IN-SUSTAINED-ATTENTION.md)
+- [Signal detection in psychological experiments](SIGNAL-DETECTION-IN-PSYCHOLOGICAL-EXPERIMENTS.md)
+
+## Related studies in social psychology
+
+- [Habit discontinuity after a change of setting](HABIT-DISCONTINUITY-AFTER-A-CHANGE-OF-SETTING.md)

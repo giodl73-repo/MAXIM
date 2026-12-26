@@ -243,7 +243,7 @@ TROPICAL DISTURBANCE → TROPICAL DEPRESSION (< 63 km/h)
 6. Sufficient ocean heat content    ← not just surface T
 ```
 
-**Rapid intensification (RI)** = pressure drop ≥ 35 mb in 24 hours. Occurs over warm open water, low shear. Very difficult to forecast. Major challenge for preparation lead times.
+The U.S. National Hurricane Center defines **rapid intensification (RI)** as an increase of at least 30 knots in a tropical cyclone’s maximum sustained wind speed in 24 hours. Warm water and low vertical wind shear can favor intensification. [@r48NhcMarinersGuide]
 
 ### Hurricane Structure
 
@@ -292,3 +292,7 @@ RAINBANDS:
 **Hurricane category and storm surge** — Category is based on *wind speed only*. Storm surge depends on: storm size, angle of approach, coastal geometry, bathymetry. A large, slow Category 2 can produce more surge than a fast, compact Category 4. Never use the wind category alone to assess surge risk.
 
 **Eye = calm but not the weakest winds** — The eye is calm/clear, but the eyewall immediately surrounding it has the strongest winds. The transition from violent eyewall to calm eye can be abrupt. Ships and aircraft can be suddenly thrown into intense conditions when emerging from the eye on the other side.
+
+See [Hail Growth and Storm Structure](10-HAIL-GROWTH-STORM-STRUCTURE.md) for how updrafts and supercooled water shape hailstones.
+
+See also [Rapid intensification in tropical cyclones](RAPID-INTENSIFICATION-IN-TROPICAL-CYCLONES.md).

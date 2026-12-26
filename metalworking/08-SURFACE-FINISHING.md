@@ -432,3 +432,7 @@ The Archard wear coefficient K depends on the tribological system (mating materi
 
 **Electroless nickel and nickel electroplating are different in mechanism and properties**
 Electroplating requires current; deposits at the cathode; deposits vary in thickness with current density distribution. Electroless nickel uses autocatalytic chemistry; deposits uniformly regardless of shape; contains 2–14% phosphorus (which changes its properties dramatically). The "nickel" in both cases is different materials: pure Ni vs Ni-P alloy.
+
+## Steel products from the mill
+
+- [The steel inside a sheet of tinplate](THE-STEEL-INSIDE-A-SHEET-OF-TINPLATE.md) · What metal would occupy most of a cross section through a sheet of electrolytic tinplate?

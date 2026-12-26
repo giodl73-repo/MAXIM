@@ -9,6 +9,13 @@ status: in-review
 source_custody: partial
 current_path: literature/90-ANTHOLOGIES-SELECTION-NATIONAL-CANON.md
 canonical_path: literature/90-ANTHOLOGIES-SELECTION-NATIONAL-CANON.md
+backsource_ids: [proof-backfill:literature:90-anthologies-selection-national-canon, git-history:literature:90-anthologies-selection-national-canon]
+concepts: [anthologies, selection, national, canon]
+root_concepts: [anthologies, selection]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
 ---
 # 90 — Anthologies and the Selection of a National Canon
 
@@ -45,3 +52,7 @@ See also [Rowlandson’s Captivity Narrative in Print](ROWLANDSONS-CAPTIVITY-NAR
 ## Related Literary History
 
 - [Anthologies of New Writing](ANTHOLOGIES-OF-NEW-WRITING.md)
+
+## Reading The Harvard Classics
+
+- [What earns a place on a five-foot shelf?](../library-information-science/WHAT-EARNS-A-PLACE-ON-A-FIVE-FOOT-SHELF.md) · Which rule for selecting books could explain why Adam Smith sits next to Charles Darwin?

@@ -48,3 +48,7 @@ The pair shows how a letter can answer one person's request and take on another 
 ## Persuasion in Latin prose
 
 - [Thanking an emperor in Pliny’s Panegyric](THANKING-AN-EMPEROR-IN-PLINYS-PANEGYRIC.md) · How does praise of one ruler become an indirect criticism of another?
+
+## Early Christian communities in Roman sources
+
+- [An unsigned list of Christians reaches Pliny](../religious-studies/AN-UNSIGNED-LIST-OF-CHRISTIANS-REACHES-PLINY.md) · Which of the people named in a governor’s letter could the emperor’s reply make harder to find?

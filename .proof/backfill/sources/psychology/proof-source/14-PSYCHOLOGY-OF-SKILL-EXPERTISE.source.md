@@ -18,7 +18,7 @@ status: in-review
 source_custody: partial
 current_path: psychology/14-PSYCHOLOGY-OF-SKILL-EXPERTISE.md
 canonical_path: psychology/14-PSYCHOLOGY-OF-SKILL-EXPERTISE.md
-backsource_ids: [proof-backfill:psychology:14-psychology-of-skill-expertise]
+backsource_ids: [proof-backfill:psychology:14-psychology-of-skill-expertise, git-history:psychology:14-psychology-of-skill-expertise]
 concepts: [psychology, of, skill, expertise]
 root_concepts: [psychology, of]
 index_roles: [guide, root-concept]
@@ -62,3 +62,5 @@ See also [learning across settings](10-LEARNING-ACROSS-SETTINGS.md).
 - Test transfer before extending the claim to unfamiliar domains.
 
 See also [Psychology of Category Learning](15-PSYCHOLOGY-OF-CATEGORY-LEARNING.md).
+
+See also [Automaticity](AUTOMATICITY.md).

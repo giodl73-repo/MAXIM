@@ -9,6 +9,13 @@ status: in-review
 source_custody: partial
 current_path: historical-geography/94-ICELANDIC-FISHING-STATIONS-HARBOR-TOWNS.md
 canonical_path: historical-geography/94-ICELANDIC-FISHING-STATIONS-HARBOR-TOWNS.md
+backsource_ids: [proof-backfill:historical-geography:94-icelandic-fishing-stations-harbor-towns, git-history:historical-geography:94-icelandic-fishing-stations-harbor-towns]
+concepts: [icelandic, fishing, stations, harbor, towns]
+root_concepts: [icelandic, fishing]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
 ---
 # 94 — Icelandic Fishing Stations and Harbor Towns
 
@@ -36,3 +43,7 @@ Draw a route from the landing to the crew and processing buildings at a station.
 ## Related articles
 
 - [The Irish Sea Ferry Network and Port Towns](92-IRISH-SEA-FERRY-NETWORK-PORT-TOWNS.md)
+
+## Records of Scotland and Ireland
+
+- [Shearing sheep in St Kilda’s last summer](../social-history/SHEARING-SHEEP-IN-ST-KILDAS-LAST-SUMMER.md) · Why did the islanders have trouble reaching their flocks before the 1930 evacuation?

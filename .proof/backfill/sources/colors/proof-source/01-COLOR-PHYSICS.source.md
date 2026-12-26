@@ -376,3 +376,7 @@ SAME SURFACE UNDER DIFFERENT ILLUMINANTS:
 **Rayleigh scattering applies to molecules, not dust:** Atmospheric Rayleigh scattering involves N₂/O₂ molecules. Air pollution doesn't make the sky bluer — it degrades Rayleigh scattering and can add haze (Mie from larger particles). Mars's sky is pink/tan because of fine iron-oxide dust (Mie scattering with absorbing particles).
 
 **Fluorescence and phosphorescence differ in timescale:** Fluorescence: emission stops when excitation stops (nanosecond timescale). Phosphorescence: emission continues after excitation (milliseconds to hours — glow-in-dark materials). Both involve absorption + re-emission, but different electronic pathways (singlet vs triplet excited states).
+
+## Color at the textile mill
+
+- [A seam that changes color under the shop lights](../textiles/A-SEAM-THAT-CHANGES-COLOR-UNDER-THE-SHOP-LIGHTS.md) · How could a thread and a jacket fabric pass a shade check at the mill and disagree in a store?

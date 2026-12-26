@@ -17,3 +17,7 @@ The passes were made as part of an administrative system for recruiting and movi
 ## Related reading
 
 - [Rarawai sugar mill and cane railways in Fiji](RARAWAI-SUGAR-MILL-AND-CANE-RAILWAYS-IN-FIJI.md)
+
+## Records of the Guianas
+
+- [The ship commemorated in Georgetown’s Indian Arrival Monument](../social-history/THE-SHIP-COMMEMORATED-IN-GEORGETOWNS-INDIAN-ARRIVAL-MONUMENT.md) · Why does one bronze ship represent decades of migration to British Guiana?

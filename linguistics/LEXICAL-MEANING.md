@@ -11,3 +11,7 @@ In a sentence, surrounding words and the situation usually help a listener selec
 ## See also
 
 - [Semantics](04-SEMANTICS.md)
+
+## Small changes in meaning and form
+
+- [The assumption that survives a question](../world-languages/THE-ASSUMPTION-THAT-SURVIVES-A-QUESTION.md) · What does asking whether a café stopped serving breakfast take for granted?

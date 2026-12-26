@@ -368,3 +368,7 @@ of The Mediterranean). The claim is about relative weight, not absolute irreleva
 **Wallerstein's world-system is not Braudel's.**
 Wallerstein explicitly credits Braudel but transforms the approach. Braudel's "worldeconomies" (plural) are regional systems. Wallerstein argues there is now ONE
 world-system (singular). The political-economic model is more explicit in Wallerstein.
+
+## How historians explain a change
+
+- [Two dates for the opening of a railway](../historiography/TWO-DATES-FOR-THE-OPENING-OF-A-RAILWAY.md) · Which date marks a turning point if the rails meet months before scheduled passenger trains begin?

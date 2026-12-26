@@ -307,3 +307,26 @@ MODE SELECTION DECISION TREE
        │
        └── Institutional position on policy? ──→ OPINION / EDITORIAL
 ```
+
+See also [Newspaper Morgues and Clipping Files](11-NEWSPAPER-MORGUES.md).
+
+See also [Newsroom Assignment Records](NEWSROOM-ASSIGNMENT-RECORDS.md).
+
+See also [News embargoes](12-NEWS-EMBARGOES.md).
+
+See also [Press pools](13-PRESS-POOLS.md).
+
+See also [Public broadcasting](14-PUBLIC-BROADCASTING.md).
+
+See also [Public-service announcements](15-PUBLIC-SERVICE-ANNOUNCEMENTS.md).
+
+See also [News agencies](16-NEWS-AGENCIES.md).
+
+See also [Editorial independence](17-EDITORIAL-INDEPENDENCE.md).
+
+See also [Opinion journalism](OPINION-JOURNALISM.md).
+
+## Related articles
+
+- [Verifying claims made at public meetings](VERIFYING-CLAIMS-MADE-AT-PUBLIC-MEETINGS.md)
+- [Tracking campaign promises in local journalism](TRACKING-CAMPAIGN-PROMISES-IN-LOCAL-JOURNALISM.md)

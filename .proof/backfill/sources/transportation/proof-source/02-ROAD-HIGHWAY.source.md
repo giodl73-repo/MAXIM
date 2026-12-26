@@ -587,3 +587,7 @@ Asphalt is not always "better." Concrete (rigid) lasts longer, tolerates more ru
 IRI affects vehicle operating costs significantly. A smooth road (IRI=1) generates ~10% lower vehicle operating costs than a rough road (IRI=5). For freight-heavy corridors, this is a quantifiable economic benefit in pavement CBA — often larger than the time savings.
 
 See also [Road networks](ROAD-NETWORKS.md).
+
+## Traffic counts
+
+- [A summer traffic count on the road to the beach](A-SUMMER-TRAFFIC-COUNT-ON-THE-ROAD-TO-THE-BEACH.md) · What would turn a busy July count into a credible estimate for an average day of the year?

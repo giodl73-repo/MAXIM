@@ -1,0 +1,41 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: proof-backfill:historical-geography:208-spanish-america
+kind: source-record
+module: historical-geography
+section: historical-geography
+title: Spanish America source record
+status: source-custody
+source_custody: partial
+current_path: .proof/backfill/sources/historical-geography/208-spanish-america.source-record.md
+canonical_path: .proof/backfill/sources/historical-geography/208-spanish-america.source-record.md
+backsource_ids: [git-history:historical-geography:208-spanish-america]
+concepts: [spanish, america]
+root_concepts: [spanish, america]
+index_roles: [source-map]
+remap_from: []
+remap_to: []
+updated: null
+---
+
+# Spanish America source record
+
+| Field | Value |
+|---|---|
+| Current MAXIM file | `historical-geography/208-SPANISH-AMERICA.md` |
+| PROOF source artifact | `.proof/backfill/sources/historical-geography/proof-source/208-SPANISH-AMERICA.source.md` |
+| PROOF table sidecar | `.proof/backfill/sources/historical-geography/proof-source/208-SPANISH-AMERICA.tables.json` |
+| PROOF block sidecar | `.proof/backfill/sources/historical-geography/proof-source/208-SPANISH-AMERICA.blocks.json` |
+| Backfill report | `.proof/backfill/sources/historical-geography/backfill-report.json` |
+| PROOF classification | `literal_markdown` |
+| PROOF confidence | `high` |
+| Round trip | `passed` |
+| Structured extraction | `0` markdown tables, `0` visual/block candidates |
+| Git provenance | `219268fb0`, `c47dc46f3` |
+
+## Custody note
+
+This first-pass record proves the current file can be regenerated as a PROOF
+literal source artifact and round-tripped without loss. It is still marked
+`partial` because external/authentic backsources for factual claims have not yet
+been attached.

@@ -11,3 +11,7 @@ To trace one petition, begin with its requested action and signature history, th
 ## See also
 
 - [Legislative Committee Jurisdictions](10-LEGISLATIVE-COMMITTEE-JURISDICTIONS.md)
+
+## Records of England and Wales
+
+- [Birmingham’s signatures on the Chartist petition](../political-history/BIRMINGHAMS-SIGNATURES-ON-THE-CHARTIST-PETITION.md) · Which national petition carried the 43,000 signatures attributed to Birmingham?

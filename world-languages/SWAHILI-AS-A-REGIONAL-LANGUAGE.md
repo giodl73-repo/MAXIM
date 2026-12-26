@@ -16,3 +16,7 @@ Comparing the language across places requires distinguishing first-language tran
 ## Related language structures
 
 - [Swahili noun classes and agreement](SWAHILI-NOUN-CLASSES-AND-AGREEMENT.md)
+
+## Time, quantity and comparison in everyday speech
+
+- [Two meetings at saa moja](TWO-MEETINGS-AT-SAA-MOJA.md) · How can a Swahili invitation use the same hour number for seven in the morning and seven at night?

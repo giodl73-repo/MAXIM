@@ -456,3 +456,7 @@ Stonehenge phasing study (Darvill/Parker Pearson 2012, Bayesian):
 ## Related encyclopedia entries
 
 - [Chronology and Uncertainty in Tree-Ring Dating](10-TREE-RING-DATING-UNCERTAINTY.md)
+
+## Lives in Roman Britain
+
+- [The last coins buried at Hoxne](THE-LAST-COINS-BURIED-AT-HOXNE.md) · How closely can two late Roman coins date the burial of the Hoxne treasure?

@@ -13,3 +13,7 @@ Bridwell identifies Isaac Parsons as an owner of the book and records S. Parsons
 ## See also
 
 - [30 — Methodism and the Class Meeting](30-METHODISM-CLASS-MEETING.md)
+
+## Methodist societies
+
+- [Three entries in a Methodist member’s week](THREE-ENTRIES-IN-A-METHODIST-MEMBERS-WEEK.md) · What would a visit to a prisoner show that a week without wrongdoing could leave untested?

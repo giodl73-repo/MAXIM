@@ -497,3 +497,7 @@ by the colonial relationship that allowed him to operate there.
 ## Objects and places in paint
 
 - [A harbor at several hours in Monet’s paintings](A-HARBOR-AT-SEVERAL-HOURS-IN-MONETS-PAINTINGS.md) · Which details let a viewer recognize the same anchorage after the light changes?
+
+## Color across the canvas
+
+- [The border that changes color in Seurat’s Grande Jatte](THE-BORDER-THAT-CHANGES-COLOR-IN-SEURATS-GRANDE-JATTE.md) · Why would a painter change the color of a border every few inches?

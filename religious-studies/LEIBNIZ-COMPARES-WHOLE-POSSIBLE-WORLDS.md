@@ -14,3 +14,7 @@ That gives a critic a demanding task. It also leaves work for Leibniz. Showing t
 
 - [88 — Theodicy and Natural Evil](88-THEODICY-NATURAL-EVIL.md)
 - [Can a defense of free will account for an earthquake?](CAN-A-DEFENSE-OF-FREE-WILL-ACCOUNT-FOR-AN-EARTHQUAKE.md) · Which kinds of harm does an appeal to human choice leave unexplained?
+
+## Divine goodness and suffering
+
+- [The architect of Hume’s uncomfortable house](THE-ARCHITECT-OF-HUMES-UNCOMFORTABLE-HOUSE.md) · Can a defence of each window and stair establish the goodness of the whole design?

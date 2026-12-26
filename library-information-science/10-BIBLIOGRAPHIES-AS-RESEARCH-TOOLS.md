@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: library-information-science/10-BIBLIOGRAPHIES-AS-RESEARCH-TOOLS.md
 canonical_path: library-information-science/10-BIBLIOGRAPHIES-AS-RESEARCH-TOOLS.md
-backsource_ids: [proof-backfill:library-information-science:10-bibliographies-as-research-tools]
+backsource_ids: [proof-backfill:library-information-science:10-bibliographies-as-research-tools, git-history:library-information-science:10-bibliographies-as-research-tools]
 concepts: [bibliographies, as, research, tools]
 root_concepts: [bibliographies, as]
 index_roles: [guide, root-concept]
@@ -63,3 +63,7 @@ See also [Subject bibliographies](34-SUBJECT-BIBLIOGRAPHIES.md).
 See also [Bibliographies of anonymous works](BIBLIOGRAPHIES-OF-ANONYMOUS-WORKS.md).
 
 See also [Citation indexes](CITATION-INDEXES.md).
+
+## Reading The Harvard Classics
+
+- [Following Franklin from a volume to a manuscript](FOLLOWING-FRANKLIN-FROM-A-VOLUME-TO-A-MANUSCRIPT.md) · How far back can the first volume of The Harvard Classics take a citation to Franklin’s autobiography?

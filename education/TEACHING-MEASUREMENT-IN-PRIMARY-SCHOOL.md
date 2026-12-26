@@ -17,3 +17,7 @@ A ruler already has equal intervals marked along its edge. Its numbers record ac
 ## Standards people can share
 
 - [Where the meter began on a platinum-iridium bar](../history-of-science/WHERE-THE-METER-BEGAN-ON-A-PLATINUM-IRIDIUM-BAR.md) · Where did the length of a line standard begin and end?
+
+## Fractions in primary school
+
+- [Two fraction names for one spot on a ruler](TWO-FRACTION-NAMES-FOR-ONE-SPOT-ON-A-RULER.md) · What might a pupil understand about equivalent fractions before learning a rule for multiplying the numerator and denominator?

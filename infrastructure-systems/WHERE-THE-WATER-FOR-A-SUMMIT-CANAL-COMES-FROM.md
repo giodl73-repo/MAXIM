@@ -14,3 +14,7 @@ Whitford’s history identifies an answer on the upper Mohawk. Delta Reservoir s
 
 - [The Erie Canal and New York’s hinterland](../historical-geography/201-THE-ERIE-CANAL-AND-NEW-YORKS-HINTERLAND.md)
 - [A tidal basin behind dock gates](A-TIDAL-BASIN-BEHIND-DOCK-GATES.md) · How can ships float beside a quay after the river outside has fallen?
+
+## Moving boats between levels
+
+- [Six sets of gates at Bingley Five Rise](SIX-SETS-OF-GATES-AT-BINGLEY-FIVE-RISE.md) · How many gate positions do five consecutive canal chambers need if each hands a boat directly to the next?

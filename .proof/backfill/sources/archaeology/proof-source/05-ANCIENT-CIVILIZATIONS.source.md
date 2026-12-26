@@ -353,3 +353,7 @@ INFORMATION MANAGEMENT AS STATE DRIVER:
 **The Indus script debate**: Some scholars argue the Indus script is not language-encoding at all (no Zipf's law distribution in shorter tokens). Others maintain it is. The undeciphered status makes any reconstruction of Indus political and religious life speculative.
 
 **Linear vs. multilinear evolution**: 19th-century anthropology assumed all societies evolve through fixed stages (savagery → barbarism → civilization: Morgan and Tylor). Modern archaeology rejects this — there are multiple pathways and trajectories, not a universal sequence.
+
+## Evidence from early Chinese courts and households
+
+- [The miniature watchtower of an Eastern Han estate](THE-MINIATURE-WATCHTOWER-OF-AN-EASTERN-HAN-ESTATE.md) · What sort of household could a watchtower in an Eastern Han burial represent?

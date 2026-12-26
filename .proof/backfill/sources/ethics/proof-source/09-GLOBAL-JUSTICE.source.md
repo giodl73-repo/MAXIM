@@ -525,3 +525,11 @@ Development aid is not a single thing. Randomized evaluations (J-PAL) show high 
 
 **"The global poor are poor because of their culture or governance."**
 Acemoglu and Robinson argue that institutional quality explains cross-country development differences. But their historical analysis shows those institutions were typically established or distorted by colonial powers for extraction. The "culture" explanation (Max Weber's Protestant ethic variant) has been empirically undermined — rapid development in East Asian Confucian societies, the persistence of colonial institution effects. Poverty has structural and historical causes, not purely internal ones. This is not to say governance is irrelevant; it is to say the causation runs through historical forces that included external exploitation.
+
+## Related ethics articles
+
+- [Iris Marion Young’s social connection model](IRIS-MARION-YOUNGS-SOCIAL-CONNECTION-MODEL.md)
+
+## Related questions in normative ethics
+
+- [Beneficence and duties to strangers](BENEFICENCE-AND-DUTIES-TO-STRANGERS.md)

@@ -330,3 +330,5 @@ Labanotation is a score-writing system for specific movement sequences. LMA is a
 
 **Butoh is not just dark aesthetic.**
 Butoh (ankoku-butoh = "dance of darkness/anguish") emerged directly from post-WWII Japan as a phenomenological response to trauma. Hijikata Tatsumi's first work (1959) was a direct provocation against both Western dance import and traditional Japanese form. It is a philosophical practice, not a style choice.
+
+See also [Dance scores in ballet archives](DANCE-SCORES-IN-BALLET-ARCHIVES.md).

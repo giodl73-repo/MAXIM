@@ -540,3 +540,7 @@ Radiography is excellent for porosity and slag (volumetric, show as density cont
 
 **WPS and welder qualification are independent requirements**
 A qualified WPS does not mean the welder is qualified. And a qualified welder doesn't validate the procedure. Both must be independently demonstrated and documented before production welding can proceed under code.
+
+## Steel products from the mill
+
+- [Two routes to a hollow steel tube](TWO-ROUTES-TO-A-HOLLOW-STEEL-TUBE.md) · How can two round steel tubes with identical dimensions differ in whether they have a seam?

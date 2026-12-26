@@ -406,3 +406,7 @@ HAND SPECIMEN IDENTIFICATION DECISION TREE
 **Streak plate hardness**: The unglazed porcelain streak plate has hardness ~7. Minerals harder than 7 (quartz and above) won't leave a streak — they'll scratch the plate instead. Use steel file or diamond plate for harder minerals.
 
 **Specific gravity "heft"**: With practice, heavy minerals (galena, barite, magnetite) feel immediately different from typical silicates. A fist-size piece of galena weighs more than a similarly sized piece of calcite by nearly 3×. This is trainable intuition.
+
+## Optical properties of minerals
+
+- [Two copies of a mark beneath clear calcite](TWO-COPIES-OF-A-MARK-BENEATH-CLEAR-CALCITE.md) · What does a doubled image tell a mineralogist about a crystal that looks perfectly transparent?

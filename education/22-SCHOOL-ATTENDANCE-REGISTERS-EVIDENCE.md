@@ -9,6 +9,13 @@ status: in-review
 source_custody: partial
 current_path: education/22-SCHOOL-ATTENDANCE-REGISTERS-EVIDENCE.md
 canonical_path: education/22-SCHOOL-ATTENDANCE-REGISTERS-EVIDENCE.md
+backsource_ids: [proof-backfill:education:22-school-attendance-registers-evidence, git-history:education:22-school-attendance-registers-evidence]
+concepts: [school, attendance, registers, evidence]
+root_concepts: [school, attendance]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
 ---
 # 22 — School Attendance Registers as Historical Evidence
 
@@ -25,3 +32,7 @@ Record the school, date, volume, and any gaps or access restrictions. An apparen
 ## Related education articles
 
 - [Return to school after a health-related absence](RETURN-TO-SCHOOL-AFTER-A-HEALTH-RELATED-ABSENCE.md)
+
+## School attendance
+
+- [The attendance record that splits at a school transfer](THE-ATTENDANCE-RECORD-THAT-SPLITS-AT-A-SCHOOL-TRANSFER.md) · Can the same pupil cross an absence threshold at one school and fall below it over the whole year?

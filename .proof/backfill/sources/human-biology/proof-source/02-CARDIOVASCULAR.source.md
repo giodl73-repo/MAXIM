@@ -391,3 +391,7 @@ An ECG shows depolarization/repolarization patterns. A normal ECG doesn't mean n
 **Left vs right heart failure: where the blood backs up**
 - LV failure → blood backs up into pulmonary veins → pulmonary edema (dyspnea)
 - RV failure → blood backs up into systemic veins → peripheral edema, JVD, hepatomegaly
+
+## Reading an anatomical drawing
+
+- [The cords below a heart valve](THE-CORDS-BELOW-A-HEART-VALVE.md) · What does a strand running from a valve flap to the wall of a ventricle connect?

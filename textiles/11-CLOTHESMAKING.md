@@ -505,3 +505,7 @@ APPLIQUÉ:
 
 - [Appliqué and embroidery on Ainu robes](APPLIQUE-AND-EMBROIDERY-ON-AINU-ROBES.md)
 - [Kantha embroidery in Bengal](KANTHA-EMBROIDERY-IN-BENGAL.md)
+
+## From cutting room to finished garment
+
+- [A separate cutting order for the neck of a T-shirt](A-SEPARATE-CUTTING-ORDER-FOR-THE-NECK-OF-A-T-SHIRT.md) · Why could a sewing room have enough shirt bodies and sleeves and still be waiting for cut fabric?

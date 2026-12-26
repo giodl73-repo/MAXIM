@@ -383,3 +383,7 @@ Deferred Prosecution Agreements are controversial precisely because they admit c
 
 **"No Victim" Rationalization**
 Securities fraud, insider trading, and price-fixing have diffuse victims who are individually unaware they are harmed. This does not mean there are no victims -- investors who traded without insider information lost real money. Diffuse victimization is one reason white-collar crime is systematically under-reported and under-prosecuted.
+
+## Reading crime statistics
+
+- [What a clearance counts](WHAT-A-CLEARANCE-COUNTS.md) · Can three cleared offences and one arrest appear in the same police return?

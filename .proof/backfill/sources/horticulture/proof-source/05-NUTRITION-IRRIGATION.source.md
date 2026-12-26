@@ -490,3 +490,7 @@ IRRIGATION CONTROL LOOP
 **EC is not the same as pH**: electrical conductivity (EC) measures total dissolved salt concentration in irrigation water or fertigation solution. It is NOT the same as pH (which measures H⁺ concentration). High EC causes osmotic stress (the soil solution is more concentrated than plant cell contents — water moves out). EC is measured in dS/m or mS/cm.
 
 **Tensiometer readings need interpretation by crop and soil**: 40 kPa matric potential is adequate for a deep-rooted tree on clay loam but severe stress for shallow-rooted lettuce on sandy loam. The tensiometer measures soil water status; what matters to the plant depends on rooting depth, root density, and crop sensitivity.
+
+## Weather and plant injury
+
+- [A dark patch at the blossom end](A-DARK-PATCH-AT-THE-BLOSSOM-END.md) · How can fruit in a garden with ample soil calcium develop blossom-end rot?

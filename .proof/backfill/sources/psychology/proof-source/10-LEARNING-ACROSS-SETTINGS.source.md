@@ -18,7 +18,7 @@ status: in-review
 source_custody: partial
 current_path: psychology/10-LEARNING-ACROSS-SETTINGS.md
 canonical_path: psychology/10-LEARNING-ACROSS-SETTINGS.md
-backsource_ids: [proof-backfill:psychology:10-learning-across-settings]
+backsource_ids: [proof-backfill:psychology:10-learning-across-settings, git-history:psychology:10-learning-across-settings]
 concepts: [learning, across, settings]
 root_concepts: [learning, across]
 index_roles: [guide, root-concept]
@@ -66,3 +66,15 @@ A correct response on the familiar bicycle may reflect a useful routine. A corre
 | Did learning transfer? | Observe performance on a specified new task and ask for the underlying reason |
 
 See also [Psychology of Skill Expertise](14-PSYCHOLOGY-OF-SKILL-EXPERTISE.md).
+
+[Fear Learning and Extinction](19-FEAR-LEARNING-EXTINCTION.md) examines how a previously learned response can return after a change of setting.
+
+[Metacognitive Calibration in Learning](20-METACOGNITIVE-CALIBRATION-LEARNING.md) compares learners’ predictions with later recall.
+
+See also [Latent learning](LATENT-LEARNING.md).
+
+See also [Operant conditioning](OPERANT-CONDITIONING.md).
+
+See also [Classical conditioning](CLASSICAL-CONDITIONING.md).
+
+See also [Incidental learning](INCIDENTAL-LEARNING.md).

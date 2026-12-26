@@ -13,3 +13,7 @@ A Gospel can portray particular leaders, officials, or crowds in its account. Th
 ## See also
 
 - [Source Relationships among the Synoptic Gospels](111-SYNOPTIC-GOSPEL-RELATIONSHIPS.md)
+
+## Gospel endings
+
+- [Three ways a manuscript can continue after Mark 16:8](THREE-WAYS-A-MANUSCRIPT-CAN-CONTINUE-AFTER-MARK-16-8.md) · Where would an editor put the shorter ending in a copy that also has the longer one?

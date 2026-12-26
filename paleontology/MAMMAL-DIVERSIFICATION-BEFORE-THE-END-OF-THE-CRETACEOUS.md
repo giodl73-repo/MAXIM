@@ -13,3 +13,7 @@ The molar comparisons indicate ecological diversification before the extinction 
 ## See also
 
 - [Vertebrate Evolution — Fish to Tetrapod, Amniote Diversification, Mammal-Like Reptiles, Bird Origins](08-VERTEBRATE-EVOLUTION.md)
+
+## Fossil mammals in comparison
+
+- [Feet on three fossil whales](FEET-ON-THREE-FOSSIL-WHALES.md) · How can the presence of a foot tell us so little about the way an extinct whale swam?

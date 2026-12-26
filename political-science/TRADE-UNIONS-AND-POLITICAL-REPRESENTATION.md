@@ -17,3 +17,7 @@ In its account of the 2024 election, COSATU describes working with the South Afr
 ## See also
 
 - [The labor movement](../social-reformers/03-LABOR-MOVEMENT.md)
+
+## Cities and public records in central Europe
+
+- [The shipyard boards that carried twenty-one demands in Gdańsk](../social-history/THE-SHIPYARD-BOARDS-THAT-CARRIED-TWENTY-ONE-DEMANDS-IN-GDANSK.md) · Why would an error on the reverse of a strike board help identify the original?

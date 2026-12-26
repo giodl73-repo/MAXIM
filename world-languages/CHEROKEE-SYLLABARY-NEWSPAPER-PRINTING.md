@@ -11,3 +11,7 @@ The type and the page layout answer different questions. The type supplied the c
 ## See also
 
 - [World Languages](00-OVERVIEW.md)
+
+## Local records of the south central United States
+
+- [Two Cherokee governments and the Act of Union](../historical-geography/TWO-CHEROKEE-GOVERNMENTS-AND-THE-ACT-OF-UNION.md) · What happened to unfinished business when Cherokee governments united in Indian Territory in 1839?

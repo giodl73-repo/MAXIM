@@ -1,3 +1,22 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:historical-geography:great-plains-homestead-land-offices
+kind: guide
+module: historical-geography
+section: historical-geography
+title: Great Plains Homesteading and Land Offices
+status: source-custody
+source_custody: partial
+current_path: historical-geography/113-GREAT-PLAINS-HOMESTEAD-LAND-OFFICES.md
+canonical_path: historical-geography/113-GREAT-PLAINS-HOMESTEAD-LAND-OFFICES.md
+backsource_ids: [proof-backfill:historical-geography:113-great-plains-homestead-land-offices, git-history:historical-geography:113-great-plains-homestead-land-offices]
+concepts: [great, plains, homestead, land, offices]
+root_concepts: [great, plains]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
+---
 # Great Plains Homesteading and Land Offices
 
 A claimant under the Homestead Act applied through a land office with jurisdiction over the parcel. Survey descriptions identified the land within the federal system. The office received applications and later evidence about residence or improvement. A successful claim could end in a patent, while the claim file could also preserve evidence for an entry that was cancelled. [@r35NARAHomestead] [@r35NARALand]
@@ -11,3 +30,7 @@ The land office made a federal policy operate through documents, witnesses and l
 ## See also
 
 - [Historical geography](00-OVERVIEW.md)
+
+## Communities of the Plains and Mountain West
+
+- [A railway boom before the tracks reached Nicodemus](A-RAILWAY-BOOM-BEFORE-THE-TRACKS-REACHED-NICODEMUS.md) · Why did buildings leave a Kansas town that had just enjoyed a commercial boom?

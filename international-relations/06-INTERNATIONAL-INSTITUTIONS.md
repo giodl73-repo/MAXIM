@@ -440,3 +440,7 @@ INSTITUTIONS EFFECTIVENESS DEBATE
 **IMF ≠ World Bank**: IMF: macroeconomic stability, balance of payments financing, crisis lending, short-term. World Bank: long-term development lending, infrastructure, poverty reduction. IMF is the ER; World Bank is development investment. Both funded by member state contributions weighted by GDP.
 
 **"UN voted to condemn Russia" is not actionable**: GA votes on Ukraine (condemning Russia's invasion) were important for diplomatic signaling and norm expression. They have no legal force. Russia remains on the Security Council with veto power. The gap between legal authority and political reality is a permanent feature of the UN system.
+
+## Diplomatic representation
+
+- [The delegation in the first seat](THE-DELEGATION-IN-THE-FIRST-SEAT.md) · What can the first seat in the General Assembly tell us about diplomatic precedence?

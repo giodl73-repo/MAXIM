@@ -13,3 +13,7 @@ Ester Hernandez's 1982 *Sun Mad Raisins* borrows the visual organization and red
 ## See also
 
 - [Graphic design](00-OVERVIEW.md)
+
+## How a print advertisement works
+
+- [A circus poster with room for any circus](../marketing/A-CIRCUS-POSTER-WITH-ROOM-FOR-ANY-CIRCUS.md) · How could a printer sell an advertisement before knowing which circus would use it?

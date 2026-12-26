@@ -12,3 +12,7 @@ There was a further gap between the right to speak and the chance of a hearing. 
 
 - [Attic public oratory](../literature/ATTIC-PUBLIC-ORATORY.md)
 - [Spartan households and the labor of helots](SPARTAN-HOUSEHOLDS-AND-THE-LABOR-OF-HELOTS.md) · What do ancient reports of food contributions tell us about dependence in Laconia?
+
+## Public business in classical Athens
+
+- [What Athens and Chalkis swore to each other](../political-history/WHAT-ATHENS-AND-CHALKIS-SWORE-TO-EACH-OTHER.md) · Which promises in the Chalkis decree depended on the other city’s obedience?

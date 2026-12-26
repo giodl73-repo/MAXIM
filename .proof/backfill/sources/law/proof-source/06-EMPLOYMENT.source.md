@@ -352,3 +352,7 @@ DEVELOPER BEST PRACTICES:
 **Harassment liability and the Faragher-Ellerth defense:** Employers are strictly liable when a supervisor takes a tangible employment action (firing, demotion, pay cut) against a harassed employee. The affirmative defense (we had a good policy; employee didn't report) is only available when no tangible action was taken. Run your harassment reporting procedures correctly — they're your actual legal protection.
 
 See also [Collective Bargaining](08-COLLECTIVE-BARGAINING.md).
+
+## Laws governing work and welfare
+
+- [A ten-year-old in the records of a coal mine](A-TEN-YEAR-OLD-IN-THE-RECORDS-OF-A-COAL-MINE.md) · Which school record could change the meaning of a boy’s name on a colliery payroll?

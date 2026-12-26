@@ -11,3 +11,7 @@ The law of 3 February 1871 declared Rome the capital and set a deadline of June 
 ## See also
 
 - [The Italian Renaissance and its states](THE-ITALIAN-RENAISSANCE-AND-ITS-STATES.md)
+
+## Institutions and cities of Italy
+
+- [A temporary chamber for Italy’s first parliament in Turin](../political-history/A-TEMPORARY-CHAMBER-FOR-ITALYS-FIRST-PARLIAMENT-IN-TURIN.md) · Why did Italy’s first deputies meet in the courtyard of Palazzo Carignano?

@@ -326,3 +326,7 @@ BIG HISTORY
 **Provincializing Europe does not mean abandoning universal categories** -- Chakrabarty explicitly does not advocate for complete particularism or abandoning Enlightenment values. He is problematizing the particular-as-universal move: when European experience is taken as the norm against which all other histories are measured. The goal is not to replace European universalism with multiple particularisms but to develop genuinely universal frameworks from multiple starting points.
 
 **The 1619 Project is not primarily a work of historiography** -- It is a journalistic and public history intervention, aimed at changing popular understanding of American history. Professional historians engaged with it on different terms from how they would engage a monograph. The debate about specific factual claims is different from the debate about the project's broader reframing purpose, which is legitimate historiographical territory.
+
+## Reading a historical encyclopedia
+
+- [A question about wartime labor at three scales](A-QUESTION-ABOUT-WARTIME-LABOR-AT-THREE-SCALES.md) · Which parts of a historical encyclopedia would let you test a claim about workers in several countries?

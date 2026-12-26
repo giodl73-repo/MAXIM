@@ -18,7 +18,7 @@ status: in-review
 source_custody: partial
 current_path: psychology/07-PSYCHOLOGICAL-MEASUREMENT.md
 canonical_path: psychology/07-PSYCHOLOGICAL-MEASUREMENT.md
-backsource_ids: [proof-backfill:psychology:07-psychological-measurement]
+backsource_ids: [proof-backfill:psychology:07-psychological-measurement, git-history:psychology:07-psychological-measurement]
 concepts: [psychological, measurement]
 root_concepts: [psychological, measurement]
 index_roles: [guide, root-concept]
@@ -72,3 +72,7 @@ See also [Eyewitness Memory](11-EYEWITNESS-MEMORY.md).
 See also [Psychology of Time Perception](12-TIME-PERCEPTION.md).
 
 See also [Psychology of Language Processing](13-PSYCHOLOGY-LANGUAGE-PROCESSING.md).
+
+See also [Measurement Invariance Across Groups](28-MEASUREMENT-INVARIANCE-GROUPS.md).
+
+See also [Observer Agreement in Behavioral Coding](32-OBSERVER-AGREEMENT-BEHAVIORAL-CODING.md).

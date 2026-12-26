@@ -774,3 +774,7 @@ PAYMENT FOR ECOSYSTEM SERVICES (PES):
 ## Related reading
 
 - [Dispersal in flightless arthropods](DISPERSAL-IN-FLIGHTLESS-ARTHROPODS.md)
+
+## Recognizing individual mammals
+
+- [The pale patches on a right whale’s head](THE-PALE-PATCHES-ON-A-RIGHT-WHALES-HEAD.md) · How can two photographs of the same right whale show different amounts of white on its head?

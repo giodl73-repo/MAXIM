@@ -239,3 +239,7 @@ See also [Territorial Claims in John Mitchell’s Map](15-TERRITORIAL-CLAIMS-IN-
 See also [Comparing the Texts of Te Tiriti o Waitangi](16-COMPARING-THE-WAITANGI-TEXTS.md).
 
 See also [Dating Undated Photographs](DATING-UNDATED-PHOTOGRAPHS.md).
+
+## The shape of an event collection
+
+- [The audience for a collection of world events](THE-AUDIENCE-FOR-A-COLLECTION-OF-WORLD-EVENTS.md) · How can the first six chapter headings tell us whom the editors imagined reading their world history?

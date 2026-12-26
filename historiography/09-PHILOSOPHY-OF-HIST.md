@@ -348,3 +348,7 @@ LYOTARD AND GRAND NARRATIVES
 **Counterfactual history is not alternative history fiction** -- Harry Turtledove's novels are entertainment. Robert Fogel's counterfactual economics (measuring the contribution of railroads to US growth by asking what growth would have been without them) is a recognized econometric technique. The difference is: Fogel used systematic evidence to constrain what "without railroads" would have meant; Turtledove imagines freely.
 
 **"Postmodern" in historiography is not simply "anything goes"** -- The postmodern challenge raised legitimate methodological questions about narrative form, perspectivalism, and the constructed nature of historical categories. Most historians accepted the moderate version (perspective is unavoidable; narrative form matters) while rejecting the strong version (history = fiction = no standards). The working majority position is not postmodern relativism; it is practical realism with enhanced self-awareness about its own conditions of production.
+
+## How historians explain a change
+
+- [What a historian can say about 1618](WHAT-A-HISTORIAN-CAN-SAY-ABOUT-1618.md) · How can a historian know something about a day that even a perfect observer of that day could not have known?

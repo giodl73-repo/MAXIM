@@ -462,3 +462,7 @@ The formula says "never as a means ONLY." It's permissible to use someone as a m
 - [Contractualism and reasonable rejection](CONTRACTUALISM-AND-REASONABLE-REJECTION.md)
 - [Threshold deontology](THRESHOLD-DEONTOLOGY.md)
 - [Promises made under coercion](PROMISES-MADE-UNDER-COERCION.md)
+
+## The limits of disclosure
+
+- [What the grain merchant saw on the way to Rhodes](WHAT-THE-GRAIN-MERCHANT-SAW-ON-THE-WAY-TO-RHODES.md) · Does an honest seller owe buyers news of the ships on the horizon?

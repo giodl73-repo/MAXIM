@@ -11,3 +11,7 @@ The surviving roundhouse and triple-gauge turntable illustrate what serving seve
 ## See also
 
 - [Historic Rail Corridors](44-HISTORIC-RAIL-CORRIDORS.md)
+
+## Railway track geometry
+
+- [A single track with three running rails](../infrastructure-systems/A-SINGLE-TRACK-WITH-THREE-RUNNING-RAILS.md) · How can one stretch of Australian railway accommodate trains built for two track widths?

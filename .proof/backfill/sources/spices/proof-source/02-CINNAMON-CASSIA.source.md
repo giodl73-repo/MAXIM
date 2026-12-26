@@ -267,3 +267,7 @@ REGION -> PREFERRED "CINNAMON" TYPE:
 **Vietnamese cinnamon being "better":** Vietnamese (Saigon) cassia has the highest cinnamaldehyde content (~85–95%) — most intense flavor. But highest coumarin too (~6,000 ppm). "Best" depends on what you want: flavor intensity or safety margin.
 
 **The "cinnamon stick" in your Indian biryani:** Usually cassia (cheaper, locally produced in Indonesia/India), not Ceylon. The whole bark is for flavor infusion during cooking, removed before serving.
+
+## Household recipes as evidence
+
+- [Where the sweetness goes in two apple dishes](../culinary-history/WHERE-THE-SWEETNESS-GOES-IN-TWO-APPLE-DISHES.md) · What does the order of work tell us about two historical recipes that each start with six apples?

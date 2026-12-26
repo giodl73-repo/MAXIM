@@ -405,3 +405,7 @@ You can only work with what's in the negative. If shadow detail was never captur
 
 - [Contact printing and enlarging photographs](CONTACT-PRINTING-AND-ENLARGING-PHOTOGRAPHS.md)
 - [Tonal range in Ansel Adams’s black-and-white prints](TONAL-RANGE-IN-ANSEL-ADAMSS-BLACK-AND-WHITE-PRINTS.md)
+
+## Reading a photographic print
+
+- [A join on the horizon at Sète](A-JOIN-ON-THE-HORIZON-AT-SETE.md) · Where can a viewer find the meeting point of two negatives in Gustave Le Gray’s Mediterranean seascape?

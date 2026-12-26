@@ -12,3 +12,7 @@ Displacement concerns moves associated with pressures such as loss of housing or
 
 - [Residential segregation](RESIDENTIAL-SEGREGATION.md)
 - [Neighborhood social networks](11-NEIGHBORHOOD-SOCIAL-NETWORKS.md)
+
+## Neighborhood boundaries
+
+- [A red line around Boyle Heights](A-RED-LINE-AROUND-BOYLE-HEIGHTS.md) · What sort of judgment did a red boundary record on a 1939 residential security map?

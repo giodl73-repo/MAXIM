@@ -15,3 +15,7 @@ The name *agiary* explains the institution in Gujarati, while the evidence for a
 ## Related practices and institutions
 
 - [Tending sacred fires in Zoroastrian worship](TENDING-SACRED-FIRES-IN-ZOROASTRIAN-WORSHIP.md)
+
+## Records of ancient Mesopotamia and Iran
+
+- [Ardashir’s victory in two Iranian rock carvings](../political-history/ARDASHIRS-VICTORY-IN-TWO-IRANIAN-ROCK-CARVINGS.md) · How did a dynastic victory become a claim to divine favor in early Sasanian Iran?

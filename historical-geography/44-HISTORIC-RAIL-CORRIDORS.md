@@ -57,3 +57,7 @@ See also [border river communities](35-BORDER-RIVER-COMMUNITIES.md) for another 
 [Canal Towns and Industrial Decline in Northern France](96-CANAL-TOWNS-INDUSTRIAL-DECLINE-NORTHERN-FRANCE.md) applies a similar comparison to factory sites on the Canal de Roubaix.
 
 See also [Peterborough as a South Australian Railway Town](PETERBOROUGH-SOUTH-AUSTRALIAN-RAILWAY-TOWN.md).
+
+## Railway track geometry
+
+- [A longer climb around Horseshoe Curve](../infrastructure-systems/A-LONGER-CLIMB-AROUND-HORSESHOE-CURVE.md) · How did following two ravines help a railway climb a mountain outside Altoona?

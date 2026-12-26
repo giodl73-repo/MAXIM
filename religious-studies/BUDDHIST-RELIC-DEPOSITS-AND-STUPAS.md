@@ -13,3 +13,7 @@ A nineteenth-century Sri Lankan wooden reliquary in the Metropolitan Museum of A
 ## See also
 
 - [58 — Buddhist Pilgrimage in Sri Lanka](58-BUDDHIST-PILGRIMAGE-SRI-LANKA.md)
+
+## Towns and rulers of ancient South Asia
+
+- [The ivory workers of Vidisha on a stone gateway at Sanchi](../historical-geography/THE-IVORY-WORKERS-OF-VIDISHA-ON-A-STONE-GATEWAY-AT-SANCHI.md) · How can a stone carving put an ancient Indian town’s ivory workers on the map?

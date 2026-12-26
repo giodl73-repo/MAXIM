@@ -358,3 +358,7 @@ water temp). Retrofitting mod-con to old high-temp baseboard may not achieve the
 **Steam radiators don't use thermostats per room (one-pipe)**: in one-pipe steam systems,
 steam rises and condensate falls through the same pipe. Thermostatic radiator valves don't
 work on one-pipe steam (restrict condensate return). Zone control requires separate approaches.
+
+## Reading a heating system log
+
+- [A fair comparison between two heating bills](A-FAIR-COMPARISON-BETWEEN-TWO-HEATING-BILLS.md) · Can a building use twice the heating energy while using less per degree day?

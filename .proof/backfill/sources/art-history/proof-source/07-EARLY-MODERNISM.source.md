@@ -564,3 +564,7 @@ particular claims to matter are fraudulent."
 ## Related works and painting traditions
 
 - [American regionalist painting](AMERICAN-REGIONALIST-PAINTING.md)
+
+## Color across the canvas
+
+- [Where the red stops in Matisse’s studio](WHERE-THE-RED-STOPS-IN-MATISSES-STUDIO.md) · How could Matisse draw a chair by painting the space around it?

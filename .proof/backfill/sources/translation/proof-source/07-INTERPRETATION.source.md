@@ -451,3 +451,9 @@ SI AND COGNITIVE NEUROSCIENCE
 **Family members interpreting is a serious problem**: Using family members (especially children) as medical or legal interpreters is common globally, particularly in immigrant communities. The practice systematically distorts communication: children shouldn't hear adult medical information; family members have interests (and vocabulary gaps) that distort interpretation; the power relationship between doctor/lawyer and patient/defendant is not mediated by a neutral party.
 
 **ASL is not "gestured English"**: This is the most common misconception. ASL has its own complete grammar, its own syntax, its own history (developed at American School for the Deaf, Hartford, CT, 1817). It is as unrelated to English as Chinese is. A hearing person who learns to produce English words in manual signs (Manually Coded English) is NOT speaking ASL.
+
+## Related language reference articles
+
+- [Community interpreting in public services](COMMUNITY-INTERPRETING-IN-PUBLIC-SERVICES.md)
+- [Interpreter turn-taking](INTERPRETER-TURN-TAKING.md)
+- [Sight translation](SIGHT-TRANSLATION.md)

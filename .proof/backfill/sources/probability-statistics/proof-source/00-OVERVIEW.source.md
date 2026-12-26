@@ -263,3 +263,19 @@ A p-value is P(data at least this extreme | H_0 true). It says nothing directly 
 
 **"Bayesian statistics requires subjective priors, so it is not objective."**
 Prior choice is a modeling decision encoding genuine structural constraints — parameters must be positive, effect sizes are rarely enormous. With sufficient data, the posterior concentrates near the truth regardless of the prior (Bernstein-von Mises theorem). Frequentist methods also make modeling choices (test statistics, distributional assumptions) that are equally subjective.
+
+See also [Conditional Expectation as a Random Variable](10-CONDITIONAL-EXPECTATION-AS-A-RANDOM-VARIABLE.md).
+
+See also [Administrative Counts and Duplicate Records](98-ADMINISTRATIVE-COUNTS-AND-DUPLICATE-RECORDS.md).
+
+See also [Bayes' theorem](99-BAYES-THEOREM.md).
+
+See also [The birthday problem](100-THE-BIRTHDAY-PROBLEM.md).
+
+See also [The continuity correction](101-CONTINUITY-CORRECTION.md).
+
+See also [Discrete probability models](102-DISCRETE-PROBABILITY-MODELS.md).
+
+See also [Reading a probability distribution](READING-A-PROBABILITY-DISTRIBUTION.md).
+
+See also [Sampling distributions](SAMPLING-DISTRIBUTIONS.md).

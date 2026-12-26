@@ -9,6 +9,13 @@ status: in-review
 source_custody: partial
 current_path: ceramics/11-KOREAN-BUNCHEONG-SURFACE-TECHNIQUE.md
 canonical_path: ceramics/11-KOREAN-BUNCHEONG-SURFACE-TECHNIQUE.md
+backsource_ids: [proof-backfill:ceramics:11-korean-buncheong-surface-technique, git-history:ceramics:11-korean-buncheong-surface-technique]
+concepts: [korean, buncheong, surface, technique]
+root_concepts: [korean, buncheong]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
 ---
 # 11 — Korean Buncheong Ceramics and Surface Technique
 
@@ -37,3 +44,7 @@ The Met identifies stamped and inlaid decoration as characteristic of some bunch
 A regional association can guide comparison with catalogue records. For an individual object, use the documented origin and other evidence alongside decoration, since an overall impression from color alone cannot establish where it was made. [@r3MetBuncheong]
 
 See also [studio ceramics](09-STUDIO-CERAMICS.md).
+
+## Designs that travel between kilns
+
+- [The cranes on a Kyoto tea bowl](THE-CRANES-ON-A-KYOTO-TEA-BOWL.md) · Can cranes on a vessel made in Japan point to a Korean bowl designed for Japanese buyers?

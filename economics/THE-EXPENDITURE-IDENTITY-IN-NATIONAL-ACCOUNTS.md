@@ -11,3 +11,7 @@ With private investment of 20, government consumption and investment of 18, and 
 ## See also
 
 - [Macroeconomics and the expenditure measure of GDP](04-MACROECONOMICS.md)
+
+## Housing in the national accounts
+
+- [A house changes hands and the rent disappears](A-HOUSE-CHANGES-HANDS-AND-THE-RENT-DISAPPEARS.md) · What happens to measured production when tenants buy the house they already occupy?

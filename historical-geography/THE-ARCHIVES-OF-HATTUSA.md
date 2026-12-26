@@ -12,3 +12,7 @@ Now sort by what a scribe wrote. The surviving texts range from diplomatic and a
 
 - [Ur III Administration and Tablet Archives](../archaeology/11-UR-III-TABLET-ARCHIVES.md)
 - [The gold workshops of ancient Sardis](THE-GOLD-WORKSHOPS-OF-ANCIENT-SARDIS.md) · What evidence connects a river deposit with the economic life of the Lydian capital?
+
+## Records from ancient Anatolia
+
+- [A request for garments in the trading settlement of Kanesh](../economic-history/A-REQUEST-FOR-GARMENTS-IN-THE-TRADING-SETTLEMENT-OF-KANESH.md) · Why should two mentions of textiles in a merchant’s letter go on different lines of a trade ledger?

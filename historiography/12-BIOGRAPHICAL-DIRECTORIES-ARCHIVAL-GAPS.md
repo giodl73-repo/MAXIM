@@ -1,3 +1,22 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:historiography:biographical-directories-archival-gaps
+kind: guide
+module: historiography
+section: historiography
+title: Women’s Biographical Directories and Archival Gaps
+status: source-custody
+source_custody: partial
+current_path: historiography/12-BIOGRAPHICAL-DIRECTORIES-ARCHIVAL-GAPS.md
+canonical_path: historiography/12-BIOGRAPHICAL-DIRECTORIES-ARCHIVAL-GAPS.md
+backsource_ids: [proof-backfill:historiography:12-biographical-directories-archival-gaps, git-history:historiography:12-biographical-directories-archival-gaps]
+concepts: [biographical, directories, archival, gaps]
+root_concepts: [biographical, directories]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
+---
 # Women’s Biographical Directories and Archival Gaps
 
 A biographical directory can bring together evidence about women who appear only intermittently in official records. It can also make the gaps in its own coverage visible. The Australian Dictionary of Biography's Colonial Women project revisited the representation of women in its early coverage and built new biographical research around that question. [@r35ANUWomen]
@@ -13,3 +32,7 @@ The collection policy also matters. A directory commissioned around public offic
 - [historiography](00-OVERVIEW.md)
 
 See also [Collective Biography of London Aldermen](17-COLLECTIVE-BIOGRAPHY-OF-LONDON-ALDERMEN.md).
+
+## Reading a life in a national dictionary
+
+- [A biographical nomination for a community organiser](A-BIOGRAPHICAL-NOMINATION-FOR-A-COMMUNITY-ORGANISER.md) · What case can a local historian make for including a relatively little-known person in a national biography?

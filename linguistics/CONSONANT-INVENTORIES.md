@@ -17,3 +17,7 @@ Some English speakers use a velar fricative [x] in *loch*, while others use [k].
 ## Sounds at a boundary
 
 - [An extra consonant between two vowels](AN-EXTRA-CONSONANT-BETWEEN-TWO-VOWELS.md) · How could a listener distinguish an inserted sound from an underlying consonant that reappears between vowels?
+
+## Small changes in meaning and form
+
+- [A puff of air between a stop and a vowel](../world-languages/A-PUFF-OF-AIR-BETWEEN-A-STOP-AND-A-VOWEL.md) · Why does the p in pin feel different from the p in spin?

@@ -509,3 +509,12 @@ APPLIQUÉ:
 **Seamstress and tailor are not the same skill set**: Tailoring involves structural construction (padding, canvassing, steam shaping, complex fitting of hard-fabric suits). Dressmaking involves different skills (drape, softer construction, fitting of female form curves). Both are highly skilled; they are not interchangeable.
 
 **An overlocker does NOT replace a sewing machine**: A serger/overlocker finishes edges and sews seams in knits, but it cannot do flat seams, topstitching, buttonholes, or most construction steps. Both machines are needed in a complete sewing setup.
+
+## See also
+
+- [Appliqué and embroidery on Ainu robes](APPLIQUE-AND-EMBROIDERY-ON-AINU-ROBES.md)
+- [Kantha embroidery in Bengal](KANTHA-EMBROIDERY-IN-BENGAL.md)
+
+## From cutting room to finished garment
+
+- [A separate cutting order for the neck of a T-shirt](A-SEPARATE-CUTTING-ORDER-FOR-THE-NECK-OF-A-T-SHIRT.md) · Why could a sewing room have enough shirt bodies and sleeves and still be waiting for cut fabric?

@@ -460,3 +460,5 @@ Every time a group of dancers performs the same material staggered in time (wave
 
 **"Structure" in dance is not opposed to emotion.**
 The most technically structured works (Cunningham, Brown, early Forsythe) often produce the most intense viewer experiences. Structure makes visible what would otherwise be unnoticed. The structure IS the emotional content -- not a container that holds it separately.
+
+See also [Improvisation in dance performance](IMPROVISATION-IN-DANCE-PERFORMANCE.md).

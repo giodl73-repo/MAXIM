@@ -60,3 +60,7 @@ See also [photographic books](10-PHOTOGRAPHIC-BOOKS.md).
 ## Related articles
 
 - [New York City tax photographs and street records](NEW-YORK-CITY-TAX-PHOTOGRAPHS-AND-STREET-RECORDS.md)
+
+## Work and leisure in painting
+
+- [A summer crowd on two screens of Kyoto](../art-history/A-SUMMER-CROWD-ON-TWO-SCREENS-OF-KYOTO.md) · Which parts of a painted city can tell us how busy an ordinary day might have been?

@@ -57,3 +57,7 @@ See also [Community Museums and Local History](09-COMMUNITY-MUSEUMS-AND-LOCAL-HI
 ## Institutions and their collections
 
 - [A society’s cabinet becomes a public museum](A-SOCIETYS-CABINET-BECOMES-A-PUBLIC-MUSEUM.md) · How did a learned society describe the purpose of opening its collections to visitors?
+
+## How historical societies work
+
+- [A vote at an international assembly of historians](../historiography/A-VOTE-AT-AN-INTERNATIONAL-ASSEMBLY-OF-HISTORIANS.md) · How many votes can twelve people cast if three of them accompany delegates as substitutes?

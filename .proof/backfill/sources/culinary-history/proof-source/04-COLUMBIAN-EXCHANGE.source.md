@@ -301,3 +301,7 @@ CROSBY'S KEY INSIGHTS
 **Disease transfer was mostly unintentional but the consequences were not unnoticed.** Spanish conquistadors observed the population collapse and sometimes exploited it deliberately (spreading smallpox-contaminated goods is documented in some instances, though the deliberateness is debated historically).
 
 **The Americas did send diseases too.** Syphilis likely originated in the Americas and reached Europe ~1494-1495 (explosive epidemic in Naples after Columbus's return). Also: Chagas disease, leishmaniasis (but these mostly didn't spread to Europe).
+
+## Household recipes as evidence
+
+- [Two pumpkin fillings in American Cookery](TWO-PUMPKIN-FILLINGS-IN-AMERICAN-COOKERY.md) · How much do two early pumpkin recipes differ once they use the same amount of pumpkin?

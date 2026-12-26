@@ -341,3 +341,7 @@ The dome sits on pendentives (triangular concave sections) rather than a drum â€
 
 **The "Great Schism" of 1054 was not sudden**
 The formal split between Catholic and Orthodox Christianity was preceded by centuries of theological and political drift. The 1054 exchange of excommunications was the formal crystallization of a divide that had been building since at least the Iconoclasm controversy. The Fourth Crusade's sack of Constantinople (1204) did far more to make reunion psychologically impossible.
+
+## Communities and borders in Europe
+
+- [The shift of power from Sparta to Mystras](../political-history/THE-SHIFT-OF-POWER-FROM-SPARTA-TO-MYSTRAS.md) Â· How did a Frankish fortress become the center of Byzantine power in southern Greece?

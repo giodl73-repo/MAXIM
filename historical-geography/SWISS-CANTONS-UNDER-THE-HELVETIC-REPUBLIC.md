@@ -11,3 +11,7 @@ The Federal Archives preserves records from the republic’s directorate and min
 ## See also
 
 - [Napoleonic Administrative Reform in the German States](107-NAPOLEONIC-GERMAN-ADMINISTRATION.md)
+
+## Communities and borders in Europe
+
+- [The Swiss cantons after the Sonderbund war](../political-history/THE-SWISS-CANTONS-AFTER-THE-SONDERBUND-WAR.md) · How did the Swiss settlement of 1848 divide authority after civil war?

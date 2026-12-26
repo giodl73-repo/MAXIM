@@ -9,6 +9,13 @@ status: in-review
 source_custody: partial
 current_path: philosophy/47-PERSISTENCE-TEMPORAL-PARTS.md
 canonical_path: philosophy/47-PERSISTENCE-TEMPORAL-PARTS.md
+backsource_ids: [proof-backfill:philosophy:47-persistence-temporal-parts, git-history:philosophy:47-persistence-temporal-parts]
+concepts: [persistence, temporal, parts]
+root_concepts: [persistence, temporal]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
 ---
 # 47 — Persistence and Temporal Parts
 
@@ -27,3 +34,7 @@ See also [grounding and metaphysical explanation](40-GROUNDING-AND-METAPHYSICAL-
 See also [Properties and Tropes](54-PROPERTIES-AND-TROPES.md).
 
 See also [Nāgasena’s Chariot and Personal Identity](NAGASENA-AND-THE-CHARIOT.md).
+
+## Persistence through repair
+
+- [Two claimants to the name of Theseus’s ship](TWO-CLAIMANTS-TO-THE-NAME-OF-THESEUSS-SHIP.md) · What changes when someone saves every plank removed during repairs?

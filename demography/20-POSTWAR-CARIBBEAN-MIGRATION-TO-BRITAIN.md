@@ -1,3 +1,22 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:demography:postwar-caribbean-migration-to-britain
+kind: guide
+module: demography
+section: demography
+title: Postwar Caribbean migration to Britain
+status: source-custody
+source_custody: partial
+current_path: demography/20-POSTWAR-CARIBBEAN-MIGRATION-TO-BRITAIN.md
+canonical_path: demography/20-POSTWAR-CARIBBEAN-MIGRATION-TO-BRITAIN.md
+backsource_ids: [proof-backfill:demography:20-postwar-caribbean-migration-to-britain, git-history:demography:20-postwar-caribbean-migration-to-britain]
+concepts: [postwar, caribbean, migration, to, britain]
+root_concepts: [postwar, caribbean]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
+---
 # Postwar Caribbean migration to Britain
 
 After the Second World War, people travelled from the Caribbean to Britain for work and to settle. The *Empire Windrush* became associated with this movement when its passengers arrived at Tilbury in June 1948. The *Ormonde* and *Almanzora* had already carried Caribbean migrants to Britain in 1947. Read together, the three passenger lists place the better-known voyage within a longer movement. [@r42WindrushArchives] [@r42WindrushShips]
@@ -14,3 +33,7 @@ The passenger records can identify a person's recorded occupation, previous coun
 
 - [Migration](04-MIGRATION.md)
 - [Family reunification](18-FAMILY-REUNIFICATION.md)
+
+## Records of England and Wales
+
+- [An employment exchange inside the Clapham shelter](../social-history/AN-EMPLOYMENT-EXCHANGE-INSIDE-THE-CLAPHAM-SHELTER.md) · How did a London shelter help some Windrush passengers find work outside the capital?

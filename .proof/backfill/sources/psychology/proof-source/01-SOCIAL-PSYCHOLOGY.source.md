@@ -402,3 +402,31 @@ though privately everyone is unsure. The fix: one person breaking the script (sa
 than Milgram participants. Research on moral forecasting consistently shows people
 overpredict how well they'll resist situational pressures. The FAE applies to
 self-predictions as well as judgments of others.
+
+See [Social Identity and Intergroup Categorization](16-SOCIAL-IDENTITY-INTERGROUP-CATEGORIZATION.md) for how a minimal-group study distinguishes different reward choices.
+
+See also [Social norms in psychology](SOCIAL-NORMS-IN-PSYCHOLOGY.md).
+
+See also [Self-affirmation theory](SELF-AFFIRMATION-THEORY.md).
+
+See also [Helping behavior](HELPING-BEHAVIOR.md).
+
+See also [Social influence](SOCIAL-INFLUENCE.md).
+
+See also [Attribution theory](ATTRIBUTION-THEORY.md).
+
+See also [Interpersonal attraction](INTERPERSONAL-ATTRACTION.md).
+
+See also [Sherif’s autokinetic experiments](SHERIFS-AUTOKINETIC-EXPERIMENTS.md).
+
+## Related social psychology
+
+- [Correspondence bias in attitude judgments](CORRESPONDENCE-BIAS-IN-ATTITUDE-JUDGMENTS.md)
+- [Audience effects and social facilitation](AUDIENCE-EFFECTS-AND-SOCIAL-FACILITATION.md)
+
+## Related studies in social psychology
+
+- [Self-efficacy and choices](SELF-EFFICACY-AND-CHOICES.md)
+- [Belonging uncertainty in education](BELONGING-UNCERTAINTY-IN-EDUCATION.md)
+- [Cognitive dissonance and effort justification](COGNITIVE-DISSONANCE-AND-EFFORT-JUSTIFICATION.md)
+- [The mere exposure effect](THE-MERE-EXPOSURE-EFFECT.md)

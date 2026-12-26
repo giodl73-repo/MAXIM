@@ -1,3 +1,22 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:historical-geography:independence-of-timor-leste
+kind: guide
+module: historical-geography
+section: historical-geography
+title: The Independence of Timor-Leste
+status: source-custody
+source_custody: partial
+current_path: historical-geography/266-INDEPENDENCE-OF-TIMOR-LESTE.md
+canonical_path: historical-geography/266-INDEPENDENCE-OF-TIMOR-LESTE.md
+backsource_ids: [proof-backfill:historical-geography:266-independence-of-timor-leste, git-history:historical-geography:266-independence-of-timor-leste]
+concepts: [independence, of, timor, leste]
+root_concepts: [independence, of]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
+---
 # The Independence of Timor-Leste
 
 Timor-Leste became independent on 20 May 2002 after a popular consultation in 1999 and a United Nations transitional administration. The ballot asked whether voters would accept autonomy within Indonesia. A majority rejected that arrangement, opening a transition to independence. The vote, the administration that followed, and the handover to elected institutions were distinct stages. [@r55TimorUntaet] [@r55TimorBackground]
@@ -14,3 +33,7 @@ An elected Constituent Assembly drafted a constitution. Voters elected Xanana Gu
 
 - [Timor's Inland and Coastal Political Networks](67-TIMOR-INLAND-COASTAL-POLITICAL-NETWORKS.md)
 - [Indonesian Independence](261-INDONESIAN-INDEPENDENCE.md)
+
+## Diplomatic representation
+
+- [A century between a minister and an ambassador in Switzerland](../international-relations/A-CENTURY-BETWEEN-A-MINISTER-AND-AN-AMBASSADOR-IN-SWITZERLAND.md) · Why would a list of ambassadors miss a century of diplomatic relations between the United States and Switzerland?

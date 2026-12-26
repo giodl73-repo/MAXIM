@@ -367,3 +367,7 @@ CK is cytoplasmic — released when muscle membranes rupture. CK-MM = skeletal m
 
 **Muscle "memory" is neural, not muscular**
 "Muscle memory" for skilled movements is stored in motor cortex, cerebellum, and basal ganglia patterns — not in the muscle itself. Muscles atrophy with disuse; the neural patterns remain partially.
+
+## Reading an anatomical drawing
+
+- [The two heads of the forearm bones](THE-TWO-HEADS-OF-THE-FOREARM-BONES.md) · Why do the heads of the radius and ulna appear at opposite ends of a forearm drawing?

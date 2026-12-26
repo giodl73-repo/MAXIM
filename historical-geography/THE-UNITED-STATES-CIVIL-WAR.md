@@ -20,3 +20,7 @@ Congress had passed the **Thirteenth Amendment** in January 1865. Ratified on De
 
 - [Historical geography overview](00-OVERVIEW.md)
 - [Reconstruction in the United States](RECONSTRUCTION-IN-THE-UNITED-STATES.md)
+
+## Communities of the South Atlantic states
+
+- [Two paths into Washington’s emancipation records](TWO-PATHS-INTO-WASHINGTONS-EMANCIPATION-RECORDS.md) · Why might an 1862 freedom record be filed under a formerly enslaved Washingtonian’s own surname?

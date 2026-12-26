@@ -543,3 +543,7 @@ ESTABLISHMENT PERIOD:
 ## Trees and shrubs in designed spaces
 
 - [An avenue as its crowns meet](../architecture/AN-AVENUE-AS-ITS-CROWNS-MEET.md) · How does the enclosure of a walk change between the first planting and maturity?
+
+## Weather and plant injury
+
+- [Brown needles on the road side of a pine](BROWN-NEEDLES-ON-THE-ROAD-SIDE-OF-A-PINE.md) · How can a sketch of a roadside pine help distinguish two routes of salt injury?

@@ -63,3 +63,7 @@ See also [Hindu Pilgrimage in Pandharpur](109-PANDHARPUR-WARI.md).
 ## Related practices and institutions
 
 - [Andean mountain devotion and communal pilgrimage](ANDEAN-MOUNTAIN-DEVOTION-AND-COMMUNAL-PILGRIMAGE.md)
+
+## Religious landscapes
+
+- [Following two religious traditions into the Kii Mountains](FOLLOWING-TWO-RELIGIOUS-TRADITIONS-INTO-THE-KII-MOUNTAINS.md) · What does a map of paths preserve that a list of sanctuaries leaves out?

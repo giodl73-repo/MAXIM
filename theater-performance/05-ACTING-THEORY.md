@@ -439,3 +439,7 @@ The neutral mask is a tool for discovering physical expressiveness, not physical
 ## Further reading in MAXIM
 
 - [Commedia dell’Arte Masks and Improvisation](16-COMMEDIA-DELL-ARTE-MASKS-IMPROVISATION.md)
+
+## The performer and the audience
+
+- [A slight tilt of a Noh mask](A-SLIGHT-TILT-OF-A-NOH-MASK.md) · How can an actor suggest a smile without changing a single carved feature?

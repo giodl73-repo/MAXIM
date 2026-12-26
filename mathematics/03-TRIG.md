@@ -724,3 +724,7 @@ overshoot near the jump. For continuous f with absolutely convergent Fourier
 coefficients (Σ|cₙ| < ∞), the convergence is uniform.
 
 *Next: `mathematics/04-POWER-SERIES.md` — Taylor, Maclaurin, radius of convergence, asymptotic expansion, the generating functions that connect everything.*
+
+## Geometry of similar figures
+
+- [The height of a post from two shadows](THE-HEIGHT-OF-A-POST-FROM-TWO-SHADOWS.md) · When does a short stick make a useful scale model for a tall post?

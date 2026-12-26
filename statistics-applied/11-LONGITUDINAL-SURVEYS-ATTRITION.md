@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: statistics-applied/11-LONGITUDINAL-SURVEYS-ATTRITION.md
 canonical_path: statistics-applied/11-LONGITUDINAL-SURVEYS-ATTRITION.md
-backsource_ids: [proof-backfill:statistics-applied:11-longitudinal-surveys-attrition]
+backsource_ids: [proof-backfill:statistics-applied:11-longitudinal-surveys-attrition, git-history:statistics-applied:11-longitudinal-surveys-attrition]
 concepts: [longitudinal, surveys, attrition]
 root_concepts: [longitudinal, surveys]
 index_roles: [guide, root-concept]

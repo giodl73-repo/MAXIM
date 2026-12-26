@@ -311,3 +311,7 @@ SARS-CoV-2 example (2020):
 ## Related Public Service Entries
 
 - [Public Health Laboratory Networks](PUBLIC-HEALTH-LABORATORY-NETWORKS.md)
+
+## Reading mortality reports
+
+- [The week a death enters a public health report](THE-WEEK-A-DEATH-ENTERS-A-PUBLIC-HEALTH-REPORT.md) · Why might two releases show different totals for the same week of deaths?

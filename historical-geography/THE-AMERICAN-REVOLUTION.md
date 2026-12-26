@@ -21,3 +21,7 @@ The American victory at Saratoga helped persuade France to ally formally with th
 ## See also
 
 - [Historical geography overview](00-OVERVIEW.md)
+
+## Power and participation in United States history
+
+- [A crowded delegation with a single vote](A-CROWDED-DELEGATION-WITH-A-SINGLE-VOTE.md) · Could a majority of delegates borrow money for the United States under the Articles of Confederation?

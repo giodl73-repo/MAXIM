@@ -9,6 +9,13 @@ status: in-review
 source_custody: partial
 current_path: historical-geography/86-ATLANTIC-CANADIAN-COMPANY-TOWNS-MINING-SETTLEMENTS.md
 canonical_path: historical-geography/86-ATLANTIC-CANADIAN-COMPANY-TOWNS-MINING-SETTLEMENTS.md
+backsource_ids: [proof-backfill:historical-geography:86-atlantic-canadian-company-towns-mining-settlements, git-history:historical-geography:86-atlantic-canadian-company-towns-mining-settlements]
+concepts: [atlantic, canadian, company, towns, mining]
+root_concepts: [atlantic, canadian]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
 ---
 # 86 — Atlantic Canadian Company Towns and Mining Settlements
 
@@ -34,3 +41,11 @@ For Buchans, mark the mine, workers’ quarters, and hospital on a dated town pl
 ## Related articles
 
 - [St. Lawrence Seigneuries and Settlement](81-ST-LAWRENCE-SEIGNEURIES-SETTLEMENT.md)
+
+## Institutions and cities of Italy
+
+- [The social buildings around the Olivetti factory in Ivrea](../social-history/THE-SOCIAL-BUILDINGS-AROUND-THE-OLIVETTI-FACTORY-IN-IVREA.md) · How far did Olivetti’s plans for an industrial city extend into life beyond work?
+
+## Communities of the Plains and Mountain West
+
+- [Why miners’ families spent a winter in tents at Ludlow](WHY-MINERS-FAMILIES-SPENT-A-WINTER-IN-TENTS-AT-LUDLOW.md) · How did a Colorado coal strike turn into a struggle over where children could live?

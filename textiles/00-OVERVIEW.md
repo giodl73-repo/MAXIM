@@ -297,3 +297,7 @@ LABOR:
 See also [Andean Tapestry Structures](14-ANDEAN-TAPESTRY-STRUCTURES.md).
 
 See also [Fiber blends and yarn construction](FIBER-BLENDS-AND-YARN-CONSTRUCTION.md).
+
+## From cutting room to finished garment
+
+- [A seam drawing with the stitch left blank](A-SEAM-DRAWING-WITH-THE-STITCH-LEFT-BLANK.md) · Why can a sewing specification need two numbers for one join?

@@ -1,8 +1,10 @@
 # Division plan for a 20% history and geography share
 
+**First checkpoint reached.** The [8,000-guide report](../road-to-8000/COVERAGE-AT-8000.md) records the first 500 additions. The [division ledger at 8,000](../road-to-8000/DIVISIONS.tsv) subtracts actual delivery from each five-wave allocation. History and geography stands at 1,054. The remaining 980 would take it to 2,034 at 10,000.
+
 The working plan allocates 1,200 additions to history and geography and 1,300 to the other nine Dewey classes. The [first wave commissioning brief](WAVE-01.md) turns the first 500 slots into a delivery plan. The [division ledger](DIVISION-BUDGET.tsv) contains the measured baseline, individually assessed depth and proposed additions for all 100 divisions. Whitefish Bay's published holdings support class-level comparisons. The division allocations use MAXIM's own counts and editorial priorities.
 
-| Class | To 8,000 | To 8,500 | To 9,000 | To 9,500 | To 10,000 | Added |
+| Class | Delivered to 8,000 | To 8,500 | To 9,000 | To 9,500 | To 10,000 | Added |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | 000 Information and general works | 20 | 12 | 10 | 9 | 9 | 60 |
 | 100 Philosophy and psychology | 10 | 13 | 13 | 12 | 12 | 60 |
@@ -30,6 +32,19 @@ The working plan allocates 1,200 additions to history and geography and 1,300 to
 | 700 | Give 750 painting 33, 730 sculpture and related arts 30, and 740 drawing and decorative arts 28. Cover prints, photography, music and performance through specific works and practices. Give 790 recreation and performing arts 17 against its baseline of 175. |
 | 800 | Give 890 other literatures 18 and distribute 67 across the other nine divisions. Use 890 for specific gaps among traditions and periods, with a usable text or translation in each reading sequence. |
 
-For Wave 1, reserve 160 of the 220 history slots for North America (50), Europe (50), ancient history (35) and general history (25). Use the other 60 to link those sequences to related regions and methods. Adopt exact section budgets batch by batch. Check the principal subject, compare the candidate with adjacent guides, and distinguish a true shortage from inherited assignments. Reconcile the class and division totals at each checkpoint.
+Wave 1 delivered 160 of the 220 history guides in North America (50), Europe (50), ancient history (35) and general history (25). The other 60 connect those sequences to related regions and methods. Continue to check principal subjects and earlier coverage at each checkpoint.
+
+## Commissioning purposes after Wave 1
+
+The first wave opened 40 sections, ten above the provisional target. To keep 130 five-guide openings across all five waves, the following working schedule moves ten openings from Wave 2 to Wave 1 and returns 50 places to depth in Wave 2. The subject budgets above are unchanged. The first row is actual delivery. Later rows remain proposals.
+
+| Milestone | Openings | Breadth guides | Depth guides | Route guides |
+| --- | ---: | ---: | ---: | ---: |
+| 8,000 | 40 | 200 | 180 | 120 |
+| 8,500 | 20 | 100 | 285 | 115 |
+| 9,000 | 25 | 125 | 255 | 120 |
+| 9,500 | 25 | 125 | 255 | 120 |
+| 10,000 | 20 | 100 | 275 | 125 |
+| **Total** | **130** | **650** | **1,250** | **600** |
 
 Each division figure is a five-wave allocation. A small division allocation can fund an existing section or combine with inherited-guide assessment. A newly opened section needs a coherent five-guide group. If further review makes the unchanged breadth ambition of 130 new sections infeasible under these division caps, record a transfer or change the breadth forecast explicitly. The individually assessed depth target can also be advanced through work in already occupied sections.

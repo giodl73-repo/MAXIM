@@ -114,12 +114,52 @@
           }
         },
         {
+          "to": "maxim.demography.cause-of-death-certification.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "demography",
+            "guide": "demography/11-CAUSE-OF-DEATH-CERTIFICATION.md",
+            "custody": "partial"
+          }
+        },
+        {
           "to": "maxim.demography.migration-stocks-and-flows.mdport",
           "kind": "derived-from",
           "label": "Full guide PROOF Mdport",
           "metadata": {
             "module": "demography",
             "guide": "demography/12-MIGRATION-STOCKS-AND-FLOWS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.demography.civil-registration-mobile-populations.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "demography",
+            "guide": "demography/14-CIVIL-REGISTRATION-MOBILE-POPULATIONS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.demography.forced-migration.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "demography",
+            "guide": "demography/19-FORCED-MIGRATION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.demography.postwar-caribbean-migration-to-britain.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "demography",
+            "guide": "demography/20-POSTWAR-CARIBBEAN-MIGRATION-TO-BRITAIN.md",
             "custody": "partial"
           }
         },
@@ -2368,6 +2408,227 @@
       }
     },
     {
+      "id": "maxim.demography.cause-of-death-certification.view",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".mdcrop/views/maxim-demography-cause-of-death-certification.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.demography.cause-of-death-certification.proof-source",
+          "kind": "derived-from",
+          "label": "View over canonical guide source",
+          "metadata": {
+            "module": "demography",
+            "guide": "demography/11-CAUSE-OF-DEATH-CERTIFICATION.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "mdcrop.view.v1",
+        "record_shape": "view-recipe",
+        "preferred_local": ".mdcrop/views/maxim-demography-cause-of-death-certification.json"
+      },
+      "tags": [
+        "source-corpus",
+        "mdcrop",
+        "view",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "demography",
+        "guide": "demography/11-CAUSE-OF-DEATH-CERTIFICATION.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.demography.cause-of-death-certification.mdport",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".mdport/packs/maxim-demography-cause-of-death-certification.mdport.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.demography.cause-of-death-certification.proof-source",
+          "kind": "derived-from",
+          "label": "Full guide PROOF publication",
+          "metadata": {
+            "module": "demography",
+            "guide": "demography/11-CAUSE-OF-DEATH-CERTIFICATION.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "mdport.v1",
+        "record_shape": "document",
+        "preferred_local": ".mdport/packs/maxim-demography-cause-of-death-certification.mdport.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "mdport",
+        "full-guide",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "demography",
+        "guide": "demography/11-CAUSE-OF-DEATH-CERTIFICATION.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.demography.cause-of-death-certification.proof-source",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/demography/proof-source/11-CAUSE-OF-DEATH-CERTIFICATION.source.md"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.demography.cause-of-death-certification.view",
+          "kind": "derived-from",
+          "label": "Literal PROOF source for guide view",
+          "metadata": {
+            "module": "demography",
+            "guide": "demography/11-CAUSE-OF-DEATH-CERTIFICATION.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "text/markdown",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.source.literal_markdown.v1",
+        "record_shape": "literal-source",
+        "preferred_local": ".proof/backfill/sources/demography/proof-source/11-CAUSE-OF-DEATH-CERTIFICATION.source.md"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "source",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "demography",
+        "guide": "demography/11-CAUSE-OF-DEATH-CERTIFICATION.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.demography.cause-of-death-certification.tables",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/demography/proof-source/11-CAUSE-OF-DEATH-CERTIFICATION.tables.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.demography.cause-of-death-certification.proof-source",
+          "kind": "derived-from",
+          "label": "PROOF markdown table sidecar",
+          "metadata": {
+            "module": "demography",
+            "guide": "demography/11-CAUSE-OF-DEATH-CERTIFICATION.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.backfill.tables.v1",
+        "record_shape": "table-sidecar",
+        "preferred_local": ".proof/backfill/sources/demography/proof-source/11-CAUSE-OF-DEATH-CERTIFICATION.tables.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "tables",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "demography",
+        "guide": "demography/11-CAUSE-OF-DEATH-CERTIFICATION.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.demography.cause-of-death-certification.blocks",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/demography/proof-source/11-CAUSE-OF-DEATH-CERTIFICATION.blocks.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.demography.cause-of-death-certification.proof-source",
+          "kind": "derived-from",
+          "label": "PROOF structured block sidecar",
+          "metadata": {
+            "module": "demography",
+            "guide": "demography/11-CAUSE-OF-DEATH-CERTIFICATION.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.backfill.blocks.v1",
+        "record_shape": "structured-block-sidecar",
+        "preferred_local": ".proof/backfill/sources/demography/proof-source/11-CAUSE-OF-DEATH-CERTIFICATION.blocks.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "blocks",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "demography",
+        "guide": "demography/11-CAUSE-OF-DEATH-CERTIFICATION.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
       "id": "maxim.demography.migration-stocks-and-flows.view",
       "node_kind": "fletch",
       "shafts": [
@@ -2585,6 +2846,669 @@
         "source_repo": "MAXIM",
         "module": "demography",
         "guide": "demography/12-MIGRATION-STOCKS-AND-FLOWS.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.demography.civil-registration-mobile-populations.view",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".mdcrop/views/maxim-demography-civil-registration-mobile-populations.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.demography.civil-registration-mobile-populations.proof-source",
+          "kind": "derived-from",
+          "label": "View over canonical guide source",
+          "metadata": {
+            "module": "demography",
+            "guide": "demography/14-CIVIL-REGISTRATION-MOBILE-POPULATIONS.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "mdcrop.view.v1",
+        "record_shape": "view-recipe",
+        "preferred_local": ".mdcrop/views/maxim-demography-civil-registration-mobile-populations.json"
+      },
+      "tags": [
+        "source-corpus",
+        "mdcrop",
+        "view",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "demography",
+        "guide": "demography/14-CIVIL-REGISTRATION-MOBILE-POPULATIONS.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.demography.civil-registration-mobile-populations.mdport",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".mdport/packs/maxim-demography-civil-registration-mobile-populations.mdport.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.demography.civil-registration-mobile-populations.proof-source",
+          "kind": "derived-from",
+          "label": "Full guide PROOF publication",
+          "metadata": {
+            "module": "demography",
+            "guide": "demography/14-CIVIL-REGISTRATION-MOBILE-POPULATIONS.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "mdport.v1",
+        "record_shape": "document",
+        "preferred_local": ".mdport/packs/maxim-demography-civil-registration-mobile-populations.mdport.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "mdport",
+        "full-guide",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "demography",
+        "guide": "demography/14-CIVIL-REGISTRATION-MOBILE-POPULATIONS.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.demography.civil-registration-mobile-populations.proof-source",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/demography/proof-source/14-CIVIL-REGISTRATION-MOBILE-POPULATIONS.source.md"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.demography.civil-registration-mobile-populations.view",
+          "kind": "derived-from",
+          "label": "Literal PROOF source for guide view",
+          "metadata": {
+            "module": "demography",
+            "guide": "demography/14-CIVIL-REGISTRATION-MOBILE-POPULATIONS.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "text/markdown",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.source.literal_markdown.v1",
+        "record_shape": "literal-source",
+        "preferred_local": ".proof/backfill/sources/demography/proof-source/14-CIVIL-REGISTRATION-MOBILE-POPULATIONS.source.md"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "source",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "demography",
+        "guide": "demography/14-CIVIL-REGISTRATION-MOBILE-POPULATIONS.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.demography.civil-registration-mobile-populations.tables",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/demography/proof-source/14-CIVIL-REGISTRATION-MOBILE-POPULATIONS.tables.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.demography.civil-registration-mobile-populations.proof-source",
+          "kind": "derived-from",
+          "label": "PROOF markdown table sidecar",
+          "metadata": {
+            "module": "demography",
+            "guide": "demography/14-CIVIL-REGISTRATION-MOBILE-POPULATIONS.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.backfill.tables.v1",
+        "record_shape": "table-sidecar",
+        "preferred_local": ".proof/backfill/sources/demography/proof-source/14-CIVIL-REGISTRATION-MOBILE-POPULATIONS.tables.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "tables",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "demography",
+        "guide": "demography/14-CIVIL-REGISTRATION-MOBILE-POPULATIONS.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.demography.civil-registration-mobile-populations.blocks",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/demography/proof-source/14-CIVIL-REGISTRATION-MOBILE-POPULATIONS.blocks.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.demography.civil-registration-mobile-populations.proof-source",
+          "kind": "derived-from",
+          "label": "PROOF structured block sidecar",
+          "metadata": {
+            "module": "demography",
+            "guide": "demography/14-CIVIL-REGISTRATION-MOBILE-POPULATIONS.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.backfill.blocks.v1",
+        "record_shape": "structured-block-sidecar",
+        "preferred_local": ".proof/backfill/sources/demography/proof-source/14-CIVIL-REGISTRATION-MOBILE-POPULATIONS.blocks.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "blocks",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "demography",
+        "guide": "demography/14-CIVIL-REGISTRATION-MOBILE-POPULATIONS.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.demography.forced-migration.view",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".mdcrop/views/maxim-demography-forced-migration.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.demography.forced-migration.proof-source",
+          "kind": "derived-from",
+          "label": "View over canonical guide source",
+          "metadata": {
+            "module": "demography",
+            "guide": "demography/19-FORCED-MIGRATION.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "mdcrop.view.v1",
+        "record_shape": "view-recipe",
+        "preferred_local": ".mdcrop/views/maxim-demography-forced-migration.json"
+      },
+      "tags": [
+        "source-corpus",
+        "mdcrop",
+        "view",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "demography",
+        "guide": "demography/19-FORCED-MIGRATION.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.demography.forced-migration.mdport",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".mdport/packs/maxim-demography-forced-migration.mdport.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.demography.forced-migration.proof-source",
+          "kind": "derived-from",
+          "label": "Full guide PROOF publication",
+          "metadata": {
+            "module": "demography",
+            "guide": "demography/19-FORCED-MIGRATION.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "mdport.v1",
+        "record_shape": "document",
+        "preferred_local": ".mdport/packs/maxim-demography-forced-migration.mdport.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "mdport",
+        "full-guide",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "demography",
+        "guide": "demography/19-FORCED-MIGRATION.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.demography.forced-migration.proof-source",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/demography/proof-source/19-FORCED-MIGRATION.source.md"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.demography.forced-migration.view",
+          "kind": "derived-from",
+          "label": "Literal PROOF source for guide view",
+          "metadata": {
+            "module": "demography",
+            "guide": "demography/19-FORCED-MIGRATION.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "text/markdown",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.source.literal_markdown.v1",
+        "record_shape": "literal-source",
+        "preferred_local": ".proof/backfill/sources/demography/proof-source/19-FORCED-MIGRATION.source.md"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "source",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "demography",
+        "guide": "demography/19-FORCED-MIGRATION.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.demography.forced-migration.tables",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/demography/proof-source/19-FORCED-MIGRATION.tables.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.demography.forced-migration.proof-source",
+          "kind": "derived-from",
+          "label": "PROOF markdown table sidecar",
+          "metadata": {
+            "module": "demography",
+            "guide": "demography/19-FORCED-MIGRATION.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.backfill.tables.v1",
+        "record_shape": "table-sidecar",
+        "preferred_local": ".proof/backfill/sources/demography/proof-source/19-FORCED-MIGRATION.tables.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "tables",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "demography",
+        "guide": "demography/19-FORCED-MIGRATION.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.demography.forced-migration.blocks",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/demography/proof-source/19-FORCED-MIGRATION.blocks.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.demography.forced-migration.proof-source",
+          "kind": "derived-from",
+          "label": "PROOF structured block sidecar",
+          "metadata": {
+            "module": "demography",
+            "guide": "demography/19-FORCED-MIGRATION.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.backfill.blocks.v1",
+        "record_shape": "structured-block-sidecar",
+        "preferred_local": ".proof/backfill/sources/demography/proof-source/19-FORCED-MIGRATION.blocks.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "blocks",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "demography",
+        "guide": "demography/19-FORCED-MIGRATION.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.demography.postwar-caribbean-migration-to-britain.view",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".mdcrop/views/maxim-demography-postwar-caribbean-migration-to-britain.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.demography.postwar-caribbean-migration-to-britain.proof-source",
+          "kind": "derived-from",
+          "label": "View over canonical guide source",
+          "metadata": {
+            "module": "demography",
+            "guide": "demography/20-POSTWAR-CARIBBEAN-MIGRATION-TO-BRITAIN.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "mdcrop.view.v1",
+        "record_shape": "view-recipe",
+        "preferred_local": ".mdcrop/views/maxim-demography-postwar-caribbean-migration-to-britain.json"
+      },
+      "tags": [
+        "source-corpus",
+        "mdcrop",
+        "view",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "demography",
+        "guide": "demography/20-POSTWAR-CARIBBEAN-MIGRATION-TO-BRITAIN.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.demography.postwar-caribbean-migration-to-britain.mdport",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".mdport/packs/maxim-demography-postwar-caribbean-migration-to-britain.mdport.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.demography.postwar-caribbean-migration-to-britain.proof-source",
+          "kind": "derived-from",
+          "label": "Full guide PROOF publication",
+          "metadata": {
+            "module": "demography",
+            "guide": "demography/20-POSTWAR-CARIBBEAN-MIGRATION-TO-BRITAIN.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "mdport.v1",
+        "record_shape": "document",
+        "preferred_local": ".mdport/packs/maxim-demography-postwar-caribbean-migration-to-britain.mdport.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "mdport",
+        "full-guide",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "demography",
+        "guide": "demography/20-POSTWAR-CARIBBEAN-MIGRATION-TO-BRITAIN.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.demography.postwar-caribbean-migration-to-britain.proof-source",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/demography/proof-source/20-POSTWAR-CARIBBEAN-MIGRATION-TO-BRITAIN.source.md"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.demography.postwar-caribbean-migration-to-britain.view",
+          "kind": "derived-from",
+          "label": "Literal PROOF source for guide view",
+          "metadata": {
+            "module": "demography",
+            "guide": "demography/20-POSTWAR-CARIBBEAN-MIGRATION-TO-BRITAIN.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "text/markdown",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.source.literal_markdown.v1",
+        "record_shape": "literal-source",
+        "preferred_local": ".proof/backfill/sources/demography/proof-source/20-POSTWAR-CARIBBEAN-MIGRATION-TO-BRITAIN.source.md"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "source",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "demography",
+        "guide": "demography/20-POSTWAR-CARIBBEAN-MIGRATION-TO-BRITAIN.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.demography.postwar-caribbean-migration-to-britain.tables",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/demography/proof-source/20-POSTWAR-CARIBBEAN-MIGRATION-TO-BRITAIN.tables.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.demography.postwar-caribbean-migration-to-britain.proof-source",
+          "kind": "derived-from",
+          "label": "PROOF markdown table sidecar",
+          "metadata": {
+            "module": "demography",
+            "guide": "demography/20-POSTWAR-CARIBBEAN-MIGRATION-TO-BRITAIN.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.backfill.tables.v1",
+        "record_shape": "table-sidecar",
+        "preferred_local": ".proof/backfill/sources/demography/proof-source/20-POSTWAR-CARIBBEAN-MIGRATION-TO-BRITAIN.tables.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "tables",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "demography",
+        "guide": "demography/20-POSTWAR-CARIBBEAN-MIGRATION-TO-BRITAIN.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.demography.postwar-caribbean-migration-to-britain.blocks",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/demography/proof-source/20-POSTWAR-CARIBBEAN-MIGRATION-TO-BRITAIN.blocks.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.demography.postwar-caribbean-migration-to-britain.proof-source",
+          "kind": "derived-from",
+          "label": "PROOF structured block sidecar",
+          "metadata": {
+            "module": "demography",
+            "guide": "demography/20-POSTWAR-CARIBBEAN-MIGRATION-TO-BRITAIN.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.backfill.blocks.v1",
+        "record_shape": "structured-block-sidecar",
+        "preferred_local": ".proof/backfill/sources/demography/proof-source/20-POSTWAR-CARIBBEAN-MIGRATION-TO-BRITAIN.blocks.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "blocks",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "demography",
+        "guide": "demography/20-POSTWAR-CARIBBEAN-MIGRATION-TO-BRITAIN.md",
         "publication_state": "partial-source-custody"
       }
     },

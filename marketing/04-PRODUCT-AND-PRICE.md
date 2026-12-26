@@ -365,3 +365,7 @@ captured surplus.
 Price is the only revenue-producing P and the highest-leverage profit lever. It
 should be designed alongside the product (value-based), not bolted on at launch.
 Setting price last, from cost, is the most common money-losing habit.
+
+## How a print advertisement works
+
+- [A nickel drink beside a string of pearls](A-NICKEL-DRINK-BESIDE-A-STRING-OF-PEARLS.md) · How can an advertisement make a drink look luxurious and affordable at the same time?

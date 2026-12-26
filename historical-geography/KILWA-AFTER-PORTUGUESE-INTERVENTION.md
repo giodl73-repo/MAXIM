@@ -13,3 +13,7 @@ The remains of the fort sit among the evidence of earlier mosques, houses, and t
 ## See also
 
 - [19 — Swahili Coast Ports](19-SWAHILI-COAST-PORTS.md)
+
+## Moroccan cities and changes of rule
+
+- [The Portuguese walls of El Jadida after 1769](THE-PORTUGUESE-WALLS-OF-EL-JADIDA-AFTER-1769.md) · Why does a Portuguese fort still mark the center of a Moroccan trading town?

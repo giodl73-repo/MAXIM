@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: psychology/07-PSYCHOLOGICAL-MEASUREMENT.md
 canonical_path: psychology/07-PSYCHOLOGICAL-MEASUREMENT.md
-backsource_ids: [proof-backfill:psychology:07-psychological-measurement]
+backsource_ids: [proof-backfill:psychology:07-psychological-measurement, git-history:psychology:07-psychological-measurement]
 concepts: [psychological, measurement]
 root_concepts: [psychological, measurement]
 index_roles: [guide, root-concept]

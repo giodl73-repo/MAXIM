@@ -9,6 +9,13 @@ status: in-review
 source_custody: partial
 current_path: world-languages/87-PALENQUERO-LANGUAGE-MAINTENANCE.md
 canonical_path: world-languages/87-PALENQUERO-LANGUAGE-MAINTENANCE.md
+backsource_ids: [proof-backfill:world-languages:87-palenquero-language-maintenance, git-history:world-languages:87-palenquero-language-maintenance]
+concepts: [palenquero, language, maintenance]
+root_concepts: [palenquero, language]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
 ---
 # 87 — Palenquero and Community Language Maintenance
 
@@ -21,3 +28,7 @@ A speaker can encounter Palenquero at home, in cultural activity, or in an educa
 ## Connect materials to a variety
 
 A teaching text or recording can supply evidence for a form used by particular speakers. Compare its purpose and audience with the descriptions in an atlas or grammar. This keeps work by community members visible as its own source of evidence rather than treating it as an illustration of an outsider’s description. [@r35PalenqueUnesco] [@r35PalenqueroApics]
+
+## Public places and records in South America
+
+- [The age groups of San Basilio de Palenque](../social-history/THE-AGE-GROUPS-OF-SAN-BASILIO-DE-PALENQUE.md) · How did a community founded by people escaping enslavement organize work beyond the family?

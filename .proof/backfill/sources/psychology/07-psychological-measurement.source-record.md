@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: .proof/backfill/sources/psychology/07-psychological-measurement.source-record.md
 canonical_path: .proof/backfill/sources/psychology/07-psychological-measurement.source-record.md
-backsource_ids: []
+backsource_ids: [git-history:psychology:07-psychological-measurement]
 concepts: [psychological, measurement]
 root_concepts: [psychological, measurement]
 index_roles: [source-map]
@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `2` markdown tables, `1` visual/block candidates |
-| Git provenance | pending |
+| Git provenance | `9eb9e8414`, `d214b9929`, `316cb84fe` |
 
 ## Custody note
 

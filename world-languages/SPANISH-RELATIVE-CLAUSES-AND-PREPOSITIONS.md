@@ -14,3 +14,7 @@ In *la persona con quien viajé*, relative *quien* is written without an accent.
 
 - [Spanish language reference](02-SPANISH.md)
 - [Spanish indirect questions](SPANISH-INDIRECT-QUESTIONS.md)
+
+## Time, quantity and comparison in everyday speech
+
+- [A route and a deadline with por and para](A-ROUTE-AND-A-DEADLINE-WITH-POR-AND-PARA.md) · How can Spanish distinguish the road a traveller takes from the place the traveller is heading?

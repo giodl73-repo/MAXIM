@@ -553,3 +553,7 @@ Map projections are a concrete application of topics from differential geometry 
 | Ocean route planning | Gnomonic + Mercator | GC on gnomonic, steer by Mercator |
 | Polar navigation | Polar Stereographic | Conformal, covers poles |
 | Teaching area distortion | Gall-Peters vs Mercator | Direct visual comparison |
+
+## Following the clues on a map
+
+- [A crater that appears twice on a lunar map](A-CRATER-THAT-APPEARS-TWICE-ON-A-LUNAR-MAP.md) · How can a reader tell whether two crater symbols near the edge of a lunar map represent one feature?

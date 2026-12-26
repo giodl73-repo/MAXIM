@@ -508,3 +508,11 @@ Heat transfer    Low         Medium   Short   Dye sublimation; polyester only;
 **Batik is not tie-dye**: Batik uses wax applied precisely with a tjanting (drawing tool) to create crisp-edged patterns. Tie-dye uses binding/tying to create blurred, irregular patterns. Both are resist methods but different techniques, aesthetics, and origins (Indonesia vs American 1960s counterculture derived from shibori).
 
 **Mercerized and pre-shrunk are different processes**: Mercerization (NaOH treatment under tension) adds luster and dye affinity. Sanforizing (rubber blanket compression) removes shrinkage. A fabric can be mercerized but not sanforized, or both. Dress shirt cotton is typically both.
+
+## See also
+
+- [Bògòlanfini mud-dyed cloth](BOGOLANFINI-MUD-DYED-CLOTH.md)
+
+## Color at the textile mill
+
+- [A blue mark on the white test square](A-BLUE-MARK-ON-THE-WHITE-TEST-SQUARE.md) · Why does a denim test report grade a piece of white cloth instead of the jeans?

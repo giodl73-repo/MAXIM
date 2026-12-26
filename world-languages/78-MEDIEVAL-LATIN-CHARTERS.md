@@ -9,6 +9,13 @@ status: in-review
 source_custody: partial
 current_path: world-languages/78-MEDIEVAL-LATIN-CHARTERS.md
 canonical_path: world-languages/78-MEDIEVAL-LATIN-CHARTERS.md
+backsource_ids: [proof-backfill:world-languages:78-medieval-latin-charters, git-history:world-languages:78-medieval-latin-charters]
+concepts: [medieval, latin, charters]
+root_concepts: [medieval, latin]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
 ---
 # 78 — Medieval Latin in Charters
 
@@ -23,3 +30,7 @@ In a land grant, locate the person making the grant, the recipient, the descript
 A charter can survive as an original, a later copy, or a printed transcription. Copying and editorial practice can affect spelling and layout. When using a form as linguistic evidence, say which witness preserves it. If the question is administrative, compare the formula with other records from the same office or period to identify what was conventional and what was particular to the grant. [@r35MedLatinDocs]
 
 For a comparison of two annotated records, see [Medieval Latin Charter Formulas](115-MEDIEVAL-LATIN-CHARTER-FORMULAS.md).
+
+## Records of England and Wales
+
+- [London’s liberties in two versions of Magna Carta](../political-history/LONDONS-LIBERTIES-IN-TWO-VERSIONS-OF-MAGNA-CARTA.md) · Why would two historians send a reader to different clauses of Magna Carta for the privileges of London?

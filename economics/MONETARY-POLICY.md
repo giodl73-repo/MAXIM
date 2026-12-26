@@ -12,3 +12,7 @@ Fiscal policy changes taxation and public spending. Monetary policy works throug
 
 - [Fiscal policy](FISCAL-POLICY.md)
 - [Automatic stabilizers](36-AUTOMATIC-STABILIZERS.md)
+
+## The denominations of money
+
+- [Making change when gold ran short in 1797](MAKING-CHANGE-WHEN-GOLD-RAN-SHORT-IN-1797.md) · What could five one-pound notes do that a single five-pound note could not?

@@ -496,3 +496,5 @@ Social tango is fully improvised. Learning the ocho, the gancho, the boleo as is
 
 **The haka is not only aggressive.**
 The ceremonial haka (powhiri) is a welcoming ceremony. The All Blacks association has made the aggressive/war framing dominant in international consciousness, which misrepresents the form's full range.
+
+See [Tango Social Dance and the Milonga](10-TANGO-SOCIAL-DANCE-MILONGA.md) for how a dance gathering organizes participation through music.

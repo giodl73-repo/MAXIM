@@ -302,3 +302,11 @@ LABOR:
 **Thread count marketing**: Thread count matters up to ~400 in woven sheets. Beyond that, manufacturers count multi-ply threads as multiple threads — 800-thread-count claims are mostly marketing.
 
 **Denier and tex are inverse to Ne**: In denier/tex, higher = thicker. In Ne (English cotton count), higher = finer. This trips up everyone who crosses between systems.
+
+See also [Andean Tapestry Structures](14-ANDEAN-TAPESTRY-STRUCTURES.md).
+
+See also [Fiber blends and yarn construction](FIBER-BLENDS-AND-YARN-CONSTRUCTION.md).
+
+## From cutting room to finished garment
+
+- [A seam drawing with the stitch left blank](A-SEAM-DRAWING-WITH-THE-STITCH-LEFT-BLANK.md) · Why can a sewing specification need two numbers for one join?

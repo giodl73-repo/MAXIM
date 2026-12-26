@@ -12,3 +12,7 @@ Rattray gives a reason to ask anyway. Two speakers familiar with the same saying
 
 - [35 — Akan Proverb Collections and Literary Form](../literature/35-AKAN-PROVERB-COLLECTIONS.md)
 - [Which Devil’s Bridge did the Devil build?](WHICH-DEVILS-BRIDGE-DID-THE-DEVIL-BUILD.md) · Why does one telling of the legend at Pontarfynach need a cow when another can do without it?
+
+## Finding a quotation across languages
+
+- [The wrong ending for a drop of water](../library-information-science/THE-WRONG-ENDING-FOR-A-DROP-OF-WATER.md) · Where should a quotation search stop before a neighboring entry changes the attribution?

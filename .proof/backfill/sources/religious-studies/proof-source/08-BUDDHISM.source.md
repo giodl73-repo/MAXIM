@@ -108,3 +108,7 @@ See also [The Deer Park sermon in Buddhist collections](DEER-PARK-SERMON-IN-BUDD
 See also [The Diamond Sutra in early print](THE-DIAMOND-SUTRA-IN-EARLY-PRINT.md).
 
 See also [The spread of Buddhism to East Asia](THE-SPREAD-OF-BUDDHISM-TO-EAST-ASIA.md).
+
+## Towns and rulers of ancient South Asia
+
+- [Two periods of Buddhist patronage at Ajanta](../archaeology/TWO-PERIODS-OF-BUDDHIST-PATRONAGE-AT-AJANTA.md) · Can the numbers on the Ajanta caves be read as dates in the history of the community?

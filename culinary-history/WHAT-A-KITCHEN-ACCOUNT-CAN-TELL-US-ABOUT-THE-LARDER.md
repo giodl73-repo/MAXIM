@@ -14,3 +14,7 @@ To show that a household drew on winter stores, look for a stock count or a reco
 
 - [Culinary History — Overview](00-OVERVIEW.md)
 - [The shared gallery of a courtyard tenement](../architecture-history/THE-SHARED-GALLERY-OF-A-COURTYARD-TENEMENT.md) · How could a single walkway serve as both the way home and a place to meet neighbors?
+
+## A place at the table
+
+- [A Korean dinner table that carried the meal](A-KOREAN-DINNER-TABLE-THAT-CARRIED-THE-MEAL.md) · What work did a small soban do between the kitchen and a room in a Joseon house?

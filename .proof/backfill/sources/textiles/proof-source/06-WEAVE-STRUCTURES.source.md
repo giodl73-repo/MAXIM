@@ -391,3 +391,11 @@ TERRY CLOTH:
 **Jacquard's punch card is a physical binary automaton**: hole/no-hole encodes raise/lower for each warp thread. Reading 1,200 wires per pass across 1,200 threads per row is essentially a read head scanning a 1,200-bit binary tape — Babbage recognized this immediately and borrowed the concept directly for the Analytical Engine's program storage. The loom is a finite-state machine whose state transitions are encoded in the card deck; the fabric output is the computation trace.
 
 **"Thread count" is gamed above 400**: Good single-ply fine cotton sheets at 300–400 TC are superior to 800TC sheets made from 2-ply yarn counted as 2 threads each. Higher thread count ≠ better beyond the point of diminishing returns in single-ply construction.
+
+## Further reading in MAXIM
+
+- [West African Strip-Weaving and Pattern Assembly](../art-history/23-WEST-AFRICAN-STRIP-WEAVING.md)
+
+## See also
+
+- [Supplementary weft in Lampung ship cloths](SUPPLEMENTARY-WEFT-IN-LAMPUNG-SHIP-CLOTHS.md)

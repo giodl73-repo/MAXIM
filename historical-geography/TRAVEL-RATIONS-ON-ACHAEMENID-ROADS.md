@@ -11,3 +11,7 @@ Richard Hallock distinguishes ordinary travel rations from evidence for fast mes
 ## See also
 
 - [Achaemenid Imperial Routes and Provincial Centers](105-ACHAEMENID-ROUTES-CENTERS.md)
+
+## Records of ancient Mesopotamia and Iran
+
+- [The women who supervised work around Persepolis](../social-history/THE-WOMEN-WHO-SUPERVISED-WORK-AROUND-PERSEPOLIS.md) · How can a ration tablet distinguish a supervisor from other workers?

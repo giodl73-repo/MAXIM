@@ -15,3 +15,7 @@ After the Animal Welfare (Livestock Exports) Bill was introduced at Westminster 
 - [Constitutional conventions](22-CONSTITUTIONAL-CONVENTIONS.md)
 
 See also [Devolution under the Scotland Act of 1998](DEVOLUTION-UNDER-THE-SCOTLAND-ACT-OF-1998.md).
+
+## Records of Scotland and Ireland
+
+- [The Scottish appeal to the pope at Arbroath](../political-history/THE-SCOTTISH-APPEAL-TO-THE-POPE-AT-ARBROATH.md) · Whose authority did the Declaration of Arbroath invoke in 1320?

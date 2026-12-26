@@ -18,3 +18,7 @@ In *Knauer v Ministry of Justice* (2016), the UK Supreme Court departed from ear
 ## Related civil procedure topics
 
 - [Ratio decidendi and obiter dicta](RATIO-DECIDENDI-AND-OBITER-DICTA.md)
+
+## Reading judicial decisions
+
+- [Whose words open Brown v. Davenport?](WHOSE-WORDS-OPEN-BROWN-V-DAVENPORT.md) · How can the first four pages of a Supreme Court decision help a reader attribute the words that follow?

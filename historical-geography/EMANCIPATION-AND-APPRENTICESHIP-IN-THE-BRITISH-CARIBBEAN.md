@@ -19,3 +19,7 @@ Opposition to apprenticeship drew on testimony like Williams's, pressure from ab
 ## Comparisons across ocean routes
 
 - [Dating emancipation in the British Caribbean and Brazil](DATING-EMANCIPATION-IN-THE-BRITISH-CARIBBEAN-AND-BRAZIL.md)
+
+## Records of the Guianas
+
+- [The plantation bought by the founders of Victoria village](../social-history/THE-PLANTATION-BOUGHT-BY-THE-FOUNDERS-OF-VICTORIA-VILLAGE.md) · Who bought Northbrook in British Guiana in 1839, and where had the purchasers lived?

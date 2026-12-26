@@ -392,3 +392,7 @@ MEMORY IN THE BODY:
 ## Related language reference articles
 
 - [Si Gale-Gale in Toba Batak storytelling](../literature/SI-GALE-GALE-IN-TOBA-BATAK-STORYTELLING.md)
+
+## Tall tales in print
+
+- [The holes missing from Paul Bunyan’s order](THE-HOLES-MISSING-FROM-PAUL-BUNYANS-ORDER.md) · What makes a shipment of cheese belong beside the creation of Lake Superior?

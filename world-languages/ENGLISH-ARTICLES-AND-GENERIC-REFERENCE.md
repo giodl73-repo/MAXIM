@@ -14,3 +14,7 @@ In *Coffee contains caffeine*, bare *coffee* names the substance generally. In *
 
 - [World Languages overview](00-OVERVIEW.md)
 - [English relative clauses](ENGLISH-RELATIVE-CLAUSES.md)
+
+## Small changes in meaning and form
+
+- [What a few seats can promise](WHAT-A-FEW-SEATS-CAN-PROMISE.md) · How does adding a before few change the message about tickets still available?

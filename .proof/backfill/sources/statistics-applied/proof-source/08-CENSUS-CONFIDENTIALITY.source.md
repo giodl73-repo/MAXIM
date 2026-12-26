@@ -18,7 +18,7 @@ status: in-review
 source_custody: partial
 current_path: statistics-applied/08-CENSUS-CONFIDENTIALITY.md
 canonical_path: statistics-applied/08-CENSUS-CONFIDENTIALITY.md
-backsource_ids: [proof-backfill:statistics-applied:08-census-confidentiality]
+backsource_ids: [proof-backfill:statistics-applied:08-census-confidentiality, git-history:statistics-applied:08-census-confidentiality]
 concepts: [census, confidentiality]
 root_concepts: [census, confidentiality]
 index_roles: [guide, root-concept]
@@ -60,3 +60,7 @@ See also [census fieldwork](07-CENSUS-FIELDWORK.md).
 - Read the legend and disclosure notes before using small counts.
 - Confirm that both sides of a comparison use the same geographic and product specifications.
 - State any aggregation or other change you made to interpret the data.
+
+## Related articles
+
+- [Reading perturbed small-area census counts](READING-PERTURBED-SMALL-AREA-CENSUS-COUNTS.md)

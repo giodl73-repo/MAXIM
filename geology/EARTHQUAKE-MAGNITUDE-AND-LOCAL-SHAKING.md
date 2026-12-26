@@ -13,3 +13,7 @@ A ShakeMap combines measurements and other observations with modeled estimates. 
 ## See also
 
 - [Earthquakes and volcanoes](06-EARTHQUAKES-VOLCANOES.md)
+
+## Places and people in Iberian history
+
+- [The old waterfront in Lisbon’s rebuilt square](../historical-geography/THE-OLD-WATERFRONT-IN-LISBONS-REBUILT-SQUARE.md) · What did the planners of Lisbon preserve in the Praça do Comércio after 1755?

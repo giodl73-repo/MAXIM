@@ -359,3 +359,11 @@ be revived. He was recovering the internal logic of collective action.
 It is a rigorous methodology: systematic collection, transcription, interpretation of
 oral sources with attention to their specific properties (subjectivity, memory, meaning).
 The unreliability of memory is a methodological problem to be addressed, not ignored.
+
+## Local power in the American Northeast
+
+- [Who wrote the history of Philadelphia’s fever year?](../historical-geography/WHO-WROTE-THE-HISTORY-OF-PHILADELPHIAS-FEVER-YEAR.md) · Why does the edition of Mathew Carey’s account matter when tracing Black relief work in 1793?
+
+## How historians explain a change
+
+- [Why a county verdict belongs in a larger history](../historiography/WHY-A-COUNTY-VERDICT-BELONGS-IN-A-LARGER-HISTORY.md) · How can a verdict affecting two people be historically significant even if its wider effects are uncertain?

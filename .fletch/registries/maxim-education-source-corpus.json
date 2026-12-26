@@ -114,12 +114,52 @@
           }
         },
         {
+          "to": "maxim.education.adult-literacy-community-provision.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "education",
+            "guide": "education/14-ADULT-LITERACY-COMMUNITY-PROVISION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.education.school-attendance-registers-evidence.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "education",
+            "guide": "education/22-SCHOOL-ATTENDANCE-REGISTERS-EVIDENCE.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.education.adult-literacy-placement.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "education",
+            "guide": "education/26-ADULT-LITERACY-PLACEMENT.md",
+            "custody": "partial"
+          }
+        },
+        {
           "to": "maxim.education.compulsory-schooling.mdport",
           "kind": "derived-from",
           "label": "Full guide PROOF Mdport",
           "metadata": {
             "module": "education",
             "guide": "education/33-COMPULSORY-SCHOOLING.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.education.school-funding-sources.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "education",
+            "guide": "education/37-SCHOOL-FUNDING-SOURCES.md",
             "custody": "partial"
           }
         }
@@ -2358,6 +2398,669 @@
       }
     },
     {
+      "id": "maxim.education.adult-literacy-community-provision.view",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".mdcrop/views/maxim-education-adult-literacy-community-provision.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.education.adult-literacy-community-provision.proof-source",
+          "kind": "derived-from",
+          "label": "View over canonical guide source",
+          "metadata": {
+            "module": "education",
+            "guide": "education/14-ADULT-LITERACY-COMMUNITY-PROVISION.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "mdcrop.view.v1",
+        "record_shape": "view-recipe",
+        "preferred_local": ".mdcrop/views/maxim-education-adult-literacy-community-provision.json"
+      },
+      "tags": [
+        "source-corpus",
+        "mdcrop",
+        "view",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "education",
+        "guide": "education/14-ADULT-LITERACY-COMMUNITY-PROVISION.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.education.adult-literacy-community-provision.mdport",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".mdport/packs/maxim-education-adult-literacy-community-provision.mdport.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.education.adult-literacy-community-provision.proof-source",
+          "kind": "derived-from",
+          "label": "Full guide PROOF publication",
+          "metadata": {
+            "module": "education",
+            "guide": "education/14-ADULT-LITERACY-COMMUNITY-PROVISION.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "mdport.v1",
+        "record_shape": "document",
+        "preferred_local": ".mdport/packs/maxim-education-adult-literacy-community-provision.mdport.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "mdport",
+        "full-guide",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "education",
+        "guide": "education/14-ADULT-LITERACY-COMMUNITY-PROVISION.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.education.adult-literacy-community-provision.proof-source",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/education/proof-source/14-ADULT-LITERACY-COMMUNITY-PROVISION.source.md"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.education.adult-literacy-community-provision.view",
+          "kind": "derived-from",
+          "label": "Literal PROOF source for guide view",
+          "metadata": {
+            "module": "education",
+            "guide": "education/14-ADULT-LITERACY-COMMUNITY-PROVISION.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "text/markdown",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.source.literal_markdown.v1",
+        "record_shape": "literal-source",
+        "preferred_local": ".proof/backfill/sources/education/proof-source/14-ADULT-LITERACY-COMMUNITY-PROVISION.source.md"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "source",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "education",
+        "guide": "education/14-ADULT-LITERACY-COMMUNITY-PROVISION.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.education.adult-literacy-community-provision.tables",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/education/proof-source/14-ADULT-LITERACY-COMMUNITY-PROVISION.tables.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.education.adult-literacy-community-provision.proof-source",
+          "kind": "derived-from",
+          "label": "PROOF markdown table sidecar",
+          "metadata": {
+            "module": "education",
+            "guide": "education/14-ADULT-LITERACY-COMMUNITY-PROVISION.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.backfill.tables.v1",
+        "record_shape": "table-sidecar",
+        "preferred_local": ".proof/backfill/sources/education/proof-source/14-ADULT-LITERACY-COMMUNITY-PROVISION.tables.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "tables",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "education",
+        "guide": "education/14-ADULT-LITERACY-COMMUNITY-PROVISION.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.education.adult-literacy-community-provision.blocks",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/education/proof-source/14-ADULT-LITERACY-COMMUNITY-PROVISION.blocks.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.education.adult-literacy-community-provision.proof-source",
+          "kind": "derived-from",
+          "label": "PROOF structured block sidecar",
+          "metadata": {
+            "module": "education",
+            "guide": "education/14-ADULT-LITERACY-COMMUNITY-PROVISION.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.backfill.blocks.v1",
+        "record_shape": "structured-block-sidecar",
+        "preferred_local": ".proof/backfill/sources/education/proof-source/14-ADULT-LITERACY-COMMUNITY-PROVISION.blocks.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "blocks",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "education",
+        "guide": "education/14-ADULT-LITERACY-COMMUNITY-PROVISION.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.education.school-attendance-registers-evidence.view",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".mdcrop/views/maxim-education-school-attendance-registers-evidence.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.education.school-attendance-registers-evidence.proof-source",
+          "kind": "derived-from",
+          "label": "View over canonical guide source",
+          "metadata": {
+            "module": "education",
+            "guide": "education/22-SCHOOL-ATTENDANCE-REGISTERS-EVIDENCE.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "mdcrop.view.v1",
+        "record_shape": "view-recipe",
+        "preferred_local": ".mdcrop/views/maxim-education-school-attendance-registers-evidence.json"
+      },
+      "tags": [
+        "source-corpus",
+        "mdcrop",
+        "view",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "education",
+        "guide": "education/22-SCHOOL-ATTENDANCE-REGISTERS-EVIDENCE.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.education.school-attendance-registers-evidence.mdport",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".mdport/packs/maxim-education-school-attendance-registers-evidence.mdport.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.education.school-attendance-registers-evidence.proof-source",
+          "kind": "derived-from",
+          "label": "Full guide PROOF publication",
+          "metadata": {
+            "module": "education",
+            "guide": "education/22-SCHOOL-ATTENDANCE-REGISTERS-EVIDENCE.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "mdport.v1",
+        "record_shape": "document",
+        "preferred_local": ".mdport/packs/maxim-education-school-attendance-registers-evidence.mdport.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "mdport",
+        "full-guide",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "education",
+        "guide": "education/22-SCHOOL-ATTENDANCE-REGISTERS-EVIDENCE.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.education.school-attendance-registers-evidence.proof-source",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/education/proof-source/22-SCHOOL-ATTENDANCE-REGISTERS-EVIDENCE.source.md"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.education.school-attendance-registers-evidence.view",
+          "kind": "derived-from",
+          "label": "Literal PROOF source for guide view",
+          "metadata": {
+            "module": "education",
+            "guide": "education/22-SCHOOL-ATTENDANCE-REGISTERS-EVIDENCE.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "text/markdown",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.source.literal_markdown.v1",
+        "record_shape": "literal-source",
+        "preferred_local": ".proof/backfill/sources/education/proof-source/22-SCHOOL-ATTENDANCE-REGISTERS-EVIDENCE.source.md"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "source",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "education",
+        "guide": "education/22-SCHOOL-ATTENDANCE-REGISTERS-EVIDENCE.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.education.school-attendance-registers-evidence.tables",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/education/proof-source/22-SCHOOL-ATTENDANCE-REGISTERS-EVIDENCE.tables.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.education.school-attendance-registers-evidence.proof-source",
+          "kind": "derived-from",
+          "label": "PROOF markdown table sidecar",
+          "metadata": {
+            "module": "education",
+            "guide": "education/22-SCHOOL-ATTENDANCE-REGISTERS-EVIDENCE.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.backfill.tables.v1",
+        "record_shape": "table-sidecar",
+        "preferred_local": ".proof/backfill/sources/education/proof-source/22-SCHOOL-ATTENDANCE-REGISTERS-EVIDENCE.tables.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "tables",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "education",
+        "guide": "education/22-SCHOOL-ATTENDANCE-REGISTERS-EVIDENCE.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.education.school-attendance-registers-evidence.blocks",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/education/proof-source/22-SCHOOL-ATTENDANCE-REGISTERS-EVIDENCE.blocks.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.education.school-attendance-registers-evidence.proof-source",
+          "kind": "derived-from",
+          "label": "PROOF structured block sidecar",
+          "metadata": {
+            "module": "education",
+            "guide": "education/22-SCHOOL-ATTENDANCE-REGISTERS-EVIDENCE.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.backfill.blocks.v1",
+        "record_shape": "structured-block-sidecar",
+        "preferred_local": ".proof/backfill/sources/education/proof-source/22-SCHOOL-ATTENDANCE-REGISTERS-EVIDENCE.blocks.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "blocks",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "education",
+        "guide": "education/22-SCHOOL-ATTENDANCE-REGISTERS-EVIDENCE.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.education.adult-literacy-placement.view",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".mdcrop/views/maxim-education-adult-literacy-placement.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.education.adult-literacy-placement.proof-source",
+          "kind": "derived-from",
+          "label": "View over canonical guide source",
+          "metadata": {
+            "module": "education",
+            "guide": "education/26-ADULT-LITERACY-PLACEMENT.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "mdcrop.view.v1",
+        "record_shape": "view-recipe",
+        "preferred_local": ".mdcrop/views/maxim-education-adult-literacy-placement.json"
+      },
+      "tags": [
+        "source-corpus",
+        "mdcrop",
+        "view",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "education",
+        "guide": "education/26-ADULT-LITERACY-PLACEMENT.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.education.adult-literacy-placement.mdport",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".mdport/packs/maxim-education-adult-literacy-placement.mdport.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.education.adult-literacy-placement.proof-source",
+          "kind": "derived-from",
+          "label": "Full guide PROOF publication",
+          "metadata": {
+            "module": "education",
+            "guide": "education/26-ADULT-LITERACY-PLACEMENT.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "mdport.v1",
+        "record_shape": "document",
+        "preferred_local": ".mdport/packs/maxim-education-adult-literacy-placement.mdport.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "mdport",
+        "full-guide",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "education",
+        "guide": "education/26-ADULT-LITERACY-PLACEMENT.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.education.adult-literacy-placement.proof-source",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/education/proof-source/26-ADULT-LITERACY-PLACEMENT.source.md"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.education.adult-literacy-placement.view",
+          "kind": "derived-from",
+          "label": "Literal PROOF source for guide view",
+          "metadata": {
+            "module": "education",
+            "guide": "education/26-ADULT-LITERACY-PLACEMENT.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "text/markdown",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.source.literal_markdown.v1",
+        "record_shape": "literal-source",
+        "preferred_local": ".proof/backfill/sources/education/proof-source/26-ADULT-LITERACY-PLACEMENT.source.md"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "source",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "education",
+        "guide": "education/26-ADULT-LITERACY-PLACEMENT.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.education.adult-literacy-placement.tables",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/education/proof-source/26-ADULT-LITERACY-PLACEMENT.tables.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.education.adult-literacy-placement.proof-source",
+          "kind": "derived-from",
+          "label": "PROOF markdown table sidecar",
+          "metadata": {
+            "module": "education",
+            "guide": "education/26-ADULT-LITERACY-PLACEMENT.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.backfill.tables.v1",
+        "record_shape": "table-sidecar",
+        "preferred_local": ".proof/backfill/sources/education/proof-source/26-ADULT-LITERACY-PLACEMENT.tables.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "tables",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "education",
+        "guide": "education/26-ADULT-LITERACY-PLACEMENT.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.education.adult-literacy-placement.blocks",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/education/proof-source/26-ADULT-LITERACY-PLACEMENT.blocks.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.education.adult-literacy-placement.proof-source",
+          "kind": "derived-from",
+          "label": "PROOF structured block sidecar",
+          "metadata": {
+            "module": "education",
+            "guide": "education/26-ADULT-LITERACY-PLACEMENT.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.backfill.blocks.v1",
+        "record_shape": "structured-block-sidecar",
+        "preferred_local": ".proof/backfill/sources/education/proof-source/26-ADULT-LITERACY-PLACEMENT.blocks.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "blocks",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "education",
+        "guide": "education/26-ADULT-LITERACY-PLACEMENT.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
       "id": "maxim.education.compulsory-schooling.view",
       "node_kind": "fletch",
       "shafts": [
@@ -2575,6 +3278,227 @@
         "source_repo": "MAXIM",
         "module": "education",
         "guide": "education/33-COMPULSORY-SCHOOLING.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.education.school-funding-sources.view",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".mdcrop/views/maxim-education-school-funding-sources.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.education.school-funding-sources.proof-source",
+          "kind": "derived-from",
+          "label": "View over canonical guide source",
+          "metadata": {
+            "module": "education",
+            "guide": "education/37-SCHOOL-FUNDING-SOURCES.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "mdcrop.view.v1",
+        "record_shape": "view-recipe",
+        "preferred_local": ".mdcrop/views/maxim-education-school-funding-sources.json"
+      },
+      "tags": [
+        "source-corpus",
+        "mdcrop",
+        "view",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "education",
+        "guide": "education/37-SCHOOL-FUNDING-SOURCES.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.education.school-funding-sources.mdport",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".mdport/packs/maxim-education-school-funding-sources.mdport.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.education.school-funding-sources.proof-source",
+          "kind": "derived-from",
+          "label": "Full guide PROOF publication",
+          "metadata": {
+            "module": "education",
+            "guide": "education/37-SCHOOL-FUNDING-SOURCES.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "mdport.v1",
+        "record_shape": "document",
+        "preferred_local": ".mdport/packs/maxim-education-school-funding-sources.mdport.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "mdport",
+        "full-guide",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "education",
+        "guide": "education/37-SCHOOL-FUNDING-SOURCES.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.education.school-funding-sources.proof-source",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/education/proof-source/37-SCHOOL-FUNDING-SOURCES.source.md"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.education.school-funding-sources.view",
+          "kind": "derived-from",
+          "label": "Literal PROOF source for guide view",
+          "metadata": {
+            "module": "education",
+            "guide": "education/37-SCHOOL-FUNDING-SOURCES.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "text/markdown",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.source.literal_markdown.v1",
+        "record_shape": "literal-source",
+        "preferred_local": ".proof/backfill/sources/education/proof-source/37-SCHOOL-FUNDING-SOURCES.source.md"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "source",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "education",
+        "guide": "education/37-SCHOOL-FUNDING-SOURCES.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.education.school-funding-sources.tables",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/education/proof-source/37-SCHOOL-FUNDING-SOURCES.tables.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.education.school-funding-sources.proof-source",
+          "kind": "derived-from",
+          "label": "PROOF markdown table sidecar",
+          "metadata": {
+            "module": "education",
+            "guide": "education/37-SCHOOL-FUNDING-SOURCES.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.backfill.tables.v1",
+        "record_shape": "table-sidecar",
+        "preferred_local": ".proof/backfill/sources/education/proof-source/37-SCHOOL-FUNDING-SOURCES.tables.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "tables",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "education",
+        "guide": "education/37-SCHOOL-FUNDING-SOURCES.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.education.school-funding-sources.blocks",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/education/proof-source/37-SCHOOL-FUNDING-SOURCES.blocks.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.education.school-funding-sources.proof-source",
+          "kind": "derived-from",
+          "label": "PROOF structured block sidecar",
+          "metadata": {
+            "module": "education",
+            "guide": "education/37-SCHOOL-FUNDING-SOURCES.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.backfill.blocks.v1",
+        "record_shape": "structured-block-sidecar",
+        "preferred_local": ".proof/backfill/sources/education/proof-source/37-SCHOOL-FUNDING-SOURCES.blocks.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "blocks",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "education",
+        "guide": "education/37-SCHOOL-FUNDING-SOURCES.md",
         "publication_state": "partial-source-custody"
       }
     }

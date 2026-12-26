@@ -338,3 +338,7 @@ AGRICULTURAL SIGNIFICANCE:
 ## Related plant diversity
 
 - [Daisy flower heads and their pollinators](DAISY-FLOWER-HEADS-AND-THEIR-POLLINATORS.md)
+
+## Reading the flowers and fruits of trees
+
+- [Four white bracts around a dogwood’s many flowers](FOUR-WHITE-BRACTS-AROUND-A-DOGWOODS-MANY-FLOWERS.md) · How many flowers might a photograph of one white dogwood bloom actually show?

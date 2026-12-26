@@ -440,3 +440,5 @@ Romantic ballet (1820-1870): long skirts, supernatural themes, ethereal women. C
 
 **Male ballet dancers are athletes, not weak.**
 Elite male ballet dancers perform tour en l'air (triple rotation before landing), manage 80 kg partners through overhead lifts in arabesque, and sustain 2-hour performances. Training begins at age 8-10 and continues 6 days/week.
+
+See also [The repetiteur in ballet](THE-REPETITEUR-IN-BALLET.md).

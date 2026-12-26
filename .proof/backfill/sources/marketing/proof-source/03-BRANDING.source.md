@@ -323,3 +323,7 @@ It is a balance-sheet-relevant intangible. Income-based valuation (royalty
 relief, price premium) is used in real M&A and licensing deals. The premium a
 strong brand sustains is measurable cash flow, and its present value is the
 brand's value.
+
+## How a print advertisement works
+
+- [A sewing machine repeated around the world](A-SEWING-MACHINE-REPEATED-AROUND-THE-WORLD.md) · How does a sheet of small scenes make a single brand seem familiar almost everywhere?

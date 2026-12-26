@@ -13,3 +13,7 @@ The declaration concludes that the Reformation-era condemnations considered in t
 ## See also
 
 - [Reconciliation in Christian Theology](148-RECONCILIATION-IN-CHRISTIAN-THEOLOGY.md)
+
+## Grace and good works
+
+- [Why a shared declaration keeps two accounts of reward](WHY-A-SHARED-DECLARATION-KEEPS-TWO-ACCOUNTS-OF-REWARD.md) · What can the word reward mean if justification is a gift?

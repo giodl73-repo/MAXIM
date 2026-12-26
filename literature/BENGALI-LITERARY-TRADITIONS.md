@@ -18,3 +18,7 @@ Bengali prose had manuscript uses before modern print expanded its readership. L
 ## Related language reference articles
 
 - [The boat image in the Charyapada](THE-BOAT-IMAGE-IN-THE-CHARYAPADA.md)
+
+## What the audience has to supply
+
+- [The handprint at Mini’s wedding](THE-HANDPRINT-AT-MINIS-WEDDING.md) · Why does Tagore let a father unfold a piece of paper before he sees the bride?

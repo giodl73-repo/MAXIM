@@ -1,3 +1,22 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:historical-geography:ghanaian-independence
+kind: guide
+module: historical-geography
+section: historical-geography
+title: Ghanaian Independence
+status: source-custody
+source_custody: partial
+current_path: historical-geography/243-GHANAIAN-INDEPENDENCE.md
+canonical_path: historical-geography/243-GHANAIAN-INDEPENDENCE.md
+backsource_ids: [proof-backfill:historical-geography:243-ghanaian-independence, git-history:historical-geography:243-ghanaian-independence]
+concepts: [ghanaian, independence]
+root_concepts: [ghanaian, independence]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
+---
 # Ghanaian Independence
 
 Ghana became independent on 6 March 1957. The transfer followed elections and a period in which Kwame Nkrumah and the Convention People's Party already exercised growing responsibility within the government of the Gold Coast. Independence gave Ghana its own constitutional government. The later adoption of a republican constitution was a distinct change. [@r55GhanaNkrumah] [@r55GhanaJudiciary]
@@ -14,3 +33,7 @@ The 1957 constitution made the cabinet responsible for the direction of governme
 
 - [Decolonization in Africa](242-DECOLONIZATION-IN-AFRICA.md)
 - [Ghanaian Literature and Independence](../literature/GHANAIAN-LITERATURE-AND-INDEPENDENCE.md)
+
+## Local records of African history
+
+- [The cotton trade during the Gold Coast cocoa boycott](../economic-history/THE-COTTON-TRADE-DURING-THE-GOLD-COAST-COCOA-BOYCOTT.md) · Why did a dispute over cocoa sales worry British exporters of cotton cloth in 1938?

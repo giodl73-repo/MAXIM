@@ -420,3 +420,7 @@ Key distinction from Ong's "secondary orality":
 ## Stories in circulation
 
 - [Two locations for a vanishing hitchhiker](TWO-LOCATIONS-FOR-A-VANISHING-HITCHHIKER.md) · Which place belongs on a map of a ghost story, the road in the telling or the place where it was told?
+
+## Photographic evidence of fairies
+
+- [The hatpins behind the Cottingley fairies](../history-of-science/THE-HATPINS-BEHIND-THE-COTTINGLEY-FAIRIES.md) · What could an inspection of the original negative miss about the figures by the beck?

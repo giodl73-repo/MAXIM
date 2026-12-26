@@ -63,3 +63,7 @@ See also [African kingdoms and trade](13-AFRICA-KINGDOMS.md).
 ## Movement through the Horn of Africa
 
 - [The railway from Djibouti to Addis Ababa](THE-RAILWAY-FROM-DJIBOUTI-TO-ADDIS-ABABA.md) · How did the fifteen years between railway arrivals at Dire Dawa and Addis Ababa shape a new town?
+
+## Local records of African history
+
+- [The river Jordan in the Ethiopian highlands](THE-RIVER-JORDAN-IN-THE-ETHIOPIAN-HIGHLANDS.md) · How did the builders of Lalibela bring the geography of pilgrimage into Ethiopia?

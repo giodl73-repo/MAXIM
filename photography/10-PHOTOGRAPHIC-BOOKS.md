@@ -68,3 +68,7 @@ See also [Street Photography and the Public Realm](11-STREET-PHOTOGRAPHY-PUBLIC-
 ## Landscape, still life and photographic essays
 
 - [One city block in Dave Anderson’s New Orleans photo essay](ONE-CITY-BLOCK-IN-DAVE-ANDERSONS-NEW-ORLEANS-PHOTO-ESSAY.md)
+
+## Reading a photographic print
+
+- [A seaweed silhouette with a handwritten name](A-SEAWEED-SILHOUETTE-WITH-A-HANDWRITTEN-NAME.md) · How does a page from Anna Atkins’s photographic book hold a specimen and a name together?

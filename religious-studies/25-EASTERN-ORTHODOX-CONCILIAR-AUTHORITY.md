@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: religious-studies/25-EASTERN-ORTHODOX-CONCILIAR-AUTHORITY.md
 canonical_path: religious-studies/25-EASTERN-ORTHODOX-CONCILIAR-AUTHORITY.md
-backsource_ids: [proof-backfill:religious-studies:25-eastern-orthodox-conciliar-authority]
+backsource_ids: [proof-backfill:religious-studies:25-eastern-orthodox-conciliar-authority, git-history:religious-studies:25-eastern-orthodox-conciliar-authority]
 concepts: [eastern, orthodox, conciliar, authority]
 root_concepts: [eastern, orthodox]
 index_roles: [guide, root-concept]
@@ -55,3 +55,7 @@ See also [Christianity](09-CHRISTIANITY.md).
 See also [Church Councils and the Reception of Rulings](85-CHURCH-COUNCILS-RECEPTION.md).
 
 See also [Icons in Eastern Christian Prayer](91-ICONS-EASTERN-CHRISTIAN-PRAYER.md).
+
+## Records from eastern Europe
+
+- [The capital that built Saint Sophia in Kyiv](../historical-geography/THE-CAPITAL-THAT-BUILT-SAINT-SOPHIA-IN-KYIV.md) · Which parts of Kyiv’s cathedral precinct belonged to the capital of Yaroslav the Wise?

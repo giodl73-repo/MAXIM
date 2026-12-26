@@ -134,6 +134,26 @@
           }
         },
         {
+          "to": "maxim.clinical-medicine.prosthetic-and-orthotic-services.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "clinical-medicine",
+            "guide": "clinical-medicine/23-PROSTHETIC-AND-ORTHOTIC-SERVICES.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.clinical-medicine.rehabilitation-after-limb-loss.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "clinical-medicine",
+            "guide": "clinical-medicine/25-REHABILITATION-AFTER-LIMB-LOSS.md",
+            "custody": "partial"
+          }
+        },
+        {
           "to": "maxim.clinical-medicine.patient-reported-outcome-measures.mdport",
           "kind": "derived-from",
           "label": "Full guide PROOF Mdport",
@@ -2816,6 +2836,448 @@
         "source_repo": "MAXIM",
         "module": "clinical-medicine",
         "guide": "clinical-medicine/11-SAFETY-QUALITY-AND-WORKFLOW.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.clinical-medicine.prosthetic-and-orthotic-services.view",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".mdcrop/views/maxim-clinical-medicine-prosthetic-and-orthotic-services.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.clinical-medicine.prosthetic-and-orthotic-services.proof-source",
+          "kind": "derived-from",
+          "label": "View over canonical guide source",
+          "metadata": {
+            "module": "clinical-medicine",
+            "guide": "clinical-medicine/23-PROSTHETIC-AND-ORTHOTIC-SERVICES.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "mdcrop.view.v1",
+        "record_shape": "view-recipe",
+        "preferred_local": ".mdcrop/views/maxim-clinical-medicine-prosthetic-and-orthotic-services.json"
+      },
+      "tags": [
+        "source-corpus",
+        "mdcrop",
+        "view",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "clinical-medicine",
+        "guide": "clinical-medicine/23-PROSTHETIC-AND-ORTHOTIC-SERVICES.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.clinical-medicine.prosthetic-and-orthotic-services.mdport",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".mdport/packs/maxim-clinical-medicine-prosthetic-and-orthotic-services.mdport.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.clinical-medicine.prosthetic-and-orthotic-services.proof-source",
+          "kind": "derived-from",
+          "label": "Full guide PROOF publication",
+          "metadata": {
+            "module": "clinical-medicine",
+            "guide": "clinical-medicine/23-PROSTHETIC-AND-ORTHOTIC-SERVICES.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "mdport.v1",
+        "record_shape": "document",
+        "preferred_local": ".mdport/packs/maxim-clinical-medicine-prosthetic-and-orthotic-services.mdport.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "mdport",
+        "full-guide",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "clinical-medicine",
+        "guide": "clinical-medicine/23-PROSTHETIC-AND-ORTHOTIC-SERVICES.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.clinical-medicine.prosthetic-and-orthotic-services.proof-source",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/clinical-medicine/proof-source/23-PROSTHETIC-AND-ORTHOTIC-SERVICES.source.md"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.clinical-medicine.prosthetic-and-orthotic-services.view",
+          "kind": "derived-from",
+          "label": "Literal PROOF source for guide view",
+          "metadata": {
+            "module": "clinical-medicine",
+            "guide": "clinical-medicine/23-PROSTHETIC-AND-ORTHOTIC-SERVICES.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "text/markdown",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.source.literal_markdown.v1",
+        "record_shape": "literal-source",
+        "preferred_local": ".proof/backfill/sources/clinical-medicine/proof-source/23-PROSTHETIC-AND-ORTHOTIC-SERVICES.source.md"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "source",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "clinical-medicine",
+        "guide": "clinical-medicine/23-PROSTHETIC-AND-ORTHOTIC-SERVICES.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.clinical-medicine.prosthetic-and-orthotic-services.tables",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/clinical-medicine/proof-source/23-PROSTHETIC-AND-ORTHOTIC-SERVICES.tables.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.clinical-medicine.prosthetic-and-orthotic-services.proof-source",
+          "kind": "derived-from",
+          "label": "PROOF markdown table sidecar",
+          "metadata": {
+            "module": "clinical-medicine",
+            "guide": "clinical-medicine/23-PROSTHETIC-AND-ORTHOTIC-SERVICES.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.backfill.tables.v1",
+        "record_shape": "table-sidecar",
+        "preferred_local": ".proof/backfill/sources/clinical-medicine/proof-source/23-PROSTHETIC-AND-ORTHOTIC-SERVICES.tables.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "tables",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "clinical-medicine",
+        "guide": "clinical-medicine/23-PROSTHETIC-AND-ORTHOTIC-SERVICES.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.clinical-medicine.prosthetic-and-orthotic-services.blocks",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/clinical-medicine/proof-source/23-PROSTHETIC-AND-ORTHOTIC-SERVICES.blocks.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.clinical-medicine.prosthetic-and-orthotic-services.proof-source",
+          "kind": "derived-from",
+          "label": "PROOF structured block sidecar",
+          "metadata": {
+            "module": "clinical-medicine",
+            "guide": "clinical-medicine/23-PROSTHETIC-AND-ORTHOTIC-SERVICES.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.backfill.blocks.v1",
+        "record_shape": "structured-block-sidecar",
+        "preferred_local": ".proof/backfill/sources/clinical-medicine/proof-source/23-PROSTHETIC-AND-ORTHOTIC-SERVICES.blocks.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "blocks",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "clinical-medicine",
+        "guide": "clinical-medicine/23-PROSTHETIC-AND-ORTHOTIC-SERVICES.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.clinical-medicine.rehabilitation-after-limb-loss.view",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".mdcrop/views/maxim-clinical-medicine-rehabilitation-after-limb-loss.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.clinical-medicine.rehabilitation-after-limb-loss.proof-source",
+          "kind": "derived-from",
+          "label": "View over canonical guide source",
+          "metadata": {
+            "module": "clinical-medicine",
+            "guide": "clinical-medicine/25-REHABILITATION-AFTER-LIMB-LOSS.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "mdcrop.view.v1",
+        "record_shape": "view-recipe",
+        "preferred_local": ".mdcrop/views/maxim-clinical-medicine-rehabilitation-after-limb-loss.json"
+      },
+      "tags": [
+        "source-corpus",
+        "mdcrop",
+        "view",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "clinical-medicine",
+        "guide": "clinical-medicine/25-REHABILITATION-AFTER-LIMB-LOSS.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.clinical-medicine.rehabilitation-after-limb-loss.mdport",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".mdport/packs/maxim-clinical-medicine-rehabilitation-after-limb-loss.mdport.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.clinical-medicine.rehabilitation-after-limb-loss.proof-source",
+          "kind": "derived-from",
+          "label": "Full guide PROOF publication",
+          "metadata": {
+            "module": "clinical-medicine",
+            "guide": "clinical-medicine/25-REHABILITATION-AFTER-LIMB-LOSS.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "mdport.v1",
+        "record_shape": "document",
+        "preferred_local": ".mdport/packs/maxim-clinical-medicine-rehabilitation-after-limb-loss.mdport.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "mdport",
+        "full-guide",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "clinical-medicine",
+        "guide": "clinical-medicine/25-REHABILITATION-AFTER-LIMB-LOSS.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.clinical-medicine.rehabilitation-after-limb-loss.proof-source",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/clinical-medicine/proof-source/25-REHABILITATION-AFTER-LIMB-LOSS.source.md"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.clinical-medicine.rehabilitation-after-limb-loss.view",
+          "kind": "derived-from",
+          "label": "Literal PROOF source for guide view",
+          "metadata": {
+            "module": "clinical-medicine",
+            "guide": "clinical-medicine/25-REHABILITATION-AFTER-LIMB-LOSS.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "text/markdown",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.source.literal_markdown.v1",
+        "record_shape": "literal-source",
+        "preferred_local": ".proof/backfill/sources/clinical-medicine/proof-source/25-REHABILITATION-AFTER-LIMB-LOSS.source.md"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "source",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "clinical-medicine",
+        "guide": "clinical-medicine/25-REHABILITATION-AFTER-LIMB-LOSS.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.clinical-medicine.rehabilitation-after-limb-loss.tables",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/clinical-medicine/proof-source/25-REHABILITATION-AFTER-LIMB-LOSS.tables.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.clinical-medicine.rehabilitation-after-limb-loss.proof-source",
+          "kind": "derived-from",
+          "label": "PROOF markdown table sidecar",
+          "metadata": {
+            "module": "clinical-medicine",
+            "guide": "clinical-medicine/25-REHABILITATION-AFTER-LIMB-LOSS.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.backfill.tables.v1",
+        "record_shape": "table-sidecar",
+        "preferred_local": ".proof/backfill/sources/clinical-medicine/proof-source/25-REHABILITATION-AFTER-LIMB-LOSS.tables.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "tables",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "clinical-medicine",
+        "guide": "clinical-medicine/25-REHABILITATION-AFTER-LIMB-LOSS.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.clinical-medicine.rehabilitation-after-limb-loss.blocks",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/clinical-medicine/proof-source/25-REHABILITATION-AFTER-LIMB-LOSS.blocks.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.clinical-medicine.rehabilitation-after-limb-loss.proof-source",
+          "kind": "derived-from",
+          "label": "PROOF structured block sidecar",
+          "metadata": {
+            "module": "clinical-medicine",
+            "guide": "clinical-medicine/25-REHABILITATION-AFTER-LIMB-LOSS.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.backfill.blocks.v1",
+        "record_shape": "structured-block-sidecar",
+        "preferred_local": ".proof/backfill/sources/clinical-medicine/proof-source/25-REHABILITATION-AFTER-LIMB-LOSS.blocks.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "blocks",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "clinical-medicine",
+        "guide": "clinical-medicine/25-REHABILITATION-AFTER-LIMB-LOSS.md",
         "publication_state": "partial-source-custody"
       }
     },

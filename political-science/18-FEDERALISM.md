@@ -1,3 +1,22 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:political-science:federalism
+kind: guide
+module: political-science
+section: political-science
+title: Federalism
+status: source-custody
+source_custody: partial
+current_path: political-science/18-FEDERALISM.md
+canonical_path: political-science/18-FEDERALISM.md
+backsource_ids: [proof-backfill:political-science:18-federalism, git-history:political-science:18-federalism]
+concepts: [federalism]
+root_concepts: [federalism]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
+---
 # Federalism
 
 Federalism combines regional self-government with government shared across a country. In a federation, a constitution allocates authority to both common institutions and constituent units, such as states or provinces. Each level has responsibility for certain matters, and people may take part in choosing governments at both levels. [@r42FederalismSEP]
@@ -16,3 +35,7 @@ Environmental protection in Canada illustrates how separate powers can apply to 
 - [Institutions](05-INSTITUTIONS.md)
 
 See also [Asymmetric decentralization](../public-administration/50-ASYMMETRIC-DECENTRALIZATION.md).
+
+## States and settlements of Arabia
+
+- [The emirate that joined the union in 1972](../political-history/THE-EMIRATE-THAT-JOINED-THE-UNION-IN-1972.md) · Why does a list of the founders of the United Arab Emirates contain six names?

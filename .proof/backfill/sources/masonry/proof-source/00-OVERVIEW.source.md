@@ -267,3 +267,7 @@ ARCH THRUST LINE
 **"Portland cement is always better" — False for historic work.** Portland-based mortars are far stronger and less flexible than lime mortars. On old buildings with natural settlement movement, a stiff Portland mortar cracks the units rather than the joint. The joint must give first.
 
 **"Gothic cathedrals were slow because of lime curing" — Partly true.** Lime mortar carbonation (CO2 absorption from air) takes years for full strength gain. But multi-decade cathedral timelines also reflect medieval finance, labor availability, and political disruptions, not mortar chemistry alone.
+
+See also [Moisture Transport in Masonry](10-MOISTURE-TRANSPORT.md).
+
+See also [Reviewing Repointing Mockups in Historic Brickwork](REVIEWING-REPOINTING-MOCKUPS.md).

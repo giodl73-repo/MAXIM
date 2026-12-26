@@ -12,3 +12,7 @@ Access to a plot does not by itself determine whether production will continue. 
 
 - [Agriculture](00-OVERVIEW.md)
 - [Agricultural extension](AGRICULTURAL-EXTENSION.md)
+
+## Seasons in a vegetable garden
+
+- [A small potato and a new potato](../horticulture/A-SMALL-POTATO-AND-A-NEW-POTATO.md) · Why might two potatoes of the same size belong in different harvest baskets?

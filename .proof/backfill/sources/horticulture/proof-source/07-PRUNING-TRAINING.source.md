@@ -467,3 +467,7 @@ TOPIARY:
 **Espalier is high-maintenance**: the visual payoff is high; so is the labor input. A formally trained horizontal cordon apple requires 3–4 pruning/training operations per year (dormant, and two to three summer sessions) to maintain the form. Plan accordingly before committing a wall to espalier.
 
 **Topiary with boxwood carries disease risk**: Buxus blight (Calonectria pseudonaviculata) spread across the UK and Europe from the 2000s onward; in North America from the 2010s. Traditional boxwood topiary is now high-risk. Consider Ilex crenata (Japanese holly) or Taxus (yew) as alternatives with similar appearance and cut-tolerance.
+
+## Weather and plant injury
+
+- [When shade disappears from ripening fruit](WHEN-SHADE-DISAPPEARS-FROM-RIPENING-FRUIT.md) · What can a pale patch on a fruit tell us about the day it lost its shade?

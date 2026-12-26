@@ -1,3 +1,22 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:literature:portuguese-travel-literature-witness
+kind: guide
+module: literature
+section: literature
+title: Witness in Portuguese Colonial Travel Literature
+status: source-custody
+source_custody: partial
+current_path: literature/135-PORTUGUESE-TRAVEL-LITERATURE-WITNESS.md
+canonical_path: literature/135-PORTUGUESE-TRAVEL-LITERATURE-WITNESS.md
+backsource_ids: [proof-backfill:literature:135-portuguese-travel-literature-witness, git-history:literature:135-portuguese-travel-literature-witness]
+concepts: [portuguese, travel, literature, witness]
+root_concepts: [portuguese, travel]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
+---
 # Witness in Portuguese Colonial Travel Literature
 
 Fernão Mendes Pinto's *Peregrinação* recounts travels in Asia from the perspective of a Portuguese narrator who describes changes in fortune, encounters and episodes of captivity. The book appeared in 1614, after Pinto's death. Its account belongs to the history of Portuguese expansion and also to the history of writing about travel for readers far from the places depicted. [@r35PintoIN] [@r35PintoRTP]
@@ -11,3 +30,7 @@ The narrator's vulnerability also shapes the view of overseas encounters. Accoun
 ## See also
 
 - [Literature](00-OVERVIEW.md)
+
+## How historical societies work
+
+- [Two editors on a Hakluyt Society volume](../historiography/TWO-EDITORS-ON-A-HAKLUYT-SOCIETY-VOLUME.md) · Who decides how a newly proposed edition of a voyage account will take shape?

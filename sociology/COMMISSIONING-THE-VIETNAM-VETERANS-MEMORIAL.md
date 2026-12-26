@@ -13,3 +13,7 @@ The National Park Service assumed custody when the memorial was dedicated in 198
 ## See also
 
 - [Civic participation](CIVIC-PARTICIPATION.md)
+
+## Communities of the Plains and Mountain West
+
+- [Two kinds of stone at Little Bighorn](../historical-geography/TWO-KINDS-OF-STONE-AT-LITTLE-BIGHORN.md) · Why do markers of identical shape appear in different colours on the Montana battlefield?

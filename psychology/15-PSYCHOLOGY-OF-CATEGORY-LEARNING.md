@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: psychology/15-PSYCHOLOGY-OF-CATEGORY-LEARNING.md
 canonical_path: psychology/15-PSYCHOLOGY-OF-CATEGORY-LEARNING.md
-backsource_ids: [proof-backfill:psychology:15-psychology-of-category-learning]
+backsource_ids: [proof-backfill:psychology:15-psychology-of-category-learning, git-history:psychology:15-psychology-of-category-learning]
 concepts: [psychology, of, category, learning]
 root_concepts: [psychology, of]
 index_roles: [guide, root-concept]

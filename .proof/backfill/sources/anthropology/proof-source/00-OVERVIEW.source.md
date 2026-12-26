@@ -598,3 +598,27 @@ plausible-sounding structural analyses from virtually any dataset. This is why
 cognitive science and evolutionary anthropology largely replaced structuralism after
 the 1980s. The brain probably does use binary contrasts extensively, but the
 specific schemas Levi-Strauss identified were not empirically derived.
+
+See also [Ethnographic Fieldnotes and Interpretation](09-ETHNOGRAPHIC-FIELDNOTES.md).
+
+See also [Naming Ceremonies and Birth Registration](10-NAMING-CEREMONIES-AND-BIRTH-REGISTRATION.md).
+
+See also [Kinship Terminologies and Descent](11-KINSHIP-TERMINOLOGY-DESCENT.md).
+
+See also [Inuit Custom Adoption and Kinship in Nunavut](12-INUIT-CUSTOM-ADOPTION.md).
+
+See also [Market Days and Rural Calendars](14-MARKET-DAYS-RURAL-CALENDARS.md).
+
+See also [Participant Observation across Multiple Sites](15-MULTI-SITED-PARTICIPANT-OBSERVATION.md).
+
+See also [Housewarming Customs and Household Formation](16-HOUSEWARMING-HOUSEHOLD-FORMATION.md).
+
+See also [Mourning Dress and Public Observance](MOURNING-DRESS-AND-PUBLIC-OBSERVANCE.md).
+
+See also [Seasonal Gift Exchange in Japan](SEASONAL-GIFT-EXCHANGE-IN-JAPAN.md).
+
+See also [Wedding Procession Routes](WEDDING-PROCESSION-ROUTES.md).
+
+See also [Kinship](KINSHIP.md).
+
+See also [Marriage and family institutions](MARRIAGE-AND-FAMILY-INSTITUTIONS.md).

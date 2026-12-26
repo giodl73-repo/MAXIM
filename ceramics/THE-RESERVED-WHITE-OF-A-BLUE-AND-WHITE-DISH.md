@@ -12,3 +12,7 @@ The white comes from the body of the porcelain. Even where the painter used no b
 
 - [Porcelain History — Chinese Origins to Meissen 1708](06-PORCELAIN-HISTORY.md)
 - [A portrait on a Moche vessel](A-PORTRAIT-ON-A-MOCHE-VESSEL.md) · How does a modeled face change when a viewer turns the pot to the side?
+
+## Painting and writing on vessels
+
+- [A line of good wishes around a bowl](A-LINE-OF-GOOD-WISHES-AROUND-A-BOWL.md) · How did a potter turn an Arabic inscription into a pattern that fits a round vessel?

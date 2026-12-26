@@ -14,3 +14,7 @@ In *Der Wind ist frisch*, *frisch* is predicative and has no such ending. In *fr
 
 - [German language reference](05-GERMAN.md)
 - [German two-way prepositions](GERMAN-TWO-WAY-PREPOSITIONS.md)
+
+## Small changes in meaning and form
+
+- [How many people does den Studenten describe?](HOW-MANY-PEOPLE-DOES-DEN-STUDENTEN-DESCRIBE.md) · When can a German noun ending in en refer to just one student?

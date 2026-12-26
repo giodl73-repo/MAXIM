@@ -359,3 +359,7 @@ Absorption governs freeze-thaw durability: high-absorption units saturate, water
 **Adobe and rammed earth are different.** Adobe = molded and sun-dried blocks, laid in courses. Rammed earth = damp soil compacted in formwork as monolithic construction. Both are earth, but the process and structural behavior differ.
 
 **Stone absorption and durability.** Low absorption in granite does not mean granite needs no maintenance — it means it resists freeze-thaw. Granite spalls in acid rain over centuries. Limestone deteriorates faster in urban pollution but can be cleaned and re-carved. Match stone selection to actual exposure chemistry, not just climate.
+
+## Reading a masonry wall
+
+- [Behind the glaze on a terra-cotta facade](BEHIND-THE-GLAZE-ON-A-TERRA-COTTA-FACADE.md) · How did a hollow block become part of a projecting ornament on a tall building?

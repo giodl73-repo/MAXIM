@@ -34,3 +34,7 @@ A plan of the garden identifies which works share the axis. Comparing views alon
 ## Water as part of a garden
 
 - [Looking both ways across the Water Parterre](../architecture/LOOKING-BOTH-WAYS-ACROSS-THE-WATER-PARTERRE.md) · How can two pools extend a view across the garden and also light the palace behind them?
+
+## Public authority in France
+
+- [A morning audience on the way to chapel at Versailles](../social-history/A-MORNING-AUDIENCE-ON-THE-WAY-TO-CHAPEL-AT-VERSAILLES.md) · Where could someone outside Louis XIV’s household hope to pass the king a note?

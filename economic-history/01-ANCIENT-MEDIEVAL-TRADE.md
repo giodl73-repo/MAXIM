@@ -552,3 +552,7 @@ EASTERN EUROPE (serfdom tightened = "Second Serfdom"):
 | Black Death wage effect? | English real wages roughly doubled 1350-1450 |
 | Why serfdom collapsed in West, hardened in East? | West: towns, common law, commercial agriculture; East: weak towns, noble power, grain export |
 | Malthusian mechanism in Black Death? | Population -40%, temporarily higher per capita resources, higher wages, population slowly recovered, wages fell back |
+
+## Public business in classical Athens
+
+- [An island grain tax on its way to Athens](AN-ISLAND-GRAIN-TAX-ON-ITS-WAY-TO-ATHENS.md) · When did responsibility for a cargo of island grain pass from a contractor to the Athenian city?

@@ -483,3 +483,7 @@ The combination of ET + DD models provides the full alerting architecture: the D
 **Resistance is irreversible once established**: once a resistant allele reaches high frequency in a pest population, removing pesticide selection pressure does not restore sensitivity (the allele has no fitness cost in most cases). Rotating MOA PREVENTS resistance; it does not reverse existing resistance.
 
 **Scouting IS the intervention, not just a prelude to it**: the act of going into the field, observing, and recording data is itself valuable independent of any pesticide decision. Scouts identify problems early, identify natural enemy activity, and provide the data trail that proves IPM is working.
+
+## Weather and plant injury
+
+- [A strip of dead bark on the southwest side](A-STRIP-OF-DEAD-BARK-ON-THE-SOUTHWEST-SIDE.md) · What would make a maple and a cherry in the same garden vulnerable to winter sunscald?

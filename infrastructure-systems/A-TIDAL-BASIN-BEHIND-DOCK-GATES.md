@@ -14,3 +14,7 @@ That last detail helps explain a photograph in which one basin appears to rise w
 
 - [Waves and Tides — Wave Mechanics, Dispersion, Tidal Forcing, Amphidromic Points](../oceanography/03-WAVES-TIDES.md)
 - [Reading a spillway profile](READING-A-SPILLWAY-PROFILE.md) · Where does fast water lose its energy before returning to the river?
+
+## Moving boats between levels
+
+- [A canal boat on rails above the Potomac](A-CANAL-BOAT-ON-RAILS-ABOVE-THE-POTOMAC.md) · Why did a canal company build a sloping railway for boats near Georgetown?

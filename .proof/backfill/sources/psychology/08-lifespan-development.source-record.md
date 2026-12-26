@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: .proof/backfill/sources/psychology/08-lifespan-development.source-record.md
 canonical_path: .proof/backfill/sources/psychology/08-lifespan-development.source-record.md
-backsource_ids: []
+backsource_ids: [git-history:psychology:08-lifespan-development]
 concepts: [lifespan, development]
 root_concepts: [lifespan, development]
 index_roles: [source-map]
@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `2` markdown tables, `1` visual/block candidates |
-| Git provenance | pending |
+| Git provenance | `219268fb0`, `543f19fde`, `264f92b30`, `7c03fb893`, `d214b9929`, `9de3aa6c2`, `c2b38cf16`, `316cb84fe` |
 
 ## Custody note
 

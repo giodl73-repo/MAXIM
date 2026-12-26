@@ -134,12 +134,32 @@
           }
         },
         {
+          "to": "maxim.photography.contact-sheets-editorial-selection.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "photography",
+            "guide": "photography/12-CONTACT-SHEETS-EDITORIAL-SELECTION.md",
+            "custody": "partial"
+          }
+        },
+        {
           "to": "maxim.photography.hayden-survey-photographic-viewpoints.mdport",
           "kind": "derived-from",
           "label": "Full guide PROOF Mdport",
           "metadata": {
             "module": "photography",
             "guide": "photography/14-HAYDEN-SURVEY-PHOTOGRAPHIC-VIEWPOINTS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.photography.migrant-mother-photographs-and-publication-selection.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "photography",
+            "guide": "photography/16-MIGRANT-MOTHER-PHOTOGRAPHS-AND-PUBLICATION-SELECTION.md",
             "custody": "partial"
           }
         }
@@ -2820,6 +2840,227 @@
       }
     },
     {
+      "id": "maxim.photography.contact-sheets-editorial-selection.view",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".mdcrop/views/maxim-photography-contact-sheets-editorial-selection.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.photography.contact-sheets-editorial-selection.proof-source",
+          "kind": "derived-from",
+          "label": "View over canonical guide source",
+          "metadata": {
+            "module": "photography",
+            "guide": "photography/12-CONTACT-SHEETS-EDITORIAL-SELECTION.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "mdcrop.view.v1",
+        "record_shape": "view-recipe",
+        "preferred_local": ".mdcrop/views/maxim-photography-contact-sheets-editorial-selection.json"
+      },
+      "tags": [
+        "source-corpus",
+        "mdcrop",
+        "view",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "photography",
+        "guide": "photography/12-CONTACT-SHEETS-EDITORIAL-SELECTION.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.photography.contact-sheets-editorial-selection.mdport",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".mdport/packs/maxim-photography-contact-sheets-editorial-selection.mdport.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.photography.contact-sheets-editorial-selection.proof-source",
+          "kind": "derived-from",
+          "label": "Full guide PROOF publication",
+          "metadata": {
+            "module": "photography",
+            "guide": "photography/12-CONTACT-SHEETS-EDITORIAL-SELECTION.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "mdport.v1",
+        "record_shape": "document",
+        "preferred_local": ".mdport/packs/maxim-photography-contact-sheets-editorial-selection.mdport.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "mdport",
+        "full-guide",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "photography",
+        "guide": "photography/12-CONTACT-SHEETS-EDITORIAL-SELECTION.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.photography.contact-sheets-editorial-selection.proof-source",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/photography/proof-source/12-CONTACT-SHEETS-EDITORIAL-SELECTION.source.md"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.photography.contact-sheets-editorial-selection.view",
+          "kind": "derived-from",
+          "label": "Literal PROOF source for guide view",
+          "metadata": {
+            "module": "photography",
+            "guide": "photography/12-CONTACT-SHEETS-EDITORIAL-SELECTION.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "text/markdown",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.source.literal_markdown.v1",
+        "record_shape": "literal-source",
+        "preferred_local": ".proof/backfill/sources/photography/proof-source/12-CONTACT-SHEETS-EDITORIAL-SELECTION.source.md"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "source",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "photography",
+        "guide": "photography/12-CONTACT-SHEETS-EDITORIAL-SELECTION.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.photography.contact-sheets-editorial-selection.tables",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/photography/proof-source/12-CONTACT-SHEETS-EDITORIAL-SELECTION.tables.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.photography.contact-sheets-editorial-selection.proof-source",
+          "kind": "derived-from",
+          "label": "PROOF markdown table sidecar",
+          "metadata": {
+            "module": "photography",
+            "guide": "photography/12-CONTACT-SHEETS-EDITORIAL-SELECTION.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.backfill.tables.v1",
+        "record_shape": "table-sidecar",
+        "preferred_local": ".proof/backfill/sources/photography/proof-source/12-CONTACT-SHEETS-EDITORIAL-SELECTION.tables.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "tables",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "photography",
+        "guide": "photography/12-CONTACT-SHEETS-EDITORIAL-SELECTION.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.photography.contact-sheets-editorial-selection.blocks",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/photography/proof-source/12-CONTACT-SHEETS-EDITORIAL-SELECTION.blocks.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.photography.contact-sheets-editorial-selection.proof-source",
+          "kind": "derived-from",
+          "label": "PROOF structured block sidecar",
+          "metadata": {
+            "module": "photography",
+            "guide": "photography/12-CONTACT-SHEETS-EDITORIAL-SELECTION.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.backfill.blocks.v1",
+        "record_shape": "structured-block-sidecar",
+        "preferred_local": ".proof/backfill/sources/photography/proof-source/12-CONTACT-SHEETS-EDITORIAL-SELECTION.blocks.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "blocks",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "photography",
+        "guide": "photography/12-CONTACT-SHEETS-EDITORIAL-SELECTION.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
       "id": "maxim.photography.hayden-survey-photographic-viewpoints.view",
       "node_kind": "fletch",
       "shafts": [
@@ -3037,6 +3278,227 @@
         "source_repo": "MAXIM",
         "module": "photography",
         "guide": "photography/14-HAYDEN-SURVEY-PHOTOGRAPHIC-VIEWPOINTS.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.photography.migrant-mother-photographs-and-publication-selection.view",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".mdcrop/views/maxim-photography-migrant-mother-photographs-and-publication-selection.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.photography.migrant-mother-photographs-and-publication-selection.proof-source",
+          "kind": "derived-from",
+          "label": "View over canonical guide source",
+          "metadata": {
+            "module": "photography",
+            "guide": "photography/16-MIGRANT-MOTHER-PHOTOGRAPHS-AND-PUBLICATION-SELECTION.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "mdcrop.view.v1",
+        "record_shape": "view-recipe",
+        "preferred_local": ".mdcrop/views/maxim-photography-migrant-mother-photographs-and-publication-selection.json"
+      },
+      "tags": [
+        "source-corpus",
+        "mdcrop",
+        "view",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "photography",
+        "guide": "photography/16-MIGRANT-MOTHER-PHOTOGRAPHS-AND-PUBLICATION-SELECTION.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.photography.migrant-mother-photographs-and-publication-selection.mdport",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".mdport/packs/maxim-photography-migrant-mother-photographs-and-publication-selection.mdport.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.photography.migrant-mother-photographs-and-publication-selection.proof-source",
+          "kind": "derived-from",
+          "label": "Full guide PROOF publication",
+          "metadata": {
+            "module": "photography",
+            "guide": "photography/16-MIGRANT-MOTHER-PHOTOGRAPHS-AND-PUBLICATION-SELECTION.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "mdport.v1",
+        "record_shape": "document",
+        "preferred_local": ".mdport/packs/maxim-photography-migrant-mother-photographs-and-publication-selection.mdport.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "mdport",
+        "full-guide",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "photography",
+        "guide": "photography/16-MIGRANT-MOTHER-PHOTOGRAPHS-AND-PUBLICATION-SELECTION.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.photography.migrant-mother-photographs-and-publication-selection.proof-source",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/photography/proof-source/16-MIGRANT-MOTHER-PHOTOGRAPHS-AND-PUBLICATION-SELECTION.source.md"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.photography.migrant-mother-photographs-and-publication-selection.view",
+          "kind": "derived-from",
+          "label": "Literal PROOF source for guide view",
+          "metadata": {
+            "module": "photography",
+            "guide": "photography/16-MIGRANT-MOTHER-PHOTOGRAPHS-AND-PUBLICATION-SELECTION.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "text/markdown",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.source.literal_markdown.v1",
+        "record_shape": "literal-source",
+        "preferred_local": ".proof/backfill/sources/photography/proof-source/16-MIGRANT-MOTHER-PHOTOGRAPHS-AND-PUBLICATION-SELECTION.source.md"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "source",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "photography",
+        "guide": "photography/16-MIGRANT-MOTHER-PHOTOGRAPHS-AND-PUBLICATION-SELECTION.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.photography.migrant-mother-photographs-and-publication-selection.tables",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/photography/proof-source/16-MIGRANT-MOTHER-PHOTOGRAPHS-AND-PUBLICATION-SELECTION.tables.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.photography.migrant-mother-photographs-and-publication-selection.proof-source",
+          "kind": "derived-from",
+          "label": "PROOF markdown table sidecar",
+          "metadata": {
+            "module": "photography",
+            "guide": "photography/16-MIGRANT-MOTHER-PHOTOGRAPHS-AND-PUBLICATION-SELECTION.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.backfill.tables.v1",
+        "record_shape": "table-sidecar",
+        "preferred_local": ".proof/backfill/sources/photography/proof-source/16-MIGRANT-MOTHER-PHOTOGRAPHS-AND-PUBLICATION-SELECTION.tables.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "tables",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "photography",
+        "guide": "photography/16-MIGRANT-MOTHER-PHOTOGRAPHS-AND-PUBLICATION-SELECTION.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.photography.migrant-mother-photographs-and-publication-selection.blocks",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/photography/proof-source/16-MIGRANT-MOTHER-PHOTOGRAPHS-AND-PUBLICATION-SELECTION.blocks.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.photography.migrant-mother-photographs-and-publication-selection.proof-source",
+          "kind": "derived-from",
+          "label": "PROOF structured block sidecar",
+          "metadata": {
+            "module": "photography",
+            "guide": "photography/16-MIGRANT-MOTHER-PHOTOGRAPHS-AND-PUBLICATION-SELECTION.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.backfill.blocks.v1",
+        "record_shape": "structured-block-sidecar",
+        "preferred_local": ".proof/backfill/sources/photography/proof-source/16-MIGRANT-MOTHER-PHOTOGRAPHS-AND-PUBLICATION-SELECTION.blocks.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "blocks",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "photography",
+        "guide": "photography/16-MIGRANT-MOTHER-PHOTOGRAPHS-AND-PUBLICATION-SELECTION.md",
         "publication_state": "partial-source-custody"
       }
     }

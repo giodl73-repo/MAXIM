@@ -382,3 +382,11 @@ Paraphrase acceptable               Verbatim transcript standard
 **Silence is evidence.** What a subject refuses to discuss, hedges around, or never mentions is as informative as what they say. Systematic omissions by multiple narrators may indicate community suppression of a topic.
 
 **StoryCorps is not oral history methodology.** StoryCorps is a public radio project that records personal stories. It uses some oral history practices but lacks systematic research design, archival scholarly apparatus, and corroboration strategy. It is a valuable cultural archive, not a research methodology.
+
+## How historical societies work
+
+- [The oral history association as a subject of oral history](../historiography/THE-ORAL-HISTORY-ASSOCIATION-AS-A-SUBJECT-OF-ORAL-HISTORY.md) · Which group inside an oral history association would preserve interviews about its own past?
+
+## A source on the classroom table
+
+- [A follow-up question at the old ferry landing](../historiography/A-FOLLOW-UP-QUESTION-AT-THE-OLD-FERRY-LANDING.md) · How can an oral historian test a remembered closing date without putting a date in the narrator’s mouth?

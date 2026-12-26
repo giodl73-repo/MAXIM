@@ -13,3 +13,7 @@ A close view reveals the kinds of cloth and stitches. Front and back views show 
 ## See also
 
 - [Clothesmaking](11-CLOTHESMAKING.md)
+
+## Pattern across a complete textile
+
+- [One cut-paper idea the size of a Hawaiian quilt](ONE-CUT-PAPER-IDEA-THE-SIZE-OF-A-HAWAIIAN-QUILT.md) · How does enlarging a folded pattern change the way a whole quilt fits together?

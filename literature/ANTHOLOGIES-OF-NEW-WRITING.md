@@ -13,3 +13,7 @@ A collection of new work gives evidence about one moment of publication and rece
 ## See also
 
 - [Anthologies and the Selection of a National Canon](90-ANTHOLOGIES-SELECTION-NATIONAL-CANON.md)
+
+## A French collection of quotations
+
+- [The missing half of a remark about friendship](../library-information-science/THE-MISSING-HALF-OF-A-REMARK-ABOUT-FRIENDSHIP.md) · What does the opening omission in a French quotation about friendship remove from the scene?

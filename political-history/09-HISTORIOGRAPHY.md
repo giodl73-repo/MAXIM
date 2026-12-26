@@ -458,3 +458,7 @@ This was politically constructed and contested but has generally been credited w
 **Digital history is not "big data solves everything"**: Computational methods require the same source criticism as traditional methods. A topic model trained on digitized newspapers is only as good as the digitization quality, the OCR accuracy, and the sampling decisions about what texts to include. Garbage in, garbage out — the learner's background makes this obvious.
 
 **Archives are produced, not found**: Archives don't passively contain the past. They are actively constructed through decisions about what to retain, classify, declassify, and organize. The Kenyan "migrated archive" (colonial-era files moved to Britain when Kenya gained independence, discovered in Hanslope Park in 2011) revealed systematic destruction of documents recording colonial atrocities. What's not in the archive is as important as what is.
+
+## How historians explain a change
+
+- [How many votes would have kept the 1824 election out of the House?](../historiography/HOW-MANY-VOTES-WOULD-HAVE-KEPT-THE-1824-ELECTION-OUT-OF-THE-HOUSE.md) · Which change to the electoral count in 1824 would have removed the need for a House decision?

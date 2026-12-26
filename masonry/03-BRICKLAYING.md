@@ -361,3 +361,7 @@ QUALITY CONTROL SEQUENCE
 **Story pole corrects joint accumulation errors.** Without a story pole, slight variations in joint thickness compound course by course. A 1/16" error per course becomes 3/4" error in 12 courses. The story pole catches this before it becomes irreversible.
 
 **Lead height vs. wall height.** Leads are typically 5–7 courses before the fill-in between leads is laid. If leads get too far ahead of the field, vertical differential settlement can occur before mortar sets. Maximum lead-to-field height difference: about 4 feet in most specifications.
+
+## Reading a masonry wall
+
+- [Short brick faces around a bend](SHORT-BRICK-FACES-AROUND-A-BEND.md) · Why would a bricklayer turn bricks end out along a curving garden wall?

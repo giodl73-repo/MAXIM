@@ -18,3 +18,7 @@ Inside New Zealand's Parliament, party whips help arrange speaking schedules and
 
 - [Political party candidate selection](POLITICAL-PARTY-CANDIDATE-SELECTION.md)
 - [Campaign finance disclosure systems](CAMPAIGN-FINANCE-DISCLOSURE-SYSTEMS.md)
+
+## Public places and records in South America
+
+- [Chile’s No campaign and the election that followed](../political-history/CHILES-NO-CAMPAIGN-AND-THE-ELECTION-THAT-FOLLOWED.md) · Which Chilean vote rejected a further term for Pinochet and which elected Aylwin?

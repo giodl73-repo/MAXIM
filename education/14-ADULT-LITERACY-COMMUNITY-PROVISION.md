@@ -9,6 +9,13 @@ status: in-review
 source_custody: partial
 current_path: education/14-ADULT-LITERACY-COMMUNITY-PROVISION.md
 canonical_path: education/14-ADULT-LITERACY-COMMUNITY-PROVISION.md
+backsource_ids: [proof-backfill:education:14-adult-literacy-community-provision, git-history:education:14-adult-literacy-community-provision]
+concepts: [adult, literacy, community, provision]
+root_concepts: [adult, literacy]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
 ---
 # 14 — Adult Literacy Programs and Community Provision
 
@@ -41,3 +48,7 @@ A learner might first practice reading a meeting notice and later write a short 
 
 - [Education Equity](08-EQUITY.md) discusses barriers to participating in education.
 - [Language-of-Instruction Policy in Multilingual Schools](15-LANGUAGE-INSTRUCTION-MULTILINGUAL-SCHOOLS.md) explains how language choices shape instructional access.
+
+## Population tables from Asian censuses
+
+- [Seven birthdays and a census literacy rate](../statistics-applied/SEVEN-BIRTHDAYS-AND-A-CENSUS-LITERACY-RATE.md) · Why can a child’s seventh birthday change a literacy rate without changing the number of readers?
