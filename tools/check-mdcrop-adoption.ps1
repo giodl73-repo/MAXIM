@@ -31,7 +31,7 @@ if ($declaredVersion -ne $manifest.provider.version) {
   throw "MDCROP version '$declaredVersion' does not match '$($manifest.provider.version)'."
 }
 
-$trackedViews = @(& git -C $repoRoot ls-files ".mdcrop/views/*.json")
+$trackedViews = @(& git -C $repoRoot ls-files "$($manifest.usage.viewStore)/*.json")
 if ($LASTEXITCODE -ne 0) {
   throw "Unable to enumerate tracked MAXIM views."
 }

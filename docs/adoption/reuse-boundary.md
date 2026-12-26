@@ -19,14 +19,11 @@ A downstream repository may reuse:
 - concept, mechanism, material, comparison, and confusion-point prompts;
 - the landscape-first, layer-downward, decision-cheat-sheet authoring method;
 - the documented expansion, review, Da Vinci invariant, and Gold-review
-  methods; and
-- validated MDPORT/CROP/FLETCH packs after a module has completed source-custody
-  backfill and explicit publication.
+  methods.
 
 Content reuse remains subject to MAXIM's CC BY-NC 4.0 license and attribution.
 Commercial reuse requires separate written permission. Consumers must identify
-the guide or future published pack they used rather than citing "MAXIM" as an
-undifferentiated authority.
+the guide and revision they used.
 
 ## Evidence limits
 
@@ -55,9 +52,24 @@ attribution, and fitness review. BANISH owns playability, mechanics, simulation,
 and gamepack status. MAXIM grounding may identify what BANISH should research;
 it does not validate BANISH outcomes.
 
-Downstream repositories should not vendor MAXIM source directories. The stable
-distribution path is a committed module pack and registry after the flow in
-`.proof/backfill/README.md` is complete.
+## Using the Markdown source
+
+Pin the MAXIM revision and the guide path, for example
+`anthropology/00-OVERVIEW.md`. Include the relevant heading, the original
+citations and the license when recording a claim. Keep any existing
+`source_custody` grade. Old `proof-backfill:` identifiers refer to the
+historical evidence record, and a missing grade leaves evidence unassessed.
+
+The last tree with the generated exports is
+`8b05f6c169db2dba585fe402e6580875f75fefb1`. Repeated copies of each guide
+made routine edits expensive and could drift from the text. Starting with
+the next revision, consumers use Markdown directly. To migrate an existing
+registry, pack or view identifier, look it up at that revision, find the
+corresponding module record under `.proof/backfill/modules/` and use the
+guide path in its `frontmatter_scope.first_pass` list. Confirm the match
+against the individual source record's **Current MAXIM file** and recheck the
+passage before updating the pinned revision. Older distributions stay
+available in Git history. A local export does not establish factual review.
 
 ## Adoption gate
 

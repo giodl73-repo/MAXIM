@@ -120,21 +120,17 @@ The [reuse boundary](docs/adoption/reuse-boundary.md) defines this advisory
 grounding contract, certification and source-custody limits, attribution rules,
 and the required downstream adoption record.
 
-### MDCROP corpus-view adoption
+### Editing a guide
 
-MAXIM is a downstream consumer of MDCROP's bounded 0.2.0 CLI contract. Its
-tracked `.mdcrop/views` recipes use `mdcrop.view.v1` to define source-custody
-slices, and the consumer-owned proof runs two representative recipes through
-the real sibling provider:
+Edit the Markdown file in its subject directory. Keep supporting links, inline
+citations and the [reference list](.mkdocs/references.json) together. When
+adding a catalog entry, include its Dewey assignment and reading links in the
+wave records under `context/waves/`. Search and browse use those files directly.
 
-```powershell
-powershell -ExecutionPolicy Bypass -File tools\check-mdcrop-adoption.ps1
-```
-
-The immutable provider record is
-[`docs/dependencies/mdcrop.json`](docs/dependencies/mdcrop.json). Generated view
-recipes are adoption evidence, not a transfer of MAXIM's editorial semantics
-into MDCROP.
+PROOF copies, MDCROP views, MDPORT packs and FLETCH registries are optional
+local exports. Skip them for ordinary edits. The
+[migration notes](docs/adoption/reuse-boundary.md#using-the-markdown-source)
+explain how to cite a revision and locate older exports.
 
 ---
 

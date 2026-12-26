@@ -1,4 +1,10 @@
-# MAXIM PROOF backfill
+# Historical MAXIM PROOF backfill
+
+The instructions below document the last exported tree at
+`8b05f6c169db2dba585fe402e6580875f75fefb1`. For the current library, edit
+the guide Markdown and skip this workflow. The legacy Lattice manifest in
+this directory describes that historical revision. All newly generated
+outputs stay local. See the [migration notes](../../docs/adoption/reuse-boundary.md#using-the-markdown-source).
 
 MAXIM backfill moves one module at a time. Each module must preserve source
 custody before it can become a CROP/MDPORT/FLETCH distribution surface.
@@ -15,7 +21,7 @@ custody before it can become a CROP/MDPORT/FLETCH distribution surface.
 8. Emit a MDPORT pack and only then add a FLETCH registry/cacheline for
    downstream repos.
 
-## Standard artifact roots
+## Artifact roots at the last exported revision
 
 | Root | Commit? | Purpose |
 |---|---:|---|
