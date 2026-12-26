@@ -13,3 +13,7 @@ In the elegy *Bread and Wine*, the opening moves through the quiet of a town at 
 ## See also
 
 - [German Romantic Fragments and the Athenaeum](129-GERMAN-ROMANTIC-FRAGMENTS.md)
+
+## Schiller writes to August Wilhelm Schlegel
+
+- [Rhythm in the letter enclosing the eleventh issue](RHYTHM-IN-THE-LETTER-ENCLOSING-THE-ELEVENTH-ISSUE.md) · How can an editor welcome an argument while disputing its explanation?

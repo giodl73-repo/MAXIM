@@ -11,3 +11,7 @@ An identifier is useful only within the system and period for which it identifie
 ## See also
 
 - [Probability & Statistics](00-OVERVIEW.md)
+
+## Assigning census residents to a place
+
+- [One holiday visit in two census returns](../demography/ONE-HOLIDAY-VISIT-IN-TWO-CENSUS-RETURNS.md) · How can presence and residence both be recorded without counting a visitor twice?

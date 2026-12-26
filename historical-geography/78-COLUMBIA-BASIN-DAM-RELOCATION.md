@@ -9,6 +9,13 @@ status: in-review
 source_custody: partial
 current_path: historical-geography/78-COLUMBIA-BASIN-DAM-RELOCATION.md
 canonical_path: historical-geography/78-COLUMBIA-BASIN-DAM-RELOCATION.md
+backsource_ids: [proof-backfill:historical-geography:78-columbia-basin-dam-relocation, git-history:historical-geography:78-columbia-basin-dam-relocation]
+concepts: [columbia, basin, dam, relocation]
+root_concepts: [columbia, basin]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
 ---
 # 78 — The Columbia River Basin and Dam-Related Relocation
 
@@ -41,3 +48,11 @@ Start with the old river course and overlay the reservoir’s extent. Identify f
 
 - [Pacific Northwest Salmon Landscapes and Settlement](77-PACIFIC-NORTHWEST-SALMON-LANDSCAPES.md) follows a separate Columbia River fishery inundated by The Dalles Dam.
 - [The Mississippi Delta’s Levee Towns](80-MISSISSIPPI-DELTA-LEVEE-TOWNS.md) examines settlement behind flood defenses.
+
+## Local records of the south central United States
+
+- [The Tennessee roads that Norris Dam interrupted](THE-TENNESSEE-ROADS-THAT-NORRIS-DAM-INTERRUPTED.md) · What can photographs of missing bridges tell us about the building of Norris Reservoir?
+
+## Settlements and livelihoods in the Rocky Mountain West
+
+- [A Wyoming canal and the gardens at Heart Mountain](A-WYOMING-CANAL-AND-THE-GARDENS-AT-HEART-MOUNTAIN.md) · Who worked on canals supplying the wartime vegetable fields at Heart Mountain?

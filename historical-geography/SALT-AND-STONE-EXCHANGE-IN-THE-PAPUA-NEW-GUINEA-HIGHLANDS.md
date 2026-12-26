@@ -13,3 +13,7 @@ The study describes overlapping regional networks. That approach helps explain w
 ## See also
 
 - [Papua New Guinea's Independence](226-PAPUA-NEW-GUINEAS-INDEPENDENCE.md)
+
+## New Guinea and the Solomon Islands
+
+- [Mounds before ditches in the wetlands at Kuk](MOUNDS-BEFORE-DITCHES-IN-THE-WETLANDS-AT-KUK.md) · Why would dating the first drainage ditches place the beginnings of agriculture at Kuk too late?

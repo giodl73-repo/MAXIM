@@ -11,3 +11,7 @@ A Gospel booklet and a complete New Testament are different publication mileston
 ## See also
 
 - [Christianity](09-CHRISTIANITY.md)
+
+## Christian communities in Japan
+
+- [Why ten villages belong beside a cathedral in Nagasaki’s Christian history](WHY-TEN-VILLAGES-BELONG-BESIDE-A-CATHEDRAL-IN-NAGASAKIS-CHRISTIAN-HISTORY.md) · What part of the story disappears if a visitor looks only for churches?

@@ -296,3 +296,7 @@ THE HISTORIANS' RESPONSE
 **The linguistic turn did not end social history** -- Social history continued throughout and after the linguistic turn debates, incorporating cultural analysis where useful while maintaining commitment to material conditions and evidence. E.P. Thompson's tradition continues. The cultural turn added tools to the toolkit; it did not replace it.
 
 **Holocaust denial and narrative relativism are different problems** -- White's argument was about the tropological pre-structuring of historical narratives, not about the factual content of specific claims. Holocaust denial is primarily a factual problem (denying documented events) not just a narrative problem. Evans's response to White correctly distinguishes these: narrative form matters, but factual accuracy is a separate (and binding) constraint.
+
+## What counts as an explanation of the past
+
+- [The last ferry in two histories of a river town](THE-LAST-FERRY-IN-TWO-HISTORIES-OF-A-RIVER-TOWN.md) · Can two histories agree about every ferry crossing and still explain different changes?

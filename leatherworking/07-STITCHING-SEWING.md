@@ -333,3 +333,11 @@ BRAIDED THREAD:
 **Thread tension from the machine is different from the needle tension you feel.** Machine stitching tension is set at the machine. Hand stitching tension is set by how hard you pull. A common beginner error is pulling the hand-stitch thread as tight as possible "for security." This is wrong — overtight stitching cuts through the leather fiber at the hole edges over time, especially with waxed linen thread.
 
 **A walking foot is not optional for thick leather.** Standard presser feet only engage the feed dogs from below. Leather sticks to the bottom of the standard foot from above. The result: the bottom layer feeds but the top layer doesn't, producing skewed stitches and uneven pieces. A walking foot (also called dual-feed or triple-feed) solves this. Without it, you'll produce the consistent amateur result visible on mass-market goods.
+
+## From flat leather to a finished shoe
+
+- [Two seams sharing a strip of leather](TWO-SEAMS-SHARING-A-STRIP-OF-LEATHER.md) · Which line of stitching can a repairer separate from the upper in a welted shoe?
+
+## A closer look at home sewing
+
+- [Two ways of hiding a raw edge](../textiles/TWO-WAYS-OF-HIDING-A-RAW-EDGE.md) · Which features distinguish a French seam from a flat-felled seam on a finished garment?

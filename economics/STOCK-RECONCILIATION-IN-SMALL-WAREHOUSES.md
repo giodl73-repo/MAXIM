@@ -11,3 +11,7 @@ A recount can help confirm the physical quantity. A review of receiving, shippin
 ## See also
 
 - [Warehouse Receipts in Commodity Trade](WAREHOUSE-RECEIPTS-IN-COMMODITY-TRADE.md)
+
+## Behind the hotel desk
+
+- [A full hotel with five rooms standing empty](../organizational-behavior/A-FULL-HOTEL-WITH-FIVE-ROOMS-STANDING-EMPTY.md) · How can a hundred-room hotel report full occupancy with only ninety-five rooms occupied?

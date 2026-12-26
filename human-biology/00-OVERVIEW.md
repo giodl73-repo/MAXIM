@@ -356,3 +356,7 @@ Negative feedback means the response opposes the deviation from set point. Insul
 
 **Smooth vs skeletal vs cardiac muscle**
 Three distinct cell types with different Ca²⁺ handling, regulation, and regenerative capacity. Not interchangeable. Skeletal regenerates (satellite cells), cardiac barely regenerates, smooth regenerates moderately.
+
+## How the body responds
+
+- [Zero pressure at the end of a breath](ZERO-PRESSURE-AT-THE-END-OF-A-BREATH.md) · Why can an air pressure graph reach zero while the lungs still hold air?

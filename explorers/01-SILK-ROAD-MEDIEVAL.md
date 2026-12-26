@@ -303,3 +303,11 @@ Gavin Menzies' *1421* thesis claimed Chinese ships reached the Americas. This is
 
 **"Ibn Battuta traveled continuously."**
 He made multiple return trips to Mecca and spent extended periods in one place — serving as a qadi in Delhi for years, in the Maldives for 18 months. The 29-year journey was not a single loop but a series of journeys from Morocco as base.
+
+## Denmark in the Viking Age
+
+- [A cut piece of Central Asian silver in Denmark](../historical-geography/A-CUT-PIECE-OF-CENTRAL-ASIAN-SILVER-IN-DENMARK.md) · Why could a fragment of a distant coin still be useful to a buyer in Viking Age Denmark?
+
+## Across Eurasia and North Africa in the later Middle Ages
+
+- [When merchants left Tabriz and laborers entered Cairo](../historical-geography/WHEN-MERCHANTS-LEFT-TABRIZ-AND-LABORERS-ENTERED-CAIRO.md) · Why did an era of urban crisis send some travelers away from cities and others toward them?

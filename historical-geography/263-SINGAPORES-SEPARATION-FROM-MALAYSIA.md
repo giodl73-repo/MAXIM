@@ -13,3 +13,7 @@ The Republic of Singapore Independence Act deemed its provisions effective on 9 
 ## See also
 
 - [Malayan Independence](262-MALAYAN-INDEPENDENCE.md)
+
+## Trading on Singapore’s streets
+
+- [A license and a promise at Empress Place](A-LICENSE-AND-A-PROMISE-AT-EMPRESS-PLACE.md) · What did Singapore’s government expect of hawkers moving into the Empress Place Food Centre in 1973?

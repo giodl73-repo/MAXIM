@@ -1,3 +1,22 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:clinical-medicine:rehabilitation-after-limb-loss
+kind: guide
+module: clinical-medicine
+section: clinical-medicine
+title: Rehabilitation after Limb Loss
+status: source-custody
+source_custody: partial
+current_path: clinical-medicine/25-REHABILITATION-AFTER-LIMB-LOSS.md
+canonical_path: clinical-medicine/25-REHABILITATION-AFTER-LIMB-LOSS.md
+backsource_ids: [proof-backfill:clinical-medicine:25-rehabilitation-after-limb-loss, git-history:clinical-medicine:25-rehabilitation-after-limb-loss]
+concepts: [rehabilitation, after, limb, loss]
+root_concepts: [rehabilitation, after]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
+---
 # Rehabilitation after Limb Loss
 
 Rehabilitation after limb loss supports a person's return to daily activities and participation. It may include work on mobility, self-care, confidence and adjustment, with prosthetic assessment where relevant. A person's goals, health and environment shape the plan. Obtaining a prosthesis can be one part of the course of rehabilitation. [@r52VaAmputation] [@r52NiceTraumaRehab]
@@ -14,3 +33,7 @@ A prosthetic or other assistive product has to work in the settings where it is 
 
 - [Rehabilitation Medicine](14-REHABILITATION-MEDICINE.md)
 - [Prosthetic and Orthotic Services](23-PROSTHETIC-AND-ORTHOTIC-SERVICES.md)
+
+## Prostheses in museum collections
+
+- [A battery and two contacts in an artificial arm](A-BATTERY-AND-TWO-CONTACTS-IN-AN-ARTIFICIAL-ARM.md) · What does the battery contribute if a wearer’s muscles already produce an electrical signal?

@@ -36,3 +36,7 @@ Starting with the first stroke in Locke’s transcription, count the distances b
 
 - [Rhythm and Meter](03-RHYTHM-METER.md)
 - [Balinese Gamelan and Ensemble Coordination](12-BALINESE-GAMELAN-ENSEMBLE-COORDINATION.md)
+
+## What sets the sound in motion
+
+- [The changing pitch of a waist-shaped drum](THE-CHANGING-PITCH-OF-A-WAIST-SHAPED-DRUM.md) · How can a drummer vary pitch while keeping the same beater?

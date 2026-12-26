@@ -15,3 +15,7 @@ Concrete review arises from a dispute, such as when a person challenges a law be
 - [Legislative Delegation and Judicial Review](16-LEGISLATIVE-DELEGATION-REVIEW.md)
 
 See also [Judicial appointments and tenure](../public-administration/57-JUDICIAL-APPOINTMENTS-AND-TENURE.md).
+
+## Tracing a US statute through the books
+
+- [The three entries beneath section 1983](THE-THREE-ENTRIES-BENEATH-SECTION-1983.md) · What do the dates in a Code source credit record?

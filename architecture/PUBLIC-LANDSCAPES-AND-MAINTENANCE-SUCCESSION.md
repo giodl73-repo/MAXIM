@@ -9,3 +9,7 @@ A young planting can require attention to establishment and unwanted competition
 ## See also
 
 - [Landscape architecture](LANDSCAPE-ARCHITECTURE.md)
+
+## Structures along a garden walk
+
+- [An old location for a new rustic shelter](AN-OLD-LOCATION-FOR-A-NEW-RUSTIC-SHELTER.md) · What did the builders of Cop Cot recover by returning to the same outcrop in Central Park?

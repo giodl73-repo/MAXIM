@@ -11,3 +11,7 @@ A museum can catalogue an impression by artist, technique and date. Publications
 ## See also
 
 - [printing publishing](00-OVERVIEW.md)
+
+## Reading relief prints
+
+- [Nine printing stages from one piece of linoleum](../art-history/NINE-PRINTING-STAGES-FROM-ONE-PIECE-OF-LINOLEUM.md) · Why might an early impression in a reduction linocut be impossible to repeat from the surviving block?

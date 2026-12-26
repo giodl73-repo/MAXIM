@@ -1,3 +1,22 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:public-administration:citizenship-by-birth-and-descent
+kind: guide
+module: public-administration
+section: public-administration
+title: Citizenship by Birth and Descent
+status: source-custody
+source_custody: partial
+current_path: public-administration/51-CITIZENSHIP-BY-BIRTH-AND-DESCENT.md
+canonical_path: public-administration/51-CITIZENSHIP-BY-BIRTH-AND-DESCENT.md
+backsource_ids: [proof-backfill:public-administration:51-citizenship-by-birth-and-descent, git-history:public-administration:51-citizenship-by-birth-and-descent]
+concepts: [citizenship, by, birth, and, descent]
+root_concepts: [citizenship, by]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
+---
 # Citizenship by Birth and Descent
 
 States use different rules to determine whether someone acquires citizenship at birth. Under a place-of-birth rule, often called *jus soli*, birth in the territory is relevant. Under a descent rule, or *jus sanguinis*, citizenship depends on a relationship to a parent who is a national. Many nationality laws combine the two principles and set conditions for each. [@r55UnhcrNationality] [@r55UnhcrStateless]
@@ -14,3 +33,15 @@ A person born in one country to parents who are nationals of another may have po
 
 - [Citizenship](../political-science/23-CITIZENSHIP.md)
 - [Statelessness and Civil Registration](52-STATELESSNESS-AND-CIVIL-REGISTRATION.md)
+
+## Power and participation in United States history
+
+- [A citizenship act and two refused registrations](../historical-geography/A-CITIZENSHIP-ACT-AND-TWO-REFUSED-REGISTRATIONS.md) · Why were Navajo veterans still seeking registration as voters in 1946 after the Indian Citizenship Act of 1924?
+
+## Colonial power in the Guianas
+
+- [Two dates of residence at Suriname’s independence](../historical-geography/TWO-DATES-OF-RESIDENCE-AT-SURINAMES-INDEPENDENCE.md) · Why could a change of sovereignty in Indonesia figure in Surinamese citizenship in 1975?
+
+## Citizenship in constitutional amendments
+
+- [Two memberships in one citizenship clause](../political-science/TWO-MEMBERSHIPS-IN-ONE-CITIZENSHIP-CLAUSE.md) · How did the Fourteenth Amendment connect national and state citizenship in its opening sentence?

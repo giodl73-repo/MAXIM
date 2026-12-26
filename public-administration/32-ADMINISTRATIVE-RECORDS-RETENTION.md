@@ -43,3 +43,11 @@ See also [Records in Government Information Systems](../library-information-scie
 ## Related administrative procedures and measures
 
 - [Records freezes and scheduled disposition](RECORDS-FREEZES-AND-SCHEDULED-DISPOSITION.md)
+
+## An office record through time
+
+- [Five annual files traveling together](FIVE-ANNUAL-FILES-TRAVELING-TOGETHER.md) · In a transfer of permanent records by five-year blocks, which year starts the waiting period?
+
+## Registers of homestead land
+
+- [A parcel marked in two office books](A-PARCEL-MARKED-IN-TWO-OFFICE-BOOKS.md) · Why record a homestead application on a plat as well as in an entry register?

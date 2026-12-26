@@ -13,3 +13,7 @@ The study uses registration files of Bolivian migrants. Such records can give pl
 ## See also
 
 - [Chilean Nitrate Districts and Company Towns](168-CHILEAN-NITRATE-COMPANY-TOWNS.md)
+
+## Institutions and public choices in Chile
+
+- [Provincial interests behind Chile’s congressional revolt](PROVINCIAL-INTERESTS-BEHIND-CHILES-CONGRESSIONAL-REVOLT.md) · Why did opponents of Santiago’s growing power side with the national Congress in 1891?

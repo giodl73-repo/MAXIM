@@ -15,3 +15,7 @@ The standard deviation of a sampling distribution is called the statistic's **st
 See also [Prediction intervals](../statistics-applied/PREDICTION-INTERVALS.md).
 
 See also [Confidence intervals](CONFIDENCE-INTERVALS.md).
+
+## Accounting for the catch
+
+- [From an angler interview to a regional catch estimate](../ecology/FROM-AN-ANGLER-INTERVIEW-TO-A-REGIONAL-CATCH-ESTIMATE.md) · How can recreational fishing contribute to a stock assessment when only a sample of anglers is interviewed?

@@ -14,3 +14,7 @@ Internal self-government changed who exercised authority within Solomon Islands.
 
 - [Decolonization in the Pacific Islands](224-DECOLONIZATION-IN-THE-PACIFIC-ISLANDS.md)
 - [Papua New Guinea's Independence](226-PAPUA-NEW-GUINEAS-INDEPENDENCE.md)
+
+## New Guinea and the Solomon Islands
+
+- [The author of a Malaitan manifesto in the council chair](THE-AUTHOR-OF-A-MALAITAN-MANIFESTO-IN-THE-COUNCIL-CHAIR.md) · How did a demand made at Auki in 1949 take institutional form in the Solomon Islands?

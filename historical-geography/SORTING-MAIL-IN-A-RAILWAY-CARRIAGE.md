@@ -14,3 +14,7 @@ A cancellation shows that a stamp has been used. A postmark can also identify a 
 
 - [Mail routes across the Atlantic and Pacific in the steamship era](MAIL-ROUTES-ACROSS-THE-ATLANTIC-AND-PACIFIC-IN-THE-STEAMSHIP-ERA.md)
 - [The registration receipt and the missing envelope](THE-REGISTRATION-RECEIPT-AND-THE-MISSING-ENVELOPE.md) · Which part of a letter’s journey can a registration record actually confirm?
+
+## Collecting the Penny Black
+
+- [One plate, two papers and an adhesion test](../art-history/ONE-PLATE-TWO-PAPERS-AND-AN-ADHESION-TEST.md) · Why might several strips of the same Penny Black design occupy different places in a stamp collection?

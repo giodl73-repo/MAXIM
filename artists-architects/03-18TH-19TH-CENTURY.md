@@ -351,3 +351,11 @@ Courbet participated in the Paris Commune (1871) and was held responsible for th
 **Goya's Black Paintings were finished works** — They were murals painted on the plaster walls of his private dining room and living room. They were never shown publicly in his lifetime. The degree to which they were "finished" is unknown — we have them only as transferred canvas copies.
 
 **Courbet's realism = photography** — Courbet insisted on the painter's material relationship to the world. He said paint (specifically, palette-knife painting building up surface texture) should look like paint. His surfaces are thick, physical, material. This is the opposite of photography's pretension to transparency. Realism as Courbet practiced it was specifically about the materiality of paint, not its invisibility.
+
+## Looking across different kinds of art
+
+- [The space a crop takes away](../art-history/THE-SPACE-A-CROP-TAKES-AWAY.md) · What changes when a reproduction keeps every mark of a figure but removes much of the blank paper?
+
+## Land and water in paintings
+
+- [The hare that vanished from Turner’s railway](../art-history/THE-HARE-THAT-VANISHED-FROM-TURNERS-RAILWAY.md) · How can a later print help recover a painted comparison of two kinds of speed?

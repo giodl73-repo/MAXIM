@@ -15,3 +15,11 @@ A dispute about a particular rule can instead ask whether the agency acted withi
 ## Related articles
 
 - [Parliamentary scrutiny of UK statutory instruments](PARLIAMENTARY-SCRUTINY-OF-UK-STATUTORY-INSTRUMENTS.md)
+
+## Offices of the Northwest Territory
+
+- [Borrowing a law for a new district](../public-administration/BORROWING-A-LAW-FOR-A-NEW-DISTRICT.md) · Who chose the territorial rules before there was an assembly?
+
+## Tracing a US statute through the books
+
+- [Two different shelves for a transfer of functions](TWO-DIFFERENT-SHELVES-FOR-A-TRANSFER-OF-FUNCTIONS.md) · Why might two notes with the same heading sit in different categories?

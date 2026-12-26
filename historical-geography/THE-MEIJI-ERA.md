@@ -14,3 +14,7 @@ Japan renegotiated treaty arrangements and built industrial and military capacit
 
 - [Feudal East Asia](15-EAST-ASIA-FEUDAL.md)
 - [The Tokugawa shogunate](THE-TOKUGAWA-SHOGUNATE.md)
+
+## Industrial exhibitions in Meiji Japan
+
+- [A windmill and a medal at Japan’s first industrial exhibition](../economic-history/A-WINDMILL-AND-A-MEDAL-AT-JAPANS-FIRST-INDUSTRIAL-EXHIBITION.md) · How could a public exhibition in Tokyo double as a survey of Japanese production in 1877?

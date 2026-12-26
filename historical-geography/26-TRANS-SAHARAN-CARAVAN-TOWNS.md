@@ -57,3 +57,7 @@ See also [Sahelian River Cities](30-SAHELIAN-RIVER-CITIES.md).
 ## Government and institutions in Tunis and Tripoli
 
 - [Murzuq and caravan administration in the Fezzan](MURZUQ-AND-CARAVAN-ADMINISTRATION-IN-THE-FEZZAN.md)
+
+## Cities and communities of Tunisia and Libya
+
+- [The upper streets of Ghadamès](THE-UPPER-STREETS-OF-GHADAMES.md) · Whose routes through a Saharan trading town disappear from a plan drawn at ground level?

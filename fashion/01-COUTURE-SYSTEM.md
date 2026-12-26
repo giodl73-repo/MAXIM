@@ -342,3 +342,7 @@ concept. The craft base enables experimentation impossible in RTW.
 | Worth-origin claim | Designer authority, seasonal presentation, labels, and elite clients | Worth formalized the system; luxury dressmaking predates him |
 | Metiers d'art claim | Embroidery, feather, pleating, shoes, flowers, and specialist ateliers | Houses often depend on external craft infrastructure |
 | Show-audience claim | Press, clients, celebrities, and cultural signaling | Couture shows are not wholesale buyer markets like RTW |
+
+## Wearing what a portrait leaves out
+
+- [A wide skirt turns toward the back](A-WIDE-SKIRT-TURNS-TOWARD-THE-BACK.md) · How could a large amount of dress fabric produce a narrower front view?

@@ -9,3 +9,11 @@ A person passing through town and needing food that day presents a different pra
 ## See also
 
 - [Jewish diaspora communities and institutions](166-JEWISH-DIASPORA-COMMUNITIES-AND-INSTITUTIONS.md)
+
+## Egypt in the Cairo Geniza
+
+- [An unexpected night at the port of Alexandria](../historical-geography/AN-UNEXPECTED-NIGHT-AT-THE-PORT-OF-ALEXANDRIA.md) · Why did the arrival of French Jewish refugees in September 1212 alarm a clerk responsible for bread lists?
+
+## Towns in medieval Iberia
+
+- [Who kept the fines in Barcelona’s Jewish quarter](../political-history/WHO-KEPT-THE-FINES-IN-BARCELONAS-JEWISH-QUARTER.md) · How did the king share authority with elected members of Barcelona’s Jewish community?

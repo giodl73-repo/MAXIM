@@ -11,3 +11,19 @@ To trace one petition, begin with its requested action and signature history, th
 ## See also
 
 - [Legislative Committee Jurisdictions](10-LEGISLATIVE-COMMITTEE-JURISDICTIONS.md)
+
+## Records of England and Wales
+
+- [Birmingham’s signatures on the Chartist petition](../political-history/BIRMINGHAMS-SIGNATURES-ON-THE-CHARTIST-PETITION.md) · Which national petition carried the 43,000 signatures attributed to Birmingham?
+
+## Women in the French Revolution
+
+- [Nine days to a hearing at the Jacobins](../political-history/NINE-DAYS-TO-A-HEARING-AT-THE-JACOBINS.md) · How did a new women’s society get a petition heard by an influential Paris club in May 1793?
+
+## Reading reports of protest and violence
+
+- [Who could sign and who could dine in 1830?](../historiography/WHO-COULD-SIGN-AND-WHO-COULD-DINE-IN-1830.md) · What can a petition and a dinner advertisement reveal about access to public political activity?
+
+## Citizenship in constitutional amendments
+
+- [An assembly and its petition need different records](AN-ASSEMBLY-AND-ITS-PETITION-NEED-DIFFERENT-RECORDS.md) · How can a historian distinguish a political gathering from its written demand?

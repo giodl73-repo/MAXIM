@@ -1,3 +1,22 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:library-information-science:books-of-hours-manuscripts
+kind: guide
+module: library-information-science
+section: library-information-science
+title: Books of Hours as Manuscript Objects
+status: source-custody
+source_custody: partial
+current_path: library-information-science/19-BOOKS-OF-HOURS-MANUSCRIPTS.md
+canonical_path: library-information-science/19-BOOKS-OF-HOURS-MANUSCRIPTS.md
+backsource_ids: [proof-backfill:library-information-science:19-books-of-hours-manuscripts, git-history:library-information-science:19-books-of-hours-manuscripts]
+concepts: [books, of, hours, manuscripts]
+root_concepts: [books, of]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
+---
 # Books of Hours as Manuscript Objects
 
 A book of hours is a devotional book associated with prayers for different parts of the day. Medieval and early modern examples often include the Hours of the Virgin along with a calendar and additional texts. A manuscript copy can give these components a particular arrangement through images, decorated initials and sections that help a reader locate an office or prayer. [@r35GettyHours] [@r35MetHours]
@@ -11,3 +30,11 @@ Binding, missing leaves and changes in page order can affect how a copy now pres
 ## See also
 
 - [library information science](00-OVERVIEW.md)
+
+## Movable parts in manuscript description
+
+- [What turns on a manuscript page?](WHAT-TURNS-ON-A-MANUSCRIPT-PAGE.md) · How should a catalogue describe a wheel whose purpose is uncertain?
+
+## Inside a hand binding
+
+- [The small band under a leather headcap](../printing-publishing/THE-SMALL-BAND-UNDER-A-LEATHER-HEADCAP.md) · What would make a striped band at the top of a book contribute to its strength?

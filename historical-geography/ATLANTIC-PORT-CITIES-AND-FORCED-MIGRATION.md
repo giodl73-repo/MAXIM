@@ -17,3 +17,15 @@ SlaveVoyages distinguishes the first place of landing from the principal place o
 ## See also
 
 - [Abolition in the Americas](217-ABOLITION-IN-THE-AMERICAS.md)
+
+## South Atlantic island communities
+
+- [The cemetery above Rupert’s Bay on Saint Helena](../social-history/THE-CEMETERY-ABOVE-RUPERTS-BAY-ON-SAINT-HELENA.md) · What happened to people brought to Saint Helena after the Royal Navy intercepted slave ships?
+
+## Routes out of slavery around Chesapeake Bay
+
+- [The Baltimore wharves and a borrowed sailor’s papers](THE-BALTIMORE-WHARVES-AND-A-BORROWED-SAILORS-PAPERS.md) · Why did Frederick Douglass dress as a sailor to leave Baltimore by train?
+
+## French towns and their trades
+
+- [Bordeaux before its grand rebuilding](BORDEAUX-BEFORE-ITS-GRAND-REBUILDING.md) · Why would dating the rise of Bordeaux as a trading port from its classical streets miss centuries of commerce?

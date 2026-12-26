@@ -12,3 +12,11 @@ In a later Vienna development called Miss Sargfabrik, the gallery widens and dra
 
 - [Housing typologies in architectural history](HOUSING-TYPOLOGIES-IN-ARCHITECTURAL-HISTORY.md)
 - [Tracing an address through the rebuilding of Paris](../historical-geography/TRACING-AN-ADDRESS-THROUGH-THE-REBUILDING-OF-PARIS.md) · How far can the records of a Paris street clearance take us toward tracing a displaced household?
+
+## Rooms and routes through a house
+
+- [A Sydney kitchen reached by an outside stair](A-SYDNEY-KITCHEN-REACHED-BY-AN-OUTSIDE-STAIR.md) · Why would a family spend winter evenings downstairs in a basement kitchen reached from outside?
+
+## Street and housing services in reform accounts
+
+- [The same air shaft on a return visit](../sociology/THE-SAME-AIR-SHAFT-ON-A-RETURN-VISIT.md) · What changed between Riis’s two accounts of a Tenth Ward building?

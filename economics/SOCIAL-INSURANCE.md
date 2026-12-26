@@ -11,3 +11,7 @@ Social assistance can assess a person's current resources independently of earli
 ## See also
 
 - [Social welfare](../sociology/SOCIAL-WELFARE.md)
+
+## Financing unemployment compensation in 1935
+
+- [Separate accounts inside a single unemployment fund](SEPARATE-ACCOUNTS-INSIDE-A-SINGLE-UNEMPLOYMENT-FUND.md) · How could two states share an investment portfolio while retaining different balances?

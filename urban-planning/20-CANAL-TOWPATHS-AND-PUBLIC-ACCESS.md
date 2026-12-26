@@ -15,3 +15,7 @@ The Trust also distinguishes paths it generally makes available for public use f
 ## Related public space and access topics
 
 - [Urban greenways and fragmented land ownership](URBAN-GREENWAYS-AND-FRAGMENTED-LAND-OWNERSHIP.md)
+
+## Structures along a garden walk
+
+- [The steps beside the Fishing Lodge at Belton](../architecture/THE-STEPS-BESIDE-THE-FISHING-LODGE-AT-BELTON.md) · Why might stone steps in front of a lakeside bench seem to lead nowhere?

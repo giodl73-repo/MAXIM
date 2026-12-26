@@ -15,3 +15,7 @@ The title’s first-person plural invites readers to identify with a region wide
 ## Letters in Spanish
 
 - [The unfinished letter from José Martí to Manuel Mercado](THE-UNFINISHED-LETTER-FROM-JOSE-MARTI-TO-MANUEL-MERCADO.md) · How does an unfinished letter join a private friendship to a public cause?
+
+## Fígaro’s essays on Spanish manners
+
+- [The dinner fifteen months away in Larra’s Madrid](THE-DINNER-FIFTEEN-MONTHS-AWAY-IN-LARRAS-MADRID.md) · How can a change of units turn a dinner invitation into a warning?

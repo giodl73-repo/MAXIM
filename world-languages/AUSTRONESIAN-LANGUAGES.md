@@ -23,3 +23,7 @@ The concentration of early branches in Taiwan matters because a region can prese
 
 - [Micronesian language relationships](MICRONESIAN-LANGUAGE-RELATIONSHIPS.md)
 - [Formosan languages](FORMOSAN-LANGUAGES.md)
+
+## Speakers and possessions in Māori
+
+- [Why a cup and its water can fall in different Māori categories](WHY-A-CUP-AND-ITS-WATER-CAN-FALL-IN-DIFFERENT-MAORI-CATEGORIES.md) · What happens if a learner classifies an entire drink as one possession?

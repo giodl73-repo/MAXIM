@@ -343,3 +343,7 @@ METHODOLOGICAL TENSIONS
 **High OCR accuracy does not mean findability** -- 99% character accuracy on a 1,000-word document means ~10 errors. Keyword searches fail if the keyword is one of those 10 errors. Pre-modern orthographic variation (thee/the, hath/has) and spelling inconsistency compound this. Full-text search on historical corpora: treat results as samples, not exhaustive finds.
 
 **Network centrality is not historical significance** -- The most betweenness-central node in a correspondence network is the person whose removal would most fragment the network. This may or may not correlate with historical importance as conventionally understood. Henry Oldenburg (Royal Society secretary) is extremely central in early modern science networks -- and is indeed important historically. But many central network nodes are obscure individuals whose historical significance is precisely in their connective role, not any intellectual contribution.
+
+## Reading a history periodical
+
+- [The workshop that kept its journal and changed its name online](THE-WORKSHOP-THAT-KEPT-ITS-JOURNAL-AND-CHANGED-ITS-NAME-ONLINE.md) · Where would a reader look for a History Workshop essay published online between two issues of the journal?

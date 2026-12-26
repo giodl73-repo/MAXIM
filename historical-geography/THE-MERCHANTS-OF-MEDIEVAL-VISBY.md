@@ -14,3 +14,7 @@ The same wall thus marked two disputes over authority. Who controlled entry to t
 
 - [43 — Baltic Port Cities and Commercial Law](43-BALTIC-PORTS-COMMERCIAL-LAW.md)
 - [The Norwegian stockfish trade through Bergen](THE-NORWEGIAN-STOCKFISH-TRADE-THROUGH-BERGEN.md) · How did a seasonal catch in the north support merchants far down the coast?
+
+## Denmark in the Viking Age
+
+- [A field of market stalls by the Ribe River](A-FIELD-OF-MARKET-STALLS-BY-THE-RIBE-RIVER.md) · What suggests that the first traders at Ribe had help preparing a place to do business?

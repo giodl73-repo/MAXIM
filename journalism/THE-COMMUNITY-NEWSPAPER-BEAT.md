@@ -9,3 +9,11 @@ A notice that a school board will revisit a transport decision is more informati
 ## See also
 
 - [Newsroom Assignment Records](NEWSROOM-ASSIGNMENT-RECORDS.md)
+
+## Following a British newspaper through its records
+
+- [A Manchester title in a London archive](A-MANCHESTER-TITLE-IN-A-LONDON-ARCHIVE.md) · Where should a researcher look for the first Saturday issue and for a much later editorial file?
+
+## Land and town building in Texas and Oklahoma
+
+- [How Boley advertised a Black town before Oklahoma statehood](../historical-geography/HOW-BOLEY-ADVERTISED-A-BLACK-TOWN-BEFORE-OKLAHOMA-STATEHOOD.md) · Who owned the land behind the town whose name honored a railroad official?

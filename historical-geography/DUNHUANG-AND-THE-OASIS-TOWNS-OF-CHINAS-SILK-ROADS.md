@@ -9,3 +9,11 @@ The International Dunhuang Programme’s map places the Yumen and Yang passes we
 ## See also
 
 - [36 — Central Asian Oasis Settlements](36-CENTRAL-ASIAN-OASES.md)
+
+## Evidence from early Chinese courts and households
+
+- [Bamboo at a desert outpost beyond Dunhuang](BAMBOO-AT-A-DESERT-OUTPOST-BEYOND-DUNHUANG.md) · What traveled to a garrison north of Dunhuang even if none of the prescriptions there was filled?
+
+## Across Eurasia and North Africa in the later Middle Ages
+
+- [A caravan route through rival khanates](A-CARAVAN-ROUTE-THROUGH-RIVAL-KHANATES.md) · How could the Silk Roads remain attractive to merchants when Mongol rulers went to war with one another?

@@ -344,3 +344,7 @@ WOMEN AS INVISIBLE TRANSLATORS
 **Emily Wilson's "complicated"**: Wilson's choice to render *polytropos* as "complicated" rather than "many-turnings/cunning" is not just feminist politics — it's a defensible translation that keeps the ambiguity of the Greek. The Greek can mean clever, devious, resourceful, or experienced. "Complicated" preserves this ambiguity in English where the others foreclose it.
 
 **Anthea Bell's Asterix is harder than Proust**: This counterintuitive claim has scholarly support. Translating Proust requires accuracy, rhythm, and literary sensitivity. Translating Asterix requires all of that plus the invention of puns, name jokes, and visual-verbal humor that has no source equivalents. Bell and Hockridge had to create English wit that didn't exist in the French, not simply find English equivalents for existing French wit.
+
+## A French collection of quotations
+
+- [The translator behind a French Hamlet quotation](../library-information-science/THE-TRANSLATOR-BEHIND-A-FRENCH-HAMLET-QUOTATION.md) · Which name on a quotation page lets another reader recover Hamlet’s precise French wording?

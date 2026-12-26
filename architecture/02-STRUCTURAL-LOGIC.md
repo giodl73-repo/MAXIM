@@ -653,3 +653,7 @@ For large-scale compute facilities (data centers, HPC centers), these structural
 ## Buildings for study
 
 - [The independent pier beneath an observatory dome](THE-INDEPENDENT-PIER-BENEATH-AN-OBSERVATORY-DOME.md) · Why did Mount Wilson’s builders give the telescope a support separate from the dome?
+
+## Architectural fragments
+
+- [What survives beneath a palm capital](../architecture-history/WHAT-SURVIVES-BENEATH-A-PALM-CAPITAL.md) · How much of the binding below an Egyptian palm capital comes from the surviving column?

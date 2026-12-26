@@ -21,3 +21,7 @@ Venice's Scuola Grande di San Rocco was a lay religious confraternity. In 1564 i
 ## Local power in Italy
 
 - [The bell of the Florentine commune](THE-BELL-OF-THE-FLORENTINE-COMMUNE.md) · When could the sound of a bell call townspeople into a political crisis?
+
+## The records of Italian merchants
+
+- [A Medici merchant beyond the family circle](../economic-history/A-MEDICI-MERCHANT-BEYOND-THE-FAMILY-CIRCLE.md) · How far did Francesco de’ Medici depend on relatives for his business partnerships?

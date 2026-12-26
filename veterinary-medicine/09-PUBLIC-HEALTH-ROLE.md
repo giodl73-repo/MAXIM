@@ -305,3 +305,7 @@ suspicion is a *legal duty*, because the stakes are the national herd, the expor
 human health — not a single patient. This duty is the sharpest edge of the veterinarian's role
 as public-health infrastructure, and it closes the loop opened in `00-OVERVIEW.md`: animal
 health is human health, run as a coupled system.
+
+## Trading on Singapore’s streets
+
+- [Freshness on a tag at Singapore’s wet markets](../historical-geography/FRESHNESS-ON-A-TAG-AT-SINGAPORES-WET-MARKETS.md) · What replaced a customer’s chance to choose a live chicken at the stall?

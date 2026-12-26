@@ -34,3 +34,7 @@ Being a square is sufficient for being a rectangle, and being a rectangle is nec
 Moving from “if A, then B” and “B” to “A” affirms the consequent. The rectangle example shows the error: learning that a shape is a rectangle leaves open whether it is a square. To infer both directions, establish each implication independently. [@r3SepNecSuf]
 
 See also [logic](01-LOGIC.md).
+
+## Mill’s methods of induction
+
+- [The second print from a wooden block](../logic/THE-SECOND-PRINT-FROM-A-WOODEN-BLOCK.md) · What must stay fixed for one contrast to count as a method of difference?

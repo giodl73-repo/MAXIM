@@ -44,3 +44,7 @@ An aggregate ratio indicates how much coverage may be missing. Matching records 
 - [Mortality and Life Expectancy](03-MORTALITY-LIFE-EXPECTANCY.md) discusses death data and mortality measurement.
 - [Cause-of-Death Certification as a Statistical System](11-CAUSE-OF-DEATH-CERTIFICATION.md) follows a registered death from the certificate to coded mortality tables.
 - [Civil Registration for Mobile Populations](14-CIVIL-REGISTRATION-MOBILE-POPULATIONS.md) follows events reported away from a family’s usual place of residence.
+
+## The 2021 census in England and Wales
+
+- [The million and a half between births and deaths](THE-MILLION-AND-A-HALF-BETWEEN-BIRTHS-AND-DEATHS.md) · What portion of the decade’s growth can registered births and deaths explain?

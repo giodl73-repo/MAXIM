@@ -27,3 +27,7 @@ After elections in 1972, Somare headed a ministry that pursued self-government a
 ## Related reading
 
 - [The Kula exchange and maritime geography in the Massim](THE-KULA-EXCHANGE-AND-MARITIME-GEOGRAPHY-IN-THE-MASSIM.md)
+
+## New Guinea and the Solomon Islands
+
+- [The messages that crossed the Bougainville boundary](THE-MESSAGES-THAT-CROSSED-THE-BOUGAINVILLE-BOUNDARY.md) · Why did wartime reports from Bougainville travel through the same network as reports from the British Solomon Islands?

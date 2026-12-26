@@ -13,3 +13,7 @@ Latin circulated alongside vernacular languages. Catalogues of correspondence le
 - [World languages](00-OVERVIEW.md)
 
 See also [Latin in Early Modern Botanical Description](126-LATIN-IN-BOTANICAL-DESCRIPTION.md).
+
+## How American learned institutions worked
+
+- [A learned society at the crossing of postal routes](../library-information-science/A-LEARNED-SOCIETY-AT-THE-CROSSING-OF-POSTAL-ROUTES.md) · Why did Franklin put a society with far-flung members in Philadelphia?

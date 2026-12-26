@@ -7,3 +7,7 @@ To interpret the shrine, record where the painting survives and which rooms open
 ## People and institutions in Roman Italy
 
 - [The neighborhood shrines of Augustan Rome](../historical-geography/THE-NEIGHBORHOOD-SHRINES-OF-AUGUSTAN-ROME.md) · How did a street corner become a meeting point for local officials and imperial observance?
+
+## Work and households in the last years of Pompeii
+
+- [An amphora under a bed at Civita Giuliana](../historical-geography/AN-AMPHORA-UNDER-A-BED-AT-CIVITA-GIULIANA.md) · How did two small animals help recover the living conditions of enslaved people near Pompeii?

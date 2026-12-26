@@ -339,3 +339,7 @@ CONSERVATION TILLAGE SPECTRUM:
 ## Insects as sources of materials and pollination
 
 - [Cochineal and its host cactus in Mexican agriculture](COCHINEAL-AND-ITS-HOST-CACTUS-IN-MEXICAN-AGRICULTURE.md)
+
+## Fieldwork before the modern combine
+
+- [A hand planter in a field of machine rows](A-HAND-PLANTER-IN-A-FIELD-OF-MACHINE-ROWS.md) · Why might a corn grower keep a hand planter after adopting a horse-drawn drill?

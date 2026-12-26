@@ -397,3 +397,7 @@ Russian schoolchildren find this hard too.
 о pronounced [a] when unstressed — молоко sounds like [malako].
 е/я pronounced [i] when unstressed. You cannot sound natural without
 learning the stress pattern of common words.
+
+## Records from eastern Europe
+
+- [A reply on the same piece of birch bark in Novgorod](../social-history/A-REPLY-ON-THE-SAME-PIECE-OF-BIRCH-BARK-IN-NOVGOROD.md) · How many journeys might be preserved on one medieval letter?

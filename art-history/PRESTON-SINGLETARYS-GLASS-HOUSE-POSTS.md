@@ -13,3 +13,7 @@ The two posts use a material with different qualities from carved wood while tak
 ## See also
 
 - [Wood Carving and House Posts on the Northwest Coast](40-NORTHWEST-COAST-HOUSE-POSTS.md)
+
+## Drawing with glass
+
+- [A river personified in dots on a goblet](../glassmaking/A-RIVER-PERSONIFIED-IN-DOTS-ON-A-GOBLET.md) · How can tiny marks of much the same size give an engraved figure light and shade?

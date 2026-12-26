@@ -12,3 +12,15 @@ Displacement concerns moves associated with pressures such as loss of housing or
 
 - [Residential segregation](RESIDENTIAL-SEGREGATION.md)
 - [Neighborhood social networks](11-NEIGHBORHOOD-SOCIAL-NETWORKS.md)
+
+## Neighborhood boundaries
+
+- [A red line around Boyle Heights](A-RED-LINE-AROUND-BOYLE-HEIGHTS.md) · What sort of judgment did a red boundary record on a 1939 residential security map?
+
+## Neighborhood decisions at Hull-House
+
+- [The public kitchen that became a meeting place](THE-PUBLIC-KITCHEN-THAT-BECAME-A-MEETING-PLACE.md) · How could a neighborhood experiment disappoint its planners and still attract users?
+
+## Reading historic places in the upper Mississippi region
+
+- [The Springfield druggist whose house changed lots twice](../historical-geography/THE-SPRINGFIELD-DRUGGIST-WHOSE-HOUSE-CHANGED-LOTS-TWICE.md) · Was Charles Corneau’s house directly north of Abraham Lincoln’s when the two men lived in Springfield?

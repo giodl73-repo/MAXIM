@@ -13,3 +13,7 @@ The Horn of Africa Initiative began with Djibouti, Eritrea, Ethiopia, Kenya, and
 ## See also
 
 - [Horn highland and lowland market routes](58-HORN-HIGHLAND-LOWLAND-MARKET-ROUTES.md)
+
+## Authority and urban life in the Horn of Africa
+
+- [Whose work built modern Asmara?](WHOSE-WORK-BUILT-MODERN-ASMARA.md) · Why does the Italian appearance of Asmara’s public buildings tell only part of their colonial history?

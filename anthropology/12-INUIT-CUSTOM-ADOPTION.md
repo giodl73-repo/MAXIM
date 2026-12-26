@@ -23,3 +23,7 @@ In studying a particular account, record who arranged the adoption, who now unde
 Arrangements and terminology can vary among families and communities, and territorial recognition rules apply in a specific jurisdiction. When comparing accounts, identify the community, the period, and whether the source describes a practice, a family’s experience, or an official procedure. This keeps observations about one case from being assigned to all Inuit adoption practices. [@r35NunavutAdopt] [@r35CustomRecognition]
 
 See also [kinship terminologies and descent](11-KINSHIP-TERMINOLOGY-DESCENT.md).
+
+## Canadian arms and flags
+
+- [The North Star on two emblems of Nunavut](../social-history/THE-NORTH-STAR-ON-TWO-EMBLEMS-OF-NUNAVUT.md) · How does the meaning of a navigational star carry from a territorial shield to a flag?

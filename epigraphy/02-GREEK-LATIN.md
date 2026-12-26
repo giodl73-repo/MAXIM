@@ -352,3 +352,11 @@ Historical value:
 **Bronze inscriptions were prestigious but forgeable.** Military discharge diplomas (diplomata militaria) were valuable property documents. Forgeries are known; the dual-copy system (sealed + open) was an anti-forgery measure.
 
 **"Official" inscriptions are not neutral documents.** They represent the view of the authority that commissioned them. Athenian casualty lists, for example, may not include all dead — they record the honored dead, not all dead.
+
+## Anatolian cities and the people they drew
+
+- [A public decision in three languages at Letoon](../political-history/A-PUBLIC-DECISION-IN-THREE-LANGUAGES-AT-LETOON.md) · Would a reader of Aramaic learn as much as a reader of Lycian from the inscription near Apollo’s temple?
+
+## Athens and the people who supplied it
+
+- [Two votes of thanks for the same Athenian grain officials](../political-history/TWO-VOTES-OF-THANKS-FOR-THE-SAME-ATHENIAN-GRAIN-OFFICIALS.md) · Why do two successive years of Athenian decrees name almost the same list of grain protectors?

@@ -15,3 +15,7 @@ In the final stage, an individual time trial from Monaco to Nice, Pogačar rode 
 ## See also
 
 - [Track and field competition](TRACK-AND-FIELD-COMPETITION.md)
+
+## Clues on the scoreboard
+
+- [The value of a lap in a Madison](THE-VALUE-OF-A-LAP-IN-A-MADISON.md) · How many ordinary sprint wins would match the points a track cycling pair earns by lapping the field?

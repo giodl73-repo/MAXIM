@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: psychology/14-PSYCHOLOGY-OF-SKILL-EXPERTISE.md
 canonical_path: psychology/14-PSYCHOLOGY-OF-SKILL-EXPERTISE.md
-backsource_ids: [proof-backfill:psychology:14-psychology-of-skill-expertise]
+backsource_ids: [proof-backfill:psychology:14-psychology-of-skill-expertise, git-history:psychology:14-psychology-of-skill-expertise]
 concepts: [psychology, of, skill, expertise]
 root_concepts: [psychology, of]
 index_roles: [guide, root-concept]

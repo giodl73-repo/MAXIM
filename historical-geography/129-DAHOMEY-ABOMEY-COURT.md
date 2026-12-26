@@ -25,3 +25,7 @@ The palace complex illuminates a center of power. Provincial rule, trade, and re
 See also [Dahomey and the Port of Ouidah](DAHOMEY-AND-THE-PORT-OF-OUIDAH.md).
 
 See also [Oyo and Regional Political Networks](OYO-AND-REGIONAL-POLITICAL-NETWORKS.md).
+
+## West African leadership in public memory
+
+- [An elephant for King Glele of Dahomey](AN-ELEPHANT-FOR-KING-GLELE-OF-DAHOMEY.md) · How could subjects recognize a ruler of Dahomey in a portrait with no human face?

@@ -436,3 +436,7 @@ just marketing — pore size reproducibility (±20% on retention rating) is
 achieved through fiber selection and controlled beating. Substituting a
 different brand "equivalent grade" in a validated analytical method requires
 performance re-validation.
+
+## From rag sorting to the wet sheet
+
+- [Measuring the interval between marks on a paper roll](MEASURING-THE-INTERVAL-BETWEEN-MARKS-ON-A-PAPER-ROLL.md) · What can the spacing of repeated watermarks reveal about the equipment above a moving sheet?

@@ -382,3 +382,7 @@ See also [Cognitive load](COGNITIVE-LOAD.md).
 See also [Selective attention](SELECTIVE-ATTENTION.md).
 
 See also [Sustained attention](SUSTAINED-ATTENTION.md).
+
+## Reports from the edge of sleep
+
+- [A reply borrowed from the waking room](../psychology/A-REPLY-BORROWED-FROM-THE-WAKING-ROOM.md) · How could words spoken to one person become an answer to somebody else in a dream?

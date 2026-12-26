@@ -12,3 +12,7 @@ An expense list gives evidence about items and services the person keeping the a
 
 - [Judaism](11-JUDAISM.md)
 - [The synagogue genizah](THE-SYNAGOGUE-GENIZAH.md)
+
+## Egypt in the Cairo Geniza
+
+- [The wheat missing from a Fustat household](../historical-geography/THE-WHEAT-MISSING-FROM-A-FUSTAT-HOUSEHOLD.md) · Why did leaving Fustat offer little reassurance to a woman describing famine to her husband?

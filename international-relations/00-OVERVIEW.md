@@ -254,3 +254,7 @@ INTERNATIONAL RELATIONS GUIDES
 **Levels of analysis are not mutually exclusive**: The three images (individual, state, system) are not competing answers but different lenses. Cuba 1962 can be analyzed at all three levels simultaneously: Kennedy and Khrushchev's personal psychology (Level 1), US domestic politics and Soviet bureaucratic process (Level 2), US-Soviet bipolar rivalry (Level 3). The most sophisticated accounts use all three.
 
 **Paradigms are not teams**: Academic IR sometimes looks like realists vs. liberals vs. constructivists competing for primacy. In practice, the paradigms illuminate different aspects of the same phenomena. Most working IR scholars use multiple frameworks.
+
+## Diplomatic representation
+
+- [One ambassador in Prague as the federation dissolved](ONE-AMBASSADOR-IN-PRAGUE-AS-THE-FEDERATION-DISSOLVED.md) · How could the same American ambassador serve in Prague before and after the end of Czechoslovakia?

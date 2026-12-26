@@ -369,3 +369,7 @@ Aristotle's best constitution is a mixed regime where the middle class dominates
 - [Aristotle on Form and Substance](../philosophy/17-ARISTOTLE-FORM-SUBSTANCE.md)
 - [Stoic Accounts of Emotion](../philosophy/18-STOIC-ACCOUNTS-OF-EMOTION.md)
 - [Epicurean Arguments About Death](../philosophy/19-EPICUREAN-ARGUMENTS-ABOUT-DEATH.md)
+
+## Exercises in teaching philosophy
+
+- [A class votes on a fencing lesson](../philosophy/A-CLASS-VOTES-ON-A-FENCING-LESSON.md) · When should a philosophy seminar stop counting votes and examine a voter’s competence?

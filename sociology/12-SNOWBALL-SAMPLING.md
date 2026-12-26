@@ -11,3 +11,7 @@ Sociologist Chaim Noy treats referrals as social interactions that can generate 
 ## See also
 
 - [Sociological Research Methods](09-RESEARCH-METHODS.md)
+
+## Reading Jacob Riis as a field observer
+
+- [Who belongs to a household rented by the night](WHO-BELONGS-TO-A-HOUSEHOLD-RENTED-BY-THE-NIGHT.md) · Can a count of people found asleep establish the number of resident families?

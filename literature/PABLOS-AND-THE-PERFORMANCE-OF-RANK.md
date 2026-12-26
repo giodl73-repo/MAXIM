@@ -11,3 +11,7 @@ The encounter develops the opening problem of rank through a different kind of e
 ## See also
 
 - [Lazarillo de Tormes and Picaresque First-Person Narration](118-LAZARILLO-PICARESQUE-FIRST-PERSON.md)
+
+## Fígaro’s essays on Spanish manners
+
+- [An invitation Fígaro cannot refuse](AN-INVITATION-FIGARO-CANNOT-REFUSE.md) · Why is it so hard to decline a dinner offered in the name of frankness?

@@ -11,3 +11,11 @@ The first letter is also written for an audience. Valmont has reasons to impress
 ## See also
 
 - [The Novel](04-THE-NOVEL.md)
+
+## Letters home from Samuel Clemens
+
+- [A reporter forgets the essential name](A-REPORTER-FORGETS-THE-ESSENTIAL-NAME.md) · Why does Clemens rebuke his sister for an omission he immediately repeats?
+
+## Reading Madame de Sévigné’s letters to her daughter
+
+- [What the fish supplier knows in Sévigné’s second report](WHAT-THE-FISH-SUPPLIER-KNOWS-IN-SEVIGNES-SECOND-REPORT.md) · How can one short answer have two different meanings at Chantilly?

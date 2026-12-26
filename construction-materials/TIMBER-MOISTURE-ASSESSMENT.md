@@ -13,3 +13,7 @@ The position and depth of a reading matter when comparing timber exposed to diff
 ## See also
 
 - [Timber Grading and Structural Service Conditions](10-TIMBER-GRADING-SERVICE-CONDITIONS.md)
+
+## Working timber into a building
+
+- [A shingle that overlaps its neighbor sideways](A-SHINGLE-THAT-OVERLAPS-ITS-NEIGHBOR-SIDEWAYS.md) · What does a second direction of taper explain about a wooden roof at Ephrata?

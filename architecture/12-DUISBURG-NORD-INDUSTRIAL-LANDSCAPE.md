@@ -11,3 +11,7 @@ The park also describes a water concept for the former Emscher channel. That wor
 ## See also
 
 - [Architecture](00-OVERVIEW.md)
+
+## New landscapes on old sites
+
+- [Two former bridges in a park gathering place](TWO-FORMER-BRIDGES-IN-A-PARK-GATHERING-PLACE.md) · How did a pair of bridge reconstruction projects supply part of the landscape at Pier 3?

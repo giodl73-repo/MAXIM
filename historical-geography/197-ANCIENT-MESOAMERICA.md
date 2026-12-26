@@ -1,3 +1,22 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:historical-geography:ancient-mesoamerica
+kind: guide
+module: historical-geography
+section: historical-geography
+title: Ancient Mesoamerica
+status: source-custody
+source_custody: partial
+current_path: historical-geography/197-ANCIENT-MESOAMERICA.md
+canonical_path: historical-geography/197-ANCIENT-MESOAMERICA.md
+backsource_ids: [proof-backfill:historical-geography:197-ancient-mesoamerica, git-history:historical-geography:197-ancient-mesoamerica]
+concepts: [ancient, mesoamerica]
+root_concepts: [ancient, mesoamerica]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
+---
 # Ancient Mesoamerica
 
 Mesoamerica is a historical region that includes central and southern Mexico and parts of Central America. Its peoples participated in overlapping networks of exchange and shared some practices, such as maize agriculture and the building of ceremonial plazas. The term encompasses many societies with their own languages, cities, and histories. [@r42MesoMap] [@r42MesoMet]
@@ -22,3 +41,7 @@ Greenstone at La Venta includes jade traced to the Motagua River valley in what 
 
 - [Pre-Columbian Americas — Aztec, Inca, Maya, and North America](16-AMERICAS-PRE-COLUMBIAN.md)
 - [Mesoamerican Writing: Maya Glyphs, Aztec Pictography, Zapotec](../epigraphy/06-MESOAMERICAN.md)
+
+## Sources for Mexican history
+
+- [The two histories of a Mixtec ruler](THE-TWO-HISTORIES-OF-A-MIXTEC-RULER.md) · What makes a seated figure in the Codex Zouche-Nuttall identifiable as Eight Deer Jaguar Claw?

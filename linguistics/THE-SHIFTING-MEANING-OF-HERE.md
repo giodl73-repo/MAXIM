@@ -12,3 +12,11 @@ What would settle the question? “Here by the library door” gives you a landm
 
 - [Pragmatics — Meaning in Context](05-PRAGMATICS.md)
 - [The promise inside an ordinary sentence](THE-PROMISE-INSIDE-AN-ORDINARY-SENTENCE.md) · How can the same words make a commitment in one conversation and a prediction in another?
+
+## What a symbol can carry in Sapir’s account
+
+- [What an unfamiliar sound needs to become a word](WHAT-AN-UNFAMILIAR-SOUND-NEEDS-TO-BECOME-A-WORD.md) · Would hearing the same sound beside the same object be enough for a shared label?
+
+## Following an Ojibwe dictionary entry
+
+- [Which way is bi- pointing](../world-languages/WHICH-WAY-IS-BI-POINTING.md) · What part of an Ojibwe invitation makes the movement approach the speaker?

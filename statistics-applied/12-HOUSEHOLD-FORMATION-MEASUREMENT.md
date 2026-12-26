@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: statistics-applied/12-HOUSEHOLD-FORMATION-MEASUREMENT.md
 canonical_path: statistics-applied/12-HOUSEHOLD-FORMATION-MEASUREMENT.md
-backsource_ids: [proof-backfill:statistics-applied:12-household-formation-measurement]
+backsource_ids: [proof-backfill:statistics-applied:12-household-formation-measurement, git-history:statistics-applied:12-household-formation-measurement]
 concepts: [household, formation, measurement]
 root_concepts: [household, formation]
 index_roles: [guide, root-concept]
@@ -52,3 +52,7 @@ See also [longitudinal surveys and panel attrition](11-LONGITUDINAL-SURVEYS-ATTR
 - Confirm which residents and living arrangements are in scope.
 - Match the numerator to the household, family, or person denominator.
 - Use repeated individual observations when claiming how households formed.
+
+## Population tables from Asian censuses
+
+- [A household average that survives the wrong numerator](A-HOUSEHOLD-AVERAGE-THAT-SURVIVES-THE-WRONG-NUMERATOR.md) · How can two calculations reproduce the same published average household size in the Philippines?

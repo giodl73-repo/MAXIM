@@ -388,3 +388,7 @@ PIRACY ECONOMICS:
 **"Printing immediately created mass literacy."** No. The literacy rate changed slowly. Printing first served the already-literate. The feedback loop was: printing makes books affordable -> reading becomes more useful -> literacy increases slowly over generations -> demand for print increases. Mass literacy is an 18th-19th century development in Europe, 400 years after Gutenberg.
 
 **"Protestant reformers supported press freedom."** Many did not. Luther himself supported censorship of views he considered heretical (Anabaptists, Zwinglians). The pattern: every movement that uses a new medium to gain power then attempts to control that medium once it has power. Print freedom was a byproduct of state and church failure to enforce censorship effectively, not of principled libertarianism among reformers.
+
+## An Antwerp printing household
+
+- [The Antwerp printer on his own list of forbidden books](../social-history/THE-ANTWERP-PRINTER-ON-HIS-OWN-LIST-OF-FORBIDDEN-BOOKS.md) · How could a printer produce a Catholic index that prohibited titles he had published himself?

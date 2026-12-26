@@ -11,3 +11,7 @@ In a retreat, conversation can take place within a prescribed set of exercises. 
 ## See also
 
 - [Christianity](09-CHRISTIANITY.md)
+
+## Reading The Imitation of Christ
+
+- [The fault that survives repeated advice](THE-FAULT-THAT-SURVIVES-REPEATED-ADVICE.md) · How does a devotional manual redirect attention when correction fails?

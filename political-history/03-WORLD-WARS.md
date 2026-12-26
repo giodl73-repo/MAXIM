@@ -387,3 +387,11 @@ This is institutional design from historical analysis. The designers (Acheson, K
 **Schlieffen Plan flexibility**: The German Schlieffen Plan required attacking France through Belgium first (violating Belgian neutrality) to knock France out before turning east. When the Kaiser suggested at the last moment to fight only in the east, Moltke said it was impossible — the timetables were locked in. This is the "military necessity" trap that stripped political control from the crisis.
 
 **Holocaust uniqueness debate**: Historians debate whether the Holocaust was unique or comparable to other genocides (Armenian, Stalinist, Cambodian). Most agree on the relevant distinctions: the combination of industrial scale, ideological totality (elimination of a people defined by birth, not behavior), and geographical scope across an occupied continent make it analytically distinctive, not just rhetorically.
+
+## Moving armies in the First World War
+
+- [The wartime hospital that needed beds to empty quickly](../social-history/THE-WARTIME-HOSPITAL-THAT-NEEDED-BEDS-TO-EMPTY-QUICKLY.md) · Why did medical planners want short stays at field hospitals in the First World War?
+
+## The first day in Normandy
+
+- [The radio ruined by salt water at Omaha Beach](../military-history/THE-RADIO-RUINED-BY-SALT-WATER-AT-OMAHA-BEACH.md) · How did a tank battalion try to recover contact with its scattered crews on D-Day?

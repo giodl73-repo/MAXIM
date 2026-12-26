@@ -46,3 +46,15 @@ Velázquez's standing portrait of Philip IV shows the king in black court dress 
 
 - [The turned shoulder in a self-portrait by Rembrandt](THE-TURNED-SHOULDER-IN-A-SELF-PORTRAIT-BY-REMBRANDT.md) · How can a small turn of the body make a posed figure seem to have just noticed us?
 - [The changing scale of a court portrait](THE-CHANGING-SCALE-OF-A-COURT-PORTRAIT.md) · How does a full-length figure communicate rank differently from a miniature meant to be held?
+
+## Color across the canvas
+
+- [The green curtain behind Vermeer’s girl](THE-GREEN-CURTAIN-BEHIND-VERMEERS-GIRL.md) · What can a change of color tell us about a space that looks empty today?
+
+## The sitter and the portrait
+
+- [The shoulder strap that changed after the Salon](THE-SHOULDER-STRAP-THAT-CHANGED-AFTER-THE-SALON.md) · What did viewers in 1884 see in Sargent’s portrait of Virginie Gautreau that a museum visitor can no longer see?
+
+## American women in an 1893 collection
+
+- [A portrait painter and a physician as students](../historiography/A-PORTRAIT-PAINTER-AND-A-PHYSICIAN-AS-STUDENTS.md) · What does the order of study and teaching reveal in two accounts of women’s education?

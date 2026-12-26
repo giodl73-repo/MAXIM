@@ -13,3 +13,7 @@ A mansabdar could be paid through revenue assigned from a jagir. The assignment 
 ## See also
 
 - [South Asia Medieval — Post-Gupta to Mughals](14-SOUTH-ASIA-MEDIEVAL.md)
+
+## Afghan cities under changing rulers
+
+- [A private garden and a memorial at Mughal Kabul](A-PRIVATE-GARDEN-AND-A-MEMORIAL-AT-MUGHAL-KABUL.md) · Which garden did Shah Jahan claim for himself and where did he commemorate Babur?

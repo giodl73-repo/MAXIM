@@ -11,3 +11,7 @@ Kâtip Çelebi revised the *Cihannümâ* as he gained access to geographical mat
 ## See also
 
 - [24 — Ottoman Turkish Literary Traditions](24-OTTOMAN-TURKISH-LITERARY-TRADITIONS.md)
+
+## Neighbours in the Ottoman Balkans
+
+- [Belgrade seen from its two rivers around 1660](../social-history/BELGRADE-SEEN-FROM-ITS-TWO-RIVERS-AROUND-1660.md) · What did Evliya Çelebi add to a map of Belgrade when he described its higher ground?

@@ -13,3 +13,7 @@ In 2008, Guatemala and Belize signed a special agreement submitting Guatemala’
 ## See also
 
 - [The history of Central America](THE-HISTORY-OF-CENTRAL-AMERICA.md)
+
+## Work and power in Central America
+
+- [Following a mahogany log to the coast of Belize](FOLLOWING-A-MAHOGANY-LOG-TO-THE-COAST-OF-BELIZE.md) · How did a shift away from logwood change the work of enslaved people in the Belize settlement?

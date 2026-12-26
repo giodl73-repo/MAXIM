@@ -14,3 +14,7 @@ When the second trio arrives, the clarinet comes to the fore in a country dance.
 - [Two violins one bar apart in Telemann](TWO-VIOLINS-ONE-BAR-APART-IN-TELEMANN.md) · How can two players trade the lower line while playing the same music?
 - [Two locations for a vanishing hitchhiker](../oral-tradition/TWO-LOCATIONS-FOR-A-VANISHING-HITCHHIKER.md) · Which place belongs on a map of a ghost story, the road in the telling or the place where it was told?
 - [A piano chord after the fingers lift](A-PIANO-CHORD-AFTER-THE-FINGERS-LIFT.md) · How does the damper pedal let other strings join a sound the pianist no longer touches?
+
+## How wind instruments work
+
+- [A carved canine on a Plains flute](A-CARVED-CANINE-ON-A-PLAINS-FLUTE.md) · Where does air travel when it reaches the animal figure on a courting flute?

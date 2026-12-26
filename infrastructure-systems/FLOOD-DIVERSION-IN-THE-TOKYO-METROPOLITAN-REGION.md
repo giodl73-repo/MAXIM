@@ -13,3 +13,7 @@ Diversion shifts where the water is carried. Its flood-management benefit depend
 ## See also
 
 - [Climate Adaptation for Infrastructure: Sea Level Rise, Flooding, Heat, Wildfire](07-CLIMATE-ADAPTATION.md)
+
+## Streets and rivers of Edo
+
+- [A firebreak that became a meeting place in Edo](../historical-geography/A-FIREBREAK-THAT-BECAME-A-MEETING-PLACE-IN-EDO.md) · How much do two accounts agree about the making of the Ryogoku entertainment district?

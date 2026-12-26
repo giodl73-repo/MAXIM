@@ -13,3 +13,7 @@ A register built largely from tax and payroll systems represents businesses that
 ## See also
 
 - [06 — Survey Sampling and Nonresponse](06-SURVEY-SAMPLING.md)
+
+## United States census comparisons
+
+- [Three metropolitan areas above a million new residents](../demography/THREE-METROPOLITAN-AREAS-ABOVE-A-MILLION-NEW-RESIDENTS.md) · Why is a list of absolute gains useful beside a list of growth rates?

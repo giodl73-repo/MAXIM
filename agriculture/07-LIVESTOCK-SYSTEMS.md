@@ -476,3 +476,7 @@ ALTERNATIVES AND TRANSITIONS:
 **FCR ≠ the only metric** — A fish FCR of 1.2 sounds excellent, but FCR doesn't account for what the feed is. Fishmeal-fed salmon have an FCR of 1.2 but the fishmeal itself has an ecological footprint. Feed ingredient sourcing (soy deforestation, fishmeal overfishing) matters as much as FCR.
 
 **CAFO and "factory farming" are not synonyms** — Many large animal operations are highly efficient, welfare-compliant, and well-managed. The environmental problems of CAFOs are primarily location (geographic concentration of manure exceeding local nutrient assimilation capacity) and specific practices (lagoon vs dry manure), not size per se.
+
+## A farm building at work
+
+- [A barn with two ground floors](A-BARN-WITH-TWO-GROUND-FLOORS.md) · How could a loaded wagon enter the upper floor of a bank barn without a lift?

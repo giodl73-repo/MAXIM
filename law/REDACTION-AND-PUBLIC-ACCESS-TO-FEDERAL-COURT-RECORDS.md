@@ -13,3 +13,7 @@ The public version shows what was made available under access and privacy rules.
 ## See also
 
 - [Court dockets and case files](COURT-DOCKETS-AND-CASE-FILES.md)
+
+## Reading historic places in the upper Mississippi region
+
+- [Two St. Louis addresses in the Scott freedom suits](../historical-geography/TWO-ST-LOUIS-ADDRESSES-IN-THE-SCOTT-FREEDOM-SUITS.md) · Did the lawsuit that reached the United States Supreme Court begin and end at the Old Courthouse?

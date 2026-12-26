@@ -391,3 +391,7 @@ DESIGN RULE: KD hardware is a legitimate engineering solution,
 **Drawer bottoms must float.** A drawer bottom glued into its grooves will crack the drawer sides or front as the bottom expands/contracts. The standard practice — groove to hold the bottom, single screw through bottom into back — allows movement while keeping the bottom from rattling.
 
 **KD hardware is engineering, not cheap.** Hanger bolts + T-nuts in table legs allow periodic re-tightening as joints loosen with use — something glued joints cannot offer. Many professional furniture lines use KD hardware specifically for serviceability, not because it's cheaper. The distinction between "cheap flat-pack KD" and "professional KD hardware" is enormous.
+
+## Decorating a room
+
+- [Wisteria from floor to ceiling](../furniture/WISTERIA-FROM-FLOOR-TO-CEILING.md) · How does the placement of a floral motif make a Paris dining room resemble a growing vine?

@@ -424,3 +424,7 @@ The goal of optical fabrication is surface figure (the accurate shape of the cur
 | Neon sign creation | Neon tube bender (lampwork specialist) |
 | Original glassblowing art sale | Studio glass gallery (Habatat, Marx-Saunders) |
 | Glass apprenticeship (formal) | Germany (Glasmacher Ausbildung); or art school (US) |
+
+## How a glass bottle took shape
+
+- [A trace of neck finishing under the bottle](A-TRACE-OF-NECK-FINISHING-UNDER-THE-BOTTLE.md) · Why would the work of shaping a bottle mouth leave a scar at the opposite end?

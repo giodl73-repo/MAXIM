@@ -430,3 +430,7 @@ partly over these issues. Nazi appropriation of Nietzsche was a deliberate disto
 Darwin used it in later editions of the Origin only as a shorthand for natural selection.
 Spencer's meaning (competitive, quasi-economic) was not Darwin's. Darwin emphasized
 fit to environment, not "fitness" as general superiority.
+
+## People and the weight of the past
+
+- [The lightning in Carlyle’s account of history](../historiography/THE-LIGHTNING-IN-CARLYLES-ACCOUNT-OF-HISTORY.md) · What does Thomas Carlyle think is still missing when a historian has explained why an age needed a reformer?

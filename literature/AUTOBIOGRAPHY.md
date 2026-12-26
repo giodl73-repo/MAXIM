@@ -28,3 +28,7 @@ See also [Memoir](MEMOIR.md).
 ## Letters in Spanish
 
 - [A Cuban childhood in Avellaneda’s autobiographical manuscript](A-CUBAN-CHILDHOOD-IN-AVELLANEDAS-AUTOBIOGRAPHICAL-MANUSCRIPT.md) · How does a writer far from Cuba locate a reader inside an account of home?
+
+## What belongs in a life?
+
+- [Addison’s pulse and Johnson’s garden advice](../historiography/ADDISONS-PULSE-AND-JOHNSONS-GARDEN-ADVICE.md) · What makes one small detail about a person more revealing than another?

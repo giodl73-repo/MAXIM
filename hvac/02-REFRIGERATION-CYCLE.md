@@ -369,3 +369,7 @@ translates to roughly SEER 14 (older test). They're measuring the same thing, di
 most expensive single component. Liquid slugging, operating without proper refrigerant
 charge (too high or too low), running with poor airflow — all lead to compressor failure.
 Refrigerant charge must be precise to within a few ounces.
+
+## How kitchens worked
+
+- [An electric refrigerator in a 1930s kitchen](../culinary-history/AN-ELECTRIC-REFRIGERATOR-IN-A-1930S-KITCHEN.md) · How representative was an electric refrigerator of an American household in the 1930s?

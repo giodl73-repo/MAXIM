@@ -41,3 +41,7 @@ Where transport and credit were limited, the local buyer could be both an outlet
 
 - [The Isthmus of Panama Before the Canal](83-PANAMA-ISTHMUS-BEFORE-CANAL.md) examines how an earlier transport route supported intermediate stopping places.
 - [The Guiana Plantation Coast and Maroon Settlements](85-GUIANA-PLANTATION-COAST-MAROON-SETTLEMENTS.md) examines another export landscape and the communities formed beyond its estates.
+
+## Political choices in the Greater Antilles
+
+- [The Dominican customs office that paid foreign creditors](THE-DOMINICAN-CUSTOMS-OFFICE-THAT-PAID-FOREIGN-CREDITORS.md) · How did an argument about debt collection bring the United States into the administration of Dominican ports?

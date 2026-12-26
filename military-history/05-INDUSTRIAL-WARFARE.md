@@ -427,3 +427,15 @@ European general staffs noted all of these. None changed their attack doctrine m
 **The ironclad transition was not orderly.** Britain immediately after Hampton Roads began building ironclads, but kept pre-dreadnought wooden warships in service for decades because the fleet was enormous and ironclads were expensive. The decisive factor in the transition was not technology availability but budget and build rate. British Warrior (1860) was already an ironclad before Hampton Roads — the Americans were not first, but they demonstrated the thesis in combat.
 
 **Machine gun limitations were real in 1914** — the Maxim was heavy (27 kg gun + 50 kg mount + water), crew-intensive, and broke down under sustained fire. But the defensive advantage was still overwhelming because the gun's density of fire over a frontage greatly exceeded the attacker's ability to suppress it. The solution — tanks, air support, predicted artillery, and infiltration — required developments most armies had not made before August 1914.
+
+## Moving armies in the First World War
+
+- [The oats in a British division’s supply train](THE-OATS-IN-A-BRITISH-DIVISIONS-SUPPLY-TRAIN.md) · Why did horses claim more wagons than soldiers’ food in a daily delivery to the Western Front?
+
+## Routes out of slavery around Chesapeake Bay
+
+- [A delayed passenger train at Harpers Ferry](../historical-geography/A-DELAYED-PASSENGER-TRAIN-AT-HARPERS-FERRY.md) · How early did residents begin to discover John Brown’s raid on the federal armory?
+
+## Supplying a Civil War army
+
+- [A bakery on the City Point waterfront](A-BAKERY-ON-THE-CITY-POINT-WATERFRONT.md) · Why make bread in a port receiving hundreds of supply ships?

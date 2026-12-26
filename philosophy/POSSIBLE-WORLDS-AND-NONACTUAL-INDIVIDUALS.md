@@ -12,3 +12,7 @@ The example separates two questions that are easy to run together. A semantic qu
 
 - [Metaphysics](03-METAPHYSICS.md)
 - [Logic](01-LOGIC.md)
+
+## Accounts of creation and time
+
+- [A clock built into Plato’s heavens](../religious-studies/A-CLOCK-BUILT-INTO-PLATOS-HEAVENS.md) · What does it mean for the heavens and time to begin together?

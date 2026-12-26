@@ -42,3 +42,11 @@ A census can apply a minimum threshold, such as area under crops or number of li
 
 - [Census Fieldwork](07-CENSUS-FIELDWORK.md) describes the practical work of enumerating a population.
 - [Agriculture](../agriculture/00-OVERVIEW.md) introduces major crop and livestock production systems.
+
+## Cherokee removal and its records
+
+- [The corn columns in the 1835 Cherokee census](../historical-geography/THE-CORN-COLUMNS-IN-THE-1835-CHEROKEE-CENSUS.md) · What did a count made for removal planning preserve about Cherokee farming and trade?
+
+## Ireland in the 1910s
+
+- [The two-acre farm missing from Ireland’s later count](../economic-history/THE-TWO-ACRE-FARM-MISSING-FROM-IRELANDS-LATER-COUNT.md) · How much of the apparent fall in Irish farm numbers reflects the way holdings were counted?

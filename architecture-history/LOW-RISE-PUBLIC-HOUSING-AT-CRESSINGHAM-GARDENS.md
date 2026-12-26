@@ -13,3 +13,7 @@ A dwelling gives evidence about the design of an individual home. The site plan 
 ## See also
 
 - [13 — Courtyard Houses in Fez](13-COURTYARD-HOUSES-FEZ.md)
+
+## Neighborhood change in midwestern cities
+
+- [Before the towers fell at Pruitt-Igoe](../historical-geography/BEFORE-THE-TOWERS-FELL-AT-PRUITT-IGOE.md) · What was the St. Louis housing authority trying to provide when it opened Pruitt-Igoe in the 1950s?

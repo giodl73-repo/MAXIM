@@ -13,3 +13,7 @@ Shade trees can be chosen for different farm purposes, including timber and the 
 ## See also
 
 - [Agroforestry](AGROFORESTRY.md)
+
+## Work and power in Central America
+
+- [The railway to Corinto and Nicaragua’s new coffee elite](../historical-geography/THE-RAILWAY-TO-CORINTO-AND-NICARAGUAS-NEW-COFFEE-ELITE.md) · Which landowners stood to gain from the economic changes before José Santos Zelaya took power?

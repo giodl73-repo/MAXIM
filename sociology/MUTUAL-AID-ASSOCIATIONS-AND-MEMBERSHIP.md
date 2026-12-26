@@ -9,3 +9,11 @@ A rulebook may describe a sickness payment and specify how long a member must ha
 ## See also
 
 - [Organizations and Institutions](03-ORGANIZATIONS-INSTITUTIONS.md)
+
+## Neighborhood decisions at Hull-House
+
+- [A clubhouse financed by its members’ adversary](A-CLUBHOUSE-FINANCED-BY-ITS-MEMBERS-ADVERSARY.md) · When can the source of a neighborhood donation change the meaning of the building?
+
+## Local and national work in early Scouting
+
+- [A merit badge and an honor medal](A-MERIT-BADGE-AND-AN-HONOR-MEDAL.md) · When could an early scout council’s examination become a national investigation?

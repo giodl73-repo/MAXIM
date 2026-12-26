@@ -431,3 +431,11 @@ Both reduce cross-section; they're complementary. Drawing produces better dimens
 
 **Profile rolling requires careful pass design to avoid seams and laps**
 If metal in a roll groove is forced to fold over on itself → cold weld seam (lap) or open crack (seam). These are surface defects that don't show up dimensionally but cause fatigue failure in service. Roll pass design is as much art as engineering, refined over decades of production experience.
+
+## Steel products from the mill
+
+- [Three widths from one steel coil](THREE-WIDTHS-FROM-ONE-STEEL-COIL.md) · What does a slitting line change that a cut-to-length line leaves alone?
+
+## Aluminum at the mill
+
+- [A wire thinner than the cable it belongs to](A-WIRE-THINNER-THAN-THE-CABLE-IT-BELONGS-TO.md) · How can an aluminum line produce a larger conductor after repeatedly reducing the diameter of its stock?

@@ -11,3 +11,11 @@ A surviving exterior gives evidence about the warehouse's scale and its position
 ## See also
 
 - [Architecture History](00-OVERVIEW.md)
+
+## Grain and other cargoes at Rome’s ports
+
+- [Two buildings called warehouses on Ostia’s riverfront](../historical-geography/TWO-BUILDINGS-CALLED-WAREHOUSES-ON-OSTIAS-RIVERFRONT.md) · Which features suggest that grain changed hands inside one Ostian warehouse and stayed in another?
+
+## A farm building at work
+
+- [Four low doorways in a building called a granary](../agriculture/FOUR-LOW-DOORWAYS-IN-A-BUILDING-CALLED-A-GRANARY.md) · Why would the Long House Granary at Hampton need openings for hogs?

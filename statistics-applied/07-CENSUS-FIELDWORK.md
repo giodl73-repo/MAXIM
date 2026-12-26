@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: statistics-applied/07-CENSUS-FIELDWORK.md
 canonical_path: statistics-applied/07-CENSUS-FIELDWORK.md
-backsource_ids: [proof-backfill:statistics-applied:07-census-fieldwork]
+backsource_ids: [proof-backfill:statistics-applied:07-census-fieldwork, git-history:statistics-applied:07-census-fieldwork]
 concepts: [census, fieldwork]
 root_concepts: [census, fieldwork]
 index_roles: [guide, root-concept]
@@ -64,3 +64,7 @@ See also [Post-Enumeration Surveys](POST-ENUMERATION-SURVEYS.md).
 ## Related articles
 
 - [Resolving nonresponse in the 2020 U.S. census](RESOLVING-NONRESPONSE-IN-THE-2020-U-S-CENSUS.md)
+
+## Following a family through US census records
+
+- [The numbers written over a veteran’s answer](../social-history/THE-NUMBERS-WRITTEN-OVER-A-VETERANS-ANSWER.md) · What should a family historian make of 2-1-0-0 in the military columns of the 1910 census?

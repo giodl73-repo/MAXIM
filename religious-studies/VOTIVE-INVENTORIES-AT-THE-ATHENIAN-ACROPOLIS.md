@@ -7,3 +7,7 @@ Compare an item's presence in successive lists. If it ceases to appear, that dif
 ## Greek communities before 323 BCE
 
 - [The route of an embassy to Delphi](../historical-geography/THE-ROUTE-OF-AN-EMBASSY-TO-DELPHI.md) · How could a city seek an answer at a sanctuary shared with its rivals?
+
+## Public business in classical Athens
+
+- [The oversized figures in the account for Athena’s statue](../economic-history/THE-OVERSIZED-FIGURES-IN-THE-ACCOUNT-FOR-ATHENAS-STATUE.md) · How much of the Athenian allocation for Pheidias’ statue can the weight of its gold explain?

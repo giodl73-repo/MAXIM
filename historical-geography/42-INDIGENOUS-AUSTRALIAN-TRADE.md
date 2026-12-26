@@ -55,3 +55,7 @@ See also [Pacific Island settlement and voyaging](31-PACIFIC-ISLAND-SETTLEMENT.m
 ## Related reading
 
 - [Canoe exchange through Saibai and the Torres Strait islands](CANOE-EXCHANGE-THROUGH-SAIBAI-AND-THE-TORRES-STRAIT-ISLANDS.md)
+
+## Australian routes and colonial expansion
+
+- [What stayed in Arnhem Land when the trepang fleet sailed](WHAT-STAYED-IN-ARNHEM-LAND-WHEN-THE-TREPANG-FLEET-SAILED.md) · Why might a dugout canoe help tell the history of trade between northern Australia and Makassar?

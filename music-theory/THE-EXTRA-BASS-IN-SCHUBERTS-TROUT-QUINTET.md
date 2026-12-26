@@ -12,3 +12,11 @@ Keep the cello in your ear until the fifth variation. It sings the tune again, t
 
 - [11 — Chamber Music and Small Ensembles](11-CHAMBER-MUSIC-SMALL-ENSEMBLES.md)
 - [The clarinet and strings in Mozart’s K. 581](THE-CLARINET-AND-STRINGS-IN-MOZARTS-K-581.md) · When does the clarinet sound like a guest soloist and when like a fifth partner?
+
+## Hands at work on instruments
+
+- [A bass instrument large enough to sit on](A-BASS-INSTRUMENT-LARGE-ENOUGH-TO-SIT-ON.md) · How can a Caribbean marímbula serve a moving group as well as a player seated on its sound box?
+
+## The paths of strings
+
+- [Why the archlute grew such a long neck](WHY-THE-ARCHLUTE-GREW-SUCH-A-LONG-NECK.md) · How could a change in string material reduce the demand for ever longer lutes?

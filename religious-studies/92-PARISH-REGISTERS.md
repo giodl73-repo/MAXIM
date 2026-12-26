@@ -44,3 +44,7 @@ See also [Nonconformist Registers in England and Wales](139-NONCONFORMIST-REGIST
 - [The second surname on a Spanish marriage record](../social-history/THE-SECOND-SURNAME-ON-A-SPANISH-MARRIAGE-RECORD.md) · What can the order of names suggest about a family line, and what needs a separate record?
 - [A witness in the margin of a family tree](../social-history/A-WITNESS-IN-THE-MARGIN-OF-A-FAMILY-TREE.md) · When can a witness’s name on a marriage record point to a possible sister?
 - [An age that changes between two censuses](../social-history/AN-AGE-THAT-CHANGES-BETWEEN-TWO-CENSUSES.md) · How can a researcher compare possible birth years without inventing a precise birthday?
+
+## Institutions and public choices in Chile
+
+- [A Chilean marriage before the separation of church and state](../historical-geography/A-CHILEAN-MARRIAGE-BEFORE-THE-SEPARATION-OF-CHURCH-AND-STATE.md) · Could a Chilean couple have a civil marriage decades before the 1925 constitution?

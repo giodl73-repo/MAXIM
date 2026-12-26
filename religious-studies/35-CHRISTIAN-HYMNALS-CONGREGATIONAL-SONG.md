@@ -46,3 +46,7 @@ See also [Christianity](09-CHRISTIANITY.md).
 ## Related Christian devotional practices
 
 - [Christian hymns as private devotion](CHRISTIAN-HYMNS-AS-PRIVATE-DEVOTION.md)
+
+## Patterns of early Christian worship
+
+- [A prayer attached to three moments in the day](A-PRAYER-ATTACHED-TO-THREE-MOMENTS-IN-THE-DAY.md) · How does the Didache turn a model of speech into a routine?

@@ -15,3 +15,7 @@ This matters when a population estimate serves as the denominator for a historic
 ## Related articles
 
 - [The error of closure in population estimates](../statistics-applied/THE-ERROR-OF-CLOSURE-IN-POPULATION-ESTIMATES.md)
+
+## The 2021 census in England and Wales
+
+- [Two national growth rates behind one headline](TWO-NATIONAL-GROWTH-RATES-BEHIND-ONE-HEADLINE.md) · Why does the growth rate for England and Wales lie so close to England’s rate?

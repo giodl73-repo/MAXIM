@@ -1,3 +1,22 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:historical-geography:peruvian-independence
+kind: guide
+module: historical-geography
+section: historical-geography
+title: Peruvian Independence
+status: source-custody
+source_custody: partial
+current_path: historical-geography/284-PERUVIAN-INDEPENDENCE.md
+canonical_path: historical-geography/284-PERUVIAN-INDEPENDENCE.md
+backsource_ids: [proof-backfill:historical-geography:284-peruvian-independence, git-history:historical-geography:284-peruvian-independence]
+concepts: [peruvian, independence]
+root_concepts: [peruvian, independence]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
+---
 # Peruvian Independence
 
 José de San Martín proclaimed Peru's independence in Lima on 28 July 1821. The act had been signed earlier that month, and some communities outside Lima had declared independence before the capital did. The military struggle continued after the proclamation and reached a decisive point at Ayacucho in December 1824. [@r55PeruDeclaration] [@r55PeruAyacucho]
@@ -14,3 +33,7 @@ The campaigns of 1824 at Junín and Ayacucho were fought far from Lima. The defe
 
 - [Chilean Independence](283-CHILEAN-INDEPENDENCE.md)
 - [Bolivian Independence](285-BOLIVIAN-INDEPENDENCE.md)
+
+## Public places and records in South America
+
+- [The remnant of Lima’s wall in a public park](THE-REMNANT-OF-LIMAS-WALL-IN-A-PUBLIC-PARK.md) · How can a city wall survive a nineteenth-century demolition order?

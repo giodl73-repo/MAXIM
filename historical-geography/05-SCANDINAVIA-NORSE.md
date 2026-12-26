@@ -365,3 +365,15 @@ The Danelaw was not a separate kingdom — it was a region of England where Dani
 
 - [The Icelandic Commonwealth at Þingvellir](THE-ICELANDIC-COMMONWEALTH-AT-INGVELLIR.md) · What brought scattered households to a single assembly site each summer?
 - [The border through Sámi grazing country in 1751](THE-BORDER-THROUGH-SAMI-GRAZING-COUNTRY-IN-1751.md) · How did a treaty try to account for a reindeer route that crossed a new state line?
+
+## The adventures in The True Story Book
+
+- [What disappeared between Thermopylae and Vineland](../historiography/WHAT-DISAPPEARED-BETWEEN-THERMOPYLAE-AND-VINELAND.md) · What did an adventure editor decline to add to one account and actually cut from another?
+
+## Denmark in the Viking Age
+
+- [A workshop outside the fence at Tissø](A-WORKSHOP-OUTSIDE-THE-FENCE-AT-TISSO.md) · Which activities took place beyond the timber hall of a powerful household in western Zealand?
+
+## Ireland in the Annals of Ulster
+
+- [Two fleets on Irish rivers in 837](TWO-FLEETS-ON-IRISH-RIVERS-IN-837.md) · Why did the appearance of sixty ships on each of two rivers raise a question about where the raiders started?

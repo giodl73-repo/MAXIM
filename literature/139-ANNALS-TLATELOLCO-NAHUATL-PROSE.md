@@ -1,3 +1,22 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:literature:annals-tlatelolco-nahuatl-prose
+kind: guide
+module: literature
+section: literature
+title: Nahuatl Prose in the Annals of Tlatelolco
+status: source-custody
+source_custody: partial
+current_path: literature/139-ANNALS-TLATELOLCO-NAHUATL-PROSE.md
+canonical_path: literature/139-ANNALS-TLATELOLCO-NAHUATL-PROSE.md
+backsource_ids: [proof-backfill:literature:139-annals-tlatelolco-nahuatl-prose, git-history:literature:139-annals-tlatelolco-nahuatl-prose]
+concepts: [annals, tlatelolco, nahuatl, prose]
+root_concepts: [annals, tlatelolco]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
+---
 # Nahuatl Prose in the Annals of Tlatelolco
 
 The texts grouped as the *Annals of Tlatelolco* include early colonial Nahuatl accounts associated with the community of Tlatelolco. They were written in alphabetic script. Their contents include historical sequences and accounts connected with conquest, with Tlatelolco providing a specific local standpoint. [@r35UNAMAnnals] [@r35BNFAnnals]
@@ -15,3 +34,7 @@ The conventional title covers a collection of material with different characteri
 ## Related Literary Traditions
 
 - [Nahuatl and Spanish in the Florentine Codex](NAHUATL-AND-SPANISH-IN-THE-FLORENTINE-CODEX.md)
+
+## Sources for Mexican history
+
+- [The lake in the siege of Tenochtitlan](../historical-geography/THE-LAKE-IN-THE-SIEGE-OF-TENOCHTITLAN.md) · How did control of the water change the prospects of an island city in 1521?

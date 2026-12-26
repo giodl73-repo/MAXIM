@@ -1,3 +1,22 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:literature:literary-allegory
+kind: guide
+module: literature
+section: literature
+title: Literary allegory
+status: source-custody
+source_custody: partial
+current_path: literature/221-LITERARY-ALLEGORY.md
+canonical_path: literature/221-LITERARY-ALLEGORY.md
+backsource_ids: [proof-backfill:literature:221-literary-allegory, git-history:literature:221-literary-allegory]
+concepts: [literary, allegory]
+root_concepts: [literary, allegory]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
+---
 # Literary allegory
 
 **Allegory** sustains a second level of meaning through connected elements of a narrative. Individual details can have symbolic force without forming part of an allegorical structure. The distinction concerns how repeatedly and systematically the relationships carry meaning. [@ebsco-allegory-wave2]
@@ -14,3 +33,7 @@ In Chapter I of *The Great Gatsby*, Nick sees Gatsby stretch his arms toward a d
 
 - [Critical Theory](07-CRITICAL-THEORY.md)
 - [Satire](217-SATIRE.md)
+
+## Signs and stories in paintings
+
+- [Two routes through Thomas Cole’s Youth](../art-history/TWO-ROUTES-THROUGH-THOMAS-COLES-YOUTH.md) · Can a boat follow the river and still reach the castle in the sky?

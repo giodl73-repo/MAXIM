@@ -462,3 +462,7 @@ CNC TURNING (lathework):
 **Polyurethane foam degrades from the inside out**: you can't tell a foam cushion is failing by pressing the edges. Sit in it — if the springs underneath are felt, the foam has lost density. Always check foam age (>15 years in a heavily used chair = likely needs replacement) when buying vintage.
 
 **Injection molding tooling cost is inversely proportional to quantity**: a single injection mold can cost $20,000–$200,000 for a chair component. At 100,000 units, that's $0.20–$2.00 per part. At 100 units, it's $200–$2,000 per part. This is why plastic furniture is only economical at high volumes — exactly the same logic as semiconductor fabrication.
+
+## Inside a bentwood chair
+
+- [The second grid beneath a woven chair seat](THE-SECOND-GRID-BENEATH-A-WOVEN-CHAIR-SEAT.md) · Why might the materials list for a natural cane seat also include polyester?

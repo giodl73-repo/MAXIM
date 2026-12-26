@@ -12,3 +12,7 @@ Open the 1857 edition at the same spot. Below the trapdoor sits a great toad sur
 
 - [Transmission and Variation: Drift, Version, Censorship, Community Control](06-TRANSMISSION.md)
 - [A proverb that asks for interpretation](A-PROVERB-THAT-ASKS-FOR-INTERPRETATION.md) · Why might the preface to a book of translated proverbs make a reader hesitate to ask for an explanation?
+
+## Fables in two English tellings
+
+- [How large was the reflected supper](HOW-LARGE-WAS-THE-REFLECTED-SUPPER.md) · Why does one dog want the other dog’s meat?

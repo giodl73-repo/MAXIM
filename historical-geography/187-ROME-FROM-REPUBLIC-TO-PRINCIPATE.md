@@ -42,3 +42,15 @@ In 23 BCE, Augustus gave up the regular consulship and received tribunician powe
 ## People and institutions in Roman Italy
 
 - [Land for the colonists of Aquileia](LAND-FOR-THE-COLONISTS-OF-AQUILEIA.md) · What do Aquileia’s land grants tell us about newcomers and people already living there?
+
+## Government in imperial Rome
+
+- [Three citizen counts in Augustus’ account of his rule](../political-history/THREE-CITIZEN-COUNTS-IN-AUGUSTUS-ACCOUNT-OF-HIS-RULE.md) · Can the increase in citizens on Augustus’ census rolls tell us how fast the city of Rome grew?
+
+## Promises and public works under Augustus
+
+- [The courts that opened before the temple of Mars](../political-history/THE-COURTS-THAT-OPENED-BEFORE-THE-TEMPLE-OF-MARS.md) · Why did Rome start using the Forum of Augustus while its central temple was still unfinished?
+
+## Gallic communities in Caesar’s campaigns
+
+- [Two claimants to a single Aeduan office](../political-history/TWO-CLAIMANTS-TO-A-SINGLE-AEDUAN-OFFICE.md) · Why did Caesar travel to Decetia to hear a dispute instead of summoning both candidates to his camp?

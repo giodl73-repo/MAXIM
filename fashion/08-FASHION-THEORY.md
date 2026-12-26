@@ -389,3 +389,7 @@ consequential in daily life than most "serious" culture.
 | How subculture becomes mainstream | Hebdige | What resistant meaning is lost when the style is incorporated into commerce? |
 | Whether "buy nothing" can scale | Wilson | Does the proposal reform the production system or deny the human impulse to adorn? |
 | Why dress codes matter politically | Sumptuary / institutional power | Who is allowed to signal rank, belonging, legitimacy, or refusal? |
+
+## Wearing what a portrait leaves out
+
+- [A lost pocket and the purse inside it](A-LOST-POCKET-AND-THE-PURSE-INSIDE-IT.md) · How does a newspaper reward reveal the organization of an outfit?

@@ -13,3 +13,7 @@ The church also has patriarchates in Jerusalem and Constantinople. These are dis
 ## See also
 
 - [39 — Armenian Apostolic Tradition and Manuscripts](39-ARMENIAN-APOSTOLIC-MANUSCRIPTS.md)
+
+## Ottoman towns in local testimony
+
+- [The physicians denounced in an Armenian patriarch’s petition](../political-history/THE-PHYSICIANS-DENOUNCED-IN-AN-ARMENIAN-PATRIARCHS-PETITION.md) · How did a dispute over religious allegiance reach the Ottoman government in 1722?

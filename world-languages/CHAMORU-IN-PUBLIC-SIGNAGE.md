@@ -11,3 +11,7 @@ The order and statute show what institutions were directed or authorized to do. 
 ## See also
 
 - [World Languages](00-OVERVIEW.md)
+
+## Local histories of Micronesia
+
+- [The children on the march to Manenggon](../historical-geography/THE-CHILDREN-ON-THE-MARCH-TO-MANENGGON.md) · What does Dolores Jones’s memory add to a map of Guam’s forced marches in July 1944?

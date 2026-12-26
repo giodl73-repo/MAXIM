@@ -1,3 +1,22 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:historical-geography:puerto-rico-municipal-administration-1898
+kind: guide
+module: historical-geography
+section: historical-geography
+title: Municipal Administration in Puerto Rico after 1898
+status: source-custody
+source_custody: partial
+current_path: historical-geography/166-PUERTO-RICO-MUNICIPAL-ADMINISTRATION-1898.md
+canonical_path: historical-geography/166-PUERTO-RICO-MUNICIPAL-ADMINISTRATION-1898.md
+backsource_ids: [proof-backfill:historical-geography:166-puerto-rico-municipal-administration-1898, git-history:historical-geography:166-puerto-rico-municipal-administration-1898]
+concepts: [puerto, rico, municipal, administration, 1898]
+root_concepts: [puerto, rico]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
+---
 # Municipal Administration in Puerto Rico after 1898
 
 Puerto Rico came under U.S. rule after the war of 1898. Military administration was followed by the civil government established under the Foraker Act of 1900. Municipalities continued to provide local settings for administration within this changed territorial framework. [@r35LOCForaker] [@r35HousePuertoRico]
@@ -11,3 +30,11 @@ A statutory account describes the powers and structure of territorial government
 ## See also
 
 - [Historical geography](00-OVERVIEW.md)
+
+## Caribbean histories of freedom and displacement
+
+- [Two plans for Palm Sunday in Ponce](TWO-PLANS-FOR-PALM-SUNDAY-IN-PONCE.md) · Why did the time the letter arrived matter for the afternoon march in Ponce?
+
+## Political choices in the Greater Antilles
+
+- [Puerto Rico’s elected chambers under the Jones Act](PUERTO-RICOS-ELECTED-CHAMBERS-UNDER-THE-JONES-ACT.md) · What could a majority in both houses of Puerto Rico’s legislature still fail to decide in 1917?

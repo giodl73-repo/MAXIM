@@ -13,3 +13,7 @@ A comparison should identify when the person is applying, what help they seek, a
 ## See also
 
 - [Small Claims and Access to Justice](20-SMALL-CLAIMS-ACCESS-TO-JUSTICE.md)
+
+## Paths through a criminal trial
+
+- [Gideon’s request at the courthouse](../law/GIDEONS-REQUEST-AT-THE-COURTHOUSE.md) · What difference did the charge make to the Florida judge who turned Gideon down?

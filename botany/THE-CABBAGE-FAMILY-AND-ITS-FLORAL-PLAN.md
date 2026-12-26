@@ -13,3 +13,7 @@ In many members of the family, the fruit opens as two valves part, leaving a fra
 ## See also
 
 - [Pollen recognition at a Brassica stigma](POLLEN-RECOGNITION-AT-A-BRASSICA-STIGMA.md)
+
+## Clues from a vegetable bed
+
+- [The smaller heads that follow a broccoli harvest](../horticulture/THE-SMALLER-HEADS-THAT-FOLLOW-A-BROCCOLI-HARVEST.md) · How can a broccoli plant produce a second picking after its main head is gone?

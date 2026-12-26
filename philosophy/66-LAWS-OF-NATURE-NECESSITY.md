@@ -11,3 +11,7 @@ A particular law can be used to predict how a body will move under conditions th
 ## See also
 
 - [philosophy](00-OVERVIEW.md)
+
+## Purpose in Aristotle’s Physics
+
+- [Iron in Aristotle’s saw](IRON-IN-ARISTOTLES-SAW.md) · What kind of necessity follows from deciding what a tool must do?

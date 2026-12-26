@@ -11,3 +11,7 @@ Missionary records, royal histories and later political agreements preserve diff
 ## See also
 
 - [Historical geography](00-OVERVIEW.md)
+
+## Political claims in eastern and central Africa
+
+- [Four dwellings on a single tax entry in Buganda](../economic-history/FOUR-DWELLINGS-ON-A-SINGLE-TAX-ENTRY-IN-BUGANDA.md) · Why can a tax roll compiled under the 1900 Uganda Agreement undercount houses?

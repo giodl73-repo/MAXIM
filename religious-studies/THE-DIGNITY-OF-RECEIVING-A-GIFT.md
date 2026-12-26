@@ -12,3 +12,11 @@ The Qur’an’s account of spending in God’s way also warns against reminding
 
 - [Christian almsgiving and devotional practice](CHRISTIAN-ALMSGIVING-AND-DEVOTIONAL-PRACTICE.md)
 - [Hospitality interrupts sacred attention](HOSPITALITY-INTERRUPTS-SACRED-ATTENTION.md) · Why do rabbinic readers treat Abraham’s welcome to three visitors as a priority?
+
+## Ethical choices in the Sermon on the Mount
+
+- [The audience for an act of giving](THE-AUDIENCE-FOR-AN-ACT-OF-GIVING.md) · Why can public recognition change the point of a gift in Matthew?
+
+## Ethical images in short surahs
+
+- [The orphan remembered in the morning light](THE-ORPHAN-REMEMBERED-IN-THE-MORNING-LIGHT.md) · How does the address in surah 93 turn recollection into obligation?

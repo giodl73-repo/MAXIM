@@ -244,3 +244,7 @@ DELIVERY ←  HALLMARK ← FINISH  ←  SET  ←  CAST    |
 | Hardest non-diamond gem? | Corundum (ruby/sapphire) at 9 Mohs |
 | What is a hallmark? | Legal purity mark from independent assay office |
 | How are diamonds graded? | GIA 4Cs: Color, Clarity, Cut, Carat weight |
+
+## Details in gold jewelry
+
+- [One surviving earring on a gold Gorgon](ONE-SURVIVING-EARRING-ON-A-GOLD-GORGON.md) · How can a gold pendant preserve evidence of ornaments once worn by the face it depicts?

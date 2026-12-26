@@ -13,3 +13,11 @@ An **internally displaced person** has been forced to leave home and remains wit
 ## See also
 
 - [Forced migration](19-FORCED-MIGRATION.md)
+
+## Labor and migration in the industrial world
+
+- [A convict ship and a road to Siberia](../historical-geography/A-CONVICT-SHIP-AND-A-ROAD-TO-SIBERIA.md) · What connects Britain’s transportation of prisoners to Australia with Russian settlement across Siberia?
+
+## Jewish refuge in wartime Europe
+
+- [The children who reached Liverpool after the Kindertransports ended](../social-history/THE-CHILDREN-WHO-REACHED-LIVERPOOL-AFTER-THE-KINDERTRANSPORTS-ENDED.md) · How could a transport of refugee children arrive in Britain in May 1940 when the program ended in September 1939?

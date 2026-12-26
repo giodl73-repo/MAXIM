@@ -17,3 +17,7 @@ A church family groups churches with a shared tradition, such as Anglican or Met
 ## Related Methodist history and practice
 
 - [The Methodist Union of 1932](THE-METHODIST-UNION-OF-1932.md)
+
+## Catholic teaching in Lumen Gentium
+
+- [The occupation of a lay Catholic](THE-OCCUPATION-OF-A-LAY-CATHOLIC.md) · Why does Lumen Gentium describe ordinary work after defining the laity?

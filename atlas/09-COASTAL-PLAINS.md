@@ -14,3 +14,7 @@ The Fall Line marks the transition from the Piedmont to the Atlantic Coastal Pla
 
 - [Coastal Systems — Estuaries, Deltas, Barrier Islands, Mangroves, Salt Marshes, Coastal Erosion](../oceanography/09-COASTAL-SYSTEMS.md)
 - [River basins and drainage divides](12-RIVER-BASINS-AND-DRAINAGE-DIVIDES.md)
+
+## North American landscapes from canyon to reef
+
+- [Where Viñales village gives way to family farms](../geography/WHERE-VINALES-VILLAGE-GIVES-WAY-TO-FAMILY-FARMS.md) · How does the pattern of houses change between the main street and the rounded hills of Viñales?

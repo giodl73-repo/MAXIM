@@ -382,3 +382,11 @@ SAFETY IN THE FIELD
 **Shield laws have gaps at federal level.** State shield laws only protect against state proceedings. Federal grand juries and federal courts can compel reporter testimony despite state shield protection. Federal journalists have only qualified (not absolute) protection under case law.
 
 **CPJ and RSF numbers undercount.** Both organizations acknowledge their journalist death and imprisonment tallies are based on confirmed, documented cases. Many cases go unreported, especially in conflict zones and closed societies. The actual numbers are almost certainly higher than published.
+
+## Cities and public records in central Europe
+
+- [Radio Prague after the invasion of August 1968](../social-history/RADIO-PRAGUE-AFTER-THE-INVASION-OF-AUGUST-1968.md) · How could listeners keep hearing Czechoslovak broadcasts after Soviet troops occupied the main radio building?
+
+## Federal authority in the early republic
+
+- [The deadline that left Sedition Act prosecutions alive](../historical-geography/THE-DEADLINE-THAT-LEFT-SEDITION-ACT-PROSECUTIONS-ALIVE.md) · Could a newspaper editor count on March 3, 1801 to close a case over an earlier publication?

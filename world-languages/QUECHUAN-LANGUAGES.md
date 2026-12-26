@@ -12,3 +12,7 @@ A record identified as Quechua can therefore need more detail for translation, t
 
 - [World languages](00-OVERVIEW.md)
 - [Quechua poetry and bilingual editions](../literature/77-QUECHUA-POETRY-BILINGUAL-EDITIONS.md)
+
+## Reading grammatical clues
+
+- [Whose question is it in Cuzco Quechua?](WHOSE-QUESTION-IS-IT-IN-CUZCO-QUECHUA.md) · How can a Quechua question signal that someone else supplied the question or might supply the answer?

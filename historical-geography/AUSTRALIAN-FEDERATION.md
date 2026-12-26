@@ -15,3 +15,7 @@ Colonial voting laws determined eligibility in the federation referendums. South
 - [Australian pastoral land tenure](169-AUSTRALIAN-PASTORAL-LAND-TENURE.md)
 
 See also [The history of Australia](THE-HISTORY-OF-AUSTRALIA.md).
+
+## Australian rights and public decisions
+
+- [The amendment that enlarged South Australia’s suffrage bill](THE-AMENDMENT-THAT-ENLARGED-SOUTH-AUSTRALIAS-SUFFRAGE-BILL.md) · How did opposition to women’s suffrage help women in South Australia become eligible for election?

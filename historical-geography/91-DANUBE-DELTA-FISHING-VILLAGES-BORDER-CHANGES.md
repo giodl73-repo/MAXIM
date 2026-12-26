@@ -9,6 +9,13 @@ status: in-review
 source_custody: partial
 current_path: historical-geography/91-DANUBE-DELTA-FISHING-VILLAGES-BORDER-CHANGES.md
 canonical_path: historical-geography/91-DANUBE-DELTA-FISHING-VILLAGES-BORDER-CHANGES.md
+backsource_ids: [proof-backfill:historical-geography:91-danube-delta-fishing-villages-border-changes, git-history:historical-geography:91-danube-delta-fishing-villages-border-changes]
+concepts: [danube, delta, fishing, villages, border]
+root_concepts: [danube, delta]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
 ---
 # 91 — The Danube Delta’s Fishing Villages and Border Changes
 
@@ -37,3 +44,7 @@ Place Vylkove on the Kilia branch and mark earlier fishing grounds to its south.
 - [Rivers and Borders in Mainland Southeast Asia](40-RIVERS-BORDERS-MAINLAND-SOUTHEAST-ASIA.md)
 - [Amazonian Floodplain Settlements and Seasonal Mobility](88-AMAZONIAN-FLOODPLAIN-SETTLEMENTS-SEASONAL-MOBILITY.md)
 - [The Frisian Wadden Coast and Reclaimed Land](93-FRISIAN-WADDEN-COAST-RECLAIMED-LAND.md)
+
+## Communities and borders in Europe
+
+- [The Bulgarian houses beside Nessebar’s medieval churches](THE-BULGARIAN-HOUSES-BESIDE-NESSEBARS-MEDIEVAL-CHURCHES.md) · Which parts of Nessebar’s streetscape are medieval, and which belong to the Bulgarian Revival?

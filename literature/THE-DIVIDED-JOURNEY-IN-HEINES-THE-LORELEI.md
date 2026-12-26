@@ -12,3 +12,7 @@ The last stanza begins *Ich glaube*, “I believe.” The speaker imagines the w
 
 - [Heine's lyric irony](HEINES-LYRIC-IRONY.md)
 - [The turn at the end of Rilke’s Archaic Torso of Apollo](THE-TURN-AT-THE-END-OF-RILKES-ARCHAIC-TORSO-OF-APOLLO.md) · Why does a poem about looking at a statue suddenly ask something of the person looking?
+
+## Turns in a poem’s argument
+
+- [The answer that disappears in Goethe’s Erlkönig](THE-ANSWER-THAT-DISAPPEARS-IN-GOETHES-ERLKONIG.md) · What changes when the father stops explaining what his son perceives?

@@ -22,3 +22,7 @@ An account of **relational equality** asks whether people can meet as equals in 
 ## Related questions in normative ethics
 
 - [Priority to the worse off and equality](PRIORITY-TO-THE-WORSE-OFF-AND-EQUALITY.md)
+
+## Arguments about the organization of work
+
+- [Equal labor certificates for unequal households](../economics/EQUAL-LABOR-CERTIFICATES-FOR-UNEQUAL-HOUSEHOLDS.md) · How does one standard of distribution produce different results for workers’ families?

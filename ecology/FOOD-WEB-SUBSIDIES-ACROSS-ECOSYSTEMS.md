@@ -14,3 +14,7 @@ Measuring the number of insects that cross a boundary establishes a flow. Showin
 
 - [Ecosystem energetics](03-ECOSYSTEM-ENERGETICS.md)
 - [Aquatic food webs](../freshwater-biology/07-AQUATIC-FOOD-WEBS.md)
+
+## Communities in transition
+
+- [After the last flesh leaves a whale skeleton](AFTER-THE-LAST-FLESH-LEAVES-A-WHALE-SKELETON.md) · What keeps a community alive on a deep seabed long after scavengers have stripped a whale?

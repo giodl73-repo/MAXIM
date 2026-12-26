@@ -1,3 +1,22 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:historical-geography:louisiana-purchase-and-territorial-government
+kind: guide
+module: historical-geography
+section: historical-geography
+title: The Louisiana Purchase and territorial government
+status: source-custody
+source_custody: partial
+current_path: historical-geography/220-LOUISIANA-PURCHASE-AND-TERRITORIAL-GOVERNMENT.md
+canonical_path: historical-geography/220-LOUISIANA-PURCHASE-AND-TERRITORIAL-GOVERNMENT.md
+backsource_ids: [proof-backfill:historical-geography:220-louisiana-purchase-and-territorial-government, git-history:historical-geography:220-louisiana-purchase-and-territorial-government]
+concepts: [louisiana, purchase, and, territorial, government]
+root_concepts: [louisiana, purchase]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
+---
 # The Louisiana Purchase and territorial government
 
 The 1803 **Louisiana Purchase treaty** transferred France's claims in Louisiana to the United States. Article III addressed the inhabitants, promising incorporation into the Union as soon as possible under the federal Constitution and protection of liberty, property, and religion in the interim. Congress still had to decide how to administer the acquired territory. [@nara-louisiana-treaty-wave2] [@loc-louisiana-legislation-wave2]
@@ -13,3 +32,15 @@ Indigenous nations had political authority, territory, and diplomatic relationsh
 ## See also
 
 - [North American Portages and Inland Navigation](154-NORTH-AMERICAN-PORTAGES.md)
+
+## Power and participation in United States history
+
+- [Two population counts in the Northwest Ordinance](TWO-POPULATION-COUNTS-IN-THE-NORTHWEST-ORDINANCE.md) · Why could a territory elect representatives well before it could seek admission as a state?
+
+## Offices of the Northwest Territory
+
+- [Land required to hold territorial office](../public-administration/LAND-REQUIRED-TO-HOLD-TERRITORIAL-OFFICE.md) · What did an appointment leave to prove about the new governor’s qualifications?
+
+## Congress and the expansion of slavery
+
+- [The exception inside the Missouri line](THE-EXCEPTION-INSIDE-THE-MISSOURI-LINE.md) · Why did crossing 36 degrees 30 minutes fail to guarantee freedom under the Missouri Compromise?

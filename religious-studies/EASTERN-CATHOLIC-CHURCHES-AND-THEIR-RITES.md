@@ -13,3 +13,7 @@ A reader describing a liturgy may need the name of its ritual tradition. A reade
 ## See also
 
 - [09 — Christianity](09-CHRISTIANITY.md)
+
+## Catholic teaching in Lumen Gentium
+
+- [One bishop and the concerns of other churches](ONE-BISHOP-AND-THE-CONCERNS-OF-OTHER-CHURCHES.md) · How does a Catholic council distinguish care for a particular church from concern for the whole?

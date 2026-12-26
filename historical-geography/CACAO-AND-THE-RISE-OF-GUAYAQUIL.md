@@ -12,3 +12,7 @@ An exporter could earn money in the city without ever visiting the fields. That 
 
 - [The Dissolution of Gran Colombia](286-DISSOLUTION-OF-GRAN-COLOMBIA.md)
 - [Steam traffic on Colombia’s Magdalena River](STEAM-TRAFFIC-ON-COLOMBIAS-MAGDALENA-RIVER.md) · Why could rain bring a cargo closer to Bogotá and then hold it up at Honda?
+
+## Coast and highlands in Ecuador
+
+- [The export boom that favored Guayaquil over Quito](THE-EXPORT-BOOM-THAT-FAVORED-GUAYAQUIL-OVER-QUITO.md) · Did bananas and oil send the rewards of Ecuadorian export growth to the same city?

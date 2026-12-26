@@ -357,3 +357,7 @@ Natural vanilla = 250+ flavor compounds. Synthetic vanillin = one molecule (4-hy
 
 **Star anise vs Japanese star anise (*I. japonicum*) — identification critical:**
 Look nearly identical but Japanese star anise is highly toxic (anisatin, GABA antagonist). Multiple infant deaths from mislabeled herbal teas. The 8-pointed schizocarp of *Illicium verum* vs irregular/wrinkled appearance of *I. japonicum*.
+
+## Following an ancient sailing guide
+
+- [The wagon journeys behind a cargo at Barygaza](../historical-geography/THE-WAGON-JOURNEYS-BEHIND-A-CARGO-AT-BARYGAZA.md) · How far inland can a reader follow cloth and carnelian listed at the same Indian port?

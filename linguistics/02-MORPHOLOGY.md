@@ -523,3 +523,7 @@ See also [Grammatical aspect](GRAMMATICAL-ASPECT.md).
 - [Clitics and Grammatical Words](CLITICS-AND-GRAMMATICAL-WORDS.md)
 - [Compounding in Word Formation](COMPOUNDING-IN-WORD-FORMATION.md)
 - [Inflectional Paradigms](INFLECTIONAL-PARADIGMS.md)
+
+## Changing one piece of a sentence
+
+- [Two endings on one imagined performer](TWO-ENDINGS-ON-ONE-IMAGINED-PERFORMER.md) · How much of the word singers can be recovered from its neighbors in a word family?

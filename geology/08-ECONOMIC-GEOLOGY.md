@@ -316,3 +316,11 @@ Pt        10 ppb            2–5 g/t           200–500×
 **Porphyry copper ≠ copper-colored porphyry rock** — "Porphyry" here refers to the porphyritic texture of the associated intrusive rocks, not to copper's color. Porphyry Cu deposits are the world's most important copper source (~75% of production).
 
 **Oil trap vs reservoir** — A trap is the geometric structure that holds oil; the reservoir is the porous rock within that trap. Anticlines are traps only if a seal cap rock exists on top. Without the seal, oil migrates through.
+
+## Reading the remains of a mine
+
+- [Two depths for a single copper mine shaft](../infrastructure-systems/TWO-DEPTHS-FOR-A-SINGLE-COPPER-MINE-SHAFT.md) · How could Quincy’s No. 2 shaft run over 9,000 feet and reach a depth of 6,225 feet?
+
+## How mineral deposits accumulate
+
+- [Eight known copper deposits and an estimate of twenty-two more](EIGHT-KNOWN-COPPER-DEPOSITS-AND-AN-ESTIMATE-OF-TWENTY-TWO-MORE.md) · Where would the geologist put the dots for twenty-two undiscovered copper deposits on a map of the Urals?

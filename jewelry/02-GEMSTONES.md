@@ -326,3 +326,7 @@ The 7 crystal systems in gemology are the same 7 crystal systems in solid-state 
 | Most durable everyday colored gem | Sapphire or ruby |
 | Emerald purchase — what to check | Oil treatment grade; country of origin; jardin acceptable |
 | Diamond grading priority | Cut → Color → Clarity → Carat (in that order for appearance) |
+
+## Carving jade
+
+- [Lines that pass through an Olmec pendant](../art-history/LINES-THAT-PASS-THROUGH-AN-OLMEC-PENDANT.md) · Which lines on a thin jade plaque belong to the openwork and which are incised?

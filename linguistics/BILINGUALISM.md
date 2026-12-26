@@ -14,3 +14,7 @@ A survey of home language measures one setting. A reading test measures one skil
 
 - [Sociolinguistics](08-SOCIOLINGUISTICS.md)
 - [Receptive multilingualism](RECEPTIVE-MULTILINGUALISM.md)
+
+## Changing institutions in Arizona, Nevada and Utah
+
+- [The dances that helped open Salt Lake’s Guadalupe Center](../historical-geography/THE-DANCES-THAT-HELPED-OPEN-SALT-LAKES-GUADALUPE-CENTER.md) · How did neighborhood celebrations help sustain an institution for Utah’s Latino families?

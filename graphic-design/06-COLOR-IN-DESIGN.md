@@ -438,3 +438,11 @@ Color should not be the ONLY means of conveying information (color blindness aff
 | Build a digital product color system            | Primary + secondary + neutrals + functional |
 | Pick a color model for UI design                | HSL for manipulation; HEX for handoff |
 | Understand CSS color future                     | OKLCH: perceptually uniform, wide gamut |
+
+## The travels of a trade card
+
+- [A flower in full color on a seed advertisement](../marketing/A-FLOWER-IN-FULL-COLOR-ON-A-SEED-ADVERTISEMENT.md) · What can a picture of a morning glory promise before a customer opens the seed packet?
+
+## Color printing in layers
+
+- [Color underneath a photographic screen](../art-history/COLOR-UNDERNEATH-A-PHOTOGRAPHIC-SCREEN.md) · Why can two flower paintings made from one photographic screen have different areas of color?

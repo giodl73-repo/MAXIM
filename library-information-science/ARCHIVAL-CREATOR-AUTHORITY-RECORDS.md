@@ -17,3 +17,7 @@ The Library of Congress lists Encoded Archival Context for Corporate Bodies, Per
 
 - [Authority records for renamed public institutions](AUTHORITY-RECORDS-FOR-RENAMED-PUBLIC-INSTITUTIONS.md)
 - [Administrative histories in archival description](ADMINISTRATIVE-HISTORIES-IN-ARCHIVAL-DESCRIPTION.md)
+
+## Learned societies and their records
+
+- [Who paid for the distant experiment?](WHO-PAID-FOR-THE-DISTANT-EXPERIMENT.md) · How can two institutions’ financial records distinguish payment for work from reimbursement for attendance?

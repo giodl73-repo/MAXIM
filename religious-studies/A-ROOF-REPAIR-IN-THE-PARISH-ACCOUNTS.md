@@ -12,3 +12,7 @@ The bill totals one pound, thirteen shillings and a penny. The vestry could auth
 
 - [Churchwardens and parish stewardship](CHURCHWARDENS-AND-PARISH-STEWARDSHIP.md)
 - [The guesthouse in a Benedictine abbey](THE-GUESTHOUSE-IN-A-BENEDICTINE-ABBEY.md) · How could an order welcome travelers while protecting the rhythm of the cloister?
+
+## Parish governance
+
+- [What a parish finance council can decide](WHAT-A-PARISH-FINANCE-COUNCIL-CAN-DECIDE.md) · Does a favourable vote in the minutes identify who can act for the parish?

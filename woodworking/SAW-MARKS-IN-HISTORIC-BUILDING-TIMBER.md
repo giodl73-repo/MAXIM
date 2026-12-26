@@ -14,3 +14,11 @@ At the Springer house the survey also records pegged joints at the rafter peaks 
 
 - [Wood Selection: Species, Grain, Figure, Defects, Moisture Content](01-WOOD-SELECTION.md)
 - [Grading a bale of cork](GRADING-A-BALE-OF-CORK.md) · Which defects change what a strip of harvested bark can become?
+
+## Carpentry in historic buildings
+
+- [Four knife strokes on a timber frame](../construction-materials/FOUR-KNIFE-STROKES-ON-A-TIMBER-FRAME.md) · Why might a carpenter mark a fourth timber with four strokes even when a reader expects IV?
+
+## Working timber into a building
+
+- [A hand-hewn frame behind sawn boards](../construction-materials/A-HAND-HEWN-FRAME-BEHIND-SAWN-BOARDS.md) · Could an adze mark and the marks of a water-powered saw belong to the same building campaign?

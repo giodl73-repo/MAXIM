@@ -392,3 +392,7 @@ The accuracy column being "low" for non-navigational maps is a category error â€
 | Where on a coordinate grid is Alexandria? | Ptolemy's Geographia | Peutinger Table |
 | What is the cosmological structure of the world? | Babylonian World Map | Any modern map |
 | Can I sail accurately across the Mediterranean? | Portolan chart (13th c.+) | Any of the above |
+
+## Following the clues on a map
+
+- [A Roman road network on a long strip](A-ROMAN-ROAD-NETWORK-ON-A-LONG-STRIP.md) Â· How does the shape of the Peutinger map change the way a reader follows a road?

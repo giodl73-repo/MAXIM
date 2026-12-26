@@ -507,3 +507,7 @@ porous surfaces, and lower-modulus materials to reduce this.
 | Implant fatigue life | S-N curve analysis, stress concentration factors |
 | Bone remodeling around implant | Adaptive remodeling algorithm (Huiskes, Stanford remodeling) |
 | 3D motion of joint in vivo | Fluoroscopy-based kinematics (RSA, biplane X-ray) |
+
+## Reading a joint or a passage
+
+- [Two sockets with a rim of cartilage](../human-biology/TWO-SOCKETS-WITH-A-RIM-OF-CARTILAGE.md) · If both shoulder and hip have a labrum, what distinguishes their sockets?

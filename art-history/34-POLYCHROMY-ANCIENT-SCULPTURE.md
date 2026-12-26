@@ -23,3 +23,7 @@ Start with an object whose pigment evidence has been documented. Note where trac
 A pigment identification establishes evidence of a material at a sampled location. A full reconstruction additionally depends on how the evidence is distributed and what can be inferred about application and condition. An exhibition label can help by naming the evidence behind individual areas and stating which choices are interpretive. [@r35MetChroma]
 
 See also [museum label writing for contested provenance](27-MUSEUM-LABELS-CONTESTED-PROVENANCE.md) for another case of stating evidentiary limits.
+
+## Methods for examining works of art
+
+- [A hidden feature at the front or back of a bust](../museum-studies/A-HIDDEN-FEATURE-AT-THE-FRONT-OR-BACK-OF-A-BUST.md) · Why might an art conservator want an entire turn of radiographs instead of a single sharp image?

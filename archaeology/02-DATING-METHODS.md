@@ -447,3 +447,15 @@ Stonehenge phasing study (Darvill/Parker Pearson 2012, Bayesian):
 ## Related encyclopedia entries
 
 - [Chronology and Uncertainty in Tree-Ring Dating](10-TREE-RING-DATING-UNCERTAINTY.md)
+
+## Lives in Roman Britain
+
+- [The last coins buried at Hoxne](THE-LAST-COINS-BURIED-AT-HOXNE.md) · How closely can two late Roman coins date the burial of the Hoxne treasure?
+
+## Interpreting Stone Age excavations
+
+- [The geological information inside an excavation code](THE-GEOLOGICAL-INFORMATION-INSIDE-AN-EXCAVATION-CODE.md) · Can two excavation numbers tell us which Stone Age finds came first?
+
+## Cities of the Indus civilization
+
+- [The pot beneath a fallen wall at Harappa](../historical-geography/THE-POT-BENEATH-A-FALLEN-WALL-AT-HARAPPA.md) · Did the collapse of a wall mark the end of occupation on Harappa’s Mound F?

@@ -502,3 +502,7 @@ BIOPHILIC DESIGN (from Greek: bio = life, philos = love):
 **"Sustainable" furniture is a marketing claim without independent certification**: FSC wood, recycled content, and low-VOC finishes are the most credible claims. Whole-lifecycle analysis (carbon footprint from production through disposal) is rarely published. Treat "sustainable" furniture claims with the same skepticism as software "security" claims — demand specifics.
 
 **Biophilic design trend is not the same as sustainable design**: walnut veneer over MDF is biophilic (natural appearance) but is not environmentally superior to painted MDF. The design trend toward natural-looking materials does not necessarily indicate better environmental performance.
+
+## Furnishing a room for daily life
+
+- [A lamp that a salesman compared to a vase](A-LAMP-THAT-A-SALESMAN-COMPARED-TO-A-VASE.md) · Why would an old furnishings manual leave a working lamp out of a reading arrangement?

@@ -11,3 +11,7 @@ The chapter house was the setting for those meetings. Its survival gives a locat
 ## See also
 
 - [Church Synods and Their Proceedings](CHURCH-SYNODS-AND-THEIR-PROCEEDINGS.md)
+
+## Letters from early Christian communities
+
+- [The contested removal of Corinthian elders](THE-CONTESTED-REMOVAL-OF-CORINTHIAN-ELDERS.md) · Why does an account of first appointments appear in a dispute over dismissals?

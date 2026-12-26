@@ -410,3 +410,11 @@ for energy and chemical regeneration.
 all require energy to pulp, bleach, and form. Agricultural fiber papers often
 have chemical recovery challenges (straw silica) and may have higher water
 use and chemical consumption than optimized wood kraft mills.
+
+## Working landscapes of Norway and Finland
+
+- [The machinery left behind at Verla](../historical-geography/THE-MACHINERY-LEFT-BEHIND-AT-VERLA.md) · Which year in the life of a Finnish mill does an intact production floor preserve?
+
+## From rag sorting to the wet sheet
+
+- [A white shirt in the paper merchant’s warehouse](A-WHITE-SHIRT-IN-THE-PAPER-MERCHANTS-WAREHOUSE.md) · How could the first decision about the quality of a sheet of rag paper happen far from the mill?

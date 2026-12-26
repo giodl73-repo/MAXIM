@@ -14,3 +14,15 @@ A discrepancy calls for another test. Does the later household include the same 
 
 - [92 — Parish Registers and Pastoral Administration](../religious-studies/92-PARISH-REGISTERS.md)
 - [Two baptisms for children named Samuel White](TWO-BAPTISMS-FOR-CHILDREN-NAMED-SAMUEL-WHITE.md) · How can a marriage date test a proposed link between two baptism registers?
+
+## Following families through administrative records
+
+- [A mother with five children and two at home](A-MOTHER-WITH-FIVE-CHILDREN-AND-TWO-AT-HOME.md) · How can I reconcile the child totals on a 1910 census return with the names listed in the household?
+
+## Ireland in the 1910s
+
+- [Twelve girls named Mary in a hundred](TWELVE-GIRLS-NAMED-MARY-IN-A-HUNDRED.md) · How much help is a familiar first name when tracing an Irish family in 1911?
+
+## Following a family through US census records
+
+- [A soldier’s address in the missing census year](A-SOLDIERS-ADDRESS-IN-THE-MISSING-CENSUS-YEAR.md) · Where could a family researcher find Amos King in 1890 after the loss of most household schedules?

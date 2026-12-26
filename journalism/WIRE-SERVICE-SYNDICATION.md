@@ -14,3 +14,7 @@ Once a story appears on several sites, correcting the originating copy reaches o
 
 - [History of journalism](01-HISTORY.md)
 - [News corrections and the publication record](10-NEWS-CORRECTIONS-PUBLICATION-RECORD.md)
+
+## Election reporting
+
+- [A race call at the close of polls](A-RACE-CALL-AT-THE-CLOSE-OF-POLLS.md) · How can a news desk name a winner while its vote table is still empty?

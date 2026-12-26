@@ -21,3 +21,7 @@ In *Jwanczuk*, the UK Supreme Court considered the effect of an earlier decision
 ## Compare distinct routes of appeal
 
 The Supreme Court hears Scottish civil appeals subject to the relevant rules, while Scottish criminal proceedings reach it only on certain kinds of questions. To interpret a precedent, record what court heard the issue and what it actually had jurisdiction to decide. For a cross-system comparison, distinguish a rule that binds from reasoning a court can consider persuasive. [@r35UkSupremeRole] [@r35Jwanczuk]
+
+## Scotland and the Union of 1707
+
+- [The court that stayed in Scotland after Union](../political-history/THE-COURT-THAT-STAYED-IN-SCOTLAND-AFTER-UNION.md) · What did the Union of 1707 change for a dispute over a private right in Scotland?

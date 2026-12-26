@@ -13,3 +13,7 @@ A field observation records what someone saw at a time and place. The voucher ad
 ## See also
 
 - [Natural history specimen catalogues](../library-information-science/NATURAL-HISTORY-SPECIMEN-CATALOGUES.md)
+
+## A naturalist’s field record
+
+- [A blue fish in an old field book](A-BLUE-FISH-IN-AN-OLD-FIELD-BOOK.md) · Why would a naturalist write down a color beside a careful drawing of a fish?

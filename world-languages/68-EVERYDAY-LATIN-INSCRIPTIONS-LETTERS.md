@@ -27,3 +27,11 @@ See also [historical linguistics](../linguistics/06-HISTORICAL-LINGUISTICS.md).
 See also [Medieval Latin in Charters](78-MEDIEVAL-LATIN-CHARTERS.md).
 
 See also [Church Latin Pronunciation Traditions](88-CHURCH-LATIN-PRONUNCIATION.md).
+
+## Letters and requests at Vindolanda
+
+- [The appeal on the back of a wheat account at Vindolanda](../political-history/THE-APPEAL-ON-THE-BACK-OF-A-WHEAT-ACCOUNT-AT-VINDOLANDA.md) · Did a complaint about a beating ever leave the fort for a higher authority?
+
+## Decisions of Republican Rome on bronze and stone
+
+- [The protected ground on Rome’s Esquiline](../historical-geography/THE-PROTECTED-GROUND-ON-ROMES-ESQUILINE.md) · What could the Senate stop a purchaser from doing even after land on the Esquiline changed hands?

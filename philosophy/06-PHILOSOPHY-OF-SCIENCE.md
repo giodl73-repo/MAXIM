@@ -678,3 +678,7 @@ See also [Philosophy of Technology](14-PHILOSOPHY-OF-TECHNOLOGY.md).
 ## Further reading in MAXIM
 
 - [Induction and Underdetermination](29-INDUCTION-AND-UNDERDETERMINATION.md)
+
+## Purpose in Aristotle’s Physics
+
+- [A spelling mistake in an argument about nature](A-SPELLING-MISTAKE-IN-AN-ARGUMENT-ABOUT-NATURE.md) · Why does a failed attempt interest a philosopher defending natural purposes?

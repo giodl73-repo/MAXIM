@@ -439,3 +439,7 @@ different logics with different computational interpretations.
 Hilbert wanted to prove mathematics consistent using only finitary ("safe") methods.
 Gödel's second incompleteness theorem (Module 04) shows this is impossible: no
 sufficiently strong consistent theory can prove its own consistency.
+
+## Premises and inference
+
+- [The line Achilles cannot finish writing](THE-LINE-ACHILLES-CANNOT-FINISH-WRITING.md) · Why does granting every premise leave Lewis Carroll’s Tortoise with another demand?

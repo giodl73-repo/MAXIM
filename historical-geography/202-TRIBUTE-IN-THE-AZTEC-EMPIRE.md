@@ -1,3 +1,22 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:historical-geography:tribute-in-the-aztec-empire
+kind: guide
+module: historical-geography
+section: historical-geography
+title: Tribute in the Aztec Empire
+status: source-custody
+source_custody: partial
+current_path: historical-geography/202-TRIBUTE-IN-THE-AZTEC-EMPIRE.md
+canonical_path: historical-geography/202-TRIBUTE-IN-THE-AZTEC-EMPIRE.md
+backsource_ids: [proof-backfill:historical-geography:202-tribute-in-the-aztec-empire, git-history:historical-geography:202-tribute-in-the-aztec-empire]
+concepts: [tribute, in, the, aztec, empire]
+root_concepts: [tribute, in]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
+---
 # Tribute in the Aztec Empire
 
 The Aztec Triple Alliance joined Tenochtitlan, Texcoco, and Tlacopan. It required many conquered communities to deliver goods as tribute. Imperial tribute lists group towns into provinces and record the goods owed by each province, showing how the alliance drew resources from communities far from its capitals. [@r42GettyMendoza] [@r42TochtepecFolio]
@@ -16,3 +35,7 @@ The *Codex Mendoza* was produced in colonial Mexico with Indigenous pictorial wr
 
 - [Ancient Mesoamerica](197-ANCIENT-MESOAMERICA.md)
 - [Mesoamerican Writing: Maya Glyphs, Aztec Pictography, Zapotec](../epigraphy/06-MESOAMERICAN.md)
+
+## Sources for Mexican history
+
+- [A change in the wares of Tlatelolco’s merchants](A-CHANGE-IN-THE-WARES-OF-TLATELOLCOS-MERCHANTS.md) · How does the Florentine Codex place the arrival of turquoise in a history of trade?

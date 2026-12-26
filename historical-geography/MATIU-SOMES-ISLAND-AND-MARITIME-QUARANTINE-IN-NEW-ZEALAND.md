@@ -17,3 +17,7 @@ The initial isolation used makeshift accommodation. Later use required more dura
 ## Comparisons across ocean routes
 
 - [Quarantine stations on the approaches to Quebec and Sydney](QUARANTINE-STATIONS-ON-THE-APPROACHES-TO-QUEBEC-AND-SYDNEY.md)
+
+## Public action in New Zealand
+
+- [A schoolroom hospital at Te Rēinga in 1918](A-SCHOOLROOM-HOSPITAL-AT-TE-REINGA-IN-1918.md) · What can the names on a marae memorial tell us about an emergency hospital that soon ran out of space?

@@ -11,3 +11,7 @@ Other inscriptions honor people connected with caravans. Read alongside the tari
 ## See also
 
 - [Roman Municipal Settlement in North Africa](139-ROMAN-NORTH-AFRICAN-TIMGAD.md)
+
+## Arabian ports in an ancient sailing guide
+
+- [The workers behind a cargo of Arabian frankincense](../economic-history/THE-WORKERS-BEHIND-A-CARGO-OF-ARABIAN-FRANKINCENSE.md) · Whose labor disappears if a history of frankincense begins with the ships at Cana?

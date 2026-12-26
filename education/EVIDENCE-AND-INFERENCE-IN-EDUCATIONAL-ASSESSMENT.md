@@ -11,3 +11,11 @@ A second task asks the pupil to shade 1/2 and 2/4 on equal-sized rectangles and 
 ## See also
 
 - [Educational assessment](05-ASSESSMENT.md)
+
+## Inside Jacob Abbott’s school
+
+- [Who solved the sum on the slate](WHO-SOLVED-THE-SUM-ON-THE-SLATE.md) · What proof of learning remains when a teacher hands back the right answer?
+
+## Learning with Montessori’s materials
+
+- [Paired bells before an ordered scale](PAIRED-BELLS-BEFORE-AN-ORDERED-SCALE.md) · What could a pupil do by ear before knowing which sound comes next?

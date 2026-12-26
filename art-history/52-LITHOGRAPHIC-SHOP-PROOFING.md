@@ -11,3 +11,7 @@ A different record, such as the Museum of Fine Arts, Houston's *Tamarind No. 171
 ## See also
 
 - [Art History](00-OVERVIEW.md)
+
+## The lithographic stone
+
+- [The reversed lunch in a lithographic press](THE-REVERSED-LUNCH-IN-A-LITHOGRAPHIC-PRESS.md) · How can a student match a print to the drawing on its stone when the two face opposite ways?

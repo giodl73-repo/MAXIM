@@ -17,3 +17,7 @@ The referendum took place from 23 to 25 April 1993. The United Nations mission w
 ## Related Christian history
 
 - [Autocephaly in the Eritrean Orthodox Tewahedo Church](../religious-studies/AUTOCEPHALY-IN-THE-ERITREAN-ORTHODOX-TEWAHEDO-CHURCH.md)
+
+## Authority and urban life in the Horn of Africa
+
+- [Who wrote Eritrea’s federal constitution in 1952?](../political-history/WHO-WROTE-ERITREAS-FEDERAL-CONSTITUTION-IN-1952.md) · How did an international commissioner and an Eritrean assembly share responsibility for the constitutional text?

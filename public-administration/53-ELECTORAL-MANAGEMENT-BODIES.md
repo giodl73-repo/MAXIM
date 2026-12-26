@@ -14,3 +14,7 @@ To understand an election, identify who prepares the register, who operates poll
 
 - [Local Elections and Ballot Design](15-LOCAL-ELECTIONS-BALLOT-DESIGN.md)
 - [Election Observation](54-ELECTION-OBSERVATION.md)
+
+## Voting in colonial and federal Canada
+
+- [Which riding got a Canadian soldier’s vote in 1917?](../historical-geography/WHICH-RIDING-GOT-A-CANADIAN-SOLDIERS-VOTE-IN-1917.md) · How did the timing of the military count help parties target close contests?

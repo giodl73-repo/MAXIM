@@ -357,3 +357,7 @@ VARIETIES:
 **Spider silk is not available commercially**: Every "spider silk" product on the market is either conventional silk, or synthetic/bioengineered silk protein. Wild spider silk cannot be harvested at scale. Bioengineered spider silk protein (Bolt Threads, AMSilk) is real but still niche and expensive.
 
 **Sericin vs fibroin**: Sericin is the water-soluble gum binder; fibroin is the structural protein. "Raw silk" (unreeled thread before degumming) contains both. Degummed silk is pure fibroin. Some products sold as "raw silk" fabric are actually not raw — the term is often used loosely for tussah silk.
+
+## Following fiber through a mill
+
+- [Wool that went through the mill twice](WOOL-THAT-WENT-THROUGH-THE-MILL-TWICE.md) · Why could tearing cloth back into wool affect the life of the next fabric?

@@ -18,3 +18,15 @@ Inside New Zealand's Parliament, party whips help arrange speaking schedules and
 
 - [Political party candidate selection](POLITICAL-PARTY-CANDIDATE-SELECTION.md)
 - [Campaign finance disclosure systems](CAMPAIGN-FINANCE-DISCLOSURE-SYSTEMS.md)
+
+## Public places and records in South America
+
+- [Chile’s No campaign and the election that followed](../political-history/CHILES-NO-CAMPAIGN-AND-THE-ELECTION-THAT-FOLLOWED.md) · Which Chilean vote rejected a further term for Pinochet and which elected Aylwin?
+
+## Political participation in Colombia
+
+- [A majority divided in Colombia’s 1946 election](../historical-geography/A-MAJORITY-DIVIDED-IN-COLOMBIAS-1946-ELECTION.md) · How did a Conservative win the presidency while two Liberal candidates together attracted most votes?
+
+## Portugal’s parliamentary elections
+
+- [The censure vote that preceded a Portuguese landslide](../political-history/THE-CENSURE-VOTE-THAT-PRECEDED-A-PORTUGUESE-LANDSLIDE.md) · How could a party brought down in April 1987 win a parliamentary majority in July?

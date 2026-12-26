@@ -12,3 +12,7 @@ Try giving the class a specific question. Which details in a modern telling conn
 
 - [Religious education](RELIGIOUS-EDUCATION.md)
 - [A child retells the story of the Good Shepherd](A-CHILD-RETELLS-THE-STORY-OF-THE-GOOD-SHEPHERD.md) · What can a teacher notice in a retelling besides the words a child remembers?
+
+## Augustine on preaching
+
+- [A lesson understood and left undone](A-LESSON-UNDERSTOOD-AND-LEFT-UNDONE.md) · When does a sermon need a different ending from a lecture?

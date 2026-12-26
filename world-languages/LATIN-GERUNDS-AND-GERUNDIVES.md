@@ -14,3 +14,7 @@ A gerundive with a form of *esse* can express obligation, as in the constructed 
 
 - [Latin language reference](14-LATIN-CONSTRUCTED.md)
 - [Latin relative clauses](LATIN-RELATIVE-CLAUSES.md)
+
+## Inside a Latin vocabulary entry
+
+- [Adding a prefix to the Latin verb for leading](ADDING-A-PREFIX-TO-THE-LATIN-VERB-FOR-LEADING.md) · What does an abbreviated compound entry expect a reader to supply?

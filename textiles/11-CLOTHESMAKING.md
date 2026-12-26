@@ -505,3 +505,15 @@ APPLIQUÉ:
 
 - [Appliqué and embroidery on Ainu robes](APPLIQUE-AND-EMBROIDERY-ON-AINU-ROBES.md)
 - [Kantha embroidery in Bengal](KANTHA-EMBROIDERY-IN-BENGAL.md)
+
+## From cutting room to finished garment
+
+- [A separate cutting order for the neck of a T-shirt](A-SEPARATE-CUTTING-ORDER-FOR-THE-NECK-OF-A-T-SHIRT.md) · Why could a sewing room have enough shirt bodies and sleeves and still be waiting for cut fabric?
+
+## A coat between fittings
+
+- [A pocket made only of marking stitches](A-POCKET-MADE-ONLY-OF-MARKING-STITCHES.md) · Why would a tailor invite someone to try on a jacket before putting in the pockets?
+
+## A closer look at home sewing
+
+- [The gap in an elastic waistband](THE-GAP-IN-AN-ELASTIC-WAISTBAND.md) · Why does a skirt pattern leave an opening when the waistband is nearly finished?

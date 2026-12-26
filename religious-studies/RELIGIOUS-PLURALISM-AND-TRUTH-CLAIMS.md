@@ -9,3 +9,11 @@ If one account treats ultimate reality as personal and another treats it as impe
 ## See also
 
 - [Religious pluralism](RELIGIOUS-PLURALISM.md)
+
+## Civil authority and religious affiliation
+
+- [Two directions of restraint in the First Amendment](../political-science/TWO-DIRECTIONS-OF-RESTRAINT-IN-THE-FIRST-AMENDMENT.md) · Which distinct concerns about religious authority appear before the freedoms of speech and press?
+
+## God in the Westminster Confession
+
+- [What an all-sufficient God could receive](WHAT-AN-ALL-SUFFICIENT-GOD-COULD-RECEIVE.md) · How does Westminster describe glory without making God dependent on worshippers?

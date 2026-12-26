@@ -475,3 +475,7 @@ turns the ship back upright, and only it has units of torque.
 | Survive a hull breach | Damage stability / subdivision (SOLAS index A ≥ R) |
 | Understand the dynamic (in-waves) response | See `seakeeping/` [05] |
 | Review the general second-moment-of-area math | See `structural/` |
+
+## Evidence from Scandinavian kingdoms
+
+- [The warning that reached the Vasa inquiry in Stockholm](../military-history/THE-WARNING-THAT-REACHED-THE-VASA-INQUIRY-IN-STOCKHOLM.md) · Who knew that the Swedish warship Vasa was unstable before it sailed?

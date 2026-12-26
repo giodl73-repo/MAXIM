@@ -413,3 +413,7 @@ Running in emergency heat mode during a cold spell costs 2–4× as much to oper
 became the dominant open-integration platform, but the "open" BACnet layer still runs
 on top of each vendor's proprietary controller ecosystem. Full cross-vendor interop
 requires careful architecture at design time.
+
+## Reading a heating system log
+
+- [A warm patch of wall and a cold radiator](A-WARM-PATCH-OF-WALL-AND-A-COLD-RADIATOR.md) · How can sunshine on a sensor lead a heating system to supply cooler water?

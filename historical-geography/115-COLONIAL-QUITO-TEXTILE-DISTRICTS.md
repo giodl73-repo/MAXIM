@@ -25,3 +25,7 @@ Research on late colonial restructuring addresses a different moment from a stud
 See also [Andean settlement and exchange](20-ANDEAN-SETTLEMENT-EXCHANGE.md).
 
 See also [Textile Work in Otavalo and Peguche](TEXTILE-WORK-IN-OTAVALO-AND-PEGUCHE.md).
+
+## Coast and highlands in Ecuador
+
+- [The railway two Ecuadorian rivals helped build](THE-RAILWAY-TWO-ECUADORIAN-RIVALS-HELPED-BUILD.md) · Why does the line from Guayaquil to Quito appear among the achievements of both Conservatives and Liberals?

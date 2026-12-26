@@ -362,3 +362,11 @@ TOP ATTRIBUTABLE RISK FACTORS (GBD 2019, global DALYs):
 ## Understanding everyday health information
 
 - [A day in a physical activity diary](A-DAY-IN-A-PHYSICAL-ACTIVITY-DIARY.md) · How can a walk to work disappear when a survey asks only about exercise taken for recreation?
+
+## Reading mortality reports
+
+- [Changing the weights in a mortality comparison](CHANGING-THE-WEIGHTS-IN-A-MORTALITY-COMPARISON.md) · Can two age-adjusted death rates switch places when the underlying records stay fixed?
+
+## Birth and infant mortality records
+
+- [A December birth in a January mortality file](A-DECEMBER-BIRTH-IN-A-JANUARY-MORTALITY-FILE.md) · Which year counts an infant death when the birth and death fall on opposite sides of New Year’s Day?

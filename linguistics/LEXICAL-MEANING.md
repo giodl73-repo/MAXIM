@@ -11,3 +11,11 @@ In a sentence, surrounding words and the situation usually help a listener selec
 ## See also
 
 - [Semantics](04-SEMANTICS.md)
+
+## Small changes in meaning and form
+
+- [The assumption that survives a question](../world-languages/THE-ASSUMPTION-THAT-SURVIVES-A-QUESTION.md) · What does asking whether a café stopped serving breakfast take for granted?
+
+## What a symbol can carry in Sapir’s account
+
+- [A house seen in winter and in summer](A-HOUSE-SEEN-IN-WINTER-AND-IN-SUMMER.md) · How can two people use the same name for a building they have never seen together?

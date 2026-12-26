@@ -13,3 +13,7 @@ British authorities proclaimed sovereignty in May 1840. The treaty subsequently 
 ## See also
 
 - [The History of the Waitangi Tribunal](THE-HISTORY-OF-THE-WAITANGI-TRIBUNAL.md)
+
+## Authority in Aotearoa New Zealand
+
+- [An autumn meeting in He Whakaputanga](AN-AUTUMN-MEETING-IN-HE-WHAKAPUTANGA.md) · Who would make rules for trade under the declaration signed at Waitangi in 1835?

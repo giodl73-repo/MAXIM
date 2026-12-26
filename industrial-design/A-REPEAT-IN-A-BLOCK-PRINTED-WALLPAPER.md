@@ -12,3 +12,7 @@ For comparison, the rolling leaves on Morris’s Acanthus paper occupy a repeat 
 
 - [Arts and Crafts design](../art-history/61-ARTS-AND-CRAFTS-DESIGN.md)
 - [Paired clasps on a medieval book cover](PAIRED-CLASPS-ON-A-MEDIEVAL-BOOK-COVER.md) · How does the placement of a clasp change the symmetry of the decoration?
+
+## Reading an interior finish
+
+- [The wallpaper pattern painted on the wall](../coatings/THE-WALLPAPER-PATTERN-PAINTED-ON-THE-WALL.md) · What could repeat across an early American room even if the decorator hung no paper?

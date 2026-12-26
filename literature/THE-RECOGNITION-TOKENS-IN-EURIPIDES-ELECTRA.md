@@ -14,3 +14,7 @@ The difference is small but decisive. Many people could share a hair color. Only
 
 - [Greek tragedy](GREEK-TRAGEDY.md)
 - [The scar in the Odyssey](THE-SCAR-IN-THE-ODYSSEY.md) · Why does the narrator stop a moment of recognition to tell the story of a long-ago hunt?
+
+## Who knows what on the stage of Plautus
+
+- [The two identities of a captive in Plautus](THE-TWO-IDENTITIES-OF-A-CAPTIVE-IN-PLAUTUS.md) · Why reveal a lost son’s identity before the captives begin their deception?

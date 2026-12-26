@@ -9,6 +9,13 @@ status: in-review
 source_custody: partial
 current_path: historical-geography/103-NATIONAL-BIOGRAPHIES-HISTORICAL-RESEARCH.md
 canonical_path: historical-geography/103-NATIONAL-BIOGRAPHIES-HISTORICAL-RESEARCH.md
+backsource_ids: [proof-backfill:historical-geography:103-national-biographies-historical-research, git-history:historical-geography:103-national-biographies-historical-research]
+concepts: [national, biographies, historical, research]
+root_concepts: [national, biographies]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
 ---
 # 103 — Using National Biographical Dictionaries in Historical Research
 
@@ -23,3 +30,11 @@ For a particular appointment or activity, trace the entry’s source to a notice
 Check variant names and volume scope before interpreting the absence of a person. Additions in later volumes can also change the group represented. If the dictionary supplies the cases for a historical dataset, document the selection criteria and publication stage so readers can judge which population the findings describe. [@r35AdbSelection] [@r35AdbVolume]
 
 See also [national bibliographies](../library-information-science/16-NATIONAL-BIBLIOGRAPHIES.md).
+
+## Reading a life in a national dictionary
+
+- [Which decade gets a life?](../historiography/WHICH-DECADE-GETS-A-LIFE.md) · How can a person who died in 1935 belong with biographies covering the nineteenth century?
+
+## Reading a national biography collection
+
+- [Why a Londoner appears in the Dictionary of Irish Biography](../historiography/WHY-A-LONDONER-APPEARS-IN-THE-DICTIONARY-OF-IRISH-BIOGRAPHY.md) · How did Anthony Trollope qualify for an Irish reference work when Belfast university service proved insufficient for another writer?

@@ -13,3 +13,7 @@ The reading room used a courtyard within an existing museum complex. Its circula
 ## See also
 
 - [Library & Information Science — The Landscape](../library-information-science/00-OVERVIEW.md)
+
+## Library buildings
+
+- [A librarian at the center of the room](../architecture/A-LIBRARIAN-AT-THE-CENTER-OF-THE-ROOM.md) · What work could the circular desk do in the Jefferson Building’s Main Reading Room?

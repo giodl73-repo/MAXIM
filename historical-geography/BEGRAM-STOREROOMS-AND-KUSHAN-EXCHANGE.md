@@ -11,3 +11,7 @@ The different origins give Begram a place in the study of long-distance exchange
 ## See also
 
 - [Achaemenid Imperial Routes and Provincial Centers](105-ACHAEMENID-ROUTES-CENTERS.md) describes earlier networks across parts of the region.
+
+## Towns and rulers of ancient South Asia
+
+- [A Roman weight standard on gold from the Kushan realm](../economic-history/A-ROMAN-WEIGHT-STANDARD-ON-GOLD-FROM-THE-KUSHAN-REALM.md) · What evidence on a coin distinguishes a shared monetary convention from political control?

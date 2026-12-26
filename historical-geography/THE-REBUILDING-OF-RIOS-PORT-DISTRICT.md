@@ -12,3 +12,7 @@ Almost a century later a new eviction dispute near Pedra do Sal produced a diffe
 
 - [Brazil from empire to republic](BRAZIL-FROM-EMPIRE-TO-REPUBLIC.md)
 - [Porfíria’s testimony in an illegal enslavement case](PORFIRIAS-TESTIMONY-IN-AN-ILLEGAL-ENSLAVEMENT-CASE.md) · Why could evidence of a grant of freedom fail to protect a family against enslavement in Brazil in 1849?
+
+## Brazilian regions and national power
+
+- [The factories behind Brazil’s coffee exports](THE-FACTORIES-BEHIND-BRAZILS-COFFEE-EXPORTS.md) · How could a country producing too much coffee find itself making more textiles?

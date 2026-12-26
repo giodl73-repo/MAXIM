@@ -14,3 +14,7 @@ The Woodland Trust asks people planning avenue replacements to consider the prop
 
 - [Site analysis for landscape architecture](SITE-ANALYSIS-FOR-LANDSCAPE-ARCHITECTURE.md)
 - [A winter screen in a small park](A-WINTER-SCREEN-IN-A-SMALL-PARK.md) · Why can a mixed group of shrubs frame a path differently after the leaves fall?
+
+## Reading a designed landscape
+
+- [A castle wall clipped from living yew](A-CASTLE-WALL-CLIPPED-FROM-LIVING-YEW.md) · How does the topiary at Chirk Castle borrow shapes from the building and keep them legible?

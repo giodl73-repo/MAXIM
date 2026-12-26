@@ -14,3 +14,7 @@ The form *scrīpsī* alone does not decide between an English simple past and a 
 
 - [Latin language reference](14-LATIN-CONSTRUCTED.md)
 - [Latin relative clauses](LATIN-RELATIVE-CLAUSES.md)
+
+## Inside a Latin vocabulary entry
+
+- [Finding tulī under ferō](FINDING-TULI-UNDER-FERO.md) · What keeps four remarkably different Latin forms together in one dictionary entry?

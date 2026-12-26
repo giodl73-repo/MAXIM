@@ -14,3 +14,7 @@ The same list of courses could support a different set of combinations if histor
 
 - [School timetabling and resource constraints](SCHOOL-TIMETABLING-AND-RESOURCE-CONSTRAINTS.md)
 - [Changing secondary school tracks in Berlin](CHANGING-SECONDARY-SCHOOL-TRACKS-IN-BERLIN.md) · Why might a pupil in Berlin have to wait to transfer even when a Gymnasium has a place?
+
+## Secondary course choices
+
+- [Ninety teaching hours inside a six-subject programme](NINETY-TEACHING-HOURS-INSIDE-A-SIX-SUBJECT-PROGRAMME.md) · What changes when a diploma student takes a fourth subject at higher level?

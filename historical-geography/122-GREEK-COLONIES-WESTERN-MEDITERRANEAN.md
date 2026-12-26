@@ -36,3 +36,7 @@ See also [Archaic Greek Settlement at Pithekoussai and Cumae](PITHEKOUSSAI-AND-C
 ## Ancient island and Anatolian cities
 
 - [A storeroom at Knossos](A-STOREROOM-AT-KNOSSOS.md) · What can a row of large storage jars establish about the movement of goods through a Cretan palace?
+
+## Costs of the Peloponnesian War
+
+- [Borrowed silver at the banquets of Egesta](../economic-history/BORROWED-SILVER-AT-THE-BANQUETS-OF-EGESTA.md) · How could several Athenian witnesses agree on what they saw in Sicily and still overstate an ally’s resources?

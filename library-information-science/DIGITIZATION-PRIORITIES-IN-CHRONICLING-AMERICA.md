@@ -13,3 +13,7 @@ A digital newspaper collection reflects a sequence of selection decisions. A mis
 ## See also
 
 - [Research archives](RESEARCH-ARCHIVES.md)
+
+## A source on the classroom table
+
+- [A newspaper search with a known answer](../historiography/A-NEWSPAPER-SEARCH-WITH-A-KNOWN-ANSWER.md) · What can a missed word on a page you have already found tell you about a newspaper search?

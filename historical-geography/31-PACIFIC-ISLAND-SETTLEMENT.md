@@ -60,3 +60,7 @@ See also [Hōkūleʻa’s 1976 voyage to Tahiti](HOKULEAS-1976-VOYAGE-TO-TAHITI.
 ## Related articles
 
 - [Chart surveys and Pacific island maritime baselines](CHART-SURVEYS-AND-PACIFIC-ISLAND-MARITIME-BASELINES.md)
+
+## Local histories of Micronesia
+
+- [How Yapese voyagers gained access to stone in Palau](HOW-YAPESE-VOYAGERS-GAINED-ACCESS-TO-STONE-IN-PALAU.md) · What agreements lay behind a crossing of four hundred kilometers to quarry stone money?

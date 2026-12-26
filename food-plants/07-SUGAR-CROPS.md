@@ -354,3 +354,7 @@ CLAIM: HFCS is uniquely harmful → NOT WELL-SUPPORTED
 **Agave syrup is high in fructose.** "Natural" agave nectar: ~56-90% fructose depending on brand/processing. Higher fructose content than HFCS-55. The "low glycemic index" is because fructose doesn't raise blood glucose — but it still stresses liver metabolism.
 
 **Sugar is not "addictive" in the clinical sense.** Animal studies show binge-eating of sugar can show addiction-like behaviors (dopamine release, tolerance). In human studies, the evidence for sugar addiction is weaker — compulsive sugar-eating is often driven by dietary restriction and food environment, not neurochemical dependency equivalent to drug addiction.
+
+## Women in the French Revolution
+
+- [The threatened fire in a Paris sugar riot](../social-history/THE-THREATENED-FIRE-IN-A-PARIS-SUGAR-RIOT.md) · Where does a commander’s memory of a sugar protest give women a voice?

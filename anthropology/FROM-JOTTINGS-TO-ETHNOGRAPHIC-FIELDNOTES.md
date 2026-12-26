@@ -13,3 +13,7 @@ A researcher can record what was observed and add a separate reflection about po
 ## See also
 
 - [09 — Ethnographic Fieldnotes and Interpretation](09-ETHNOGRAPHIC-FIELDNOTES.md)
+
+## Reading Jacob Riis as a field observer
+
+- [Twelve sleepers in a room under thirteen feet square](../sociology/TWELVE-SLEEPERS-IN-A-ROOM-UNDER-THIRTEEN-FEET-SQUARE.md) · What can one room measurement establish about crowding in a city?

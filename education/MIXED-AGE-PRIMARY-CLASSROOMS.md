@@ -13,3 +13,11 @@ Comparisons with single-age classes depend on which pupils and teachers enter ea
 ## See also
 
 - [Rural Multigrade Schools and Escuela Nueva](RURAL-MULTIGRADE-SCHOOLS-AND-ESCUELA-NUEVA.md)
+
+## Organizing for rights in Canada
+
+- [Finding teachers for children confined in British Columbia](../historical-geography/FINDING-TEACHERS-FOR-CHILDREN-CONFINED-IN-BRITISH-COLUMBIA.md) · How did Hide Hyodo Shimizu assemble a teaching force during the wartime uprooting of Japanese Canadians?
+
+## Learning with Montessori’s materials
+
+- [A row of nearly identical blues](A-ROW-OF-NEARLY-IDENTICAL-BLUES.md) · What changes when matching two colors becomes arranging all the shades of one?

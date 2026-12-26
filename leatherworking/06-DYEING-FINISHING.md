@@ -349,3 +349,11 @@ CONDITIONING FREQUENCY:
 **Neatsfoot oil does not condition — it lubricates.** Conditioning and lubrication are related but different. Neatsfoot oil fills the spaces between collagen fibers and reduces fiber-to-fiber friction (preventing cracking). It does not "repair" damaged leather or restore dried-out leather that has already cracked. Once the fibers have broken, no amount of oiling restores structural integrity. Oil before the leather cracks.
 
 **Over-oiling is a real problem.** Chronically over-oiled leather becomes soft and loses shape retention. A holster or wallet that is constantly oiled will soften to the point where it no longer holds its shape. The rule: oil when the leather feels dry or stiff, not on a fixed schedule. The item's use environment (humidity, temperature, sun exposure) dictates frequency.
+
+## From flat leather to a finished shoe
+
+- [A heel made before the shoe has a bottom](A-HEEL-MADE-BEFORE-THE-SHOE-HAS-A-BOTTOM.md) · Why would factory records show a completed heel and a later entry for heel finishing?
+
+## What happened to the hide
+
+- [Two thickness checks for a coating on leather](TWO-THICKNESS-CHECKS-FOR-A-COATING-ON-LEATHER.md) · Why can the same surface layer meet a coating definition on one hide and exceed it on another?

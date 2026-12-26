@@ -13,3 +13,11 @@ A qualification records what someone completed at a particular stage. The assess
 ## See also
 
 - [Adult literacy and community provision](14-ADULT-LITERACY-COMMUNITY-PROVISION.md)
+
+## Learning to read and write in Frederick Douglass’s Narrative
+
+- [A reading lesson inside an errand](A-READING-LESSON-INSIDE-AN-ERRAND.md) · How did Frederick Douglass find time and teachers while enslaved in Baltimore?
+
+## Coast and highlands in Ecuador
+
+- [The right to decline a ballot under Ecuador’s new charter](../historical-geography/THE-RIGHT-TO-DECLINE-A-BALLOT-UNDER-ECUADORS-NEW-CHARTER.md) · When Ecuador removed the literacy barrier to voting, did everyone newly eligible also have to vote?

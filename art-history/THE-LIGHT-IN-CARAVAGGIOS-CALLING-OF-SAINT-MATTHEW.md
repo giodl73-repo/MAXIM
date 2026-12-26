@@ -12,3 +12,7 @@ Now follow the finger a little farther toward the young man bent over the money.
 
 - [04 — Baroque and Rococo](04-BAROQUE-ROCOCO.md)
 - [A continuous story in Masaccio’s Tribute Money](A-CONTINUOUS-STORY-IN-MASACCIOS-TRIBUTE-MONEY.md) · How does a viewer follow one figure through three moments on the same wall?
+
+## Looking across different kinds of art
+
+- [Two ways to make a figure stand out](TWO-WAYS-TO-MAKE-A-FIGURE-STAND-OUT.md) · How can the surrounding figures in a group direct attention toward someone else?

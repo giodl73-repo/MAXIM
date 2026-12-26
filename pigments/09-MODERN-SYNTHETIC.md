@@ -512,3 +512,7 @@ VANTABLACK:
 **Quinacridone is not a recent pigment:** Synthesized 1935, commercial 1958 — it's 65+ years old. Most "modern" artists since 1960 have used quinacridone as their primary alizarin substitute, often without knowing they were using a 1950s invention.
 
 **"Natural" pigments are not automatically safer:** Lead white (natural: cerussite), cinnabar (natural: HgS), orpiment (natural: As₂S₃) — all natural, all highly toxic. Phthalocyanine, quinacridone (synthetic) — both considered low toxicity. The natural/synthetic axis does not track the safety axis.
+
+## How mineral deposits accumulate
+
+- [A narrow band of titanium minerals on a beach](../geology/A-NARROW-BAND-OF-TITANIUM-MINERALS-ON-A-BEACH.md) · Could a stripe of dense sand along the shore come from rocks far inland?

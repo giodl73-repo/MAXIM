@@ -327,3 +327,7 @@ Calvin's model was more constitutionally sophisticated than that framing allows.
 
 **"De Montfort was a democrat ahead of his time."**
 He included the commons for strategic reasons — coalition building for his regime. Whether he had principled reasons for representative inclusion is unclear. What matters is the institutional innovation, not his intention.
+
+## Village demands in Swabia in 1525
+
+- [How three hundred grievances became twelve articles](../political-history/HOW-THREE-HUNDRED-GRIEVANCES-BECAME-TWELVE-ARTICLES.md) · Whose voices reached the printed demands of the Swabian peasants in 1525?

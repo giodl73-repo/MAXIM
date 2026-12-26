@@ -41,3 +41,7 @@ A transcript preserves much of the wording and makes rhyme easier to inspect. A 
 
 - [Basque Dialects and Standardization](../world-languages/18-BASQUE-DIALECTS-STANDARDIZATION.md) introduces variation in the language of performance.
 - [Oral Storytelling and Performance](../theater-performance/12-ORAL-STORYTELLING-PERFORMANCE.md) examines timing and audience interaction in other spoken forms.
+
+## Land and community in Idaho and Oregon
+
+- [The years the Uberuagas rented their Boise boardinghouse](../historical-geography/THE-YEARS-THE-UBERUAGAS-RENTED-THEIR-BOISE-BOARDINGHOUSE.md) · Did the family begin welcoming Basque boarders to Grove Street when they bought the building?

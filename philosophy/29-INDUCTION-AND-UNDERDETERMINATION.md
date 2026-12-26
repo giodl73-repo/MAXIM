@@ -52,3 +52,7 @@ See also [Inductive confirmation](INDUCTIVE-CONFIRMATION.md).
 ## What makes an analogy work
 
 - [The missing comparison in a design analogy](../logic/THE-MISSING-COMPARISON-IN-A-DESIGN-ANALOGY.md) · How would a comparison with a growing plant change an inference drawn from a watch?
+
+## Mill’s methods of induction
+
+- [The one shared stop on three delivery routes](../logic/THE-ONE-SHARED-STOP-ON-THREE-DELIVERY-ROUTES.md) · How much can a common circumstance tell us about a repeated delay?

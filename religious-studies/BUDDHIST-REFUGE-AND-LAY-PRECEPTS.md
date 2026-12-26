@@ -9,3 +9,11 @@ A person can recite a refuge formula with others and then take up the training c
 ## See also
 
 - [Taking refuge in Buddhism](186-TAKING-REFUGE-IN-BUDDHISM.md)
+
+## Reading Buddhist verses and travel accounts
+
+- [The repeated grievance in the Dhammapada](THE-REPEATED-GRIEVANCE-IN-THE-DHAMMAPADA.md) · What changes between two verses that begin with the same complaint?
+
+## Ethical images in short surahs
+
+- [The steep ascent in surah 90](THE-STEEP-ASCENT-IN-SURAH-90.md) · What turns an image of difficult terrain into a set of social obligations?

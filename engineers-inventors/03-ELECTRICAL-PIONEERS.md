@@ -385,3 +385,7 @@ For 1890s power distribution over distances greater than ~1 mile: yes. Modern hi
 
 **"Marconi invented radio."**
 He invented the first commercially practical wireless telegraph system. The theoretical foundation was Maxwell (1864) and Hertz (1887). The first person to transmit a wireless signal is disputed among Lodge, Popov, and Marconi, depending on what "transmission" means. Marconi's value was commercialization and the antenna-ground system that made long-range practical.
+
+## Reading an industrial site
+
+- [A research library behind Edison’s workshop](A-RESEARCH-LIBRARY-BEHIND-EDISONS-WORKSHOP.md) · Why would a laboratory devoted to invention want readers of French, German and Italian on staff?

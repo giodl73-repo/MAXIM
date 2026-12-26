@@ -1,3 +1,22 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:historical-geography:thirteen-colonies
+kind: guide
+module: historical-geography
+section: historical-geography
+title: The Thirteen Colonies
+status: source-custody
+source_custody: partial
+current_path: historical-geography/214-THIRTEEN-COLONIES.md
+canonical_path: historical-geography/214-THIRTEEN-COLONIES.md
+backsource_ids: [proof-backfill:historical-geography:214-thirteen-colonies, git-history:historical-geography:214-thirteen-colonies]
+concepts: [thirteen, colonies]
+root_concepts: [thirteen, colonies]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
+---
 # The Thirteen Colonies
 
 The **Thirteen Colonies** were British mainland colonies that declared independence in 1776. Their governments were established at different times and on different terms. A royal colony was administered through officers appointed by the Crown. A proprietary grant vested governing powers in a proprietor. A corporate charter could grant settlers powers to elect officers and govern locally. [@openstax-restoration-colonies-wave2]
@@ -11,3 +30,7 @@ These documents describe English and British claims. They coexisted with Indigen
 ## See also
 
 - [Indigenous North American societies before European colonization](199-INDIGENOUS-NORTH-AMERICAN-SOCIETIES-BEFORE-EUROPEAN-COLONIZATION.md)
+
+## Local power in the American Northeast
+
+- [Two charters behind Rhode Island’s religious liberty](TWO-CHARTERS-BEHIND-RHODE-ISLANDS-RELIGIOUS-LIBERTY.md) · What did the royal charter of 1663 add to the protection Rhode Island’s towns already had?

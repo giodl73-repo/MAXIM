@@ -62,3 +62,7 @@ See also [Cooperatives and Mutuals](../economics/10-COOPERATIVES-MUTUALS.md).
 - [Unearned premium reserves and claims reserves](UNEARNED-PREMIUM-RESERVES-AND-CLAIMS-RESERVES.md)
 - [Aggregate limits in insurance contracts](AGGREGATE-LIMITS-IN-INSURANCE-CONTRACTS.md)
 - [Subrogation after an insured loss](SUBROGATION-AFTER-AN-INSURED-LOSS.md)
+
+## The records of Italian merchants
+
+- [Hundreds of insurers for one merchant of Prato](../economic-history/HUNDREDS-OF-INSURERS-FOR-ONE-MERCHANT-OF-PRATO.md) · Why did Francesco Datini have to deal with more insurers than he had policies?

@@ -12,3 +12,7 @@ Two places with similar income growth can have different changes in schooling, h
 
 - [Development studies](00-OVERVIEW.md)
 - [Human development](03-HUMAN-DEVELOPMENT.md)
+
+## Arguments about the organization of work
+
+- [The stranger who expects to pay for a pipe](../economics/THE-STRANGER-WHO-EXPECTS-TO-PAY-FOR-A-PIPE.md) · Which habits of exchange survive in the visitor to William Morris’s imagined society?

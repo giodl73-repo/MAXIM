@@ -13,3 +13,7 @@ Tenure records describe rights in colonial law. Histories of Aboriginal communit
 - [Historical geography](00-OVERVIEW.md)
 
 See also [The Victorian gold rush of 1851](THE-VICTORIAN-GOLD-RUSH-OF-1851.md).
+
+## Settlements and livelihoods in the Rocky Mountain West
+
+- [Conrad Kohrs counted acres before the Montana winter](CONRAD-KOHRS-COUNTED-ACRES-BEFORE-THE-MONTANA-WINTER.md) · How could a herd run short of grass even before deep snow covered the open range?

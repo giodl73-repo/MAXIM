@@ -14,3 +14,7 @@ A different negative expression changes the meaning. *Je ne le vois jamais* mean
 
 - [French language reference](04-FRENCH.md)
 - [The French partitive](THE-FRENCH-PARTITIVE.md)
+
+## What a French pronoun replaces
+
+- [Nobody calls and I call nobody](NOBODY-CALLS-AND-I-CALL-NOBODY.md) · What happens to the position of personne when the caller changes?

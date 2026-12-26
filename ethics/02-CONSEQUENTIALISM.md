@@ -371,3 +371,7 @@ Average utilitarianism (maximize average welfare) avoids the Repugnant Conclusio
 ## Related questions in normative ethics
 
 - [Fair shares when others fail to help](FAIR-SHARES-WHEN-OTHERS-FAIL-TO-HELP.md)
+
+## Ethical choices in the Sermon on the Mount
+
+- [Fruit as evidence about a teacher](../religious-studies/FRUIT-AS-EVIDENCE-ABOUT-A-TEACHER.md) · Which judgment does Matthew invite after warning readers about appearances?

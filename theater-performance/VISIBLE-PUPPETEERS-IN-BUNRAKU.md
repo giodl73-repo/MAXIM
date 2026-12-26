@@ -13,3 +13,7 @@ The performers need not disappear for the audience to attend to the puppet. Visi
 ## See also
 
 - [10 — Puppetry and Object Theater](10-PUPPETRY-OBJECT-THEATER.md)
+
+## The performer and the audience
+
+- [Two speaking figures behind one shadow screen](TWO-SPEAKING-FIGURES-BEHIND-ONE-SHADOW-SCREEN.md) · How many puppeteers does a scene with three moving silhouettes require?

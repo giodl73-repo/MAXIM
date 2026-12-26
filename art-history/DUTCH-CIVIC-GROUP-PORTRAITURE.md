@@ -9,3 +9,7 @@ Start with the captain and the lieutenant and notice how their positions guide a
 ## See also
 
 - [Portraiture](56-PORTRAITURE.md)
+
+## Households and civic life in the Dutch Republic
+
+- [A civic guard company moves into Amsterdam’s town hall](../social-history/A-CIVIC-GUARD-COMPANY-MOVES-INTO-AMSTERDAMS-TOWN-HALL.md) · Why was a painting of Amsterdam’s militia too large for the city in 1715?

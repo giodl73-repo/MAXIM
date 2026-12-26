@@ -347,3 +347,7 @@ False. His analysis of capital concentration (Piketty's work validates this), hi
 
 **"Owen's 'no bad people, only bad environments' means there's no individual responsibility."**
 This is the common objection. Owen's claim is about the causal structure of character formation, not about whether it's useful to hold people responsible. A practical social policy can acknowledge that conditions shape character (and therefore invest in improving conditions) while maintaining legal accountability for individual actions.
+
+## Arguments about the organization of work
+
+- [The school beside Robert Owen’s cotton mill](../economics/THE-SCHOOL-BESIDE-ROBERT-OWENS-COTTON-MILL.md) · What did the example of New Lanark contribute to Engels’s account of Owen?

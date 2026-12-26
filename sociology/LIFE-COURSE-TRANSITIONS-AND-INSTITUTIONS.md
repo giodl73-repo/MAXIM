@@ -16,3 +16,7 @@ A study can distinguish the point at which someone first takes a paid job from t
 
 - [The life course and linked lives](THE-LIFE-COURSE-AND-LINKED-LIVES.md)
 - [Age segregation in everyday institutions](AGE-SEGREGATION-IN-EVERYDAY-INSTITUTIONS.md)
+
+## Institutions and racial boundaries in Du Bois
+
+- [A return visit tests the meaning of progress](A-RETURN-VISIT-TESTS-THE-MEANING-OF-PROGRESS.md) · What becomes visible when a former teacher looks for the same pupils years later?

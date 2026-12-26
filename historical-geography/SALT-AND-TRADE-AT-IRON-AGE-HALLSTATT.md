@@ -12,3 +12,11 @@ The wider cemetery record includes drinking vessels, weapons and ornaments linke
 
 - [90 — The Baltic Amber Routes and Inland Markets](90-BALTIC-AMBER-ROUTES-INLAND-MARKETS.md)
 - [The Roman town beneath London’s waterfront](THE-ROMAN-TOWN-BENEATH-LONDONS-WATERFRONT.md) · How do successive timber quays reveal a changing edge to Londinium?
+
+## Roman cities and routes in Hispania
+
+- [Five old gates in the circuit of Lugo](FIVE-OLD-GATES-IN-THE-CIRCUIT-OF-LUGO.md) · Would all ten openings in Lugo’s walls have admitted travelers to the late Roman town?
+
+## French towns and their trades
+
+- [The journey of salt water to the Chaux Forest](THE-JOURNEY-OF-SALT-WATER-TO-THE-CHAUX-FOREST.md) · Why did a royal French saltworks draw brine from a town twenty-one kilometres away?

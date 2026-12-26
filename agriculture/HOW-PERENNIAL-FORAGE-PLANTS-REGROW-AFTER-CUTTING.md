@@ -13,3 +13,11 @@ A deeper cut can increase the amount removed at that harvest while reducing the 
 ## See also
 
 - [13 — Grazing Rotations and Pasture Recovery](13-GRAZING-ROTATIONS-PASTURE-RECOVERY.md)
+
+## Seasons in a vegetable garden
+
+- [A winter cover for the rhubarb patch](../horticulture/A-WINTER-COVER-FOR-THE-RHUBARB-PATCH.md) · How many established rhubarb plants would let a gardener force one crown each year and rest it for three?
+
+## A farm building at work
+
+- [Room for a winter supply of hay](ROOM-FOR-A-WINTER-SUPPLY-OF-HAY.md) · Why did a prairie barn need so much space beneath its roof?

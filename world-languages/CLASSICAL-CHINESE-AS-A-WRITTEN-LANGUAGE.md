@@ -14,3 +14,11 @@ Literary Sinitic remained influential in scholarship and formal writing alongsid
 
 - [Chinese Literary Traditions](../literature/11-CHINESE-LITERARY-TRADITIONS.md)
 - [Sino-Tibetan Languages](SINO-TIBETAN-LANGUAGES.md)
+
+## Evidence from early Chinese courts and households
+
+- [The prediction and the birth on a Shang oracle bone](../social-history/THE-PREDICTION-AND-THE-BIRTH-ON-A-SHANG-ORACLE-BONE.md) · Which part of the account of Lady Hao’s childbearing could only have been written after the birth?
+
+## Time and distance in Po Chü-i’s poems
+
+- [A visit that looks like an appointment in Po Chü-i](../literature/A-VISIT-THAT-LOOKS-LIKE-AN-APPOINTMENT-IN-PO-CHU-I.md) · How can a few unsteady steps turn a patient into a host?

@@ -47,3 +47,7 @@ See also [local government finance](02-LOCAL-GOVERNMENT-FINANCE.md).
 - [Fiscal Equalization Across Regions](26-FISCAL-EQUALIZATION-ACROSS-REGIONS.md)
 
 See also [Fiscal equalization transfers](63-FISCAL-EQUALIZATION-TRANSFERS.md).
+
+## Administering a land grant for colleges
+
+- [Counting congressional seats in acres](COUNTING-CONGRESSIONAL-SEATS-IN-ACRES.md) · How could a college endowment begin with the census of 1860?

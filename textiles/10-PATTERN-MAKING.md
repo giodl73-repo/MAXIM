@@ -551,3 +551,15 @@ EASE = garment measurement MINUS body measurement
 **Grading is not scaling**: A size 18 pattern is not a size 10 scaled up by 140%. Chest grades at a different rate than shoulder width, which grades differently from armhole depth. Proportional scale distorts the entire fit structure.
 
 **Seam lengths must match**: When constructing a pattern, every seam that will be joined must match in length (plus any intended ease, e.g., sleeve cap ease). Checking that seam lengths "marry up" is a fundamental pattern verification step before cutting.
+
+## From cutting room to finished garment
+
+- [The space between pattern pieces on a cutting plan](THE-SPACE-BETWEEN-PATTERN-PIECES-ON-A-CUTTING-PLAN.md) · How much cloth can a closer arrangement of the same garment pieces save across a stack of fabric?
+
+## A coat between fittings
+
+- [The extra cloth along a tailored seam](THE-EXTRA-CLOTH-ALONG-A-TAILORED-SEAM.md) · Why might a cutter deliberately leave good wool outside a chalked pattern?
+
+## A closer look at home sewing
+
+- [Which way the threads run in a skirt panel](WHICH-WAY-THE-THREADS-RUN-IN-A-SKIRT-PANEL.md) · Why can a rectangular skirt panel change when turned sideways on woven cloth?

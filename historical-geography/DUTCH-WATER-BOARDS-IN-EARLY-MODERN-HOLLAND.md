@@ -11,3 +11,7 @@ The same chronology records Rijnland's first overview map in 1615 and its superv
 ## See also
 
 - [Historical Geography](00-OVERVIEW.md)
+
+## Communities and borders in Europe
+
+- [Why the Dutch left a way through the Eastern Scheldt barrier](WHY-THE-DUTCH-LEFT-A-WAY-THROUGH-THE-EASTERN-SCHELDT-BARRIER.md) · Why did Zeeland get a barrier that remains open on most days?

@@ -315,3 +315,7 @@ See also [Dimensional Inspection in Small-Batch Production](DIMENSIONAL-INSPECTI
 See also [Injection molding](11-INJECTION-MOLDING.md).
 
 See also [Production planning](PRODUCTION-PLANNING.md).
+
+## How a glass bottle took shape
+
+- [Ten mechanisms around a bottle machine](../glassmaking/TEN-MECHANISMS-AROUND-A-BOTTLE-MACHINE.md) · Can we calculate an early bottle machine’s hourly output by counting its molds?

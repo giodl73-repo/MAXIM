@@ -453,3 +453,7 @@ CEC (cation exchange capacity) is the soil's charge-based buffer cache for catio
 **Container media and field soil require entirely different approaches**: a recipe that builds excellent field soil tilth (deep organic matter additions, cover crops, reduced tillage) is irrelevant for containers. Container media is an engineering problem: specify the required AFP, water retention, CEC, and pH, then build the mix from components that deliver those specs.
 
 **SOM percentage looks small but represents large mass**: 3% OM in the top 15cm of a hectare of soil is approximately 60 tonnes of organic matter. Each 1% increase requires adding substantial organic material, accounting for decomposition. Building SOM is a multi-year project, not a one-season intervention.
+
+## Weather and plant injury
+
+- [How leaf blisters become corky patches](HOW-LEAF-BLISTERS-BECOME-CORKY-PATCHES.md) · Why might a greenhouse index put clear bumps and rough brown patches under the same heading?

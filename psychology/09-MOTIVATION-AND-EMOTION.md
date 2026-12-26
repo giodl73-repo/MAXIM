@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: psychology/09-MOTIVATION-AND-EMOTION.md
 canonical_path: psychology/09-MOTIVATION-AND-EMOTION.md
-backsource_ids: [proof-backfill:psychology:09-motivation-and-emotion]
+backsource_ids: [proof-backfill:psychology:09-motivation-and-emotion, git-history:psychology:09-motivation-and-emotion]
 concepts: [motivation, and, emotion]
 root_concepts: [motivation, and]
 index_roles: [guide, root-concept]

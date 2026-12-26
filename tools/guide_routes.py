@@ -6,18 +6,17 @@ import re
 from urllib.parse import unquote, urlsplit
 
 
+DELIVERY_WAVES = (5000, 5500, 6000, 6500, 7000, 7500, 8000, 10000)
+
+
 @cache
 def catalog_routes():
     waves = Path(__file__).resolve().parents[1] / "context/waves"
     # The first 200 additions on the road to 5,000 are in this snapshot.
     # Only batches 2–5 of that wave have separate delivery ledgers.
     catalogs = [waves / "road-to-5000/DEWEY-ENTRIES.tsv"]
-    catalogs.extend(sorted((waves / "road-to-5000").glob("BATCH-*-DELIVERY.tsv")))
-    catalogs.extend(sorted((waves / "road-to-5500").glob("BATCH-*-DELIVERY.tsv")))
-    catalogs.extend(sorted((waves / "road-to-6000").glob("BATCH-*-DELIVERY.tsv")))
-    catalogs.extend(sorted((waves / "road-to-6500").glob("BATCH-*-DELIVERY.tsv")))
-    catalogs.extend(sorted((waves / "road-to-7000").glob("BATCH-*-DELIVERY.tsv")))
-    catalogs.extend(sorted((waves / "road-to-7500").glob("BATCH-*-DELIVERY.tsv")))
+    for milestone in DELIVERY_WAVES:
+        catalogs.extend(sorted((waves / f"road-to-{milestone}").glob("BATCH-*-DELIVERY.tsv")))
     routes = set()
     for catalog in catalogs:
         with catalog.open(encoding="utf-8-sig", newline="") as handle:

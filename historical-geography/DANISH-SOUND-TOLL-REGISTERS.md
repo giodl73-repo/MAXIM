@@ -11,3 +11,7 @@ The online database distinguishes passages from the cargo entries associated wit
 ## See also
 
 - [Baltic Ports and Commercial Law](43-BALTIC-PORTS-COMMERCIAL-LAW.md)
+
+## Jewish refuge in wartime Europe
+
+- [The houses between Copenhagen and a fishing boat](../social-history/THE-HOUSES-BETWEEN-COPENHAGEN-AND-A-FISHING-BOAT.md) · What had to happen on shore before Jewish families could escape occupied Denmark in 1943?

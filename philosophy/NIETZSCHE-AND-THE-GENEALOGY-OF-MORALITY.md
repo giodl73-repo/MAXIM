@@ -9,3 +9,7 @@ In a creditor–debtor relation, a failure to repay can give rise to a claim for
 ## See also
 
 - [Ethics](05-ETHICS.md)
+
+## People and the weight of the past
+
+- [An old gate and the history of a town](../historiography/AN-OLD-GATE-AND-THE-HISTORY-OF-A-TOWN.md) · When does attachment to a town’s past begin to give every old arrangement a claim to permanence?

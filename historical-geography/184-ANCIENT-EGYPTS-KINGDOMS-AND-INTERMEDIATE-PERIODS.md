@@ -1,3 +1,22 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:historical-geography:ancient-egypts-kingdoms-and-intermediate-periods
+kind: guide
+module: historical-geography
+section: historical-geography
+title: Ancient Egypt’s kingdoms and intermediate periods
+status: source-custody
+source_custody: partial
+current_path: historical-geography/184-ANCIENT-EGYPTS-KINGDOMS-AND-INTERMEDIATE-PERIODS.md
+canonical_path: historical-geography/184-ANCIENT-EGYPTS-KINGDOMS-AND-INTERMEDIATE-PERIODS.md
+backsource_ids: [proof-backfill:historical-geography:184-ancient-egypts-kingdoms-and-intermediate-periods, git-history:historical-geography:184-ancient-egypts-kingdoms-and-intermediate-periods]
+concepts: [ancient, egypts, kingdoms, and, intermediate]
+root_concepts: [ancient, egypts]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
+---
 # Ancient Egypt’s kingdoms and intermediate periods
 
 The Old, Middle, and New Kingdoms are periods in the history of ancient Egypt when kings exercised authority over much of the Nile valley. The intermediate periods mark shifts toward competing centers of power. The dates below follow University College London's Digital Egypt chronology and are approximate. [@r42EgyptChronology] [@r42EgyptOpenStax]
@@ -31,3 +50,15 @@ A period boundary summarizes changes that could unfold over several reigns. Duri
 - [The accession of the child king Pepi II](THE-ACCESSION-OF-THE-CHILD-KING-PEPI-II.md)
 - [Thebes and Heracleopolis in Egypt’s First Intermediate Period](THEBES-AND-HERACLEOPOLIS-IN-EGYPTS-FIRST-INTERMEDIATE-PERIOD.md)
 - [Pi-Ramesse and the movement of monuments to Tanis](PI-RAMESSE-AND-THE-MOVEMENT-OF-MONUMENTS-TO-TANIS.md)
+
+## Work and power along the Nile
+
+- [Where the broken figures of Hatshepsut stood](../archaeology/WHERE-THE-BROKEN-FIGURES-OF-HATSHEPSUT-STOOD.md) · How can two royal figures wearing the same crown belong to different parts of a temple?
+
+## Ancient architectural forms
+
+- [What a pyramid silhouette leaves out](../architecture-history/WHAT-A-PYRAMID-SILHOUETTE-LEAVES-OUT.md) · How does a plan of Djoser’s complex change the picture of early monumental architecture in Egypt?
+
+## Work and households in New Kingdom Egypt
+
+- [The trainees requested in a journal from Gurob](../economic-history/THE-TRAINEES-REQUESTED-IN-A-JOURNAL-FROM-GUROB.md) · Why did an Egyptian official invoke an earlier reign when asking for workers?

@@ -16,3 +16,11 @@ The 75 percent threshold is an operational measure used in that report. It ident
 - [School attendance boundaries and surveys](28-US-SCHOOL-ATTENDANCE-BOUNDARY-SURVEY.md)
 
 See also [Residential segregation](../sociology/RESIDENTIAL-SEGREGATION.md).
+
+## Institutions and racial boundaries in Du Bois
+
+- [The teacher waiting for Josie’s footsteps](../sociology/THE-TEACHER-WAITING-FOR-JOSIES-FOOTSTEPS.md) · Whose work made it possible for a rural school to open?
+
+## From Bandung to Belgrade
+
+- [An American school decision in the background at Bandung](../historical-geography/AN-AMERICAN-SCHOOL-DECISION-IN-THE-BACKGROUND-AT-BANDUNG.md) · Why did the pace of school integration in the United States matter to diplomats watching an Asian-African conference?

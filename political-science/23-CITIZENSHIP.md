@@ -15,3 +15,7 @@ Voting, holding a passport, and residing in a country are questions that can tur
 - [International Institutions](05-INSTITUTIONS.md)
 
 See also [Citizenship by birth and descent](../public-administration/51-CITIZENSHIP-BY-BIRTH-AND-DESCENT.md).
+
+## Constituting independent Mexico
+
+- [The year to retain Mexican citizenship after Guadalupe Hidalgo](../historical-geography/THE-YEAR-TO-RETAIN-MEXICAN-CITIZENSHIP-AFTER-GUADALUPE-HIDALGO.md) · What did staying in a transferred territory mean for a Mexican family in 1848?

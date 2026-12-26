@@ -14,3 +14,7 @@ The surviving list alone cannot tell us who signed for the article, what the env
 
 - [Mail routes across the Atlantic and Pacific in the steamship era](MAIL-ROUTES-ACROSS-THE-ATLANTIC-AND-PACIFIC-IN-THE-STEAMSHIP-ERA.md)
 - [The letter that missed the Boston packet](THE-LETTER-THAT-MISSED-THE-BOSTON-PACKET.md) · Why might a letter prepaid for a Boston sailing leave from Quebec three days later?
+
+## Advertising through the US mail
+
+- [Crossing out a customer or correcting an address](CROSSING-OUT-A-CUSTOMER-OR-CORRECTING-AN-ADDRESS.md) · What could a US postmaster do to improve a merchant’s mailing list?

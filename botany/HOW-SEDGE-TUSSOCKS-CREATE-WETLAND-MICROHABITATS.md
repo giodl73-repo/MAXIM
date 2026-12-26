@@ -13,3 +13,7 @@ A laser scan can map tussock height and shape across a marsh. Plant surveys and 
 ## See also
 
 - [Biomes — Tropical, Temperate, Boreal, Mediterranean, Grassland, Desert](07-BIOMES.md)
+
+## Five ways to recognize a monocot
+
+- [The three rows of leaves on a sedge](THE-THREE-ROWS-OF-LEAVES-ON-A-SEDGE.md) · How can leaf arrangement help distinguish a sedge from a grass before either has flowered?

@@ -13,3 +13,7 @@ Roles and practices can be passed on through the preparations and the event itse
 ## See also
 
 - [Christian Liturgical Processions](193-CHRISTIAN-LITURGICAL-PROCESSIONS.md)
+
+## Ocean crossings in the early modern world
+
+- [Where a Pacific cargo stopped on its way to Spain](../historical-geography/WHERE-A-PACIFIC-CARGO-STOPPED-ON-ITS-WAY-TO-SPAIN.md) · How can objects in Mexico and Guatemala change a map of trade between China and Spain?

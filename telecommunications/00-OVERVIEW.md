@@ -233,3 +233,7 @@ capabilities, not just speed increases.
 **Wired and wireless share the same Shannon limit**: Both obey C = B·log₂(1+SNR). Fiber has
 enormous bandwidth (THz) and very low noise → huge capacity. Radio has limited bandwidth allocation
 and noise → constrained. The physics is the same.
+
+## Swiss routes and communications
+
+- [Dialling from Bern to Biel without two operators](../social-history/DIALLING-FROM-BERN-TO-BIEL-WITHOUT-TWO-OPERATORS.md) · Why did an automatic exchange in Lausanne in 1923 leave room for a Swiss first in 1930?

@@ -12,3 +12,7 @@ The grammar tells us when to look for the second state. The particular noun help
 
 - [Afroasiatic languages](AFROASIATIC-LANGUAGES.md)
 - [A focus marker in Hausa](A-FOCUS-MARKER-IN-HAUSA.md) · What changes when the speaker shifts the focus from the time of arrival to the visitor’s name?
+
+## Visitors in colonial Algeria
+
+- [Three priests at a school in Kabylia](../historical-geography/THREE-PRIESTS-AT-A-SCHOOL-IN-KABYLIA.md) · How many teachers did an English visitor find at an Algerian mountain school in April 1880?

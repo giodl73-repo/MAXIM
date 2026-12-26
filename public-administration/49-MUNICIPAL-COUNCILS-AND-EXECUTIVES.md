@@ -19,3 +19,7 @@ A council might adopt a service plan and authorize spending, while the executive
 - [Local council committee systems in England](LOCAL-COUNCIL-COMMITTEE-SYSTEMS-IN-ENGLAND.md)
 - [Municipal clerks and the public meeting record](MUNICIPAL-CLERKS-AND-THE-PUBLIC-MEETING-RECORD.md)
 - [Council-manager government](COUNCIL-MANAGER-GOVERNMENT.md)
+
+## Neighborhood decisions at Hull-House
+
+- [A settlement house becomes a landlord](../sociology/A-SETTLEMENT-HOUSE-BECOMES-A-LANDLORD.md) · Why did a project for a playground require decisions about existing houses?

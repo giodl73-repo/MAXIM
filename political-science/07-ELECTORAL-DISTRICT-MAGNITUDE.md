@@ -48,3 +48,15 @@ See also [Reserved Legislative Seats](RESERVED-LEGISLATIVE-SEATS.md).
 ## Related political institutions and procedures
 
 - [The role of boundary commissions](THE-ROLE-OF-BOUNDARY-COMMISSIONS.md)
+
+## Voting in colonial and federal Canada
+
+- [Two Québec houses, one property qualification met](../historical-geography/TWO-QUEBEC-HOUSES-ONE-PROPERTY-QUALIFICATION-MET.md) · How could equally valued houses produce different voting qualifications in early federal elections in Québec?
+
+## Reforming the Westminster Parliament
+
+- [The year between new voters and new boundaries](../political-history/THE-YEAR-BETWEEN-NEW-VOTERS-AND-NEW-BOUNDARIES.md) · Why do accounts of British parliamentary reform in the 1880s need both 1884 and 1885?
+
+## Portugal’s parliamentary elections
+
+- [Thirteen fewer seats in a smaller Portuguese parliament](../political-history/THIRTEEN-FEWER-SEATS-IN-A-SMALLER-PORTUGUESE-PARLIAMENT.md) · How much parliamentary ground did Portugal’s governing party lose in 1991?

@@ -539,3 +539,7 @@ See also [Feminist epistemology](FEMINIST-EPISTEMOLOGY.md).
 
 - [Foundationalism and coherentism](FOUNDATIONALISM-AND-COHERENTISM.md)
 - [Perceptual disjunctivism and indistinguishable experiences](PERCEPTUAL-DISJUNCTIVISM-AND-INDISTINGUISHABLE-EXPERIENCES.md)
+
+## Exercises in teaching philosophy
+
+- [Three speakers using the name Bismarck](THREE-SPEAKERS-USING-THE-NAME-BISMARCK.md) · How can a class test whether a shared name gives three people the same sort of knowledge?

@@ -14,3 +14,7 @@ Coordinating appointments is one part of the work. A change that affects school 
 
 - [Primary Care](18-PRIMARY-CARE.md)
 - [Closing the Loop on Health Service Referrals](CLOSING-THE-LOOP-ON-HEALTH-SERVICE-REFERRALS.md)
+
+## Reading childhood growth records
+
+- [A growth chart without months along the bottom](../clinical-medicine/A-GROWTH-CHART-WITHOUT-MONTHS-ALONG-THE-BOTTOM.md) · Why would a clinic keep a growth chart with no place to plot the child’s age?

@@ -9,3 +9,7 @@ Listen to the orchestral opening and identify one melody by its rhythm and conto
 ## See also
 
 - [Form Analysis](07-FORM-ANALYSIS.md)
+
+## The work behind an orchestral performance
+
+- [The violinist who accepts the orchestra’s applause](THE-VIOLINIST-WHO-ACCEPTS-THE-ORCHESTRAS-APPLAUSE.md) · How can a listener distinguish the concertmaster from a visiting violin soloist?

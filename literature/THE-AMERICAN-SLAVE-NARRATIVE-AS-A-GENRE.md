@@ -15,3 +15,7 @@ Jacobs opens with a childhood in which she did not initially understand her lega
 ## Life writing in the United States
 
 - [The double audience of Jacobs’s preface](THE-DOUBLE-AUDIENCE-OF-JACOBSS-PREFACE.md) · What does Harriet Jacobs ask a reader to believe about her account before beginning the events of her life?
+
+## Congress and the expansion of slavery
+
+- [Who could testify in an 1850 fugitive slave hearing?](../historical-geography/WHO-COULD-TESTIFY-IN-AN-1850-FUGITIVE-SLAVE-HEARING.md) · How did federal rules on proof and payment shape the record of a contested claim to someone’s labour?

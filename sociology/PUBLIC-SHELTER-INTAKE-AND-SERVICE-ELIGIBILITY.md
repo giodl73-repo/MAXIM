@@ -7,3 +7,7 @@ A third question concerns the suitability of a placement. NYC311 describes reque
 ## See also
 
 - [Emergency shelter intake for single adults in New York City](../public-administration/45-EMERGENCY-SHELTER-INTAKE.md)
+
+## Street and housing services in reform accounts
+
+- [A night indoors for less than seven cents](A-NIGHT-INDOORS-FOR-LESS-THAN-SEVEN-CENTS.md) · What does a price list miss about shelter on the Bowery?

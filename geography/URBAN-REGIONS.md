@@ -11,3 +11,7 @@ A town separated from a city by fields can still belong to its commuting zone. F
 ## See also
 
 - [Settlement patterns](SETTLEMENT-PATTERNS.md)
+
+## Population tables from Asian censuses
+
+- [Which population makes Singapore’s density come out right?](../statistics-applied/WHICH-POPULATION-MAKES-SINGAPORES-DENSITY-COME-OUT-RIGHT.md) · Why do two counts beside the same land area give densities more than two thousand people apart?

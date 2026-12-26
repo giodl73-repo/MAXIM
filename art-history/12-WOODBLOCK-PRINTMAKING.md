@@ -67,3 +67,11 @@ See also [Japanese Woodblock Edition States](37-JAPANESE-WOODBLOCK-EDITION-STATE
 
 - [Publishers and workshops in ukiyo-e printmaking](PUBLISHERS-AND-WORKSHOPS-IN-UKIYO-E-PRINTMAKING.md)
 - [Devotional woodcuts pasted into manuscripts](DEVOTIONAL-WOODCUTS-PASTED-INTO-MANUSCRIPTS.md)
+
+## Details that identify a work
+
+- [An extra horn on Dürer’s rhinoceros](AN-EXTRA-HORN-ON-DURERS-RHINOCEROS.md) · How does a highly detailed woodcut reveal the limits of an artist’s information?
+
+## Reading relief prints
+
+- [Two green blocks and four brown ones](TWO-GREEN-BLOCKS-AND-FOUR-BROWN-ONES.md) · How much work does the outline do in a chiaroscuro woodcut?

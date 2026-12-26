@@ -44,3 +44,11 @@ See also [public records and administrative transparency](03-PUBLIC-RECORDS-TRAN
 See also [Municipal Ward Boundaries](MUNICIPAL-WARD-BOUNDARIES.md).
 
 See also [Electoral management bodies](53-ELECTORAL-MANAGEMENT-BODIES.md).
+
+## Voting in colonial and federal Canada
+
+- [The unchallenged vote of Agnes Wilson](../historical-geography/THE-UNCHALLENGED-VOTE-OF-AGNES-WILSON.md) · What can a Lower Canadian poll record from 1827 establish about women voting?
+
+## The founding of the Italian Republic
+
+- [Municipal seats before the Italian constitutional election](../political-history/MUNICIPAL-SEATS-BEFORE-THE-ITALIAN-CONSTITUTIONAL-ELECTION.md) · Why does June 1946 come too late for the first Italian women elected to local office that year?

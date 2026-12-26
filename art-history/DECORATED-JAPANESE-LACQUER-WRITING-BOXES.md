@@ -11,3 +11,11 @@ When comparing two boxes, identify which part each photograph shows. A closed-li
 ## See also
 
 - [Art History](00-OVERVIEW.md)
+
+## Households of the Zhou lords
+
+- [The duck box in the western chamber of Marquis Yi’s tomb](../social-history/THE-DUCK-BOX-IN-THE-WESTERN-CHAMBER-OF-MARQUIS-YIS-TOMB.md) · Was elaborate craftsmanship reserved for the room holding the ruler’s coffin?
+
+## Households and civic life in the Dutch Republic
+
+- [A lacquer box and the return of Hester van Makassar](../social-history/A-LACQUER-BOX-AND-THE-RETURN-OF-HESTER-VAN-MAKASSAR.md) · What happened to the servants who accompanied a returning governor to the Dutch Republic?

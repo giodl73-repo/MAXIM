@@ -59,3 +59,7 @@ See also [non-Western art](10-NON-WESTERN.md).
 See also [Lost-Wax Casting in Benin Court Art](29-LOST-WAX-CASTING-BENIN.md).
 
 See also [Benin Plaque of a Palace Interior](BENIN-PLAQUE-OF-A-PALACE-INTERIOR.md).
+
+## West African leadership in public memory
+
+- [The commander whom Akenzua rewarded](../historical-geography/THE-COMMANDER-WHOM-AKENZUA-REWARDED.md) · How did the Benin court acknowledge military loyalty without giving its commander all the credit for victory?

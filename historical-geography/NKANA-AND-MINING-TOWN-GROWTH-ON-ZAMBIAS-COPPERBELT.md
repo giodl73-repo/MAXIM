@@ -17,3 +17,11 @@ Distinguishing a company township from the adjoining urban settlement helps expl
 ## Venezuela after independence
 
 - [Lake Maracaibo’s first oil settlements](LAKE-MARACAIBOS-FIRST-OIL-SETTLEMENTS.md) · How did a lakeside fishing community change when oil camps appeared on shore?
+
+## Working lives around the Great Lakes
+
+- [Two ways to house a Quincy copper miner](TWO-WAYS-TO-HOUSE-A-QUINCY-COPPER-MINER.md) · Did every Michigan family living on Quincy Mining Company land rent its house from the mine?
+
+## The Klondike beyond the rush
+
+- [Dawson acquired city status as the crowd thinned](DAWSON-ACQUIRED-CITY-STATUS-AS-THE-CROWD-THINNED.md) · How did a Yukon settlement become more permanent while its population was falling?

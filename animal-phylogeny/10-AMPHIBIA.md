@@ -503,3 +503,7 @@ The tetrapod transition involved gradual incremental changes over tens of millio
 
 **Permeable skin is not a flaw.**
 It's a functional system enabling cutaneous respiration. The trade-off is water loss in dry conditions. Frogs solve this by behavioral thermoregulation, mucus glands, and the pelvic patch. The "primitive" label applied to amphibians is misleading — they've occupied the same niches with the same body plan for 360 million years.
+
+## Reconstructing fossil vertebrates
+
+- [The wake between a plesiosaur’s flippers](../paleontology/THE-WAKE-BETWEEN-A-PLESIOSAURS-FLIPPERS.md) · What would a rear flipper gain by beating in time with the front one?

@@ -9,3 +9,7 @@ The bridge joined existing land routes across a water barrier. For a suburban pa
 ## See also
 
 - [The history of Australia](THE-HISTORY-OF-AUSTRALIA.md)
+
+## Reading a bridge in profile
+
+- [Which part of the Forth Bridge is being measured](../structural/WHICH-PART-OF-THE-FORTH-BRIDGE-IS-BEING-MEASURED.md) · How can a railway bridge be 2,467 meters long while its main structure measures 1,630 meters?

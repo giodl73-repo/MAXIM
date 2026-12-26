@@ -11,3 +11,7 @@ Shared practices around death also gave communities opportunities to gather, car
 ## See also
 
 - [Christianity](09-CHRISTIANITY.md)
+
+## Public decisions in the mid-Atlantic states
+
+- [Three congregations after the Philadelphia walkout](../historical-geography/THREE-CONGREGATIONS-AFTER-THE-PHILADELPHIA-WALKOUT.md) · Where did Black worshippers go after protesting segregation at St. George’s in Philadelphia?

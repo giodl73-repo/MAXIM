@@ -353,3 +353,7 @@ CONTROL STRATEGIES:
 ## Related plant diversity
 
 - [How parasitic flowering plants obtain resources](HOW-PARASITIC-FLOWERING-PLANTS-OBTAIN-RESOURCES.md)
+
+## Clues from a vegetable bed
+
+- [A row of radishes in a carrot bed](../horticulture/A-ROW-OF-RADISHES-IN-A-CARROT-BED.md) · What job can an early radish crop do before the carrots have emerged?

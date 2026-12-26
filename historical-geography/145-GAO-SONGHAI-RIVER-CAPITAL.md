@@ -11,3 +11,7 @@ The tomb complex preserves evidence about Muslim patronage and earthen architect
 ## See also
 
 - [Historical geography](00-OVERVIEW.md)
+
+## Rulers and writers of the western Sahel
+
+- [Seven questions from a Songhai emperor](../political-history/SEVEN-QUESTIONS-FROM-A-SONGHAI-EMPEROR.md) · What place did a scholar claim for himself and his peers in the government of Songhai?

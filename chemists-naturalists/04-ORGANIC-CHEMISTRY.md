@@ -392,3 +392,7 @@ crystallography, stereochemistry, the relationship between molecular asymmetry a
 optical rotation. He pivoted to microbiology because his chemistry work on
 fermentation (1857) led him to realize fermentation was caused by microorganisms —
 not chemical processes. The germ theory is the chemical theory's offspring.
+
+## Which molecular drawings are different?
+
+- [A mirror test for a model of lactic acid](../chemistry/A-MIRROR-TEST-FOR-A-MODEL-OF-LACTIC-ACID.md) · How many groups must be matched before a model of lactic acid fits its reflection?

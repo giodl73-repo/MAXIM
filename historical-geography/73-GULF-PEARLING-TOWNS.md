@@ -9,6 +9,13 @@ status: in-review
 source_custody: partial
 current_path: historical-geography/73-GULF-PEARLING-TOWNS.md
 canonical_path: historical-geography/73-GULF-PEARLING-TOWNS.md
+backsource_ids: [proof-backfill:historical-geography:73-gulf-pearling-towns, git-history:historical-geography:73-gulf-pearling-towns]
+concepts: [gulf, pearling, towns]
+root_concepts: [gulf, pearling]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
 ---
 # 73 — The Gulf's Pearling Towns
 
@@ -41,3 +48,7 @@ See also [Red Sea pilgrimage ports and seasonal movement](57-RED-SEA-PILGRIMAGE-
 ## Further reading in MAXIM
 
 - [Pacific Northwest Salmon Landscapes and Settlement](77-PACIFIC-NORTHWEST-SALMON-LANDSCAPES.md)
+
+## States and settlements of Arabia
+
+- [The last inhabitants of Al Zubarah after 1811](THE-LAST-INHABITANTS-OF-AL-ZUBARAH-AFTER-1811.md) · Why does the destruction of a Qatari trading town precede its abandonment by nearly a century?

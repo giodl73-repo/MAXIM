@@ -12,3 +12,7 @@ The disciple brings two biblical scenes into the same prayer. In one, the people
 
 - [Lectio Divina and the Sequence of Reading](LECTIO-DIVINA-AND-THE-SEQUENCE-OF-READING.md)
 - [A week with John Keble’s Christian Year](A-WEEK-WITH-JOHN-KEBLES-CHRISTIAN-YEAR.md) · How could a book of poems bring a church calendar into a household?
+
+## Devotional reading
+
+- [The prayer Christiana makes in the room with the rake](THE-PRAYER-CHRISTIANA-MAKES-IN-THE-ROOM-WITH-THE-RAKE.md) · At what point does a lesson about someone else turn into a petition for the observer?

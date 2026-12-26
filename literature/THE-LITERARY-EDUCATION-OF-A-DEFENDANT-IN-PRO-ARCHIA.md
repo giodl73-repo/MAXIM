@@ -12,3 +12,7 @@ The ball game enters when Cicero imagines having to account for his own reading 
 
 - [Roman Rhetoric](../rhetoric/02-ROMAN-RHETORIC.md)
 - [The Sicilians’ appeal in Cicero’s case against Verres](THE-SICILIANS-APPEAL-IN-CICEROS-CASE-AGAINST-VERRES.md) · How can a written speech make a distant provincial audience seem present in Rome?
+
+## Leopardi’s essays on judgment and pleasure
+
+- [The shrinking jury in Leopardi’s essay on fame](THE-SHRINKING-JURY-IN-LEOPARDIS-ESSAY-ON-FAME.md) · Why would a writer worry about the number of other people who have tried to write?

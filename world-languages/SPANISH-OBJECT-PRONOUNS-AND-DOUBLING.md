@@ -18,3 +18,7 @@ A tonic pronoun such as *a mí* can contrast one participant with another. With 
 ## Spanish in daily use
 
 - [Clitic doubling in River Plate Spanish](CLITIC-DOUBLING-IN-RIVER-PLATE-SPANISH.md) · Why can a speaker use a pronoun and then name the object in the same sentence?
+
+## A Spanish conversation about a trip
+
+- [One suitcase and the many owners of su](ONE-SUITCASE-AND-THE-MANY-OWNERS-OF-SU.md) · Can a number ending on a Spanish possessive tell us how many people packed the bags?

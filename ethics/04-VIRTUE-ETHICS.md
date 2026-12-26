@@ -396,3 +396,7 @@ Stoics distinguish between passions (pathê: irrational emotions based on false 
 
 **"MacIntyre is a relativist because virtues differ across communities."**
 MacIntyre acknowledges that specific virtues have community-relative content, but argues this doesn't make virtue ethics relativistic. There is rational progress between traditions: traditions can be evaluated by internal coherence and their ability to resolve problems their predecessors couldn't. This is analogous to scientific revolutions (Kuhn) where progress is real even through paradigm shifts.
+
+## Ethical choices in the Sermon on the Mount
+
+- [The beam before the speck](../religious-studies/THE-BEAM-BEFORE-THE-SPECK.md) · Does the image of impaired vision rule out every effort to correct a neighbor?

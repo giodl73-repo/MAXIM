@@ -13,3 +13,11 @@ Euthyphro agrees that the gods love the pious because it is pious. Something is 
 ## Life after Socrates
 
 - [The Cyrenaics and a present pleasure](THE-CYRENAICS-AND-A-PRESENT-PLEASURE.md) · Why might a follower of Aristippus hesitate to exchange a pleasure now for a happy life in prospect?
+
+## A definition under examination
+
+- [The debt Socrates would leave unpaid](THE-DEBT-SOCRATES-WOULD-LEAVE-UNPAID.md) · What happens to a proposed definition of justice when a friend asks for a weapon back?
+
+## Exercises in teaching philosophy
+
+- [Turning Euthyphro’s answer into a classroom test](TURNING-EUTHYPHROS-ANSWER-INTO-A-CLASSROOM-TEST.md) · How can students tell whether an example supplies a definition?

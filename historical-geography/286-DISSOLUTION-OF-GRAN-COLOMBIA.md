@@ -39,3 +39,7 @@ See also [Venezuelan Independence](288-VENEZUELAN-INDEPENDENCE.md).
 ## The Pacific and Caribbean sides of the northern Andes
 
 - [Cacao and the rise of Guayaquil](CACAO-AND-THE-RISE-OF-GUAYAQUIL.md) · What connected the cacao fields inland from Guayaquil to the city’s rise as a banking center?
+
+## Political participation in Colombia
+
+- [A voting card for New Granada’s new electorate](A-VOTING-CARD-FOR-NEW-GRANADAS-NEW-ELECTORATE.md) · What does an identification paper valid only for voting reveal about the reform of 1853?

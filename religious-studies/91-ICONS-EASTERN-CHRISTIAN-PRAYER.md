@@ -9,6 +9,13 @@ status: in-review
 source_custody: partial
 current_path: religious-studies/91-ICONS-EASTERN-CHRISTIAN-PRAYER.md
 canonical_path: religious-studies/91-ICONS-EASTERN-CHRISTIAN-PRAYER.md
+backsource_ids: [proof-backfill:religious-studies:91-icons-eastern-christian-prayer, git-history:religious-studies:91-icons-eastern-christian-prayer]
+concepts: [icons, eastern, christian, prayer]
+root_concepts: [icons, eastern]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
 ---
 # 91 — Icons in Eastern Christian Prayer
 
@@ -33,3 +40,7 @@ See also [Icon Veneration at the Second Council of Nicaea](ICON-VENERATION-AT-TH
 ## Related Christian devotional practices
 
 - [Christian devotion to relics](CHRISTIAN-DEVOTION-TO-RELICS.md)
+
+## Prayers in pictures
+
+- [Catherine of Cleves opens her own prayer book](CATHERINE-OF-CLEVES-OPENS-HER-OWN-PRAYER-BOOK.md) · How can a reader follow a petition through two pictures of the same woman?

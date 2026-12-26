@@ -55,3 +55,7 @@ See also [Caribbean plantation economies](23-CARIBBEAN-PLANTATION-ECONOMIES.md) 
 See also [Mexico after the Revolution](MEXICO-AFTER-THE-REVOLUTION.md).
 
 See also [The 1910 Mexican census and regional population](THE-1910-MEXICAN-CENSUS-AND-REGIONAL-POPULATION.md).
+
+## The revolution inside Mexico
+
+- [The two buildings at the centre of Mexico’s Ten Tragic Days](THE-TWO-BUILDINGS-AT-THE-CENTRE-OF-MEXICOS-TEN-TRAGIC-DAYS.md) · How did an unsuccessful assault on the National Palace become a crisis that brought down President Madero?

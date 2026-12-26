@@ -13,3 +13,7 @@ In the study's tensile tests, the rigid denim samples gained strength in the wef
 ## See also
 
 - [Yarn spinning](04-YARN-SPINNING.md)
+
+## Color at the textile mill
+
+- [One green print across two kinds of fiber](ONE-GREEN-PRINT-ACROSS-TWO-KINDS-OF-FIBER.md) · How can a printer use one green colorant on a cloth that blends cotton with polyester?

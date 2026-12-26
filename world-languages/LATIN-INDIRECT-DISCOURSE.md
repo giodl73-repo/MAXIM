@@ -14,3 +14,7 @@ An accusative near an infinitive can be its subject, even though an accusative e
 
 - [Latin language reference](14-LATIN-CONSTRUCTED.md)
 - [Latin reflexive pronouns](LATIN-REFLEXIVE-PRONOUNS.md)
+
+## Gallic communities in Caesar’s campaigns
+
+- [The bidder who faced no rival among the Aedui](../political-history/THE-BIDDER-WHO-FACED-NO-RIVAL-AMONG-THE-AEDUI.md) · How could a cheap contract for collecting taxes support a powerful private following in Gaul?

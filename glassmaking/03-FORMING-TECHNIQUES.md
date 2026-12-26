@@ -377,3 +377,7 @@ Glassblowing (offhand) uses a furnace and a blowpipe; lampworking uses a bench t
 | Small bead/scientific repair | Lampworking/flameworking | Local torch heat is enough for rod/tube-scale work |
 
 See also [The fusion draw process for display glass](FUSION-DRAW-PROCESS-FOR-DISPLAY-GLASS.md).
+
+## How a glass bottle took shape
+
+- [A separate gesture in a molded glass jug](A-SEPARATE-GESTURE-IN-A-MOLDED-GLASS-JUG.md) · Where does the mold stop explaining the shape of a Roman jug?

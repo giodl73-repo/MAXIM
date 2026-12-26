@@ -13,3 +13,7 @@ The Ontario statute provides for recording proceedings even when a meeting is cl
 ## See also
 
 - [Municipal Councils and Executives](49-MUNICIPAL-COUNCILS-AND-EXECUTIVES.md)
+
+## Inside Jacob Abbott’s school
+
+- [The journal read at the start of school business](../education/THE-JOURNAL-READ-AT-THE-START-OF-SCHOOL-BUSINESS.md) · How did the student secretary learn to select what belonged in a record?

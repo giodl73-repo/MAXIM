@@ -13,3 +13,7 @@ In the eighth century Elipandus of Toledo used adoption language for Christ with
 ## See also
 
 - [09 — Christianity](09-CHRISTIANITY.md)
+
+## Letters and defenses of early Christians
+
+- [A name on trial in Justin’s First Apology](A-NAME-ON-TRIAL-IN-JUSTINS-FIRST-APOLOGY.md) · Why does Justin ask an imperial audience to investigate actions one by one?

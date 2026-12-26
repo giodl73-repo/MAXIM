@@ -11,3 +11,7 @@ Dewey treats the move from the first difficulty to the testable problem as part 
 ## See also
 
 - [William James and Pragmatic Belief](22-WILLIAM-JAMES-PRAGMATIC-BELIEF.md)
+
+## Pragmatism in William James’s lectures
+
+- [The corridor in James’s philosophical hotel](THE-CORRIDOR-IN-JAMESS-PHILOSOPHICAL-HOTEL.md) · How could people with incompatible convictions share a method?

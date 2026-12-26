@@ -597,3 +597,7 @@ Safer from through traffic, yes. But also isolated, harder to serve by transit, 
 | What is the primary cause of urban heat island? | Dark impervious surfaces + loss of evapotranspiration + canyon effect |
 | Most effective UHI mitigation? | Urban tree canopy (shade + evapotranspiration + neighborhood scale) |
 | What does FAR not tell you? | Building height, density (units per acre), or architectural quality |
+
+## Trading on Singapore’s streets
+
+- [Two kinds of shopping at Tiong Bahru Market](../historical-geography/TWO-KINDS-OF-SHOPPING-AT-TIONG-BAHRU-MARKET.md) · Why did postwar Singapore put cooked food beside stalls for fresh produce?

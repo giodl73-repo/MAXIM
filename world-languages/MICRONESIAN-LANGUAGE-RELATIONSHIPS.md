@@ -13,3 +13,7 @@ A history of Micronesia may include languages on the basis of where they were sp
 ## See also
 
 - [Austronesian languages](AUSTRONESIAN-LANGUAGES.md)
+
+## Local histories of Micronesia
+
+- [Three women on the way to Mass at Camp Susupe](../historical-geography/THREE-WOMEN-ON-THE-WAY-TO-MASS-AT-CAMP-SUSUPE.md) · What can we identify with confidence in a photograph of civilians interned on Saipan?

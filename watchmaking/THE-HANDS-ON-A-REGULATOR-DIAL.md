@@ -14,3 +14,7 @@ Both designs let someone comparing clocks give the minutes special attention. Th
 
 - [Watchmaking — 04 The Marine Chronometer](04-MARINE-CHRONOMETER.md)
 - [The vernier on a sextant arc](THE-VERNIER-ON-A-SEXTANT-ARC.md) · How can two coarse sets of tick marks report a fraction of a division?
+
+## Unfamiliar clocks and hands
+
+- [Four circuits for Richard Street’s minute hand](FOUR-CIRCUITS-FOR-RICHARD-STREETS-MINUTE-HAND.md) · How can the same minute hand point to five at twenty minutes past the hour?

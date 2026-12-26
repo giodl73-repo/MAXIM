@@ -203,3 +203,7 @@ They achieved controlled, sustained, powered heavier-than-air flight on December
 
 **"Tesla was suppressed by Edison."**
 Edison backed DC distribution and did undercut Tesla financially and publicly. But AC's victory was about physics (easier to step up/down voltage with transformers for long-distance transmission), not suppression. Tesla held patents and received royalties. He died broke because he was a bad businessman, not because of Edison.
+
+## Reading an industrial site
+
+- [A metal token at the laboratory window](A-METAL-TOKEN-AT-THE-LABORATORY-WINDOW.md) · What can a board of small metal tokens tell us about the projects running inside an invention factory?

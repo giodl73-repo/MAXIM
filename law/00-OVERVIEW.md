@@ -391,3 +391,7 @@ See also [Sources of international law](SOURCES-OF-INTERNATIONAL-LAW.md).
 
 - [Evidence admissibility and evidentiary weight](EVIDENCE-ADMISSIBILITY-AND-EVIDENTIARY-WEIGHT.md)
 - [Court injunctions and final relief](COURT-INJUNCTIONS-AND-FINAL-RELIEF.md)
+
+## Tracing a US statute through the books
+
+- [How a calendar date enters the Code](HOW-A-CALENDAR-DATE-ENTERS-THE-CODE.md) · Did the act itself name October 28, 2009?

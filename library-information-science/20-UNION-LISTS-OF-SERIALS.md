@@ -11,3 +11,11 @@ A continuing publication can change its title or numbering. When an issue falls 
 ## See also
 
 - [Union Catalogs and Interlibrary Discovery](14-UNION-CATALOGS-INTERLIBRARY-DISCOVERY.md)
+
+## Reading a history periodical
+
+- [Three titles for the historians’ newsletter](../historiography/THREE-TITLES-FOR-THE-HISTORIANS-NEWSLETTER.md) · How should a researcher follow a run of Perspectives back into the 1960s?
+
+## Charles Darwin in the Freeman bibliography
+
+- [A voyage journal in three deliveries](A-VOYAGE-JOURNAL-IN-THREE-DELIVERIES.md) · What do the numbers XXII through XXIV tell us about the second edition of Darwin’s journal?

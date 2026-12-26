@@ -302,3 +302,11 @@ LASTING IMPACT:
 **Nouvelle cuisine was a movement, not a permanent state.** Many dishes attributed to "nouvelle cuisine" (e.g., tiny portions at high price) were parodies of the movement's excesses, not its intent. The lasting contributions were ingredient quality and lighter sauces; the "kiwi on everything" phase was correctly abandoned.
 
 **Three Michelin stars does not mean best food experience.** Criteria are heavily weighted toward formal technique, service quality, and consistency. Many critics argue Michelin undervalues casual excellence (ramen, BBQ, street food) and overweights formal French-derived presentation.
+
+## A place at the table
+
+- [A circle of serving dishes around a tureen](A-CIRCLE-OF-SERVING-DISHES-AROUND-A-TUREEN.md) · Why would an eighteenth-century host need a new drawing of the dinner table for each course?
+
+## Early Atlantic settlements in Canada
+
+- [A collar passed around the table at Port-Royal](../historical-geography/A-COLLAR-PASSED-AROUND-THE-TABLE-AT-PORT-ROYAL.md) · Who supplied the feasts of the Order of Good Cheer during the winter of 1606–07?

@@ -11,3 +11,11 @@ The cemetery map has limits of its own. UCL’s reproduction of Petrie’s map i
 ## See also
 
 - [Old Kingdom Egypt and Provincial Administration](104-OLD-KINGDOM-EGYPT-PROVINCIAL-ADMIN.md)
+
+## Dawenkou and Anyang burials
+
+- [The elephant and the ivory cup at Anyang](../economic-history/THE-ELEPHANT-AND-THE-IVORY-CUP-AT-ANYANG.md) · Does an ivory vessel in Fu Hao’s tomb require a trade route from distant lands?
+
+## Alexandria in Strabo’s day
+
+- [Gardens and embalming rooms on Alexandria’s outskirts](GARDENS-AND-EMBALMING-ROOMS-ON-ALEXANDRIAS-OUTSKIRTS.md) · What would a visitor pass on the way from Alexandria’s docks to its burial district?

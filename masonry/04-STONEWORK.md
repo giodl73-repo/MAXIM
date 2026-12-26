@@ -306,3 +306,11 @@ When specifying stone for a project, the key parameters are:
 **Marble fails outdoors.** Marble absorbs moisture (anisotropic thermal and moisture expansion) and warps. Thin marble panels (under 1.5" thick) in exterior applications have failed spectacularly (Amoco Building, Chicago — replaced entirely in 1990 after only 16 years). Use for interior only or accept heavy panel thicknesses.
 
 **Through-stones are not decorative.** In a dry-stone wall, through-stones (spanning full width) are the structural elements that tie the two faces together. A wall without them is two separate faces leaning on each other, not one wall. The appearance of through-stone ends on the face is a functional indicator of quality construction.
+
+## Reading a masonry wall
+
+- [Small shells between the stones at St. Augustine](SMALL-SHELLS-BETWEEN-THE-STONES-AT-ST-AUGUSTINE.md) · What jobs did shell perform in the masonry of the covered-way wall at Castillo de San Marcos?
+
+## Reading a wall in layers
+
+- [Two styles of stonework at Aztec West](TWO-STYLES-OF-STONEWORK-AT-AZTEC-WEST.md) · Why does a change in the size and arrangement of stones matter at stop seven of the Aztec West trail?

@@ -323,3 +323,7 @@ the masking threshold.
 **Phase is inaudible... except when it's not**: For steady-state tones, you can't hear phase.
 But for transients and spatial cues (ITD), phase is critical. This is why audio codecs carefully
 handle transient masking but may not preserve steady-state phase.
+
+## How the body responds
+
+- [The direction a hair bundle bends](../human-biology/THE-DIRECTION-A-HAIR-BUNDLE-BENDS.md) · Why can reversing a tiny movement in the inner ear change the electrical response of a cell?

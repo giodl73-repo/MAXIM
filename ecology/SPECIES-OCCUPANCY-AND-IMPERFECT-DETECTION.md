@@ -21,3 +21,7 @@ A basic single-season model assumes occupancy stays fixed during repeat visits a
 ## Related conservation practice
 
 - [Planning and testing ecological corridors](PLANNING-AND-TESTING-ECOLOGICAL-CORRIDORS.md)
+
+## Accounting for the catch
+
+- [A fishing boat on a survey voyage](A-FISHING-BOAT-ON-A-SURVEY-VOYAGE.md) · Can a commercial vessel provide an independent measure of fish abundance?

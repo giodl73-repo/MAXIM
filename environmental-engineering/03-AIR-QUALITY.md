@@ -435,3 +435,7 @@ and becomes subject to much stricter standards. Data centers must track generato
 atmosphere when NOₓ and VOCs react in sunlight. Control strategies for ozone nonattainment
 target NOₓ and VOC precursors, not ozone itself. A source can have zero direct ozone
 emissions but still be a significant contributor to ozone nonattainment.
+
+## Neighborhood change in midwestern cities
+
+- [When St. Louis stopped burning cheap soft coal at home](../historical-geography/WHEN-ST-LOUIS-STOPPED-BURNING-CHEAP-SOFT-COAL-AT-HOME.md) · Why did a city with a smoke inspector in 1901 still go dark at midday in 1939?

@@ -25,3 +25,7 @@ To study how the system works, choose two notices and compare their eligibility 
 See also [civil service recruitment and merit systems](06-CIVIL-SERVICE-MERIT.md).
 
 See also [Civil service recruitment](59-CIVIL-SERVICE-RECRUITMENT.md).
+
+## The first civil service commission’s paperwork
+
+- [The nearest examination room in 1883](THE-NEAREST-EXAMINATION-ROOM-IN-1883.md) · Could a federal examiner have satisfied the Pendleton Act by holding every examination in Washington?

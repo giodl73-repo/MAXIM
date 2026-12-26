@@ -9,3 +9,7 @@ Compare two drawings that show identical flashing along the slope. In one, the l
 ## See also
 
 - [Roof Drainage Inspection](20-ROOF-DRAINAGE-INSPECTION.md)
+
+## Working timber into a building
+
+- [The turn in the grain beside a dormer](../construction-materials/THE-TURN-IN-THE-GRAIN-BESIDE-A-DORMER.md) · Why do the rows of wood shingles bend as they enter the valley of an old roof?

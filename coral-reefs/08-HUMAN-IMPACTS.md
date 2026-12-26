@@ -339,3 +339,7 @@ ECONOMIC JUSTIFICATION:
 **Sunscreen bans are politically visible but physically marginal.** The concentrations of oxybenzone in reef water are in the parts-per-trillion range. Lab studies show effects but field attributable mortality from sunscreen is difficult to quantify. The bans are symbolically important and likely worth implementing, but the dominant drivers of reef decline are thermal bleaching and overfishing at far higher magnitude.
 
 **No-take zones work but must be large and enforced.** A small marine reserve surrounded by heavily fished water provides limited benefit — fish simply move out. Effective no-take zones need to be >30–50% of total reef area to show significant spillover benefits. The GBR at 33% no-take is near the lower boundary of ecological effectiveness.
+
+## Accounting for the catch
+
+- [What the observer saw before a vessel reached port](../ecology/WHAT-THE-OBSERVER-SAW-BEFORE-A-VESSEL-REACHED-PORT.md) · Which part of a fishing trip could never be reconstructed from sales receipts alone?

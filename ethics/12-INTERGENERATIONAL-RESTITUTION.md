@@ -15,3 +15,7 @@ A proposed remedy can include return, compensation, or changed access. Philosoph
 ## Related ethics articles
 
 - [Political apology and repair](POLITICAL-APOLOGY-AND-REPAIR.md)
+
+## Enslavement and the scope of emancipation
+
+- [A family divided at an estate valuation](../social-history/A-FAMILY-DIVIDED-AT-AN-ESTATE-VALUATION.md) · Why does Douglass describe an appraisal before telling readers where he was sent?

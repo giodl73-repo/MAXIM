@@ -36,3 +36,7 @@ Mohammad Ali Shah moved against the Majles in June 1908. Resistance continued ou
 ## Iran in an age of change
 
 - [The tobacco protest in Qajar Iran](THE-TOBACCO-PROTEST-IN-QAJAR-IRAN.md) · Why did shopkeepers and households join opposition to a commercial concession?
+
+## Connections in Qajar Iran
+
+- [The shah tries a telegraph in Tehran](THE-SHAH-TRIES-A-TELEGRAPH-IN-TEHRAN.md) · Who made the palace demonstration of 1858 possible?

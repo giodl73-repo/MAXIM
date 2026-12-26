@@ -416,3 +416,11 @@ Kraak (from "carrack" ships) is a specific type of late Ming blue-and-white with
 ## Clay as a visual art
 
 - [The reserved white of a blue-and-white dish](THE-RESERVED-WHITE-OF-A-BLUE-AND-WHITE-DISH.md) · How can the unpainted surface become the main figure in a porcelain design?
+
+## Gothenburg and the China trade
+
+- [Choosing hundreds of porcelain pieces in Gothenburg](../economic-history/CHOOSING-HUNDREDS-OF-PORCELAIN-PIECES-IN-GOTHENBURG.md) · How could a Swedish auction buyer judge the appearance of dinnerware before bidding on an entire lot?
+
+## Wishes in Chinese decorative arts
+
+- [A pair of ducks and two kinds of flowers](../art-history/A-PAIR-OF-DUCKS-AND-TWO-KINDS-OF-FLOWERS.md) · How can different plants reinforce a marriage wish around the same pair of birds?

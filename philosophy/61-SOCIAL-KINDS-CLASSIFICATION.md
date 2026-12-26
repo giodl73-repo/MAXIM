@@ -11,3 +11,7 @@ Social ontologists disagree about the role that collective attitudes, institutio
 ## See also
 
 - [philosophy](00-OVERVIEW.md)
+
+## Kinds of being in Aristotle’s Categories
+
+- [How small can a mountain be](HOW-SMALL-CAN-A-MOUNTAIN-BE.md) · Does calling something small identify a quantity in the thing itself?

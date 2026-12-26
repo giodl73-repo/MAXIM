@@ -13,3 +13,7 @@ The title of an office gives only part of the picture. A charter can specify how
 ## See also
 
 - [Municipal Councils and Executives](49-MUNICIPAL-COUNCILS-AND-EXECUTIVES.md)
+
+## Offices of the Northwest Territory
+
+- [A magistrate with two sources of authority](A-MAGISTRATE-WITH-TWO-SOURCES-OF-AUTHORITY.md) · Did the arrival of a territorial assembly end the governor’s power to appoint magistrates?

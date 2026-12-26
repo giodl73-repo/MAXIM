@@ -342,3 +342,11 @@ The gradient is meaningful: literary authors who deliberately use epic conventio
 **The text we have is not what any single performance sounded like.** It is a deposit — probably a dictation, possibly a composite. It is longer and denser than any live performance would be. The dictation hypothesis predicts exactly this.
 
 **Linear B does not mean Bronze Age Greeks were literate in the relevant sense.** Linear B was an administrative script known to palace scribes. It did not serve as a literary medium. Its disappearance (~1200 BCE) left no written tradition; oral tradition filled the gap for four centuries.
+
+## Anatolian cities and the people they drew
+
+- [The town below the citadel at Troy](../historical-geography/THE-TOWN-BELOW-THE-CITADEL-AT-TROY.md) · How much of Late Bronze Age Troy disappears if the city ends at the gates of its citadel?
+
+## Reading mosaic floors
+
+- [The herald at the edge of a damaged floor](../art-history/THE-HERALD-AT-THE-EDGE-OF-A-DAMAGED-FLOOR.md) · How can a surviving staff help a viewer read a mosaic whose central figure is largely missing?

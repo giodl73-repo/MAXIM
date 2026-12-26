@@ -13,3 +13,7 @@ The repeated examinations created a regular audience for books that showed what 
 ## See also
 
 - [109 — Southern Song China and Maritime Trade](109-SOUTHERN-SONG-MARITIME-TRADE.md)
+
+## Street life in Song China
+
+- [Long robes and short tunics in a Song street](../social-history/LONG-ROBES-AND-SHORT-TUNICS-IN-A-SONG-STREET.md) · How confidently can a historian distinguish scholars from workers in a painted Chinese crowd?

@@ -53,3 +53,11 @@ See also [public records and administrative transparency](03-PUBLIC-RECORDS-TRAN
 - Identify the authority and available review procedures.
 
 See also [Civil Service Recruitment Examinations in France](33-FRENCH-CIVIL-SERVICE-CONCOURS.md).
+
+## Reforming federal institutions
+
+- [The home address on an 1883 civil service application](../historical-geography/THE-HOME-ADDRESS-ON-AN-1883-CIVIL-SERVICE-APPLICATION.md) · Why did a federal reform based on competitive examinations ask candidates how long they had lived in one place?
+
+## The first civil service commission’s paperwork
+
+- [Three seats on the Pendleton commission](THREE-SEATS-ON-THE-PENDLETON-COMMISSION.md) · What could a list of party affiliations prove about the first federal civil service commission?

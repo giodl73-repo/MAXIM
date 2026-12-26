@@ -9,6 +9,13 @@ status: in-review
 source_custody: partial
 current_path: historical-geography/57-RED-SEA-PILGRIMAGE-PORTS.md
 canonical_path: historical-geography/57-RED-SEA-PILGRIMAGE-PORTS.md
+backsource_ids: [proof-backfill:historical-geography:57-red-sea-pilgrimage-ports, git-history:historical-geography:57-red-sea-pilgrimage-ports]
+concepts: [red, sea, pilgrimage, ports]
+root_concepts: [red, sea]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
 ---
 # 57 — Red Sea Pilgrimage Ports and Seasonal Movement
 
@@ -47,3 +54,15 @@ Trade between Harar and the Gulf of Aden is traced in [The Horn of Africa's High
 ## Further reading in MAXIM
 
 - [The Gulf's Pearling Towns](73-GULF-PEARLING-TOWNS.md)
+
+## States and settlements of Arabia
+
+- [The city that rose above the wadi at Shibam](THE-CITY-THAT-ROSE-ABOVE-THE-WADI-AT-SHIBAM.md) · Why do the tall houses of Shibam and its Friday mosque carry different dates?
+
+## Arabian ports and their hinterlands
+
+- [Rooms for pilgrims in a Jeddah merchant’s tower](ROOMS-FOR-PILGRIMS-IN-A-JEDDAH-MERCHANTS-TOWER.md) · What did late nineteenth-century sea travel have to do with the arrangement of rooms in Jeddah?
+
+## Following an ancient sailing guide
+
+- [Which way is right at Berenice?](WHICH-WAY-IS-RIGHT-AT-BERENICE.md) · What happens to a Red Sea itinerary if a reader treats the author’s right hand as the east side of a map?

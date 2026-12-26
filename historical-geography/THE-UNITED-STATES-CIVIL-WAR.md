@@ -20,3 +20,19 @@ Congress had passed the **Thirteenth Amendment** in January 1865. Ratified on De
 
 - [Historical geography overview](00-OVERVIEW.md)
 - [Reconstruction in the United States](RECONSTRUCTION-IN-THE-UNITED-STATES.md)
+
+## Communities of the South Atlantic states
+
+- [Two paths into Washington’s emancipation records](TWO-PATHS-INTO-WASHINGTONS-EMANCIPATION-RECORDS.md) · Why might an 1862 freedom record be filed under a formerly enslaved Washingtonian’s own surname?
+
+## The Union at war and in reconstruction
+
+- [The seven dollars Sylvester Ray refused](THE-SEVEN-DOLLARS-SYLVESTER-RAY-REFUSED.md) · How did a Black cavalryman’s pay protest enter two different kinds of Union record in June 1864?
+
+## Nursing in nineteenth-century accounts
+
+- [A nurse missing from a wartime job title](../clinical-medicine/A-NURSE-MISSING-FROM-A-WARTIME-JOB-TITLE.md) · How can a Civil War memoir document nursing work under the title of company laundress?
+
+## Congress and the expansion of slavery
+
+- [Why settlers hurried to Kansas after Congress acted](WHY-SETTLERS-HURRIED-TO-KANSAS-AFTER-CONGRESS-ACTED.md) · How did the Kansas–Nebraska Act turn a dispute about a line of latitude into a contest over elections?

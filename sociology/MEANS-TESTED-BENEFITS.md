@@ -11,3 +11,7 @@ The example describes one benefit in isolation. A household's total resources ca
 ## See also
 
 - [Social welfare](SOCIAL-WELFARE.md)
+
+## The administration of old-age assistance in 1935
+
+- [A nine-year calendar for an assistance applicant](A-NINE-YEAR-CALENDAR-FOR-AN-ASSISTANCE-APPLICANT.md) · Why draw a separate box around the final year of residence?

@@ -14,3 +14,7 @@ The teachers published their account in June 2013, before the later national pro
 
 - [Curriculum in policy and practice](CURRICULUM-IN-POLICY-AND-PRACTICE.md)
 - [The lesson that vanishes from the timetable](THE-LESSON-THAT-VANISHES-FROM-THE-TIMETABLE.md) · Where can a topic be named in a curriculum yet receive no time in a school week?
+
+## Teaching historical judgment
+
+- [A time capsule with room for one household](../historiography/A-TIME-CAPSULE-WITH-ROOM-FOR-ONE-HOUSEHOLD.md) · How can a classroom time capsule teach students to revise a question about the past?

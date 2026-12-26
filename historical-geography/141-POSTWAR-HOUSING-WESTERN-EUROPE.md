@@ -1,3 +1,22 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:historical-geography:postwar-housing-western-europe
+kind: guide
+module: historical-geography
+section: historical-geography
+title: Postwar Housing Reconstruction in Western Europe
+status: source-custody
+source_custody: partial
+current_path: historical-geography/141-POSTWAR-HOUSING-WESTERN-EUROPE.md
+canonical_path: historical-geography/141-POSTWAR-HOUSING-WESTERN-EUROPE.md
+backsource_ids: [proof-backfill:historical-geography:141-postwar-housing-western-europe, git-history:historical-geography:141-postwar-housing-western-europe]
+concepts: [postwar, housing, western, europe]
+root_concepts: [postwar, housing]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
+---
 # Postwar Housing Reconstruction in Western Europe
 
 After the Second World War, governments in Western Europe faced damaged housing, overcrowding and years of deferred building. British new towns and French *grands ensembles* formed part of responses to that shortage. Their programs combined public planning with decisions about where people would live and how quickly homes could be built. [@r35UKNewTowns] [@r35FRGrands]
@@ -11,3 +30,7 @@ Dwelling counts measure one outcome. Plans and records of transport, shops and s
 ## See also
 
 - [historical geography](00-OVERVIEW.md)
+
+## Cities and public records in central Europe
+
+- [The century Warsaw chose for its rebuilt Old Town](../social-history/THE-CENTURY-WARSAW-CHOSE-FOR-ITS-REBUILT-OLD-TOWN.md) · Why might a photograph taken in Warsaw in 1938 show a façade different from the one reconstructed after the war?

@@ -428,3 +428,11 @@ onto terrain that negates their advantages is strategic judo.
 **The Roman legionary was not primarily a swordsman.** The combat sequence was: march in formation, hurl two pila on approach, close to gladius range. The pilum throw was the decisive weapon — it disrupted enemy shields and formation before swordwork began. Roman training emphasized endurance marching (30+ km/day in full kit), camp construction, and the javelin-and-close sequence, not individual sword duels.
 
 **Trireme rowing was not slave labor in Athens** — Athenian triremes were rowed by free citizens paid for service (thetes, the lowest property class). This was Themistocles' deliberate policy: naval power empowered the poor, creating a democratic constituency for naval spending. The political economy of military technology selection shapes the social system. Sparta chose land power (hoplites) which empowered the landowning class and reinforced oligarchy.
+
+## Gallic communities in Caesar’s campaigns
+
+- [The Bellovaci’s bid to lead the Belgae](../political-history/THE-BELLOVACIS-BID-TO-LEAD-THE-BELGAE.md) · Why did the people promising the largest contingent fail to secure command of the coalition?
+
+## Republican Rome through the eyes of Polybius
+
+- [The return journey of a Roman camp watchword](THE-RETURN-JOURNEY-OF-A-ROMAN-CAMP-WATCHWORD.md) · How could a Roman tribune tell before dark that one camp street had missed an order?

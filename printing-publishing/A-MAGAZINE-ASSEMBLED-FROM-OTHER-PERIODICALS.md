@@ -14,3 +14,7 @@ The arrangement changed as the magazine grew. By January 1739 it was printing or
 
 - [Newspapers and Periodicals: First Newspapers, Coffeehouse Culture, Penny Press, Yellow Journalism, Wire Services](06-NEWSPAPERS-PERIODICALS.md)
 - [A monthly issue inside an annual volume](A-MONTHLY-ISSUE-INSIDE-AN-ANNUAL-VOLUME.md) · Which parts of a magazine can vanish when a library binds a year together?
+
+## How a periodical addresses its subscribers
+
+- [The Christmas arithmetic of a cheap periodical](THE-CHRISTMAS-ARITHMETIC-OF-A-CHEAP-PERIODICAL.md) · What household comparison did The Mirror use to defend the price of reading?

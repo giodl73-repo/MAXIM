@@ -13,3 +13,11 @@ A comparison of clauses identifies which authority granted a right and who was s
 ## See also
 
 - [Western Europe — France, Iberia, England, Italy](03-WESTERN-EUROPE.md)
+
+## Florence in Villani’s chronicle
+
+- [Four thousand loads of melons at a Florentine gate](../economic-history/FOUR-THOUSAND-LOADS-OF-MELONS-AT-A-FLORENTINE-GATE.md) · What could a July count at San Friano tell a reader about the food supply of Florence?
+
+## England in the Anglo-Saxon Chronicle
+
+- [Two builders of fortified towns in early England](TWO-BUILDERS-OF-FORTIFIED-TOWNS-IN-EARLY-ENGLAND.md) · How can we separate the building programs of Æthelflæd and King Edward in the Chronicle?

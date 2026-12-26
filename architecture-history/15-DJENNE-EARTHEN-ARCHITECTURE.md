@@ -11,3 +11,7 @@ A photograph records a façade at one point in that maintenance cycle. Documenti
 ## See also
 
 - [architecture history](00-OVERVIEW.md)
+
+## Houses and their plans
+
+- [The rooms around Square Tower House](THE-ROOMS-AROUND-SQUARE-TOWER-HOUSE.md) · Why is the tallest surviving wall at a Mesa Verde dwelling a poor boundary for a drawing of the home?

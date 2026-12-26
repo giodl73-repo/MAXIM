@@ -1,3 +1,22 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:atlas:river-basins-and-drainage-divides
+kind: guide
+module: atlas
+section: atlas
+title: River basins and drainage divides
+status: source-custody
+source_custody: partial
+current_path: atlas/12-RIVER-BASINS-AND-DRAINAGE-DIVIDES.md
+canonical_path: atlas/12-RIVER-BASINS-AND-DRAINAGE-DIVIDES.md
+backsource_ids: [proof-backfill:atlas:12-river-basins-and-drainage-divides, git-history:atlas:12-river-basins-and-drainage-divides]
+concepts: [river, basins, and, drainage, divides]
+root_concepts: [river, basins]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
+---
 # River basins and drainage divides
 
 A river basin is the land area that drains to a chosen point on a river. A drainage divide separates land draining toward that point from land draining elsewhere. On a topographic map, the divide often follows ridges or other high ground between stream valleys. [@r42USGSDrainage]
@@ -15,3 +34,11 @@ Some basins drain to an inland lake or low area with no surface outlet to the se
 ## See also
 
 - [06 — Watersheds & Major Rivers](06-WATERSHEDS-RIVERS.md)
+
+## Crossings in North America
+
+- [A river arrow that turns at Saint John](../geography/A-RIVER-ARROW-THAT-TURNS-AT-SAINT-JOHN.md) · Why can the current at Reversing Falls point inland on a map of a river draining to the sea?
+
+## North American landscapes from canyon to reef
+
+- [Where the South Nahanni cuts across the mountains](../geography/WHERE-THE-SOUTH-NAHANNI-CUTS-ACROSS-THE-MOUNTAINS.md) · Why does a river in the Northwest Territories cross ranges that look like natural drainage divides?

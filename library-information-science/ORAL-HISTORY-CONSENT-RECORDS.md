@@ -13,3 +13,7 @@ The agreement remains useful when the recording changes hands. An archivist can 
 - [Community Archive Accession Agreements](21-COMMUNITY-ARCHIVE-ACCESSION-AGREEMENTS.md)
 
 See also [Archival Access and Rights Metadata](40-ARCHIVAL-ACCESS-AND-RIGHTS-METADATA.md).
+
+## Recording oral history in Aotearoa New Zealand
+
+- [Before asking about games in the schoolyard](../historiography/BEFORE-ASKING-ABOUT-GAMES-IN-THE-SCHOOLYARD.md) · How much of an oral history interview should a former pupil hear at the first meeting?

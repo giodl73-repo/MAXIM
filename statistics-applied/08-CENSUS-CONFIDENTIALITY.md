@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: statistics-applied/08-CENSUS-CONFIDENTIALITY.md
 canonical_path: statistics-applied/08-CENSUS-CONFIDENTIALITY.md
-backsource_ids: [proof-backfill:statistics-applied:08-census-confidentiality]
+backsource_ids: [proof-backfill:statistics-applied:08-census-confidentiality, git-history:statistics-applied:08-census-confidentiality]
 concepts: [census, confidentiality]
 root_concepts: [census, confidentiality]
 index_roles: [guide, root-concept]

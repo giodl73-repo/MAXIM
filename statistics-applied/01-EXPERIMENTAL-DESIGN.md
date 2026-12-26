@@ -475,3 +475,7 @@ ALPHA-SPENDING FOR ONLINE A/B TESTS:
 - [Registered reports and publication bias](../library-information-science/REGISTERED-REPORTS-AND-PUBLICATION-BIAS.md)
 - [Scientific replication across sites](../library-information-science/SCIENTIFIC-REPLICATION-ACROSS-SITES.md)
 - [Negative results in scientific publishing](../library-information-science/NEGATIVE-RESULTS-IN-SCIENTIFIC-PUBLISHING.md)
+
+## Animal magnetism
+
+- [The fourth tree in Franklin’s garden](../history-of-science/THE-FOURTH-TREE-IN-FRANKLINS-GARDEN.md) · Which tree did the boy reach before he collapsed in the test of animal magnetism?

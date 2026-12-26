@@ -1,6 +1,6 @@
 ---
 name: maxim-source-backfill
-description: "Backfill a MAXIM module into PROOF source sidecars, MDCROP views, MDPORT packs, and FLETCH cachelines."
+description: "Optional legacy local export, only on explicit request. Ordinary MAXIM edits use Markdown directly."
 tags: [maxim, source-corpus, proof, crop, mdport, fletch, backfill]
 ---
 
@@ -17,8 +17,9 @@ MDPORT emits portable packs, and FLETCH publishes fetchable cachelines.
 /maxim-source-backfill module data-science --module-id data-science
 ```
 
-The skill owns first-pass source-custody publication only. It must keep factual
-custody marked `partial` until authentic external backsources are attached.
+Use a disposable checkout for this legacy export because the helper may
+modify guide frontmatter. Keep factual custody marked `partial` until
+authentic external backsources are attached.
 
 ## Procedure
 
@@ -44,8 +45,7 @@ custody marked `partial` until authentic external backsources are attached.
    - markdown table count;
    - structured block count;
    - FLETCH registry entry count.
-6. Commit the module repo.
-7. Update TRACKER dependency-system files with the new module counts and commit.
+6. Leave the generated exports outside version control.
 
 ## Generated surfaces
 
@@ -80,18 +80,16 @@ It also checks every registry shaft path exists.
 
 ## Rules
 
-- For content maintenance after backfill, edit the canonical numbered guide in
-  the module directory first, then rerun this helper with `--validate`.
+- Edit the guide Markdown directly. Ordinary changes require no export.
 - Do not hand-edit generated source-corpus outputs unless the task explicitly
   changes the generator/schema: `.proof/backfill/sources/**`,
   `.proof/backfill/modules/**`, `.mdcrop/views/**`, `.mdport/packs/**`, and
   `.fletch/registries/**` are regenerated from the guide source.
-- Commit source guide edits and regenerated outputs together.
+- Keep generated outputs local.
 - Do not mark source custody complete in first pass.
 - Preserve existing frontmatter values when present.
 - Keep MDCROP/MDPORT/PROOF interpretation out of FLETCH core; FLETCH only fetches
   and verifies generic cache entries.
 - PROOF rendered output should omit frontmatter by default; MDPORT carries
   frontmatter metadata.
-- If validation reveals real guide defects, fix the guide and regenerate all
-  sidecars before committing.
+- Review any defects in the canonical Markdown before changing a guide.

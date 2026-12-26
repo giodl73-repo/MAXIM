@@ -21,3 +21,15 @@ The American victory at Saratoga helped persuade France to ally formally with th
 ## See also
 
 - [Historical geography overview](00-OVERVIEW.md)
+
+## Power and participation in United States history
+
+- [A crowded delegation with a single vote](A-CROWDED-DELEGATION-WITH-A-SINGLE-VOTE.md) · Could a majority of delegates borrow money for the United States under the Articles of Confederation?
+
+## Revolution around the Atlantic
+
+- [The bills that crossed the revolutionary Atlantic](THE-BILLS-THAT-CROSSED-THE-REVOLUTIONARY-ATLANTIC.md) · How did the cost of one empire’s war become a political problem for the next?
+
+## Six Nations diplomacy
+
+- [The Oneida and Tuscarora journeys in a colonel’s receipts](THE-ONEIDA-AND-TUSCARORA-JOURNEYS-IN-A-COLONELS-RECEIPTS.md) · What work for the Revolutionary garrison at Fort Stanwix becomes visible in its expenses?

@@ -12,3 +12,7 @@ The municipal judge dismissed the complaint. On appeal the prosecutor supplied a
 
 - [Dating emancipation in the British Caribbean and Brazil](DATING-EMANCIPATION-IN-THE-BRITISH-CARIBBEAN-AND-BRAZIL.md)
 - [The rebuilding of Rio’s port district](THE-REBUILDING-OF-RIOS-PORT-DISTRICT.md) · Where did residents go as Rio’s port expanded, and how did a later generation contest removal?
+
+## Black communities and public power in the lower South
+
+- [The lumber from the slave pens at Natchez](THE-LUMBER-FROM-THE-SLAVE-PENS-AT-NATCHEZ.md) · Why did Union troops dismantle the buildings at the Forks of the Road in 1863?

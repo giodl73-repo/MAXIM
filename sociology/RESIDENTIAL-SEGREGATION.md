@@ -17,3 +17,11 @@ See also [Neighborhood change](NEIGHBORHOOD-CHANGE.md).
 ## Related sociological questions
 
 - [Residential segregation and exposure indices](RESIDENTIAL-SEGREGATION-AND-EXPOSURE-INDICES.md)
+
+## Institutions and racial boundaries in Du Bois
+
+- [A railway carriage that looks comfortable](A-RAILWAY-CARRIAGE-THAT-LOOKS-COMFORTABLE.md) · Why does Du Bois tell readers about the condition of the seats on a segregated journey?
+
+## Organizing for rights in Canada
+
+- [A church rebuilt after the destruction of Africville](../historical-geography/A-CHURCH-REBUILT-AFTER-THE-DESTRUCTION-OF-AFRICVILLE.md) · What did Halifax’s settlement with former residents restore, and which claims remained open?

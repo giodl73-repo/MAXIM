@@ -13,3 +13,7 @@ A school meeting can show that some families are available at its scheduled time
 ## See also
 
 - [17 — Translation and Interpretation in School–Family Communication](17-FAMILY-LANGUAGE-ACCESS.md)
+
+## Political participation in Colombia
+
+- [The religious lesson a Colombian parent could request](../historical-geography/THE-RELIGIOUS-LESSON-A-COLOMBIAN-PARENT-COULD-REQUEST.md) · What room did Colombia’s reformers leave for religion when they made primary education neutral in 1870?

@@ -369,3 +369,7 @@ Netherlands model: "living with water" — plan explicitly for managed flooding
   in lower-value areas; protect high-value urban core
   Floating houses, water squares (plazas that flood intentionally), Room for the River program
 ```
+
+## Land and town building in Texas and Oklahoma
+
+- [Galveston raised the ground behind its seawall](../historical-geography/GALVESTON-RAISED-THE-GROUND-BEHIND-ITS-SEAWALL.md) · Why does a photograph of dredging belong in a history of the defenses built after the 1900 hurricane?

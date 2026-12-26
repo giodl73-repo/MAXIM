@@ -11,3 +11,7 @@ The Geʿez chronicle of Śarḍa Dəngəl is the subject of a critical edition a
 ## See also
 
 - [Amharic Prose and the Ethiopian Novel](33-AMHARIC-PROSE-ETHIOPIAN-NOVEL.md)
+
+## Authority and urban life in the Horn of Africa
+
+- [Where the traveling Ethiopian court settled down](../historical-geography/WHERE-THE-TRAVELING-ETHIOPIAN-COURT-SETTLED-DOWN.md) · Did a permanent capital at Gondar place every royal activity inside a fortress?

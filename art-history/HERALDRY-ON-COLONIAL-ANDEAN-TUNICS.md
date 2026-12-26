@@ -13,3 +13,7 @@ The museum notes that substantial wear suggests the tunic was used for a long pe
 ## See also
 
 - [24 — Andean Woven Cloth as a Record of Technique](24-ANDEAN-WOVEN-CLOTH-TECHNIQUE.md)
+
+## Joan of Arc’s journeys in the trial record
+
+- [The royal gifts Joan distinguished from her brothers’ arms](../social-history/THE-ROYAL-GIFTS-JOAN-DISTINGUISHED-FROM-HER-BROTHERS-ARMS.md) · Which signs of royal favor did Joan claim for herself at her trial?

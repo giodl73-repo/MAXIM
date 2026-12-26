@@ -9,3 +9,7 @@ Suppose a participant changes an estimate after hearing others in the room. Ask 
 ## See also
 
 - [Social influence](SOCIAL-INFLUENCE.md)
+
+## Models of interaction in early social psychology
+
+- [The class that refuses the school fashion](../sociology/THE-CLASS-THAT-REFUSES-THE-SCHOOL-FASHION.md) · Why might deliberate opposition still count as imitation for Tarde?

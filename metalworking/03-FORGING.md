@@ -377,3 +377,11 @@ Cold forging strengthens by dislocation accumulation (work hardening). Heat trea
 
 **Ring rolling is forging, not rolling**
 Despite the name "rolling," ring rolling is a forging process — it plastically deforms a solid ring, creating grain flow. Flat rolling (sheet rolling) stretches and thins flat stock by passing between flat rolls — that's more like drawing. The equipment looks similar; the process and products are quite different.
+
+## Production tools and impressions
+
+- [Four transfers behind a raised letter on a coin](FOUR-TRANSFERS-BEHIND-A-RAISED-LETTER-ON-A-COIN.md) · Why does a mint make both a master die and a working die for one design?
+
+## Aluminum at the mill
+
+- [A ring that was both forged and rolled](A-RING-THAT-WAS-BOTH-FORGED-AND-ROLLED.md) · Why might two different forming departments claim the same aluminum bearing sleeve?

@@ -419,3 +419,11 @@ PROBLEM: grey literature
 **Single context recording vs. arbitrary levels**: Some traditions excavate in arbitrary 10 cm levels regardless of stratigraphy (common in Americanist archaeology). SCR excavates by natural stratigraphy (each cultural/geological layer removed as one unit). SCR gives much better stratigraphic control but requires trained field judgment to identify deposit boundaries.
 
 **Post-excavation is not optional**: The excavation produces thousands of context sheets, bags of finds, environmental samples, photographs, drawings. Post-excavation — the analysis, dating, interpretation, and report writing — typically takes 2–3× as long as the fieldwork itself. The site exists primarily in the archive after excavation.
+
+## The Han burials at Mancheng
+
+- [Two houses inside a mountain at Mancheng](../historical-geography/TWO-HOUSES-INSIDE-A-MOUNTAIN-AT-MANCHENG.md) · What would a visitor have passed before reaching a Han prince’s coffin?
+
+## Cities of the Indus civilization
+
+- [When a street became living space at Harappa](../social-history/WHEN-A-STREET-BECAME-LIVING-SPACE-AT-HARAPPA.md) · How can a jar set into a floor mark the changing use of an Indus city street?

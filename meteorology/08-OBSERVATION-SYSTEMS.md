@@ -260,3 +260,7 @@ KEY INSTRUMENTS:
 ## See also
 
 - [Saharan dust across the Atlantic](SAHARAN-DUST-ACROSS-THE-ATLANTIC.md)
+
+## Settlements and stations in the polar regions
+
+- [The change of hands at Laurie Island’s weather station](../history-of-science/THE-CHANGE-OF-HANDS-AT-LAURIE-ISLANDS-WEATHER-STATION.md) · Why do histories of the South Orkney observatory give both 1903 and 1904 as starting dates?

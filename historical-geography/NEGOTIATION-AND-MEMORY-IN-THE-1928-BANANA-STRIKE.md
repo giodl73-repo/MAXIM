@@ -12,3 +12,7 @@ Workers continued gathering at the railway station in Ciénaga. Early on Decembe
 
 - [08 — Collective Bargaining](../law/08-COLLECTIVE-BARGAINING.md)
 - [Cacao and the rise of Guayaquil](CACAO-AND-THE-RISE-OF-GUAYAQUIL.md) · What connected the cacao fields inland from Guayaquil to the city’s rise as a banking center?
+
+## Work and power in Central America
+
+- [The widening of the Honduran banana strike in 1954](THE-WIDENING-OF-THE-HONDURAN-BANANA-STRIKE-IN-1954.md) · How did a stoppage on the Caribbean coast reach tens of thousands of workers without securing most of their demands?

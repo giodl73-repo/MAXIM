@@ -438,3 +438,11 @@ See also [Tidal datums](TIDAL-DATUMS.md).
 ## Water at the edge of a city
 
 - [A tidal basin behind dock gates](../infrastructure-systems/A-TIDAL-BASIN-BEHIND-DOCK-GATES.md) · How can ships float beside a quay after the river outside has fallen?
+
+## England in the Anglo-Saxon Chronicle
+
+- [The tide that divided Alfred’s ships](../military-history/THE-TIDE-THAT-DIVIDED-ALFREDS-SHIPS.md) · Why did sending nine ships against six fail to keep a Danish force from reaching open water?
+
+## Gallic communities in Caesar’s campaigns
+
+- [The headland towns of the Veneti](../historical-geography/THE-HEADLAND-TOWNS-OF-THE-VENETI.md) · What did a coastal community gain by controlling a string of difficult harbors in Atlantic Gaul?

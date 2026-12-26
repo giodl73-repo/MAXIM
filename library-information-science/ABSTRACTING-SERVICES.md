@@ -14,3 +14,7 @@ Coverage depends on the sources the service includes and the metadata it receive
 
 - [Indexing and abstracting](04-INDEXING-AND-ABSTRACTING.md)
 - [Citation indexes](CITATION-INDEXES.md)
+
+## Departments of American magazines
+
+- [Six page numbers for one science department](../printing-publishing/SIX-PAGE-NUMBERS-FOR-ONE-SCIENCE-DEPARTMENT.md) · What does an index count when a recurring department contains many short items?

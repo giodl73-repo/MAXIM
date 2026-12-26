@@ -12,3 +12,7 @@ The modern shoreline extends beyond the old harbor area because of land reclamat
 
 - [Geography](00-OVERVIEW.md)
 - [Maritime Southeast Asian Trade](../historical-geography/28-MARITIME-SOUTHEAST-ASIAN-TRADE.md)
+
+## Ocean crossings in the early modern world
+
+- [Why a European spice voyage began with Indian cloth](../historical-geography/WHY-A-EUROPEAN-SPICE-VOYAGE-BEGAN-WITH-INDIAN-CLOTH.md) · How could a company acquire Southeast Asian spices with textiles that never reached Europe?

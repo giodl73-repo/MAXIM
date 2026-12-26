@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: world-languages/18-BASQUE-DIALECTS-STANDARDIZATION.md
 canonical_path: world-languages/18-BASQUE-DIALECTS-STANDARDIZATION.md
-backsource_ids: [proof-backfill:world-languages:18-basque-dialects-standardization]
+backsource_ids: [proof-backfill:world-languages:18-basque-dialects-standardization, git-history:world-languages:18-basque-dialects-standardization]
 concepts: [basque, dialects, standardization]
 root_concepts: [basque, dialects]
 index_roles: [guide, root-concept]
@@ -58,3 +58,7 @@ For another account of literary and institutional language use, see [Galician Wr
 ## Further reading in MAXIM
 
 - [Basque Literary Traditions and the Bertsolari](../literature/72-BASQUE-BERTSOLARITZA.md)
+
+## Places and people in Iberian history
+
+- [A child’s memory of the blockade of Bilbao](../social-history/A-CHILDS-MEMORY-OF-THE-BLOCKADE-OF-BILBAO.md) · What does a recollection of chickpeas tell us about food during the Spanish Civil War?

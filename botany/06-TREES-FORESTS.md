@@ -316,3 +316,7 @@ DEEPEST ROOTS:
 ## Related plant diversity
 
 - [Feather moss and nitrogen cycling in boreal forests](FEATHER-MOSS-AND-NITROGEN-CYCLING-IN-BOREAL-FORESTS.md)
+
+## Reading the flowers and fruits of trees
+
+- [A maple without the familiar maple leaf](A-MAPLE-WITHOUT-THE-FAMILIAR-MAPLE-LEAF.md) · What can a pair of winged fruits tell you about a tree with compound leaves?

@@ -296,3 +296,7 @@ COMMON MISCONCEPTION:
 **Cross-reference**: For the neural implementation details of V1, retinal cells, LGN, and auditory cortex, see `neuroscience/02-SYSTEMS-CIRCUITS.md`. For the Bayesian formalization of perception, see `cognitive-science/08-COMPUTATIONAL-MODELS.md`.
 
 [Perceptual Constancy Across Viewpoints](19-PERCEPTUAL-CONSTANCY-VIEWPOINTS.md) examines how researchers measure stable size and shape judgments as the retinal image changes.
+
+## Reports from the edge of sleep
+
+- [Snow in the upstairs hotel room](../psychology/SNOW-IN-THE-UPSTAIRS-HOTEL-ROOM.md) · How did a dreamer account for the cold before and after waking?

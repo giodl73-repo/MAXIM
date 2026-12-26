@@ -367,3 +367,7 @@ He was a major figure in the broader civil rights movement, allied with the Blac
 ## Public life in France
 
 - [The silk workers of Lyon in 1831](../historical-geography/THE-SILK-WORKERS-OF-LYON-IN-1831.md) · Why did an argument over a rate for weaving lead to control of city streets?
+
+## Organizing for rights in Canada
+
+- [A berth for the porter on Canadian Pacific](../historical-geography/A-BERTH-FOR-THE-PORTER-ON-CANADIAN-PACIFIC.md) · What changed on sleeping cars in 1945, and which job still lay beyond a Black porter’s reach?

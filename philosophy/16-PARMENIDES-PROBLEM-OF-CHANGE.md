@@ -52,3 +52,7 @@ See also [Ancient Greek philosophy](../philosophers-thinkers/01-ANCIENT-GREEK.md
 - Locate the fragment and identify who is speaking.
 - State what the proposed origin would be and which premise rules it out.
 - Distinguish denial of generation from stronger claims about all change.
+
+## Arguments from the early Greek philosophers
+
+- [Hair in a loaf of bread](HAIR-IN-A-LOAF-OF-BREAD.md) · Why does growth present a puzzle for Anaxagoras?

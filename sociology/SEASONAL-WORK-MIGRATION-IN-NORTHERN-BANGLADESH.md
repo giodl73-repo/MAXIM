@@ -13,3 +13,7 @@ A temporary trip can help cover expenses during a lean period while allowing the
 ## See also
 
 - [Social integration after migration](SOCIAL-INTEGRATION-AFTER-MIGRATION.md)
+
+## Changing institutions in Arizona, Nevada and Utah
+
+- [The farm at Keetley before the travel freeze](../historical-geography/THE-FARM-AT-KEETLEY-BEFORE-THE-TRAVEL-FREEZE.md) · How did a group of Japanese American families reach Utah from Oakland just before movement was restricted in 1942?

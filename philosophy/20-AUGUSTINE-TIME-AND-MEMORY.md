@@ -54,3 +54,7 @@ See also [philosophy of mind](../philosophy-of-mind/00-OVERVIEW.md).
 ## Time and experience
 
 - [Bergson’s melody and measured time](BERGSONS-MELODY-AND-MEASURED-TIME.md) · What is lost if a tune becomes a row of instants on a clock face?
+
+## Accounts of creation and time
+
+- [A word that takes time to say](../religious-studies/A-WORD-THAT-TAKES-TIME-TO-SAY.md) · Could a succession of sounds account for creation by speech?

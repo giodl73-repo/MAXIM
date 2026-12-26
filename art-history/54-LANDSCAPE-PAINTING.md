@@ -41,3 +41,7 @@ In Jacob van Ruisdael's *Wheat Fields*, cultivated ground and a broad sky share 
 ## Objects and places in paint
 
 - [An ordinary road in a Dutch landscape](AN-ORDINARY-ROAD-IN-A-DUTCH-LANDSCAPE.md) · How does the bend of a sandy track lead the eye into a scene with no central monument?
+
+## Land and water in paintings
+
+- [The cathedral that moved in a view of Toledo](THE-CATHEDRAL-THAT-MOVED-IN-A-VIEW-OF-TOLEDO.md) · How can a painted city be recognizable and still defeat an attempt to map its skyline?

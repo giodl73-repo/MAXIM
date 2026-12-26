@@ -1,3 +1,22 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:historical-geography:chicago-defender-great-migration
+kind: guide
+module: historical-geography
+section: historical-geography
+title: The Chicago Defender and the Great Migration
+status: source-custody
+source_custody: partial
+current_path: historical-geography/149-CHICAGO-DEFENDER-GREAT-MIGRATION.md
+canonical_path: historical-geography/149-CHICAGO-DEFENDER-GREAT-MIGRATION.md
+backsource_ids: [proof-backfill:historical-geography:149-chicago-defender-great-migration, git-history:historical-geography:149-chicago-defender-great-migration]
+concepts: [chicago, defender, great, migration]
+root_concepts: [chicago, defender]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
+---
 # The Chicago Defender and the Great Migration
 
 During the Great Migration, Black Americans moved from the South to northern cities where they sought work and other opportunities. The *Chicago Defender* carried information about northern urban life to readers beyond Chicago. Its coverage helped make the city visible to people weighing a move. [@r35LOCChicago] [@r35NARAMigration]
@@ -11,3 +30,7 @@ A newspaper report reveals which possibilities and risks an editor chose to pres
 ## See also
 
 - [Historical geography](00-OVERVIEW.md)
+
+## Newspapers as social objects
+
+- [One copy of the Chicago Defender changes hands](../sociology/ONE-COPY-OF-THE-CHICAGO-DEFENDER-CHANGES-HANDS.md) · How many readers can a circulation figure leave out?

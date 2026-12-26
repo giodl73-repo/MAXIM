@@ -11,3 +11,7 @@ A massed choral performance can use a different arrangement, with singers assign
 ## See also
 
 - [Music Theory](00-OVERVIEW.md)
+
+## Records from eastern Europe
+
+- [How the Baltic Way reached three capitals](../political-history/HOW-THE-BALTIC-WAY-REACHED-THREE-CAPITALS.md) · How did the organizers of the Baltic Way coordinate a demonstration across three republics?

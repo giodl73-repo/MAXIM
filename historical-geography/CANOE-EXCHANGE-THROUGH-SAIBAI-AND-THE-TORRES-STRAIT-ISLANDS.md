@@ -9,3 +9,7 @@ The routes show that a boat could reach an island through a chain of transaction
 ## See also
 
 - [42 — Indigenous Australian Trade and Exchange](42-INDIGENOUS-AUSTRALIAN-TRADE.md)
+
+## Australian routes and colonial expansion
+
+- [The castaway who guided a survey of Maiwar](THE-CASTAWAY-WHO-GUIDED-A-SURVEY-OF-MAIWAR.md) · How did a man trying to walk to Sydney come to guide John Oxley on the river he named for Brisbane?

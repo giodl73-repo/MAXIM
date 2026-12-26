@@ -12,3 +12,7 @@ The sailor has now changed places. Once a frightened listener, he is trying to r
 
 - [108 — Frame Narratives and Embedded Audiences](108-FRAME-NARRATIVES-EMBEDDED-AUDIENCES.md)
 - [The debating trees in an Egyptian love song](THE-DEBATING-TREES-IN-AN-EGYPTIAN-LOVE-SONG.md) · How does a garden become a participant in a meeting between lovers?
+
+## The pause before the next action
+
+- [The jewel that stops a royal boat](THE-JEWEL-THAT-STOPS-A-ROYAL-BOAT.md) · Why does a king’s offer to replace a lost ornament fail to restart the rowing in an Egyptian tale?

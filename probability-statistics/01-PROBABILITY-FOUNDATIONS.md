@@ -398,3 +398,7 @@ Yes, and it matters. The strong LLN says the sample mean converges to the true m
 E[X|Y=y] is a number (for fixed y). E[X|Y] is a random variable — a function of Y. This distinction is crucial for the tower property: E[E[X|Y]] = E[X].
 
 See also [Coupling in probability](COUPLING-IN-PROBABILITY.md).
+
+## Tests of clairvoyance
+
+- [Five hits without seeing a single Zener card](../history-of-science/FIVE-HITS-WITHOUT-SEEING-A-SINGLE-ZENER-CARD.md) · How many correct calls could a person guarantee by always guessing a star?

@@ -11,3 +11,7 @@ A defender of transmission can widen the chain. The teacher draws on material pr
 ## See also
 
 - [Philosophy of Testimony](12-PHILOSOPHY-OF-TESTIMONY.md)
+
+## The adventures in The True Story Book
+
+- [The hunter whose dog has the clearer name](../historiography/THE-HUNTER-WHOSE-DOG-HAS-THE-CLEARER-NAME.md) · Why is Dreadnought easier to identify than the narrator of a Scottish river adventure?

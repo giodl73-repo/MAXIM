@@ -22,3 +22,11 @@ By the early nineteenth century, Algiers, Tunis, and Tripoli were nominally conn
 ## Local authority and colonial settlement in Algeria
 
 - [Boufarik and the settlement frontier in the Mitidja](BOUFARIK-AND-THE-SETTLEMENT-FRONTIER-IN-THE-MITIDJA.md)
+
+## Moroccan cities and changes of rule
+
+- [The second city of the Marinid rulers at Fez](THE-SECOND-CITY-OF-THE-MARINID-RULERS-AT-FEZ.md) · Which side of medieval Fez would a visitor approach to reach the new royal headquarters?
+
+## Cities and communities of Tunisia and Libya
+
+- [The scattered neighborhoods of Djerba](THE-SCATTERED-NEIGHBORHOODS-OF-DJERBA.md) · How could families on widely separated estates belong to a single island town?

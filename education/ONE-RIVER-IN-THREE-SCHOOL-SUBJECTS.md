@@ -14,3 +14,7 @@ Add a column to the curriculum map for evidence of learning. Enter a pattern of 
 
 - [Curriculum in policy and practice](CURRICULUM-IN-POLICY-AND-PRACTICE.md)
 - [A local history unit inside a national framework](A-LOCAL-HISTORY-UNIT-INSIDE-A-NATIONAL-FRAMEWORK.md) · How much freedom does a teacher have to choose a neighborhood story for a required topic?
+
+## Connections in Dewey’s school curriculum
+
+- [The Mississippi outside the textbook](THE-MISSISSIPPI-OUTSIDE-THE-TEXTBOOK.md) · How could children in Moline know two rivers with the same name?

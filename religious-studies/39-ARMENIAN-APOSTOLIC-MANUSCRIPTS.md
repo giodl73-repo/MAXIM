@@ -49,3 +49,7 @@ See also [Haghpat and Sanahin as Monastic Institutions](HAGHPAT-AND-SANAHIN-AS-M
 ## Related Christian history
 
 - [The two catholicosates of the Armenian Apostolic Church](THE-TWO-CATHOLICOSATES-OF-THE-ARMENIAN-APOSTOLIC-CHURCH.md)
+
+## Power and settlement in the Caucasus
+
+- [A princely tomb on the way to church at Geghard](../historical-geography/A-PRINCELY-TOMB-ON-THE-WAY-TO-CHURCH-AT-GEGHARD.md) · How closely did a ruling family enter the religious life of a medieval Armenian monastery?

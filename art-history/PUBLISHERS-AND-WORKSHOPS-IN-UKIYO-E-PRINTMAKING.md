@@ -13,3 +13,7 @@ The publisher organized production and distribution. A designer’s name identif
 ## See also
 
 - [12 — Woodblock Printmaking](12-WOODBLOCK-PRINTMAKING.md)
+
+## Views of Edo in print
+
+- [A replacement view after Hiroshige’s death](A-REPLACEMENT-VIEW-AFTER-HIROSHIGES-DEATH.md) · Why would a print in One Hundred Famous Views of Edo bear a date after its celebrated artist died?

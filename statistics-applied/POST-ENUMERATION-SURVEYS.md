@@ -13,3 +13,7 @@ The 2020 U.S. survey was designed to estimate coverage at national and state lev
 ## See also
 
 - [Census Fieldwork](07-CENSUS-FIELDWORK.md)
+
+## Assigning census residents to a place
+
+- [A person with no usual address on census night](../demography/A-PERSON-WITH-NO-USUAL-ADDRESS-ON-CENSUS-NIGHT.md) · How can an enumeration location provide a place in a census table?

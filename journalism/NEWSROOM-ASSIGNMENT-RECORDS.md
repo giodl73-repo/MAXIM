@@ -15,3 +15,7 @@ When both records survive, compare a dated assignment to the published or broadc
 ## Related reading
 
 - [The community newspaper beat](THE-COMMUNITY-NEWSPAPER-BEAT.md)
+
+## Following a British newspaper through its records
+
+- [A dispatch that never reached the Guardian’s columns](A-DISPATCH-THAT-NEVER-REACHED-THE-GUARDIANS-COLUMNS.md) · Which part of a newspaper archive could preserve a correspondent’s account that editors declined to print?

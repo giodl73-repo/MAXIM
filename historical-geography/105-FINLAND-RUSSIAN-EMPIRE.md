@@ -11,3 +11,7 @@ Autonomy was subject to conflict over imperial authority. Late imperial measures
 ## See also
 
 - [Historical geography](00-OVERVIEW.md)
+
+## Working landscapes of Norway and Finland
+
+- [Three flags above a fortress outside Helsinki](THREE-FLAGS-ABOVE-A-FORTRESS-OUTSIDE-HELSINKI.md) · Which parts of Suomenlinna belong to the period when Sweden defended its territory against Russia?

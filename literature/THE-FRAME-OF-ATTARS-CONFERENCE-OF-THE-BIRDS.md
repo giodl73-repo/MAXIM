@@ -15,3 +15,7 @@ In the Metropolitan Museum of Art's manuscript, copied in 1487, a painting by Ha
 ## See also
 
 - [Persian mystical literature](235-PERSIAN-MYSTICAL-LITERATURE.md)
+
+## What the audience has to supply
+
+- [The missing third tale in the Arabian Nights](THE-MISSING-THIRD-TALE-IN-THE-ARABIAN-NIGHTS.md) · How can a storyteller save a merchant with a tale the reader never hears?

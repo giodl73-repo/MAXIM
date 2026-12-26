@@ -496,3 +496,7 @@ TECHNICAL TEXTILES: FUNCTION OVER AESTHETICS
 **UHMWPE cannot be used near heat**: Dyneema and Spectra melt at ~130°C. This makes them inappropriate near open flame, welding, or any thermal hazard where Nomex or Kevlar would be required. This is why you don't see UHMWPE in fire protection applications despite its high specific strength.
 
 **Smart textiles are mostly R&D, not commodity products**: The concept of fully integrated wearable electronics is mostly research stage. Commercial applications (heated gloves, heart rate chest straps) use relatively simple resistive elements. True seamless bioelectronic garments are not yet commercially mainstream.
+
+## Color at the textile mill
+
+- [Five washes in a forty-five-minute report](FIVE-WASHES-IN-A-FORTY-FIVE-MINUTE-REPORT.md) · What does a laboratory mean when it compares one short test of a dyed cloth to five home washes?

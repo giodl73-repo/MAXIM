@@ -17,3 +17,7 @@ For the quarto, divide 96 by eight pages per sheet to get 12 sheets. A check in 
 ## See also
 
 - [Gutenberg and movable type](../typography/02-GUTENBERG-MOVEABLE-TYPE.md)
+
+## Inside a hand binding
+
+- [A title on the long edge of a book](A-TITLE-ON-THE-LONG-EDGE-OF-A-BOOK.md) · What finishing operation could make the exposed edges of hundreds of leaves into one writing surface?

@@ -421,3 +421,7 @@ SIGNIFICANCE:
 **R.I.P. is a Latin formula, not English.** "Rest in peace" is a back-translation of "Requiescat in Pace" (or the earlier "Cuius anima requiescat in pace"). The formula is medieval Latin; its English translation became familiar through the abbreviation.
 
 **Medieval coin legends require specialist knowledge to read.** Abbreviations, missing vowels, damaged edges, and variant spellings make medieval numismatic epigraphy a specialist sub-field. Reading "CNVT REX AN" correctly as "Cnut King of the English" requires knowing the formula conventions.
+
+## Coins and portrait medals
+
+- [Three dates for a portrait medal of John VIII](../art-history/THREE-DATES-FOR-A-PORTRAIT-MEDAL-OF-JOHN-VIII.md) · How can a medal commemorating an emperor’s visit to Ferrara have been cast centuries later?

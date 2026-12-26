@@ -37,3 +37,7 @@ Fallingwater directs readers to the archive of Frank Lloyd Wright's original dra
 MoMA's Wright exhibition combined original drawings with models, photographs, and full-scale constructions. In that setting, comparing adjacent objects can help a visitor see which part of the project's history or spatial form each object represents. [@r3WrightMoMA]
 
 See also [architecture history](00-OVERVIEW.md).
+
+## Drawing in perspective
+
+- [A vanishing point beyond the paper](../art-history/A-VANISHING-POINT-BEYOND-THE-PAPER.md) · How can a drafter check two-point perspective when neither vanishing point fits on the page?

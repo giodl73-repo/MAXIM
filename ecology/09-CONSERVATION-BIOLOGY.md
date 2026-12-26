@@ -424,3 +424,7 @@ SPECIES × CLIMATE THREAT MATRIX:
 **Edge effects make small reserves much worse than they appear** — A 100-hectare reserve sounds substantial. But if the entire area is within 300 m of the edge (which it is for most shapes), there's zero effective interior habitat for edge-sensitive species. Large contiguous reserves are exponentially more effective per unit area.
 
 See also [Species occupancy and imperfect detection](SPECIES-OCCUPANCY-AND-IMPERFECT-DETECTION.md).
+
+## Reading livestock breed records
+
+- [The donkey behind a market for mules](../agriculture/THE-DONKEY-BEHIND-A-MARKET-FOR-MULES.md) · Why did falling demand for mules put a distinct French donkey breed at risk?

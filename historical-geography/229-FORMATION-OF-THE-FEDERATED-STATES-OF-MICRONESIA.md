@@ -16,3 +16,7 @@ The compact addressed the federation's relationship with the United States after
 
 - [Decolonization in the Pacific Islands](224-DECOLONIZATION-IN-THE-PACIFIC-ISLANDS.md)
 - [Palauan Independence](230-PALAUAN-INDEPENDENCE.md)
+
+## Local histories of Micronesia
+
+- [The separate settings of chiefly power at Nan Madol](THE-SEPARATE-SETTINGS-OF-CHIEFLY-POWER-AT-NAN-MADOL.md) · What can a group of artificial islets off Pohnpei tell us that a single massive wall cannot?

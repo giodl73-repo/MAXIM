@@ -12,3 +12,7 @@ A form can fit one relationship and sound out of place in another. Speaking to a
 
 - [Japanese](10-JAPANESE.md)
 - [Politeness and address pronouns](../linguistics/18-POLITENESS-ADDRESS-PRONOUNS.md)
+
+## Small contrasts in Japanese descriptions
+
+- [The station where a Japanese sentence changes its particle](THE-STATION-WHERE-A-JAPANESE-SENTENCE-CHANGES-ITS-PARTICLE.md) · Why does the same station take に with one verb and で with another?

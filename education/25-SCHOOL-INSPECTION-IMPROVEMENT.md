@@ -15,3 +15,7 @@ Monitoring gives the school a record of what was done and when. Evidence of impl
 ## Related articles
 
 - [Private school registration in New Zealand](PRIVATE-SCHOOL-REGISTRATION-IN-NEW-ZEALAND.md)
+
+## Arabian ports and their hinterlands
+
+- [A lesson in court for a young Bahraini shaikh](../social-history/A-LESSON-IN-COURT-FOR-A-YOUNG-BAHRAINI-SHAIKH.md) · What counted as progress in the education of Shaikh Mubarak in Bahrain’s 1930 report?

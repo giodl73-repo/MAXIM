@@ -11,3 +11,7 @@ The docket establishes who submitted the brief and at what stage. To determine w
 ## See also
 
 - [Law](00-OVERVIEW.md)
+
+## Four questions for a federal civil court
+
+- [The moon in a courtroom example](THE-MOON-IN-A-COURTROOM-EXAMPLE.md) · How did a lunar prediction help explain the relevance of expert evidence?

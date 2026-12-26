@@ -14,3 +14,7 @@ A major water display can rise 150 feet. Turn it off and the tall part of the co
 
 - [Landscape stewardship after capital improvements](LANDSCAPE-STEWARDSHIP-AFTER-CAPITAL-IMPROVEMENTS.md)
 - [Looking both ways across the Water Parterre](LOOKING-BOTH-WAYS-ACROSS-THE-WATER-PARTERRE.md) · How can two pools extend a view across the garden and also light the palace behind them?
+
+## Water in designed landscapes
+
+- [The pond above a fountain at Kenrokuen](THE-POND-ABOVE-A-FOUNTAIN-AT-KENROKUEN.md) · How does a garden pond help determine the height of a fountain jet?

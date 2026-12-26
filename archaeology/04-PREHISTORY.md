@@ -351,3 +351,7 @@ BRONZE AGE COLLAPSE (~1200 BC):
 **Göbekli Tepe upends the standard narrative**: The standard story was: farming → surplus → permanent settlement → monuments. Göbekli Tepe (complex monuments built by pre-agricultural hunter-gatherers) suggests the causality might be reversed or more complex: ritual/social aggregation → settled community → agriculture to feed the gatherers.
 
 **Bronze Age collapse**: The interconnected palace economy collapse ~1200 BC demonstrates how supply chain fragility and systems complexity can create cascade failure — relevant as a historical analog for modern globalized supply chains.
+
+## Dawenkou and Anyang burials
+
+- [The woman buried with ninety-four pottery pieces at Dawenkou](../social-history/THE-WOMAN-BURIED-WITH-NINETY-FOUR-POTTERY-PIECES-AT-DAWENKOU.md) · How unusual was Tomb 10 among the Neolithic graves at Dawenkou in eastern China?

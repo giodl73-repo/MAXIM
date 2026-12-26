@@ -13,3 +13,7 @@ For ready-to-eat salt-cured products, USDA guidance distinguishes preventing gro
 - [Culinary History](00-OVERVIEW.md)
 
 See also [Water Activity During Dried Food Storage](WATER-ACTIVITY-DURING-DRIED-FOOD-STORAGE.md).
+
+## Scotland and the Union of 1707
+
+- [Seven years of relief for Scottish salt makers](../economic-history/SEVEN-YEARS-OF-RELIEF-FOR-SCOTTISH-SALT-MAKERS.md) · Why did the origin of salt matter to a Scottish merchant after May 1707?

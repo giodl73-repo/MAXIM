@@ -12,3 +12,11 @@ Stand back from the full-length portrait by Marcus Gheeraerts the Younger. Light
 
 - [Portraiture](56-PORTRAITURE.md)
 - [A mirror in a painter’s self-portrait](A-MIRROR-IN-A-PAINTERS-SELF-PORTRAIT.md) · Which clues can suggest how an artist arranged a sitting without proving the exact location of the mirror?
+
+## Looking for time in a painting
+
+- [Three hours with Christina of Denmark](THREE-HOURS-WITH-CHRISTINA-OF-DENMARK.md) · What could Hans Holbein carry from a short sitting into a full-length court portrait?
+
+## The sitter and the portrait
+
+- [Several counts for Stuart’s George Washington](SEVERAL-COUNTS-FOR-STUARTS-GEORGE-WASHINGTON.md) · Why might one history report sixty portraits of Washington and another more than a hundred by the same painter?

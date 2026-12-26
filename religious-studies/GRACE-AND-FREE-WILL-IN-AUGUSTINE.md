@@ -17,3 +17,7 @@ Augustine also asks whether an initial good choice earns the grace that follows.
 ## Related Christian theology
 
 - [Grace in Augustine and Pelagius](GRACE-IN-AUGUSTINE-AND-PELAGIUS.md)
+
+## God in the Westminster Confession
+
+- [Foreseeing an event and decreeing it](FORESEEING-AN-EVENT-AND-DECREEING-IT.md) · Which explanatory direction does the Westminster Confession reject?

@@ -11,3 +11,7 @@ A finished carving may retain tool marks that help explain how material was remo
 ## See also
 
 - [Woodworking](00-OVERVIEW.md)
+
+## Details that identify a work
+
+- [The uneven saddle of a carved headrest](../art-history/THE-UNEVEN-SADDLE-OF-A-CARVED-HEADREST.md) · Which details disappear when a drawing makes the two ends of a wooden headrest match?

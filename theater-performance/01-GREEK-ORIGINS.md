@@ -465,3 +465,7 @@ Each tragedian was allocated three actors (plus chorus of 15). These three actor
 
 **The "unities" are not from Aristotle**
 As explained in literature/03-DRAMA.md: Aristotle required only unity of action. The famous three unities are a Renaissance misreading. Greek tragedy itself doesn't follow strict unity of time or place — the Oresteia spans years and moves from Argos to Athens.
+
+## Athens and the people who supplied it
+
+- [A seat at the Dionysia for a grain trader](../political-history/A-SEAT-AT-THE-DIONYSIA-FOR-A-GRAIN-TRADER.md) · Which of the honors Athens granted Sopatros of Akragas could his children expect to inherit?

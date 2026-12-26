@@ -13,3 +13,11 @@ The constitutionalists also drew on states allied to their government, including
 ## See also
 
 - [Historical Geography & the Feudal World — Overview](00-OVERVIEW.md)
+
+## Sources for Mexican history
+
+- [The time Puebla bought for Juárez](THE-TIME-PUEBLA-BOUGHT-FOR-JUAREZ.md) · What can a presidential letter written in March 1863 add to the story of Cinco de Mayo?
+
+## Constituting independent Mexico
+
+- [The buildings excepted from Mexico’s 1857 property restriction](THE-BUILDINGS-EXCEPTED-FROM-MEXICOS-1857-PROPERTY-RESTRICTION.md) · Why did the purpose of a building matter to religious institutions during the Mexican Reform?

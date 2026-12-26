@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: statistics-applied/09-DISABILITY-LABOR-FORCE-MEASUREMENT.md
 canonical_path: statistics-applied/09-DISABILITY-LABOR-FORCE-MEASUREMENT.md
-backsource_ids: [proof-backfill:statistics-applied:09-disability-labor-force-measurement]
+backsource_ids: [proof-backfill:statistics-applied:09-disability-labor-force-measurement, git-history:statistics-applied:09-disability-labor-force-measurement]
 concepts: [disability, labor, force, measurement]
 root_concepts: [disability, labor]
 index_roles: [guide, root-concept]

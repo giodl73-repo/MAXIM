@@ -410,3 +410,7 @@ Air blast         Compressed  Cast iron          Materials that need
 **MQL vs flood**: MQL (minimum quantity lubrication) uses a near-dry air-oil mist directly at the cutting zone. Thermal management is primarily via chip evacuation and air convection. Works well for titanium (which degrades with water-based coolants in some regimes) and for dry machining where flood is impractical.
 
 **Carbide grade selection**: Lower cobalt content = harder, more wear resistant, more brittle. Higher cobalt = tougher, better for interrupted cuts. Coarse grain = tougher. Fine grain = sharper edge. C1 = rough cast iron; C8 = precision aluminum.
+
+## Reading an industrial site
+
+- [A locomotive from a textile machine shop](../engineers-inventors/A-LOCOMOTIVE-FROM-A-TEXTILE-MACHINE-SHOP.md) · What did a New England shop that built machinery for cotton mills have to offer the early railways?

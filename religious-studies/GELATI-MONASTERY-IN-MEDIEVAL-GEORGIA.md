@@ -11,3 +11,7 @@ The buildings and wall paintings accumulated over time. A later painting can tel
 ## See also
 
 - [Christian Monastic Rules in Comparative Reading](33-CHRISTIAN-MONASTIC-RULES-COMPARISON.md)
+
+## Power and settlement in the Caucasus
+
+- [Mtskheta after the capital moved](../historical-geography/MTSKHETA-AFTER-THE-CAPITAL-MOVED.md) · Why did major buildings go up in Mtskheta centuries after Georgia’s rulers moved their capital to Tbilisi?

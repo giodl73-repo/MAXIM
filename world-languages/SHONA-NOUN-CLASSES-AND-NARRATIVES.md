@@ -14,3 +14,7 @@ Possessive forms show a distinct kind of correspondence. The FSI text illustrate
 
 - [Swahili noun classes and agreement](SWAHILI-NOUN-CLASSES-AND-AGREEMENT.md)
 - [World Languages — Overview & Taxonomy](00-OVERVIEW.md)
+
+## Reading grammatical clues
+
+- [Two plurals for Ojibwe mitig](TWO-PLURALS-FOR-OJIBWE-MITIG.md) · How can the ending of an Ojibwe noun tell a reader whether a passage mentions trees or sticks?

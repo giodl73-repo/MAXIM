@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: public-administration/09-PARTICIPATORY-BUDGETING.md
 canonical_path: public-administration/09-PARTICIPATORY-BUDGETING.md
-backsource_ids: [proof-backfill:public-administration:09-participatory-budgeting]
+backsource_ids: [proof-backfill:public-administration:09-participatory-budgeting, git-history:public-administration:09-participatory-budgeting]
 concepts: [participatory, budgeting]
 root_concepts: [participatory, budgeting]
 index_roles: [guide, root-concept]
@@ -53,3 +53,7 @@ See also [local government finance](02-LOCAL-GOVERNMENT-FINANCE.md) and [public 
 - Cite a delivery record when describing the outcome on the ground.
 
 See also [Public budget hearings](62-PUBLIC-BUDGET-HEARINGS.md).
+
+## Participatory budgeting
+
+- [From fifteen drafts to fourteen choices in Boston](FROM-FIFTEEN-DRAFTS-TO-FOURTEEN-CHOICES-IN-BOSTON.md) · What happened between the public forums and the January ballot?

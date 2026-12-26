@@ -35,3 +35,7 @@ Suppose a baker buys 30 units of repair services and the repairer accepts mutual
 A ledger can remain balanced in aggregate even if one member cannot repay a debit or another cannot spend a credit. Limits and participation rules matter because the arithmetic alone gives no assurance that trade will continue. [@r3SardexPolitics]
 
 See also [cooperatives and mutuals](10-COOPERATIVES-MUTUALS.md).
+
+## Black communities and public power in the lower South
+
+- [The annual reckoning at a Louisiana plantation store](../historical-geography/THE-ANNUAL-RECKONING-AT-A-LOUISIANA-PLANTATION-STORE.md) · What could a sharecropping family take home before the harvest paid for it?

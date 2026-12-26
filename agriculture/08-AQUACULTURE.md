@@ -477,3 +477,7 @@ IMTA CONCEPT:
 **RAS is not automatically sustainable** — If powered by coal electricity, RAS has a large carbon footprint per kg of fish — potentially worse than net pen salmon. RAS sustainability depends almost entirely on energy source. Located near cheap renewable power (hydroelectric, wind) and RAS becomes compelling; otherwise the energy math is problematic.
 
 **Seaweed aquaculture ≠ minor** — Seaweed is ~35 million tonnes/yr — comparable to all wild finfish capture. It's just nearly invisible in Western nutrition contexts (used as food in Japan/Korea, as hydrocolloids in Western food processing, and in enormous quantities for Asian domestic markets). The potential for seaweed as a climate tool (carbon sequestration, methane inhibitor for livestock) is actively researched.
+
+## South American landscapes from above
+
+- [The rectangles south of Guayaquil](../geography/THE-RECTANGLES-SOUTH-OF-GUAYAQUIL.md) · What can the shapes of pools tell a reader about the banks of Ecuador’s Guayas River?

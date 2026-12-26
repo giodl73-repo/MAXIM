@@ -538,3 +538,7 @@ consistent than pre-1970 material — important for historic building assessment
 ## How roofs shed water
 
 - [Standing seams in copper roofs](STANDING-SEAMS-IN-COPPER-ROOFS.md)
+
+## Identifying historic roof coverings
+
+- [Waves and a zinc coat on a sheet of iron](WAVES-AND-A-ZINC-COAT-ON-A-SHEET-OF-IRON.md) · Which property of an iron roof can a photograph of its corrugations establish?

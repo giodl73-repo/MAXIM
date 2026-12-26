@@ -13,3 +13,7 @@ Nominalist approaches try to account for mathematics without positing abstract m
 - [Metaphysics](03-METAPHYSICS.md)
 
 See also [Word Types and Tokens](WORD-TYPES-AND-TOKENS.md).
+
+## Arguments from the early Greek philosophers
+
+- [Hooks on an indivisible atom](HOOKS-ON-AN-INDIVISIBLE-ATOM.md) · Can something have a shape and still lack separable parts?

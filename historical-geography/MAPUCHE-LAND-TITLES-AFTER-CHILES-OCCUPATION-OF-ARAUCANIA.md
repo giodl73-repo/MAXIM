@@ -13,3 +13,7 @@ A land title is evidence of what the state recognized at a particular moment. Ea
 ## See also
 
 - [Historical Geography & the Feudal World — Overview](00-OVERVIEW.md)
+
+## Land, livelihoods and authority in Bolivia
+
+- [Sixty days to keep land under Melgarejo](SIXTY-DAYS-TO-KEEP-LAND-UNDER-MELGAREJO.md) · How could families in a Bolivian community lose land without deciding to sell it?

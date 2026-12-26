@@ -64,3 +64,11 @@ See also [Civil Service Recruitment and Merit Systems](06-CIVIL-SERVICE-MERIT.md
 - [Local Elections and Ballot Design](15-LOCAL-ELECTIONS-BALLOT-DESIGN.md)
 
 See also [Administrative Records Retention Schedules](32-ADMINISTRATIVE-RECORDS-RETENTION.md).
+
+## Routing public records requests
+
+- [Three queues for public records requests](THREE-QUEUES-FOR-PUBLIC-RECORDS-REQUESTS.md) · How can a short request for one page enter the most complex processing queue?
+
+## An office record through time
+
+- [A copy kept for reference and a copy posted online](A-COPY-KEPT-FOR-REFERENCE-AND-A-COPY-POSTED-ONLINE.md) · When can two identical documents in an office have different recordkeeping functions?

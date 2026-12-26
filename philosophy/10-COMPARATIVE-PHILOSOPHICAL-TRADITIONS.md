@@ -136,3 +136,7 @@ See also [Mīmāṃsā Theories of Linguistic Authority](52-MIMAMSA-LINGUISTIC-A
 
 - [Recollection and the geometry lesson in Plato’s Meno](RECOLLECTION-AND-THE-GEOMETRY-LESSON-IN-PLATOS-MENO.md)
 - [Middle Platonism and Alcinous’s Handbook](MIDDLE-PLATONISM-AND-ALCINOUSS-HANDBOOK.md)
+
+## Arguments from the early Greek philosophers
+
+- [Horses draw their gods](HORSES-DRAW-THEIR-GODS.md) · How does Xenophanes turn a comparison between peoples into a test of projection?

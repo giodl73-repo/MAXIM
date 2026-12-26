@@ -11,3 +11,7 @@ The prophecy is future to the pilgrim within the poem. For the writer looking ba
 ## See also
 
 - [Reading the Divine Comedy Through Its Opening Geography](103-DANTE-INFERNO-OPENING-GEOGRAPHY.md)
+
+## Florence in Villani’s chronicle
+
+- [Stones from the houses of Florence’s exiles](../historical-geography/STONES-FROM-THE-HOUSES-OF-FLORENCES-EXILES.md) · What connection did a Florentine chronicler see between demolished towers and the city’s new defences?

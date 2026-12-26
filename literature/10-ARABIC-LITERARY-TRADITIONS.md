@@ -61,3 +61,7 @@ The ode makes a place meaningful through a speaker’s recollection and direct a
 ## Related language reference articles
 
 - [May Ziadeh’s Cairo literary salon](MAY-ZIADEHS-CAIRO-LITERARY-SALON.md)
+
+## Promises and proofs in Lang’s Arabian Nights
+
+- [The cargo that keeps Sindbad’s name](THE-CARGO-THAT-KEEPS-SINDBADS-NAME.md) · What makes a package on the quay easier to recognize than its owner?

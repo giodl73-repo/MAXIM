@@ -20,3 +20,7 @@ See also [Free-floating subject subdivisions](FREE-FLOATING-SUBJECT-SUBDIVISIONS
 ## Related cataloging and collection topics
 
 - [Related topical terms in library authority records](RELATED-TOPICAL-TERMS-IN-LIBRARY-AUTHORITY-RECORDS.md)
+
+## Inside The American Cyclopædia
+
+- [One letter opens a dozen subjects](ONE-LETTER-OPENS-A-DOZEN-SUBJECTS.md) · How did the first article in The American Cyclopædia collect material that a topical index would separate?

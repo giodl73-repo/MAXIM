@@ -308,3 +308,7 @@ For many businesses, distribution is the moat. Availability beats persuasion for
 convenience goods; an exclusive channel protects a luxury brand; omnichannel
 fulfillment is a hard, defensible capability. Place can be where competitors can't
 follow.
+
+## What a warehouse label identifies
+
+- [A gift set with one different scent](../manufacturing/A-GIFT-SET-WITH-ONE-DIFFERENT-SCENT.md) · Can a three-bottle assortment change identity without changing its item count?

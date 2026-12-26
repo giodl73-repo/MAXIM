@@ -13,3 +13,7 @@ Suppose three historical sources report an extraordinary recovery. If the later 
 ## Science and religious explanation
 
 - [A disputed healing in Hume’s essay on miracles](A-DISPUTED-HEALING-IN-HUMES-ESSAY-ON-MIRACLES.md) · How could both sides in a dispute about a miracle claim the same physician’s evidence?
+
+## God in the Westminster Confession
+
+- [An ordinary means in a doctrine of providence](AN-ORDINARY-MEANS-IN-A-DOCTRINE-OF-PROVIDENCE.md) · Can an explanation through human action fit the Westminster account of divine government?

@@ -407,3 +407,11 @@ RANGE CONFIDENCE INTERVALS:
 ## The histories inside fossil shells
 
 - [The coiled shell inside a rock mold](THE-COILED-SHELL-INSIDE-A-ROCK-MOLD.md) · How can a filling preserve the inside of a vanished snail shell while losing details of the outside?
+
+## Reconstructing fossil vertebrates
+
+- [A marine reptile preserved in the act of giving birth](A-MARINE-REPTILE-PRESERVED-IN-THE-ACT-OF-GIVING-BIRTH.md) · What distinguishes a fossil pregnancy from an adult preserved alongside smaller animals?
+
+## Interpreting Stone Age excavations
+
+- [When a stone tool turns up among the bones](../archaeology/WHEN-A-STONE-TOOL-TURNS-UP-AMONG-THE-BONES.md) · What changed when an excavation crew found flakes inside a concentration of animal remains?

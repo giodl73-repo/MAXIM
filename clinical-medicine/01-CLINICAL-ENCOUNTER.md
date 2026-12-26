@@ -419,3 +419,7 @@ owns the *information architecture* — what signal each step carries and how th
 structured for reasoning. Performing a history or exam on a real person is a trained
 clinical skill and is out of scope; the anatomy behind a finding lives in `human-biology/`
 and the diseases behind a script live in `disease/`.
+
+## Reading childhood growth records
+
+- [A change of chart at the second birthday](A-CHANGE-OF-CHART-AT-THE-SECOND-BIRTHDAY.md) · Can a child’s recorded weight stay the same while its percentile falls between two charts?

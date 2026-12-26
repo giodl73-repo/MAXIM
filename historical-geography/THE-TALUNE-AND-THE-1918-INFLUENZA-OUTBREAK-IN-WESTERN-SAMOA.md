@@ -13,3 +13,7 @@ The outbreak took place during New Zealand’s administration of Western Samoa. 
 ## See also
 
 - [Samoan migration to New Zealand after independence](SAMOAN-MIGRATION-TO-NEW-ZEALAND-AFTER-INDEPENDENCE.md)
+
+## Teaching historical judgment
+
+- [The letter a public official never sent](../historiography/THE-LETTER-A-PUBLIC-OFFICIAL-NEVER-SENT.md) · How should a class label an imagined exchange between the pandemic years of 1918 and 2020?

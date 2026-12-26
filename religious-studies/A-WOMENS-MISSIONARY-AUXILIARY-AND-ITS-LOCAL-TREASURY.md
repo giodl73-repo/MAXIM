@@ -14,3 +14,7 @@ These are choices the auxiliary considered worth recording. They show how local 
 
 - [Lay religious associations](LAY-RELIGIOUS-ASSOCIATIONS.md)
 - [Who arranged a member’s burial in Florianópolis?](WHO-ARRANGED-A-MEMBERS-BURIAL-IN-FLORIANOPOLIS.md) · How did a lay brotherhood make its promise of a funeral effective?
+
+## American women in an 1893 collection
+
+- [The mission workers missing from a collection of 1,470 lives](../historiography/THE-MISSION-WORKERS-MISSING-FROM-A-COLLECTION-OF-1-470-LIVES.md) · How can an editor claim a place for every field of work while admitting that one is poorly represented?

@@ -45,3 +45,7 @@ See also [Union Lists of Serials](20-UNION-LISTS-OF-SERIALS.md).
 ## Related cataloging and collection topics
 
 - [Union catalog holdings and potential lenders](UNION-CATALOG-HOLDINGS-AND-POTENTIAL-LENDERS.md)
+
+## Reading a MARC record at the desk
+
+- [Two magazines merge and the earlier titles lead forward](TWO-MAGAZINES-MERGE-AND-THE-EARLIER-TITLES-LEAD-FORWARD.md) · How can a catalog preserve both parents of a merged journal?

@@ -13,3 +13,7 @@ A port could act as a point of exchange between a coastal vessel and smaller boa
 ## See also
 
 - [Historical Geography & the Feudal World — Overview](00-OVERVIEW.md)
+
+## Authority in Aotearoa New Zealand
+
+- [The ship behind the choice of a flag at Waitangi](THE-SHIP-BEHIND-THE-CHOICE-OF-A-FLAG-AT-WAITANGI.md) · What did a vote by chiefs in 1834 have to do with a customs seizure in Sydney?

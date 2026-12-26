@@ -13,3 +13,11 @@ Cargo moving from California to Hawaiʻi passed through shops, warehouses, land 
 ## See also
 
 - [Historical Geography & the Feudal World — Overview](00-OVERVIEW.md)
+
+## Trade and displacement in Alaska and Washington
+
+- [Hawaiian coral in the chimneys of Fort Vancouver](HAWAIIAN-CORAL-IN-THE-CHIMNEYS-OF-FORT-VANCOUVER.md) · What moved between Hawaiʻi and a Columbia River trading post besides furs and ships’ crews?
+
+## Gothenburg and the China trade
+
+- [Autumn auctions on the Gothenburg waterfront](../economic-history/AUTUMN-AUCTIONS-ON-THE-GOTHENBURG-WATERFRONT.md) · Why did the arrival of a Swedish East India ship set printers to work so quickly?

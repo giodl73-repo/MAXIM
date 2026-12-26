@@ -15,3 +15,7 @@ That family picture reflects the household Leo had in view. Testing his argument
 - [Religion and civil society](RELIGION-AND-CIVIL-SOCIETY.md)
 - [The Social Gospel and a city tenement](THE-SOCIAL-GOSPEL-AND-A-CITY-TENEMENT.md) · How did Walter Rauschenbusch connect a household’s hardship to responsibility beyond the individual?
 - [The lesson that vanishes from the timetable](../education/THE-LESSON-THAT-VANISHES-FROM-THE-TIMETABLE.md) · Where can a topic be named in a curriculum yet receive no time in a school week?
+
+## Australian rights and public decisions
+
+- [The household witnesses in Australia’s Harvester case](../historical-geography/THE-HOUSEHOLD-WITNESSES-IN-AUSTRALIAS-HARVESTER-CASE.md) · How did boots and books enter a judge’s calculation of a factory worker’s wage in 1907?

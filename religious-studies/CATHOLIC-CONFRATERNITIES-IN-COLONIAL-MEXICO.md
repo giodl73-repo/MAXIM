@@ -13,3 +13,7 @@ Research on Tlaxcala documents conflicts over *derramas*, or assessments to rais
 ## See also
 
 - [Marian Rosary Confraternities](MARIAN-ROSARY-CONFRATERNITIES.md)
+
+## The making of colonial Mexican towns
+
+- [A new city between three Indigenous territories](../historical-geography/A-NEW-CITY-BETWEEN-THREE-INDIGENOUS-TERRITORIES.md) · What did Puebla’s founders gain by locating a planned city between Veracruz and Mexico City?

@@ -17,3 +17,7 @@ The metropolitan boundary follows county lines even where commuting changes grad
 ## See also
 
 - [Population and urban geography](05-POPULATION-URBAN.md)
+
+## United States census comparisons
+
+- [A higher growth share among metro areas than among counties](../demography/A-HIGHER-GROWTH-SHARE-AMONG-METRO-AREAS-THAN-AMONG-COUNTIES.md) · Can a majority of metropolitan areas grow while fewer than half of counties do?

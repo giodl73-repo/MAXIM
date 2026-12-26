@@ -1,3 +1,22 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:historiography:collective-biography-of-london-aldermen
+kind: guide
+module: historiography
+section: historiography
+title: Collective Biography of London Aldermen
+status: source-custody
+source_custody: partial
+current_path: historiography/17-COLLECTIVE-BIOGRAPHY-OF-LONDON-ALDERMEN.md
+canonical_path: historiography/17-COLLECTIVE-BIOGRAPHY-OF-LONDON-ALDERMEN.md
+backsource_ids: [proof-backfill:historiography:17-collective-biography-of-london-aldermen, git-history:historiography:17-collective-biography-of-london-aldermen]
+concepts: [collective, biography, of, london, aldermen]
+root_concepts: [collective, biography]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
+---
 # Collective Biography of London Aldermen
 
 Collective biography, or prosopography, compares people who share a defined role or setting. John McEwan’s study of London aldermen from about 1200 to 1280 revisits Alfred Beaven’s list by gathering evidence about individual officeholders. Each identification matters to the group portrait. An overlooked officeholder adds a person to the group, while a reassignment changes the history of an individual ward. [@r40McewanAldermen, pp. 177–178]
@@ -14,3 +33,11 @@ McEwan’s appendix lists men recorded acting as aldermen. The phrase “recorde
 - [Using National Biographical Dictionaries in Historical Research](../historical-geography/103-NATIONAL-BIOGRAPHIES-HISTORICAL-RESEARCH.md)
 
 See also [Collective Biography of Medieval Scribes](COLLECTIVE-BIOGRAPHY-OF-MEDIEVAL-SCRIBES.md).
+
+## Reading a life in a national dictionary
+
+- [When two biographies describe one family tie](WHEN-TWO-BIOGRAPHIES-DESCRIBE-ONE-FAMILY-TIE.md) · How can I count siblings in a collective biography without counting their relationship twice?
+
+## What belongs in a life?
+
+- [A career that runs from pedigree to funeral](A-CAREER-THAT-RUNS-FROM-PEDIGREE-TO-FUNERAL.md) · What could a household witness add to a biography assembled from public appointments?

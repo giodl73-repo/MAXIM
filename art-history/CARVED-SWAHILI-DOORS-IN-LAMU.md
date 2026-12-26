@@ -13,3 +13,7 @@ The Met notes that the wording of the door’s inscription is unusual in the loc
 ## See also
 
 - [19 — Swahili Coast Ports](../historical-geography/19-SWAHILI-COAST-PORTS.md)
+
+## African settlements in their landscapes
+
+- [The two approaches to Lamu Old Town](../geography/THE-TWO-APPROACHES-TO-LAMU-OLD-TOWN.md) · Why does Lamu present such a different face to a boat and to someone walking inland?

@@ -13,3 +13,7 @@ A tablet can remain on the family altar beyond the festival. The annual gatherin
 ## See also
 
 - [68 — Confucian Ancestral Rites and the Household](68-CONFUCIAN-ANCESTRAL-RITES-HOUSEHOLD.md)
+
+## Wishes in Chinese decorative arts
+
+- [A New Year wish inside the name of a fish](../art-history/A-NEW-YEAR-WISH-INSIDE-THE-NAME-OF-A-FISH.md) · How can a catfish on a glass box do the work of both a flower and a fish in a painting?

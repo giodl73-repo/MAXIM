@@ -52,3 +52,7 @@ See also [Lake Chad Basin settlements](48-LAKE-CHAD-BASIN-SETTLEMENTS.md).
 ## Egypt and the Nile corridor
 
 - [Workers on the Suez Canal in the 1860s](WORKERS-ON-THE-SUEZ-CANAL-IN-THE-1860S.md) · How did the shift away from compulsory labor change the construction camps?
+
+## Alexandria in Strabo’s day
+
+- [Alexandria’s busier shore faced a lake](../economic-history/ALEXANDRIAS-BUSIER-SHORE-FACED-A-LAKE.md) · How could an inland harbor handle more incoming goods than the great seaport of Alexandria?

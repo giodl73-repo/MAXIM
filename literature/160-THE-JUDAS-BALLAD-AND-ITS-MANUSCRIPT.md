@@ -11,3 +11,7 @@ The date of the manuscript identifies when the surviving copy was made. The ball
 ## See also
 
 - [Literature](00-OVERVIEW.md)
+
+## Reading The Red True Story Book
+
+- [Three gunners under the heading Molly Pitcher](../historiography/THREE-GUNNERS-UNDER-THE-HEADING-MOLLY-PITCHER.md) · Why does an adventure chapter about an American heroine start in three countries?

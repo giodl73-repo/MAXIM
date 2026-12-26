@@ -11,3 +11,7 @@ Livy presents the continuing contributions as especially important to Rome’s s
 ## See also
 
 - [Historical Geography](00-OVERVIEW.md)
+
+## Republican Rome through the eyes of Polybius
+
+- [The rotating first choice at a Roman levy](../military-history/THE-ROTATING-FIRST-CHOICE-AT-A-ROMAN-LEVY.md) · How could the tribunes of four legions choose their recruits without one legion taking all the strongest men?

@@ -395,3 +395,19 @@ It addressed public accommodations and employment discrimination. It did not add
 
 **"Mandela chose forgiveness over justice."**
 The TRC was not forgiveness; it was structured accountability with amnesty as the incentive for disclosure. Full confession + public accountability in exchange for no prosecution. The model prioritized political stability (avoiding civil war) over retributive justice. Whether that was the correct tradeoff is a genuine ethical question.
+
+## Power and participation in United States history
+
+- [The Washington march called off in 1941](../historical-geography/THE-WASHINGTON-MARCH-CALLED-OFF-IN-1941.md) · What did A. Philip Randolph win by threatening a march before the United States entered World War II?
+
+## Learning to read and write in Frederick Douglass’s Narrative
+
+- [What repeated reading gave Douglass](../education/WHAT-REPEATED-READING-GAVE-DOUGLASS.md) · Why did a dialogue and a political speech belong together in his education?
+
+## Organizing for rights in Canada
+
+- [Carrie Best left the balcony tickets on the counter](../historical-geography/CARRIE-BEST-LEFT-THE-BALCONY-TICKETS-ON-THE-COUNTER.md) · How did an unsuccessful challenge at a Nova Scotia theatre lead to wider publicity for another protest?
+
+## New England towns and their residents
+
+- [The first dollar Frederick Douglass earned in New Bedford](../historical-geography/THE-FIRST-DOLLAR-FREDERICK-DOUGLASS-EARNED-IN-NEW-BEDFORD.md) · Why did an experienced ship caulker begin his paid life in Massachusetts by moving coal?

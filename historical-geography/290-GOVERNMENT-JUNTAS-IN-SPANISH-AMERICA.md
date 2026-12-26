@@ -15,3 +15,7 @@ In Buenos Aires the May Revolution replaced the viceroy with a junta. In Santiag
 - [Independence Movements in Spanish America](INDEPENDENCE-MOVEMENTS-IN-SPANISH-AMERICA.md)
 - [Argentine Independence](282-ARGENTINE-INDEPENDENCE.md)
 - [Chilean Independence](283-CHILEAN-INDEPENDENCE.md)
+
+## Revolution around the Atlantic
+
+- [Whom did the deputies in Cádiz represent?](WHOM-DID-THE-DEPUTIES-IN-CADIZ-REPRESENT.md) · How could an Atlantic constitution widen political participation while preserving distinctions of ancestry?

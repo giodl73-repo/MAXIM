@@ -408,3 +408,7 @@ Hyponatremia = low serum Na⁺ concentration = too much water relative to Na⁺.
 
 **Metabolic alkalosis and the kidney**
 The kidney can correct metabolic alkalosis by excreting HCO₃⁻. But it won't if there's volume depletion — in that case, aldosterone ↑, Na⁺ reabsorption prioritized, and H⁺ secreted in exchange (paradoxical aciduria in alkalosis). Treatment: fix volume depletion → kidney can now excrete the excess HCO₃⁻.
+
+## Reading an anatomical drawing
+
+- [The cups at the tips of kidney pyramids](THE-CUPS-AT-THE-TIPS-OF-KIDNEY-PYRAMIDS.md) · Which spaces in a cutaway kidney carry urine toward the ureter?

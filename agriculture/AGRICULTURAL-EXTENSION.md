@@ -13,3 +13,7 @@ A field adviser or farmer group can bring questions from farmers back to researc
 ## See also
 
 - [Agriculture](00-OVERVIEW.md)
+
+## The Union at war and in reconstruction
+
+- [How a land grant became income for a college](../historical-geography/HOW-A-LAND-GRANT-BECAME-INCOME-FOR-A-COLLEGE.md) · How could a state with little eligible federal land support a college under the Morrill Act of 1862?

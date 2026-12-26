@@ -9,3 +9,7 @@ On a site plan, mark the mosque, schools, and service buildings. Then compare th
 ## See also
 
 - [Byzantine and Islamic Architecture](02-BYZANTINE-ISLAMIC.md)
+
+## Ottoman towns in local testimony
+
+- [Süleyman’s claims above a mosque door](../political-history/SULEYMANS-CLAIMS-ABOVE-A-MOSQUE-DOOR.md) · Why could the Ottoman sultan call himself both a servant and a ruler of the world on the same building?

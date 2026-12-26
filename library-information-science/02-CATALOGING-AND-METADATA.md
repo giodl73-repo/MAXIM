@@ -375,3 +375,11 @@ See also [Descriptive metadata](DESCRIPTIVE-METADATA.md).
 - [Series statements in library catalogs](SERIES-STATEMENTS-IN-LIBRARY-CATALOGS.md)
 - [Analytic cataloging for parts of works](ANALYTIC-CATALOGING-FOR-PARTS-OF-WORKS.md)
 - [Library holdings records and item records](LIBRARY-HOLDINGS-RECORDS-AND-ITEM-RECORDS.md)
+
+## Finding a quotation across languages
+
+- [When a quotation book labels a motto](WHEN-A-QUOTATION-BOOK-LABELS-A-MOTTO.md) · What does the small letter M after a Latin phrase tell you about its use and its origin?
+
+## Reading a MARC record at the desk
+
+- [The library copy of number zero](THE-LIBRARY-COPY-OF-NUMBER-ZERO.md) · How can a serial begin before the issue labeled number one?

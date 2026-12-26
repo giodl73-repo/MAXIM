@@ -9,3 +9,7 @@ A drawing may show a wall or opening that was altered after construction. If acc
 ## See also
 
 - [Structural Analysis](03-STRUCTURAL-ANALYSIS.md)
+
+## Reading measured building drawings
+
+- [Four equal walls in a room that is out of square](../architecture/FOUR-EQUAL-WALLS-IN-A-ROOM-THAT-IS-OUT-OF-SQUARE.md) · What information does a corner-to-corner dimension add to a floor plan?

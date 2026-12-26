@@ -50,3 +50,7 @@ See also [Kurdish literary standards and script variation](35-KURDISH-LITERARY-S
 ## Related language structure
 
 - [Persian ezafe in adjective phrases](PERSIAN-EZAFE-IN-ADJECTIVE-PHRASES.md)
+
+## Afghan cities under changing rulers
+
+- [Afghan school rolls across the upheaval of 1929](../historical-geography/AFGHAN-SCHOOL-ROLLS-ACROSS-THE-UPHEAVAL-OF-1929.md) · How can school counts show the scale of disruption when the two totals cover different levels of education?

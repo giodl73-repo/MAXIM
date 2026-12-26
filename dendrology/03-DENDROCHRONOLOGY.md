@@ -388,3 +388,7 @@ A "radiocarbon date of 3500 BP" calibrates to ~3,800–3,900 cal yr BP (calendar
 
 **Dendrochronology is not just about climate.**
 Applications include: archaeology (building construction dates), art history (panel painting dates — Dendro of Dutch masters), forensic science (timber trafficking), ecology (fire history, insect outbreak cycles), hydrology (flood reconstruction from scar records).
+
+## Records from ancient Anatolia
+
+- [The occupant of the Midas Mound at Gordion](../archaeology/THE-OCCUPANT-OF-THE-MIDAS-MOUND-AT-GORDION.md) · Which assumption connects the age of the tomb timbers at Gordion with the identity of the person buried there?

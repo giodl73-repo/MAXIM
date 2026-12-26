@@ -13,3 +13,7 @@ A survey can ask whether a respondent has someone to count on in a time of troub
 ## See also
 
 - [Neighborhood social networks](11-NEIGHBORHOOD-SOCIAL-NETWORKS.md)
+
+## The social meanings of consumption in Veblen
+
+- [Why Veblen gave the dog a social biography](WHY-VEBLEN-GAVE-THE-DOG-A-SOCIAL-BIOGRAPHY.md) · Which traits of a pet could become evidence about its owner?

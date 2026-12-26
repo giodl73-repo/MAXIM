@@ -301,3 +301,7 @@ Major catalytic reports that shaped global health policy:
 **GBD vs. WHO official statistics**: GBD and WHO often publish different numbers for the same cause. GBD redistributes garbage codes, uses modeling to fill data gaps, and applies consistent methodology. WHO official stats often reflect reported national data with less modeling. For comparison purposes, GBD is usually preferred. For national policy, countries use their own vital registration.
 
 **Aid effectiveness**: Scale (lives saved, vaccines delivered) ≠ sustainability. Donor-dependent programs create parallel systems, undermine national health systems, distort health worker salaries, and collapse when donor priorities shift. Long-term sustainability requires domestic resource mobilization and health system strengthening.
+
+## Reading childhood growth records
+
+- [The children behind a growth standard](../clinical-medicine/THE-CHILDREN-BEHIND-A-GROWTH-STANDARD.md) · Why would a pediatric growth study choose families in particular circumstances across six countries?

@@ -13,3 +13,7 @@ Discover Navajo describes ceremonies in relation to occasions in people's lives 
 ## See also
 
 - [Indigenous and Folk Religions](04-INDIGENOUS.md)
+
+## New Mexico places and their changing uses
+
+- [The animals that went home from Bosque Redondo](../historical-geography/THE-ANIMALS-THAT-WENT-HOME-FROM-BOSQUE-REDONDO.md) · What did Diné families have with them when they left confinement in New Mexico in 1868?

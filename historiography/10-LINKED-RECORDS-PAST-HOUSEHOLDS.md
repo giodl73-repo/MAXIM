@@ -1,3 +1,22 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:historiography:linked-records-past-households
+kind: guide
+module: historiography
+section: historiography
+title: Reconstructing Past Households from Linked Records
+status: source-custody
+source_custody: partial
+current_path: historiography/10-LINKED-RECORDS-PAST-HOUSEHOLDS.md
+canonical_path: historiography/10-LINKED-RECORDS-PAST-HOUSEHOLDS.md
+backsource_ids: [proof-backfill:historiography:10-linked-records-past-households, git-history:historiography:10-linked-records-past-households]
+concepts: [linked, records, past, households]
+root_concepts: [linked, records]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
+---
 # Reconstructing Past Households from Linked Records
 
 A census groups people into households at one date. To investigate what happened between two enumerations, historians can try to identify individuals in both sets of records. A match can connect a person to a different household later and help trace changes in residence, work or family composition. The linked historical census files maintained by IPUMS make such questions possible at larger scale. [@r35IPUMSLinks]
@@ -11,3 +30,7 @@ A linked person appears in a household enumerated at each date. The records may 
 ## See also
 
 - [historiography](00-OVERVIEW.md)
+
+## Following families through administrative records
+
+- [The bracket joining two Irish census families](../social-history/THE-BRACKET-JOINING-TWO-IRISH-CENSUS-FAMILIES.md) · What did a bracket next to two heads of family mean on Ireland’s 1911 house return?

@@ -18,3 +18,11 @@ Panama followed a different political course through union with Colombia before 
 - [Coffee estates in Guatemala’s Alta Verapaz](COFFEE-ESTATES-IN-GUATEMALAS-ALTA-VERAPAZ.md)
 - [Federal and state authority in nineteenth-century Central America](FEDERAL-AND-STATE-AUTHORITY-IN-NINETEENTH-CENTURY-CENTRAL-AMERICA.md)
 - [The nineteenth-century boundary convention between Belize and Guatemala](THE-NINETEENTH-CENTURY-BOUNDARY-CONVENTION-BETWEEN-BELIZE-AND-GUATEMALA.md)
+
+## Caribbean histories of freedom and displacement
+
+- [From Saint Vincent to the coast of Belize](FROM-SAINT-VINCENT-TO-THE-COAST-OF-BELIZE.md) · Why does the history of Garifuna settlement in Belize pass through Honduras?
+
+## Changing governments in Central America
+
+- [The Costa Rican barracks set aside for a museum](THE-COSTA-RICAN-BARRACKS-SET-ASIDE-FOR-A-MUSEUM.md) · What can a property transfer tell us about the abolition of Costa Rica’s standing army?

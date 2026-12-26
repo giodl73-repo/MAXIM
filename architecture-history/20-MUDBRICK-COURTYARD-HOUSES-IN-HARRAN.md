@@ -1,3 +1,22 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:architecture-history:mudbrick-courtyard-houses-in-harran
+kind: guide
+module: architecture-history
+section: architecture-history
+title: Mudbrick Courtyard Houses in Harran
+status: source-custody
+source_custody: partial
+current_path: architecture-history/20-MUDBRICK-COURTYARD-HOUSES-IN-HARRAN.md
+canonical_path: architecture-history/20-MUDBRICK-COURTYARD-HOUSES-IN-HARRAN.md
+backsource_ids: [proof-backfill:architecture-history:20-mudbrick-courtyard-houses-in-harran, git-history:architecture-history:20-mudbrick-courtyard-houses-in-harran]
+concepts: [mudbrick, courtyard, houses, in, harran]
+root_concepts: [mudbrick, courtyard]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
+---
 # Mudbrick Courtyard Houses in Harran
 
 Traditional houses in Harran, in southeastern Anatolia, include conical domed rooms built with earth and brick materials. The domed room is the repeated building unit. Groups of rooms can be arranged around a courtyard that gives the household usable outdoor space and helps organize movement between enclosed spaces. [@r40HarranMorphology, Figure 3] [@r40HarranVernacular]
@@ -11,3 +30,11 @@ Studies of the settlement discuss local materials, climate, and household use to
 ## See also
 
 - [Architecture History](00-OVERVIEW.md)
+
+## Rooms and routes through a house
+
+- [A family’s vertical slice of a Fujian tulou](A-FAMILYS-VERTICAL-SLICE-OF-A-FUJIAN-TULOU.md) · How could dozens of households share one courtyard without each household occupying a separate floor?
+
+## Houses and their plans
+
+- [The two routes through Larkin House](THE-TWO-ROUTES-THROUGH-LARKIN-HOUSE.md) · Why would a visitor in a Monterey adobe step outdoors to get to another room upstairs?

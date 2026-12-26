@@ -58,3 +58,11 @@ See also [The Maghreb](THE-MAGHREB.md).
 
 - [Markets and craft officers in Ottoman Algiers](MARKETS-AND-CRAFT-OFFICERS-IN-OTTOMAN-ALGIERS.md)
 - [Coastal supply ports and the French conquest of inland Algeria](COASTAL-SUPPLY-PORTS-AND-THE-FRENCH-CONQUEST-OF-INLAND-ALGERIA.md)
+
+## Moroccan cities and changes of rule
+
+- [Two projects for a capital at Rabat](TWO-PROJECTS-FOR-A-CAPITAL-AT-RABAT.md) · Which parts of Rabat can a historian attribute to the transfer of Morocco’s capital in 1912?
+
+## Cities and communities of Tunisia and Libya
+
+- [The tower that could signal from Sousse to Monastir](THE-TOWER-THAT-COULD-SIGNAL-FROM-SOUSSE-TO-MONASTIR.md) · How far beyond its own courtyard did the work of the Sousse ribat extend?

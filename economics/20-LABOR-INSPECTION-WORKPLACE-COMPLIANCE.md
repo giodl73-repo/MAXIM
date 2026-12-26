@@ -9,6 +9,13 @@ status: in-review
 source_custody: partial
 current_path: economics/20-LABOR-INSPECTION-WORKPLACE-COMPLIANCE.md
 canonical_path: economics/20-LABOR-INSPECTION-WORKPLACE-COMPLIANCE.md
+backsource_ids: [proof-backfill:economics:20-labor-inspection-workplace-compliance, git-history:economics:20-labor-inspection-workplace-compliance]
+concepts: [labor, inspection, workplace, compliance]
+root_concepts: [labor, inspection]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
 ---
 # 20 — Labor Inspection and Workplace Compliance
 
@@ -38,3 +45,7 @@ Imagine a finding that time records and wage records disagree for part of a pay 
 - [Wage Boards and Sectoral Minimum Wages](19-WAGE-BOARDS-SECTORAL-MINIMUM-WAGES.md)
 - [Worker Classification and Platform Labor](18-WORKER-CLASSIFICATION-PLATFORM-LABOR.md)
 - [Occupational Licensing and Worker Mobility](21-OCCUPATIONAL-LICENSING-WORKER-MOBILITY.md)
+
+## Laws governing work and welfare
+
+- [The factory inspector and the time book](../law/THE-FACTORY-INSPECTOR-AND-THE-TIME-BOOK.md) · What evidence could establish a breach of the 1833 limits on children’s hours?

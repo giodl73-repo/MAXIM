@@ -390,3 +390,11 @@ TERRY CLOTH:
 ## See also
 
 - [Supplementary weft in Lampung ship cloths](SUPPLEMENTARY-WEFT-IN-LAMPUNG-SHIP-CLOTHS.md)
+
+## Following fiber through a mill
+
+- [The softer direction in a cotton blanket](THE-SOFTER-DIRECTION-IN-A-COTTON-BLANKET.md) · Why might a mill put recovered cotton across a blanket and fresh cotton along its length?
+
+## Furnishing a room for daily life
+
+- [How rag rugs became a fitted floor covering](../furniture/HOW-RAG-RUGS-BECAME-A-FITTED-FLOOR-COVERING.md) · What held several woven rugs together across a cottage floor in winter?

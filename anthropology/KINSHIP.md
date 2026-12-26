@@ -12,3 +12,7 @@ Informal fostering by relatives can organize care in a different way. OpenStax d
 
 - [Kinship terminologies and descent](11-KINSHIP-TERMINOLOGY-DESCENT.md)
 - [Transnational families and care](../sociology/TRANSNATIONAL-FAMILIES-AND-CARE.md)
+
+## Canadian arms and flags
+
+- [The three leaves of Ronald Michio Yamanaka](../social-history/THE-THREE-LEAVES-OF-RONALD-MICHIO-YAMANAKA.md) · Why do three maple leaves count different things on one man’s arms and badge?

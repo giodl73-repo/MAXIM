@@ -408,3 +408,7 @@ Distributed manufacturing:
 **OPC UA is not real-time for hard real-time control**: OPC UA (particularly over Ethernet) has millisecond-level latency and jitter, not microsecond. For hard real-time control (servo loops, CNC interpolation), EtherCAT (PROFINET IRT, SERCOS) is used. OPC UA is appropriate for monitoring, condition data, and MES/ERP integration — not for inner control loops.
 
 **Industry 4.0 ROI is in integration, not individual tech**: A vibration sensor alone gives data. Vibration sensor + ML model + CMMS integration → automatically creates work order when fault detected → measurable downtime reduction. The value is in closing the loop, not the sensor itself. Most "Industry 4.0 pilot" projects fail at this integration step.
+
+## What crossed between design systems
+
+- [Three branches for two part numbers](THREE-BRANCHES-FOR-TWO-PART-NUMBERS.md) · What should an assembly count report when the same roller appears twice?

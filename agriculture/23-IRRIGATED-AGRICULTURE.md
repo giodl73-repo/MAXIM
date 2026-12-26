@@ -15,3 +15,7 @@ Within a turn, a farmer decides which field or section to water and how to distr
 - [Irrigation — Water Delivery, Efficiency, Salinization](03-IRRIGATION.md)
 
 See also [Community irrigation institutions](COMMUNITY-IRRIGATION-INSTITUTIONS.md).
+
+## Land and town building in Texas and Oklahoma
+
+- [A river crossing above a creek at Mission Espada](../historical-geography/A-RIVER-CROSSING-ABOVE-A-CREEK-AT-MISSION-ESPADA.md) · Why carry water over a stream when mission farmers in San Antonio could see water flowing underneath?

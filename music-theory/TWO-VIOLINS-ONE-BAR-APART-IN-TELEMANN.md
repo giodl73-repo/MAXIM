@@ -12,3 +12,7 @@ Now stop both fingers at a downbeat and compare the heights of the notes. Where 
 
 - [Imitative counterpoint](28-IMITATIVE-COUNTERPOINT.md)
 - [The horn in Beethoven’s Quintet for Piano and Winds](THE-HORN-IN-BEETHOVENS-QUINTET-FOR-PIANO-AND-WINDS.md) · How does the return of the piano tune help you find the horn’s song in the Andante?
+
+## The paths of strings
+
+- [Strings beyond the reach of a bow](STRINGS-BEYOND-THE-REACH-OF-A-BOW.md) · Why does an English violet have room for so many tuning pegs above the fingerboard?

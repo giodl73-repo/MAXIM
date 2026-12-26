@@ -312,3 +312,7 @@ ANNALES CRITIQUES
 **Braudel was not a determinist** -- Despite the near-geological language about geographic time, Braudel explicitly denied that longue duree structures determine events. They set constraints within which agents operate, but do not specify outcomes. The three levels interact: events can shift conjunctures; conjunctures can alter long-term structures (slowly).
 
 **"Mentalite" is collective, not individual** -- A mentalites study is not the same as psychological history of an individual or intellectual history of an elite thinker. It concerns the largely unconscious, shared frameworks that a population brings to experience. This makes sourcing difficult: the best sources are inadvertent (inquisition records, notarial records) rather than deliberate (philosophical treatises).
+
+## Reading a history periodical
+
+- [The missing book reviews in an English Annales](THE-MISSING-BOOK-REVIEWS-IN-AN-ENGLISH-ANNALES.md) · Why might a library receive two complete versions of Annales yet have a review in French alone?

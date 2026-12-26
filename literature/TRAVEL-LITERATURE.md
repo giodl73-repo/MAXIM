@@ -12,3 +12,7 @@ The narrator's access also matters. A visit to one household can provide a speci
 
 - [Memoir](MEMOIR.md)
 - [Arabic travel writing and the rihla](196-ARABIC-TRAVEL-WRITING-AND-THE-RIHLA.md)
+
+## Around the world with Nellie Bly
+
+- [The dress Nellie Bly left behind](../explorers/THE-DRESS-NELLIE-BLY-LEFT-BEHIND.md) · Why did an extra dress matter to a journalist trying to circle the world in less than eighty days?

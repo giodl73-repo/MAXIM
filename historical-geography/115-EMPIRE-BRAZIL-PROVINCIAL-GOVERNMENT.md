@@ -15,3 +15,7 @@ The provincial president and the elected assembly occupied different places in t
 See also [Brazil from empire to republic](BRAZIL-FROM-EMPIRE-TO-REPUBLIC.md).
 
 See also [Brazilian Independence](281-BRAZILIAN-INDEPENDENCE.md).
+
+## Constituting independent Mexico
+
+- [When Mexico’s states became departments](WHEN-MEXICOS-STATES-BECAME-DEPARTMENTS.md) · What changed in the balance of power between the Mexican constitutions of 1824 and 1836?

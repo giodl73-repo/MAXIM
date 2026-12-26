@@ -14,3 +14,11 @@ The Articles created a common treasury for approved expenses, including common d
 
 - [Comparative Politics](04-COMPARATIVE-POLITICS.md)
 - [Federalism](18-FEDERALISM.md)
+
+## Civil authority and religious affiliation
+
+- [The oath and the religious test in Article VI](THE-OATH-AND-THE-RELIGIOUS-TEST-IN-ARTICLE-VI.md) · What kind of commitment does the federal constitutional text require and which qualification does it exclude?
+
+## Political change in the British Caribbean
+
+- [The referendum that the West Indies Federation could not survive](../historical-geography/THE-REFERENDUM-THAT-THE-WEST-INDIES-FEDERATION-COULD-NOT-SURVIVE.md) · Why did a Jamaican vote in 1961 matter to nine other territories?

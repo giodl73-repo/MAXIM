@@ -11,3 +11,7 @@ Buildings also serve practical and social needs. A covered walk shelters visitor
 ## See also
 
 - [Overview](00-OVERVIEW.md)
+
+## Water in designed landscapes
+
+- [Two crossings of a strolling pond garden](../architecture/TWO-CROSSINGS-OF-A-STROLLING-POND-GARDEN.md) · How does a turn in a bridge bring a walker into the planting scheme?

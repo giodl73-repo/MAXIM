@@ -13,3 +13,7 @@ Counts of visits help describe which species use a patch under the observation c
 ## See also
 
 - [Phenology baselines from repeated observations](PHENOLOGY-BASELINES-FROM-REPEATED-OBSERVATIONS.md)
+
+## Clues from a vegetable bed
+
+- [A week of squash flowers with no young fruit](../horticulture/A-WEEK-OF-SQUASH-FLOWERS-WITH-NO-YOUNG-FRUIT.md) · What would a flower count miss during the first week of bloom in a squash patch?

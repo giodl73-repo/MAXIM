@@ -13,3 +13,7 @@ The bureau’s operational review distinguishes cases resolved through different
 ## See also
 
 - [07 — Census Fieldwork](07-CENSUS-FIELDWORK.md)
+
+## Organizing field work
+
+- [One census taker’s territory in 1950](../public-administration/ONE-CENSUS-TAKERS-TERRITORY-IN-1950.md) · Why could a few city blocks and a whole county count as the same size of assignment?

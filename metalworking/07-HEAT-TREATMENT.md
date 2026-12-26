@@ -438,3 +438,11 @@ Steel heat treatment controls which phase forms (martensite vs pearlite). Alumin
 It only changes thermal history — the same effect as quenching, but localized. The steel must have sufficient hardenability already. Induction-hardenable grades: 1045, 4140, 4340, 52100. Low-carbon steels (<0.3% C) cannot be meaningfully hardened by induction alone; they would need prior carburizing.
 
 See also [Inspecting induction-hardened steel](INSPECTING-INDUCTION-HARDENED-STEEL.md).
+
+## Steel products from the mill
+
+- [Cold-rolled sheet that went through a heater](COLD-ROLLED-SHEET-THAT-WENT-THROUGH-A-HEATER.md) · Why might a mill heat a coil after going to the trouble of rolling the sheet cold?
+
+## Aluminum at the mill
+
+- [Why a mill stretches thick aluminum plate](WHY-A-MILL-STRETCHES-THICK-ALUMINUM-PLATE.md) · What work remains for a stretcher after the rolls have set the thickness of a plate?

@@ -363,3 +363,7 @@ Hall-Héroult electrolyzes a molten salt to extract Al from a compound — this 
 
 **Slag is not waste — it's a co-product**
 Blast furnace slag is sold as ground granulated blast furnace slag (GGBFS), a cement supplementary material that reduces CO₂ by substituting clinker. Steel slag is used as road base aggregate. Copper anode slimes (containing Au, Ag, PGMs) can be worth more than the copper itself.
+
+## Reading the old iron furnaces
+
+- [The cold part of a roaring furnace](THE-COLD-PART-OF-A-ROARING-FURNACE.md) · What does the word cold identify in a description of Hopewell’s charcoal furnace?

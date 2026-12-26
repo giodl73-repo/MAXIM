@@ -13,3 +13,7 @@ Trials in Niger compared genotypes across locations and water conditions and fou
 ## See also
 
 - [Rain-fed agriculture](24-RAIN-FED-AGRICULTURE.md)
+
+## What leaves a grain mill
+
+- [The pale point on a partly polished millet grain](../culinary-history/THE-PALE-POINT-ON-A-PARTLY-POLISHED-MILLET-GRAIN.md) · How can a grain lose part of its edible center while still carrying patches of its coat?

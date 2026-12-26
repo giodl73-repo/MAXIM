@@ -9,3 +9,7 @@ Suppose a department faces a decision with lasting policy consequences. Early in
 ## See also
 
 - [Caretaker Governments](16-CARETAKER-GOVERNMENTS.md)
+
+## Public action in New Zealand
+
+- [The signatures on New Zealand’s giant suffrage roll](../historical-geography/THE-SIGNATURES-ON-NEW-ZEALANDS-GIANT-SUFFRAGE-ROLL.md) · Why does the national suffrage database contain fewer names than John Hall announced to Parliament in 1893?

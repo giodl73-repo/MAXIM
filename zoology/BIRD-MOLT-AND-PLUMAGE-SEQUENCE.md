@@ -15,3 +15,11 @@ A boundary between feather generations can help identify a partial molt. The obs
 ## Related bird biology
 
 - [How a feather grows from its follicle](HOW-A-FEATHER-GROWS-FROM-ITS-FOLLICLE.md)
+
+## Reading livestock breed records
+
+- [A poultry show decided by the shape of a comb](../agriculture/A-POULTRY-SHOW-DECIDED-BY-THE-SHAPE-OF-A-COMB.md) · Why could two barred chickens enter different classes at an 1870 New York show?
+
+## Birds that look alike at a distance
+
+- [The brown finch with a pale eyebrow](../ornithology/THE-BROWN-FINCH-WITH-A-PALE-EYEBROW.md) · Which markings are useful at a feeder when none of the finches shows an adult male’s red plumage?

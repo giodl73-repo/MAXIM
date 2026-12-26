@@ -21,3 +21,11 @@ In 2018, NASA’s announcement of a contract for Goddard Space Flight Center des
 - [The parts desk in an orchestra library](THE-PARTS-DESK-IN-AN-ORCHESTRA-LIBRARY.md) · How does a librarian find the marked parts that match one conductor’s score?
 - [The working collection of a botanical library](THE-WORKING-COLLECTION-OF-A-BOTANICAL-LIBRARY.md) · Why might a botanist need the date on a single fascicle of a long series?
 - [An architect’s drawings in a design library](AN-ARCHITECTS-DRAWINGS-IN-A-DESIGN-LIBRARY.md) · How does a project number connect a drawing, a specification and a later alteration?
+
+## How American learned institutions worked
+
+- [A library budget written as an average](A-LIBRARY-BUDGET-WRITTEN-AS-AN-AVERAGE.md) · What would an uneven pair of purchases tell us about the Smithsonian’s original library allowance?
+
+## Library buildings
+
+- [Stone windows and a glass tower at Yale](../architecture/STONE-WINDOWS-AND-A-GLASS-TOWER-AT-YALE.md) · Where does daylight enter Yale’s Beinecke Library and where do scholars actually read?

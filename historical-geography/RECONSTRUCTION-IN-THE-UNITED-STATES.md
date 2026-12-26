@@ -22,3 +22,11 @@ The familiar dates 1865-1877 run from the end of the war to the withdrawal of fe
 
 - [The United States Civil War](THE-UNITED-STATES-CIVIL-WAR.md)
 - [U.S. Reconstruction and local government](132-RECONSTRUCTION-LOCAL-GOVERNMENT.md)
+
+## Power and participation in United States history
+
+- [The nine years at issue when Hiram Revels entered the Senate](THE-NINE-YEARS-AT-ISSUE-WHEN-HIRAM-REVELS-ENTERED-THE-SENATE.md) · Why did a vote cast in Ohio matter when Mississippi sent Hiram Revels to Washington?
+
+## Researching oral accounts of slavery
+
+- [Following a mother’s letter out of an interview](../historiography/FOLLOWING-A-MOTHERS-LETTER-OUT-OF-AN-INTERVIEW.md) · How can a researcher pursue a letter remembered by Mollie Williams when the name of the issuing office is uncertain?

@@ -12,3 +12,7 @@ Historian Hugh Bowden reconstructs a procession led by Apollo’s priests and pr
 
 - [Votive inventories at the Athenian Acropolis](../religious-studies/VOTIVE-INVENTORIES-AT-THE-ATHENIAN-ACROPOLIS.md)
 - [Thebes after the battle of Leuctra](THEBES-AFTER-THE-BATTLE-OF-LEUCTRA.md) · How did the shift in power after Leuctra reach from Boeotia to a new capital in Messenia?
+
+## Greek communities during the Persian invasions
+
+- [Three commemorations at Thermopylae](THREE-COMMEMORATIONS-AT-THERMOPYLAE.md) · How did a personal friendship secure a separate memorial for a seer at Thermopylae?

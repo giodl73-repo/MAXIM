@@ -12,3 +12,7 @@ Now count from three to twenty-three. The number three on its own is *tre*. In *
 
 - [Italian spelling and pronunciation](ITALIAN-SPELLING-AND-PRONUNCIATION.md)
 - [Single and double consonants in Italian](SINGLE-AND-DOUBLE-CONSONANTS-IN-ITALIAN.md) · What timing difference lets a listener hear a contrast between pala and palla?
+
+## Small changes in an Italian noun phrase
+
+- [Two Italian cities with one noun form](TWO-ITALIAN-CITIES-WITH-ONE-NOUN-FORM.md) · Where does the plural show when città stays the same?

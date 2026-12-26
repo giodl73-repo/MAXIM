@@ -13,3 +13,7 @@ The invitation for San Geronimo Day comes from Taos Pueblo. Visitors may observe
 ## See also
 
 - [Indigenous religions](04-INDIGENOUS.md)
+
+## New Mexico places and their changing uses
+
+- [A painting left in the care of Pecos village](../historical-geography/A-PAINTING-LEFT-IN-THE-CARE-OF-PECOS-VILLAGE.md) · What did the last residents of Pecos Pueblo entrust to their neighbors when they moved to Jemez?

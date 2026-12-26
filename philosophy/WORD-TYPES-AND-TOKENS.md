@@ -11,3 +11,7 @@ The example raises a further question about what a type is. If a type were simpl
 ## See also
 
 - [Abstract Objects in Mathematics](78-ABSTRACT-OBJECTS-IN-MATHEMATICS.md)
+
+## Kinds of being in Aristotle’s Categories
+
+- [The painted animal and the grazing one](THE-PAINTED-ANIMAL-AND-THE-GRAZING-ONE.md) · When does a common name conceal two accounts of what exists?

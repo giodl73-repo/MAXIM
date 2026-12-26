@@ -420,3 +420,7 @@ Cicero was executed because his speeches worked. Political rhetoric in Rome was 
 - [The opening questions of Cicero’s First Catilinarian](../literature/THE-OPENING-QUESTIONS-OF-CICEROS-FIRST-CATILINARIAN.md) · How can a speech addressed to one man ask a roomful of senators to take a side?
 - [The literary education of a defendant in Pro Archia](../literature/THE-LITERARY-EDUCATION-OF-A-DEFENDANT-IN-PRO-ARCHIA.md) · Why does Cicero spend part of a citizenship case praising the value of poetry?
 - [The Sicilians’ appeal in Cicero’s case against Verres](../literature/THE-SICILIANS-APPEAL-IN-CICEROS-CASE-AGAINST-VERRES.md) · How can a written speech make a distant provincial audience seem present in Rome?
+
+## Republican Rome through the eyes of Polybius
+
+- [A row of ancestors at a Roman funeral](../political-history/A-ROW-OF-ANCESTORS-AT-A-ROMAN-FUNERAL.md) · Why might a Roman funeral crowd see a consul and a censor who had died generations earlier?

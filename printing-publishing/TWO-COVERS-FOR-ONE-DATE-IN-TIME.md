@@ -14,3 +14,7 @@ These entries establish a difference in what the editors put first. They leave o
 
 - [Newspapers and Periodicals: First Newspapers, Coffeehouse Culture, Penny Press, Yellow Journalism, Wire Services](06-NEWSPAPERS-PERIODICALS.md)
 - [A magazine assembled from other periodicals](A-MAGAZINE-ASSEMBLED-FROM-OTHER-PERIODICALS.md) · What problem did a monthly collection solve for someone trying to follow hundreds of newspaper sheets?
+
+## Departments of American magazines
+
+- [The contents page a magazine reader never saw](THE-CONTENTS-PAGE-A-MAGAZINE-READER-NEVER-SAW.md) · Who put the list of illustrations at the front of the digital Lippincott’s for June 1873?

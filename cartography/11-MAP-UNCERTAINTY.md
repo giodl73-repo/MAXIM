@@ -92,3 +92,15 @@ See also [The Epistemology of Maps](../philosophy/74-EPISTEMOLOGY-OF-MAPS.md).
 ## Standards people can share
 
 - [Two definitions of a foot in the same map archive](../history-of-science/TWO-DEFINITIONS-OF-A-FOOT-IN-THE-SAME-MAP-ARCHIVE.md) · Why do two maps using a unit called a foot need a date and a definition?
+
+## Following the clues on a map
+
+- [Four years in the margin of a topographic sheet](FOUR-YEARS-IN-THE-MARGIN-OF-A-TOPOGRAPHIC-SHEET.md) · What could distinguish two maps bearing the same year in their lower right corners?
+
+## Joan of Arc’s journeys in the trial record
+
+- [The road cut behind Joan at Compiègne](../military-history/THE-ROAD-CUT-BEHIND-JOAN-AT-COMPIEGNE.md) · Where did Joan place herself when the sortie from Compiègne turned into a retreat?
+
+## The first day in Normandy
+
+- [The gap between infantry and traffic at Omaha Beach](../military-history/THE-GAP-BETWEEN-INFANTRY-AND-TRAFFIC-AT-OMAHA-BEACH.md) · Why could soldiers get inland while vehicles still struggled to leave Omaha Beach?

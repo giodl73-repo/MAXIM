@@ -444,3 +444,11 @@ COERCIVE DIPLOMACY — THEORY AND APPLICATION
 **Prospect theory's reference point is not the current state**: The key variable in prospect theory foreign policy applications is the reference point — what counts as "breaking even." This is often the status quo, but it can be an aspirational state ("we're losing ground from where we should be"), a historical baseline ("we deserve our sphere of influence"), or a threat comparison ("this would be catastrophic"). Different reference points produce different risk calculations from the same objective position.
 
 **Two-level games can be manipulative**: Negotiators sometimes use their domestic constraints strategically — citing legislative limits that they actually have some ability to change or influence. The US Trade Representative's invocation of Congressional opposition is sometimes genuine and sometimes a negotiating tactic. The other party can't always distinguish.
+
+## Diplomatic negotiations
+
+- [The price Russia would not pay at Portsmouth](THE-PRICE-RUSSIA-WOULD-NOT-PAY-AT-PORTSMOUTH.md) · Why did a proposal to buy back territory leave the dispute over an indemnity unresolved?
+
+## A changing front in the Spanish Civil War
+
+- [Recognition before the fall of Madrid](../political-history/RECOGNITION-BEFORE-THE-FALL-OF-MADRID.md) · Which events separated foreign recognition of Franco’s government from the end of the Spanish Civil War?

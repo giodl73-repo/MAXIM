@@ -9,3 +9,7 @@ In a model that treats a connection as perfectly rigid, adjacent parts move toge
 ## See also
 
 - [Mechanics of Materials](02-MECHANICS-OF-MATERIALS.md)
+
+## Carpentry in historic buildings
+
+- [Two horizontal boards at the edge of a porch](../construction-materials/TWO-HORIZONTAL-BOARDS-AT-THE-EDGE-OF-A-PORCH.md) · Which parts of a wooden porch carry the floor and which ones cover its edge?

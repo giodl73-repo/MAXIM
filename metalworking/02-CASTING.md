@@ -337,3 +337,11 @@ Continuous casting makes slabs, blooms, or billets — these are then hot-rolled
 
 **Porosity is not always a defect**
 In non-structural applications (decorative, low-stress), some porosity is acceptable. The critical question is whether porosity will be in a stress-bearing section. NDT (X-ray, CT scanning) reveals internal porosity; acceptance criteria depend on the application standard (aerospace ASTM, automotive, etc.).
+
+## Steel products from the mill
+
+- [A slab for sheet and a billet for bars](A-SLAB-FOR-SHEET-AND-A-BILLET-FOR-BARS.md) · Why does a steel mill cast different shapes for orders of the same grade?
+
+## Reading a bronze cast
+
+- [Two colors on a radiograph of a bronze leg](../art-history/TWO-COLORS-ON-A-RADIOGRAPH-OF-A-BRONZE-LEG.md) · Why would an exterior repair leave no corresponding patch inside a hollow sculpture?

@@ -11,3 +11,7 @@ A withdrawn note also helps separate several questions. Its denomination can rem
 ## See also
 
 - [Grounding in Social Institutions](73-GROUNDING-SOCIAL-INSTITUTIONS.md)
+
+## The revolution inside Mexico
+
+- [The rival paper currencies of revolutionary Mexico](../historical-geography/THE-RIVAL-PAPER-CURRENCIES-OF-REVOLUTIONARY-MEXICO.md) · Why might a shopkeeper in early 1914 hesitate over a note even before reading its face value?

@@ -7,8 +7,8 @@ relative = "."
 clone_url = "https://github.com/giodl73-repo/MAXIM.git"
 
 [repos.mdcrop]
-role = "named corpus-view validation dependency"
+role = "optional view fixture validation"
 relative = "..\\..\\tools-infra\\mdcrop"
 canonical = "giodl73-repo/MDCROP"
 clone_url = "https://github.com/giodl73-repo/MDCROP.git"
-required_by = [".mdcrop/views", "tools/check-mdcrop-adoption.ps1"]
+required_by = ["tools/mdcrop-fixtures", "tools/check-mdcrop-adoption.ps1"]

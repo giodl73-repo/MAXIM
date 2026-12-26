@@ -1,3 +1,22 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:public-administration:food-banks-and-partner-agencies
+kind: guide
+module: public-administration
+section: public-administration
+title: Food Banks and Their Local Partner Agencies
+status: source-custody
+source_custody: partial
+current_path: public-administration/46-FOOD-BANKS-AND-PARTNER-AGENCIES.md
+canonical_path: public-administration/46-FOOD-BANKS-AND-PARTNER-AGENCIES.md
+backsource_ids: [proof-backfill:public-administration:46-food-banks-and-partner-agencies, git-history:public-administration:46-food-banks-and-partner-agencies]
+concepts: [food, banks, and, partner, agencies]
+root_concepts: [food, banks]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
+---
 # Food Banks and Their Local Partner Agencies
 
 A food bank collects and stores food for distribution. In the Feeding America network, regional food banks supply local organizations that run programs such as grocery pantries and meal sites. Some banks also distribute directly. The arrangement means a household may receive food from a neighborhood organization even when the food was acquired and stored elsewhere. [@r40FeedingAmericaNetwork] [@r40FeedingAmericaLouisiana, section 3.1]
@@ -11,3 +30,7 @@ A regional distribution total measures work at one point in this network. To und
 ## See also
 
 - [Food Assistance and Benefit Delivery](40-FOOD-ASSISTANCE-DELIVERY.md)
+
+## School food assistance
+
+- [A pantry that arrives by truck](A-PANTRY-THAT-ARRIVES-BY-TRUCK.md) · Which families can a school reach if it trades a storeroom for a delivery window?

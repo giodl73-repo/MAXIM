@@ -539,3 +539,7 @@ The Ottoman Empire is often treated as "declining" after Suleiman. It had seriou
 See also [The Ottoman Empire in Europe](THE-OTTOMAN-EMPIRE-IN-EUROPE.md).
 
 See also [The Origins of the Turkish Republic](279-ORIGINS-OF-THE-TURKISH-REPUBLIC.md).
+
+## Ottoman towns in local testimony
+
+- [The bride remembered in the landscape of Bursa](THE-BRIDE-REMEMBERED-IN-THE-LANDSCAPE-OF-BURSA.md) · Why does a chronicle of Ottoman conquest pause over a lodge and a bridge?

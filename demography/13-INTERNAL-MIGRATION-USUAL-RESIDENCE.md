@@ -41,3 +41,7 @@ A student or a seasonal worker can have connections to multiple addresses. Censu
 
 - [Migration Stocks and Flows in Official Statistics](12-MIGRATION-STOCKS-AND-FLOWS.md) compares reference-date counts with moves over a period.
 - [Census Fieldwork](../statistics-applied/07-CENSUS-FIELDWORK.md) discusses how census operations put residence rules into practice.
+
+## Assigning census residents to a place
+
+- [A weekday bed and a weekend home](A-WEEKDAY-BED-AND-A-WEEKEND-HOME.md) · Why might counting nights put a commuter in the wrong census district?

@@ -41,3 +41,7 @@ A town map shows streets, the river edge, and local rail lines. A flood map adds
 
 - [The Columbia River Basin and Dam-Related Relocation](78-COLUMBIA-BASIN-DAM-RELOCATION.md) discusses a different way river engineering can reshape settlement.
 - [The Indus Delta and Shifting Ports](72-INDUS-DELTA-SHIFTING-PORTS.md) follows settlement in another changing river landscape.
+
+## Land and community in Idaho and Oregon
+
+- [Three shipyards and a vulnerable address at Vanport](THREE-SHIPYARDS-AND-A-VULNERABLE-ADDRESS-AT-VANPORT.md) · Why was a large wartime housing project placed on the Columbia River floodplain?

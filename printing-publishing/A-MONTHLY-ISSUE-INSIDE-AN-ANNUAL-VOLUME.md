@@ -14,3 +14,7 @@ There is a useful comparison here because the month is held constant. One copy s
 
 - [Newspapers and Periodicals: First Newspapers, Coffeehouse Culture, Penny Press, Yellow Journalism, Wire Services](06-NEWSPAPERS-PERIODICALS.md)
 - [The separate life of an illustrated supplement](THE-SEPARATE-LIFE-OF-AN-ILLUSTRATED-SUPPLEMENT.md) · Which clues put a loose engraving back into a particular magazine supplement?
+
+## Departments of American magazines
+
+- [A missing link in the January Galaxy](A-MISSING-LINK-IN-THE-JANUARY-GALAXY.md) · Why can a magazine’s digitized index link to page five and leave page 149 out of reach?

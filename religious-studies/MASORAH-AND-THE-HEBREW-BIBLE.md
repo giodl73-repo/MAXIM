@@ -18,3 +18,7 @@ Handwritten Bible codices could include vowel points and cantillation marks, whi
 
 - [Ketiv and qere in Ruth 3](KETIV-AND-QERE-IN-RUTH-3.md)
 - [Consonants and vowel points in a Masoretic edition](CONSONANTS-AND-VOWEL-POINTS-IN-A-MASORETIC-EDITION.md)
+
+## Settlements and power in the ancient Levant
+
+- [A settlement and eleven caves near Qumran](../archaeology/A-SETTLEMENT-AND-ELEVEN-CAVES-NEAR-QUMRAN.md) · Does the discovery of a scroll near Qumran tell us where its scribe lived?

@@ -41,3 +41,7 @@ One interpretation is that moral evaluation enters ordinary judgments about inte
 
 - [Disagreement Among Epistemic Peers](30-DISAGREEMENT-EPISTEMIC-PEERS.md) asks how another person’s judgment should affect confidence.
 - [Moral Luck and Responsibility for Outcomes](35-MORAL-LUCK-RESPONSIBILITY-OUTCOMES.md) examines another way outcomes figure in assessments of action.
+
+## Exercises in teaching philosophy
+
+- [Teaching the limits of expertise with a craftsperson](TEACHING-THE-LIMITS-OF-EXPERTISE-WITH-A-CRAFTSPERSON.md) · How can a philosophy class question an expert while preserving what the expert knows?

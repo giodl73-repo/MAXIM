@@ -1,3 +1,22 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:literature:working-class-montreal-in-french-canadian-literature
+kind: guide
+module: literature
+section: literature
+title: Working-class Montreal in French Canadian literature
+status: source-custody
+source_custody: partial
+current_path: literature/193-WORKING-CLASS-MONTREAL-IN-FRENCH-CANADIAN-LITERATURE.md
+canonical_path: literature/193-WORKING-CLASS-MONTREAL-IN-FRENCH-CANADIAN-LITERATURE.md
+backsource_ids: [proof-backfill:literature:193-working-class-montreal-in-french-canadian-literature, git-history:literature:193-working-class-montreal-in-french-canadian-literature]
+concepts: [working, class, montreal, in, french]
+root_concepts: [working, class]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
+---
 # Working-class Montreal in French Canadian literature
 
 Gabrielle Roy's novel *Bonheur d'occasion* (1945) and Michel Tremblay's play *Les Belles-sœurs* (first staged in 1968) put working-class Montreal at the centre of French Canadian literature. Roy follows lives shaped by economic conditions in Saint-Henri at the beginning of the Second World War. Tremblay gathers women in a Plateau-Mont-Royal household and makes their spoken French central to the theatrical event. [@r42QuebecRoyNovel] [@r42QuebecTremblayPlay]
@@ -14,3 +33,7 @@ In *Les Belles-sœurs*, Germaine Lauzon invites relatives and neighbours to past
 
 - [Quebec Rural Novels and Local Institutions](131-QUEBEC-RURAL-NOVELS-INSTITUTIONS.md)
 - [Literary genres](182-LITERARY-GENRES.md)
+
+## Canadian routes and the communities they served
+
+- [Why factories clustered at the locks in Montréal](../historical-geography/WHY-FACTORIES-CLUSTERED-AT-THE-LOCKS-IN-MONTREAL.md) · What advantage could a factory gain by taking a lot beside a particular lock on the Lachine Canal?

@@ -11,3 +11,7 @@ Membership and policy changed over time. The six founding states did not represe
 ## See also
 
 - [Interwar Europe](INTERWAR-EUROPE.md)
+
+## European borders in motion
+
+- [Five signatures and seven countries at the first Schengen opening](FIVE-SIGNATURES-AND-SEVEN-COUNTRIES-AT-THE-FIRST-SCHENGEN-OPENING.md) · Why does a map of the first Schengen border opening include Spain and Portugal?

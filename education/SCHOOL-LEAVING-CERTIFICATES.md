@@ -17,3 +17,7 @@ For many higher education courses in Ireland, the Central Applications Office fi
 ## Related articles
 
 - [Recognition of overseas school qualifications](RECOGNITION-OF-OVERSEAS-SCHOOL-QUALIFICATIONS.md)
+
+## Interpreting school qualifications
+
+- [Where a GCSE letter meets a number](WHERE-A-GCSE-LETTER-MEETS-A-NUMBER.md) · Why can a minimum grade of C have a clear modern counterpart while an individual C resists exact conversion?

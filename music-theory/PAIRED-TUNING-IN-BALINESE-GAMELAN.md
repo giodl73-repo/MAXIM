@@ -13,3 +13,7 @@ A single instrument carries its own pitch and tone color. The shimmering effect 
 ## See also
 
 - [12 — Balinese Gamelan and Ensemble Coordination](12-BALINESE-GAMELAN-ENSEMBLE-COORDINATION.md)
+
+## The paths of strings
+
+- [The strings on a hawk-shaped koto](THE-STRINGS-ON-A-HAWK-SHAPED-KOTO.md) · Why would metal strings on a late nineteenth-century koto catch a curator’s attention?

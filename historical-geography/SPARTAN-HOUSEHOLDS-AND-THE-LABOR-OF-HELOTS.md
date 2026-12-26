@@ -12,3 +12,11 @@ Aristotle objected to the way the meals were paid for. A charge laid equally on 
 
 - [The Greek polis](188-THE-GREEK-POLIS.md)
 - [The route of an embassy to Delphi](THE-ROUTE-OF-AN-EMBASSY-TO-DELPHI.md) · How could a city seek an answer at a sanctuary shared with its rivals?
+
+## Costs of the Peloponnesian War
+
+- [The wind that brought food past the blockade at Pylos](../military-history/THE-WIND-THAT-BROUGHT-FOOD-PAST-THE-BLOCKADE-AT-PYLOS.md) · Why would a volunteer carrying supplies to a besieged island welcome rough water?
+
+## Greek communities during the Persian invasions
+
+- [Who collected the spoils at Plataea?](../economic-history/WHO-COLLECTED-THE-SPOILS-AT-PLATAEA.md) · What happened to valuables between the Persian tents and the distribution of prizes?

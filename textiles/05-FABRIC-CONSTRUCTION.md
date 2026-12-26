@@ -413,3 +413,15 @@ STEP 2: WEB BONDING
 **Nonwoven is not felt**: Felt uses wool's scale structure; nonwovens use chemical/thermal/mechanical bonding. Nonwovens can be made from any fiber — polyester spunbond is nonwoven but not felt. Felt specifically means fiber-entanglement by scale-ratchet mechanism.
 
 **Bias cut doesn't add stretch**: It redistributes existing geometric give. A woven fabric has zero elasticity in warp/weft directions (yarns don't stretch). At 45°, the rectangular grid can shear (change angle) → apparent stretch. Adding spandex gives true elastic recovery; bias cut gives structural drape.
+
+## From yarn to finished cloth
+
+- [A coating that leaves the woven cloth](A-COATING-THAT-LEAVES-THE-WOVEN-CLOTH.md) · Why would a mill pay to coat yarn and then wash the coating away?
+
+## A coat between fittings
+
+- [The hidden layer that can pucker a collar](THE-HIDDEN-LAYER-THAT-CAN-PUCKER-A-COLLAR.md) · Why would a tailor prepare canvas for shrinking before it disappears inside a collar?
+
+## Furnishing a room for daily life
+
+- [Velvet on a chair and velour at a window](../furniture/VELVET-ON-A-CHAIR-AND-VELOUR-AT-A-WINDOW.md) · Did two fabric names in a historical furnishing order necessarily mean different cloth?

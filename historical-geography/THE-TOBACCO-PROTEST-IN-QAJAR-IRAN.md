@@ -12,3 +12,11 @@ A religious ruling against smoking gave people with no commercial stake in tobac
 
 - [Iran's Constitutional Revolution](275-IRANS-CONSTITUTIONAL-REVOLUTION.md)
 - [Workers’ districts in the oil town of Abadan](WORKERS-DISTRICTS-IN-THE-OIL-TOWN-OF-ABADAN.md) · How did the grades of refinery work become visible in Abadan’s residential districts?
+
+## Sites of colonial settlement on the southern Atlantic coast
+
+- [Fifty-one signatures at the Edenton Tea Party](FIFTY-ONE-SIGNATURES-AT-THE-EDENTON-TEA-PARTY.md) · Did all fifty-one North Carolina women have to gather in one house to join the 1774 boycott?
+
+## Connections in Qajar Iran
+
+- [A pilgrimage railway with much longer rights](A-PILGRIMAGE-RAILWAY-WITH-MUCH-LONGER-RIGHTS.md) · How far could a passenger actually ride on the railway inaugurated near Tehran in 1888?

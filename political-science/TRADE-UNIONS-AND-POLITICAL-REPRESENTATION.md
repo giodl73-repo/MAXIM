@@ -17,3 +17,19 @@ In its account of the 2024 election, COSATU describes working with the South Afr
 ## See also
 
 - [The labor movement](../social-reformers/03-LABOR-MOVEMENT.md)
+
+## Cities and public records in central Europe
+
+- [The shipyard boards that carried twenty-one demands in Gdańsk](../social-history/THE-SHIPYARD-BOARDS-THAT-CARRIED-TWENTY-ONE-DEMANDS-IN-GDANSK.md) · Why would an error on the reverse of a strike board help identify the original?
+
+## Organizing for rights in Canada
+
+- [The police who stayed on duty during the Winnipeg strike](../historical-geography/THE-POLICE-WHO-STAYED-ON-DUTY-DURING-THE-WINNIPEG-STRIKE.md) · Why did a city dismiss officers who had continued working through a general strike?
+
+## Gatherings and resistance in South Africa
+
+- [The workers asked to stay on duty in Natal](../political-history/THE-WORKERS-ASKED-TO-STAY-ON-DUTY-IN-NATAL.md) · Why did organizers of a general strike in 1913 ask some workers to report as usual?
+
+## Compensating differences in Adam Smith
+
+- [A goldsmith paid to be trusted](../economics/A-GOLDSMITH-PAID-TO-BE-TRUSTED.md) · Why does custody of valuable material enter Smith’s discussion of wages?

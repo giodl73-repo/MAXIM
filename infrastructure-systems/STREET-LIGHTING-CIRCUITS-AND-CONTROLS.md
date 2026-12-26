@@ -13,3 +13,7 @@ A single lamp can fail while others on its circuit keep operating. A group of la
 ## See also
 
 - [Infrastructure Lifecycle Management: Asset Management, Condition Assessment, Capital Planning](05-LIFECYCLE.md)
+
+## Household utility labels and bills
+
+- [Matching the light from an old sixty-watt bulb](../energy-systems/MATCHING-THE-LIGHT-FROM-AN-OLD-SIXTY-WATT-BULB.md) · Which number on a replacement bulb tells you how much light it produces?

@@ -1,3 +1,22 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:historical-geography:the-gupta-empire
+kind: guide
+module: historical-geography
+section: historical-geography
+title: The Gupta Empire
+status: source-custody
+source_custody: partial
+current_path: historical-geography/189-THE-GUPTA-EMPIRE.md
+canonical_path: historical-geography/189-THE-GUPTA-EMPIRE.md
+backsource_ids: [proof-backfill:historical-geography:189-the-gupta-empire, git-history:historical-geography:189-the-gupta-empire]
+concepts: [the, gupta, empire]
+root_concepts: [the, gupta]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
+---
 # The Gupta Empire
 
 The Gupta dynasty rose to prominence in northern India in the fourth century CE. Chandragupta I and his successor Samudragupta established a center of power in the Ganges plain. Later rulers extended Gupta authority westward, while the dynasty's political reach contracted in the fifth and sixth centuries. Royal inscriptions and gold coins help explain how Gupta rulers presented their authority as it expanded. [@r42GuptaReddy] [@r42GuptaIGNOU]
@@ -14,3 +33,7 @@ On a gold coin type issued by Samudragupta, the king sits playing a stringed ins
 
 - [South Asia Medieval — Post-Gupta to Mughals](14-SOUTH-ASIA-MEDIEVAL.md)
 - [The Maurya Empire](190-THE-MAURYA-EMPIRE.md)
+
+## Towns and rulers of ancient South Asia
+
+- [An archer on two generations of Gupta gold coins](../political-history/AN-ARCHER-ON-TWO-GENERATIONS-OF-GUPTA-GOLD-COINS.md) · Could a bow and a diameter of nineteen millimeters identify the Gupta ruler on a coin?

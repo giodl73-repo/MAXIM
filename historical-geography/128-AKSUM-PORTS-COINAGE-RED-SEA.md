@@ -34,3 +34,15 @@ See also [royal conversion and Christian institutions in Aksum](../religious-stu
 ## Ancient island and Anatolian cities
 
 - [The gold workshops of ancient Sardis](THE-GOLD-WORKSHOPS-OF-ANCIENT-SARDIS.md) · What evidence connects a river deposit with the economic life of the Lydian capital?
+
+## Egypt in the Cairo Geniza
+
+- [An uncertain cargo total at Aydhab](../economic-history/AN-UNCERTAIN-CARGO-TOTAL-AT-AYDHAB.md) · How can a disputed reading alter the scale of trade at an Egyptian Red Sea port around 1101?
+
+## Following an ancient sailing guide
+
+- [The walk that changed the anchorage at Adulis](THE-WALK-THAT-CHANGED-THE-ANCHORAGE-AT-ADULIS.md) · Why did ships calling at Adulis give up an island conveniently close to shore?
+
+## Arabian ports in an ancient sailing guide
+
+- [The shipowners who worked from an open anchorage at Muza](THE-SHIPOWNERS-WHO-WORKED-FROM-AN-OPEN-ANCHORAGE-AT-MUZA.md) · How could a town without a harbor dispatch its own ships across the Indian Ocean?

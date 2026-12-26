@@ -14,3 +14,7 @@ An employer may respond to an incident at its facility while a regulator separat
 
 - [Health Workforce](21-HEALTH-WORKFORCE.md)
 - [Rural Health Workforce Distribution](RURAL-HEALTH-WORKFORCE-DISTRIBUTION.md)
+
+## The wartime nursing workforce
+
+- [A shortage of nurses alongside rejected applicants](../clinical-medicine/A-SHORTAGE-OF-NURSES-ALONGSIDE-REJECTED-APPLICANTS.md) · What did the lifting of a US Army quota in 1944 change for Black nurses seeking commissions?

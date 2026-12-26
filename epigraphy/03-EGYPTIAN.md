@@ -377,3 +377,7 @@ ADMINISTRATIVE (hieratic/demotic):
 
 - [Possession in Middle Egyptian](../world-languages/POSSESSION-IN-MIDDLE-EGYPTIAN.md) · How can two adjacent nouns and a phrase with a linking word express different forms of possession?
 - [The Coptic definite article](../world-languages/THE-COPTIC-DEFINITE-ARTICLE.md) · Which part of a written Coptic noun phrase can tell us whether it refers to one person or several?
+
+## Work and households in New Kingdom Egypt
+
+- [The accountant who copied books at Thebes](../social-history/THE-ACCOUNTANT-WHO-COPIED-BOOKS-AT-THEBES.md) · Why do private accounts turn up among literary papyri associated with a royal tomb project?

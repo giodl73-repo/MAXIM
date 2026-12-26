@@ -14,3 +14,7 @@ In a separable verb such as *aufstehen*, stress falls on the particle. In an ins
 
 - [German language reference](05-GERMAN.md)
 - [German sentence brackets](GERMAN-SENTENCE-BRACKETS.md)
+
+## Short German clauses at a station
+
+- [The departure hidden at the end of a clause](THE-DEPARTURE-HIDDEN-AT-THE-END-OF-A-CLAUSE.md) · Where do the two pieces of abfahren meet again?

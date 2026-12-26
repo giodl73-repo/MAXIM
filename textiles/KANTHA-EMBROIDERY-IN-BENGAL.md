@@ -13,3 +13,7 @@ The Philadelphia Museum of Art compares ornamented *nakshi* kanthas with *galich
 ## See also
 
 - [Clothesmaking](11-CLOTHESMAKING.md)
+
+## Pattern across a complete textile
+
+- [A flower that changes at the seam of a suzani](A-FLOWER-THAT-CHANGES-AT-THE-SEAM-OF-A-SUZANI.md) · Why might the two halves of a single embroidered blossom fail to line up?

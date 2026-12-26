@@ -7,3 +7,11 @@ Brazil’s law of 1871 declared children subsequently born to enslaved women fre
 ## Brazilian towns and citizenship
 
 - [Porfíria’s testimony in an illegal enslavement case](PORFIRIAS-TESTIMONY-IN-AN-ILLEGAL-ENSLAVEMENT-CASE.md) · Why could evidence of a grant of freedom fail to protect a family against enslavement in Brazil in 1849?
+
+## Local records of the south central United States
+
+- [The second paragraph of the Galveston order](THE-SECOND-PARAGRAPH-OF-THE-GALVESTON-ORDER.md) · What did the army tell Texans about work on the day now commemorated as Juneteenth?
+
+## Labor and migration in the industrial world
+
+- [The workday after two nineteenth-century emancipations](THE-WORKDAY-AFTER-TWO-NINETEENTH-CENTURY-EMANCIPATIONS.md) · Why would a timeline of freedom in Brazil and Russia need more than two dates?

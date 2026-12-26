@@ -19,3 +19,7 @@ See also [Citywide inclusive sanitation](26-CITYWIDE-INCLUSIVE-SANITATION.md).
 See also [Sanitation safety planning](27-SANITATION-SAFETY-PLANNING.md).
 
 See also [Faecal sludge collection services](28-FAECAL-SLUDGE-COLLECTION-SERVICES.md).
+
+## Laws governing work and welfare
+
+- [What Sunderland could do under the Public Health Act](../law/WHAT-SUNDERLAND-COULD-DO-UNDER-THE-PUBLIC-HEALTH-ACT.md) · How far can a historian follow a proposed drain using the statute alone?

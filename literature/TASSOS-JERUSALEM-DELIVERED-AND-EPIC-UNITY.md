@@ -14,3 +14,7 @@ Ask what must happen differently because the digression occurred. Then ask what 
 
 - [Ariosto's Orlando Furioso and interlaced plots](ARIOSTOS-ORLANDO-FURIOSO-AND-INTERLACED-PLOTS.md)
 - [Epic and Lyric](02-EPIC-AND-LYRIC.md)
+
+## Leopardi’s essays on judgment and pleasure
+
+- [The last wish in Leopardi’s Panegyric of Birds](THE-LAST-WISH-IN-LEOPARDIS-PANEGYRIC-OF-BIRDS.md) · Why does an argument about the fullness of life end with a list of objects a lover might become?

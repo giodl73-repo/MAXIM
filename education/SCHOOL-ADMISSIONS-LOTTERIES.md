@@ -9,3 +9,7 @@ Imagine four applicants in the same priority group competing for two remaining s
 ## See also
 
 - [Education — Landscape and Taxonomy](00-OVERVIEW.md)
+
+## School work in Booker T. Washington’s memoir
+
+- [The handkerchief at the Hampton entrance examination](THE-HANDKERCHIEF-AT-THE-HAMPTON-ENTRANCE-EXAMINATION.md) · What did Washington have to show a teacher before she let him enter Hampton?

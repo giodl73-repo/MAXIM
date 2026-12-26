@@ -443,3 +443,7 @@ Industrial seed oils (soybean, corn, safflower) are very high in omega-6 linolei
 
 **HDL-C is not "protective cholesterol" in a simple sense**
 High HDL-C is associated with lower CHD risk in observational studies, but raising HDL-C pharmacologically (CETP inhibitors) has not reduced cardiovascular events in trials. HDL function (reverse cholesterol transport capacity) matters more than particle count. HDL-C as a target for therapy has not been validated.
+
+## Reading a baking experiment
+
+- [Two cookies of equal weight and different widths](../culinary-history/TWO-COOKIES-OF-EQUAL-WEIGHT-AND-DIFFERENT-WIDTHS.md) · Why can a chilled portion of cookie dough spread less than one baked immediately?

@@ -672,3 +672,7 @@ MASS SPECTROMETRY
 **Grignard incompatibility**: RMgBr is a carbanion equivalent. It will react with ANY proton source (H₂O, ROH, RCOOH, RNH₂). Keep everything dry.
 
 **Wittig replaces C=O with C=C**: Remember that Ph₃P=O is the byproduct (drives equilibrium). Stabilized ylide (EWG adjacent) → E-alkene. Unstabilized → Z-alkene.
+
+## Which molecular drawings are different?
+
+- [Three ways to connect five carbons in an alkane](../chemistry/THREE-WAYS-TO-CONNECT-FIVE-CARBONS-IN-AN-ALKANE.md) · Why does a fourth drawing of pentane so often turn out to be a duplicate?

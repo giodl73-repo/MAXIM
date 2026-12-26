@@ -17,3 +17,7 @@ In everyday use, reptiles often include crocodilians and lizards while excluding
 ## Reading natural history records
 
 - [Voucher specimens in a biodiversity inventory](VOUCHER-SPECIMENS-IN-A-BIODIVERSITY-INVENTORY.md)
+
+## Reading livestock breed records
+
+- [A spotted sheep with two horns](../agriculture/A-SPOTTED-SHEEP-WITH-TWO-HORNS.md) · Can a two-horned sheep fit the description of the multi-horned American Jacob?

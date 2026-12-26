@@ -387,3 +387,7 @@ Both, by convention. OpenGL uses `[-1, 1]` for NDC depth; Direct3D, Vulkan, and 
 `[0, 1]`. This changes the third row of the projection matrix (and pairs naturally with
 reversed-Z in the `[0,1]` APIs). It's a convention choice, not a correctness one — but you
 must match the API you target.
+
+## Drawing in perspective
+
+- [Which edges keep their direction in a drawing](../art-history/WHICH-EDGES-KEEP-THEIR-DIRECTION-IN-A-DRAWING.md) · Why do only some parallel edges of a box run toward a vanishing point?

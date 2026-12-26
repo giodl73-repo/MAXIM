@@ -34,3 +34,7 @@ See also [Dioneo’s Exception in the Decameron](DIONEOS-EXCEPTION-IN-THE-DECAME
 ## Stories told in Italian
 
 - [A cook and a crane in the Decameron](A-COOK-AND-A-CRANE-IN-THE-DECAMERON.md) · How does a quick answer at the river turn a servant’s danger into a joke shared with his master?
+
+## Across Eurasia and North Africa in the later Middle Ages
+
+- [Leaving Florence and staying in Cairo](../historical-geography/LEAVING-FLORENCE-AND-STAYING-IN-CAIRO.md) · Why do medieval accounts give such different answers about leaving a city during the Black Death?

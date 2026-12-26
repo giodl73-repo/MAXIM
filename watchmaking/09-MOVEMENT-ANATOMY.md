@@ -720,3 +720,7 @@ Silicon excels for parts that require: extreme dimensional stability, non-magnet
 
 **"A mechanical watch never needs a battery, so it needs no maintenance."**
 Oil degrades: watch oils polymerize over time, becoming sludge that increases friction and causes rate errors. Service interval: 5–10 years for most movements. A service involves: complete disassembly, ultrasonic cleaning, inspection under magnification, replacement of worn parts, reassembly with fresh oil, regulation (timing in multiple positions), and reassembly into the case. Cost: $150–$500 for standard movements; $500–$5,000+ for complications or haute horlogerie.
+
+## Unfamiliar clocks and hands
+
+- [A jumping minute and a stopped second](A-JUMPING-MINUTE-AND-A-STOPPED-SECOND.md) · Would a stationary minute hand prove Thomas Mudge’s watch had stopped?

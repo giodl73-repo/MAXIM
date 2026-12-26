@@ -13,3 +13,7 @@ Arthur Conan Doyle's novel filters much of the investigation through Watson, who
 ## See also
 
 - [Literature](00-OVERVIEW.md)
+
+## What the audience has to supply
+
+- [The worn edges of Poe’s purloined letter](THE-WORN-EDGES-OF-POES-PURLOINED-LETTER.md) · What turns Dupin’s suspicion about the letter in the card rack into confidence?

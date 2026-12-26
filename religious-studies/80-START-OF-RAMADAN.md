@@ -9,6 +9,13 @@ status: in-review
 source_custody: partial
 current_path: religious-studies/80-START-OF-RAMADAN.md
 canonical_path: religious-studies/80-START-OF-RAMADAN.md
+backsource_ids: [proof-backfill:religious-studies:80-start-of-ramadan, git-history:religious-studies:80-start-of-ramadan]
+concepts: [start, of, ramadan]
+root_concepts: [start, of]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
 ---
 # 80 — Determining the Start of Ramadan Across Communities
 
@@ -25,3 +32,7 @@ Communities can also differ in whose observation they accept and when a calculat
 When comparing dates, record the authority, its geographic scope, the evening of the determination, and the corresponding first daytime fast. A civil calendar may list the first day while a notice describes the evening when the month begins. Writing down both makes it easier to interpret reports that seem to give different dates. [@r35MoonRmg]
 
 See also [Islam](10-ISLAM.md) and [religious calendars and observance](21-RELIGIOUS-CALENDARS.md).
+
+## Fasting in the Qur’an
+
+- [A journey inside the month of Ramadan](A-JOURNEY-INSIDE-THE-MONTH-OF-RAMADAN.md) · What stays fixed in the account of fasting when a traveller’s dates change?

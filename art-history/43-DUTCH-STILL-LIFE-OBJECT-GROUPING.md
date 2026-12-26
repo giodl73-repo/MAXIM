@@ -1,3 +1,22 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:art-history:dutch-still-life-object-grouping
+kind: guide
+module: art-history
+section: art-history
+title: Object Grouping in Dutch Still-Life Painting
+status: source-custody
+source_custody: partial
+current_path: art-history/43-DUTCH-STILL-LIFE-OBJECT-GROUPING.md
+canonical_path: art-history/43-DUTCH-STILL-LIFE-OBJECT-GROUPING.md
+backsource_ids: [proof-backfill:art-history:43-dutch-still-life-object-grouping, git-history:art-history:43-dutch-still-life-object-grouping]
+concepts: [dutch, still, life, object, grouping]
+root_concepts: [dutch, still]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
+---
 # Object Grouping in Dutch Still-Life Painting
 
 Dutch still-life painters grouped food, vessels, textiles and other objects into carefully arranged scenes. The objects can be studied one by one, but their positions and overlaps also shape the painting. A glass in front of a darker background or a dish set near the table edge can direct the viewer's attention. [@r35RijksStill]
@@ -13,3 +32,7 @@ A catalogue can identify materials or types of vessel. Returning to the entire c
 - [art history](00-OVERVIEW.md)
 
 See also [Spanish Bodegón Painting](SPANISH-BODEGON-PAINTING.md).
+
+## Looking for time in a painting
+
+- [An untouched roll beside Heda’s broken glass](AN-UNTOUCHED-ROLL-BESIDE-HEDAS-BROKEN-GLASS.md) · How does a still life suggest a meal has passed when some of the food looks untouched?

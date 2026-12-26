@@ -18,3 +18,7 @@ At Tikal, stelae and other monuments preserve parts of the city's own dynastic r
 ## Related language reference articles
 
 - [Mayan language branches](../world-languages/MAYAN-LANGUAGE-BRANCHES.md)
+
+## Carving jade
+
+- [A jade figure with beads for skin](../art-history/A-JADE-FIGURE-WITH-BEADS-FOR-SKIN.md) · What distinguishes carved ornaments on a Maya figure from a pattern that describes the figure’s own body?

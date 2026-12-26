@@ -11,3 +11,7 @@ For example, a woodworking shop can compare using material that arrives cut to s
 ## See also
 
 - [Indoor air quality and public health](INDOOR-AIR-QUALITY-AND-PUBLIC-HEALTH.md)
+
+## Reading mortality files
+
+- [The year printed on an occupation code list](THE-YEAR-PRINTED-ON-AN-OCCUPATION-CODE-LIST.md) · Why would an analyst open a 2012 occupation code list for a 2022 death record?

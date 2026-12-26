@@ -17,3 +17,7 @@ Foreign investment and local labor were both central to the district’s develop
 ## Venezuela after independence
 
 - [A coffee mule train bound for La Guaira](A-COFFEE-MULE-TRAIN-BOUND-FOR-LA-GUAIRA.md) · How did a mountain road shape the price and timing of a shipment from the Caracas valley?
+
+## Work and power in Central America
+
+- [The public guards on Salvadoran coffee estates](THE-PUBLIC-GUARDS-ON-SALVADORAN-COFFEE-ESTATES.md) · Why did a national security force have posts on individual coffee farms in early twentieth-century El Salvador?

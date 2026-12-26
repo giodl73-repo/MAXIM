@@ -38,3 +38,7 @@ Counting the institutions listed for an edition and counting copies are separate
 - [Identifying incunable printers from type specimens](IDENTIFYING-INCUNABLE-PRINTERS-FROM-TYPE-SPECIMENS.md)
 - [Hand finishing and rubrication in incunabula](HAND-FINISHING-AND-RUBRICATION-IN-INCUNABULA.md)
 - [Paper evidence in undated fifteenth-century editions](PAPER-EVIDENCE-IN-UNDATED-FIFTEENTH-CENTURY-EDITIONS.md)
+
+## Unique evidence in First Folio copies
+
+- [Scissors between two pages of Henry IV](SCISSORS-BETWEEN-TWO-PAGES-OF-HENRY-IV.md) · How can a rust stain help identify a copy missing from a census of rare books?

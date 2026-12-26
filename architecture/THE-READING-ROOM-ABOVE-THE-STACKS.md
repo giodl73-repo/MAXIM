@@ -13,3 +13,7 @@ The volume takes a more circuitous route. The runner brings it to a central stat
 - [Open and Closed Stacks in Research Libraries](../library-information-science/OPEN-AND-CLOSED-STACKS-IN-RESEARCH-LIBRARIES.md)
 - [The sloping floor of a demonstration theater](THE-SLOPING-FLOOR-OF-A-DEMONSTRATION-THEATER.md) · Which sight lines let a class follow an experiment performed on a table?
 - [The Roman town beneath London’s waterfront](../historical-geography/THE-ROMAN-TOWN-BENEATH-LONDONS-WATERFRONT.md) · How do successive timber quays reveal a changing edge to Londinium?
+
+## Library buildings
+
+- [The missing murals of Bates Hall](THE-MISSING-MURALS-OF-BATES-HALL.md) · Which details in Boston’s famous reading room can document its opening appearance?

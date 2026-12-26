@@ -19,3 +19,7 @@ Inventory polygons support broad habitat assessment. A site delineation identifi
 ## See also
 
 - [Lakes and wetlands](../hydrology/05-LAKES-WETLANDS.md)
+
+## Public decisions in the mid-Atlantic states
+
+- [The proposed jet airport in New Jersey’s Great Swamp](../historical-geography/THE-PROPOSED-JET-AIRPORT-IN-NEW-JERSEYS-GREAT-SWAMP.md) · How did a campaign against a proposed airport assemble a wildlife refuge?

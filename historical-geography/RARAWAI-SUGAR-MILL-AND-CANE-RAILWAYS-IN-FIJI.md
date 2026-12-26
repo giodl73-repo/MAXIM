@@ -9,3 +9,7 @@ A tramline helped bring harvested cane from a dispersed growing area to the fixe
 ## See also
 
 - [The Leonidas and the beginning of Indian indenture in Fiji](THE-LEONIDAS-AND-THE-BEGINNING-OF-INDIAN-INDENTURE-IN-FIJI.md)
+
+## Pacific islands from the shoreline in
+
+- [Between Fiji’s cane fields and the reef](../geography/BETWEEN-FIJIS-CANE-FIELDS-AND-THE-REEF.md) · How does the position of the mangroves at the mouth of the Ba River help explain the clear water offshore?

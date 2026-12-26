@@ -11,3 +11,7 @@ Dock plans, logs and market records illuminate different parts of that geography
 ## See also
 
 - [historical geography](00-OVERVIEW.md)
+
+## Working lives around the Great Lakes
+
+- [A forge in the Hokenson brothers’ twine shed](A-FORGE-IN-THE-HOKENSON-BROTHERS-TWINE-SHED.md) · What did three Wisconsin fishermen need with a stock of scrap metal?

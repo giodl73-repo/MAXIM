@@ -13,3 +13,7 @@ The tunnel is one part of a program that also upgraded treatment works and built
 ## See also
 
 - [Wastewater Treatment](../environmental-engineering/02-WASTEWATER.md)
+
+## The Great Fire of London
+
+- [The office papers in a London garden pit](../social-history/THE-OFFICE-PAPERS-IN-A-LONDON-GARDEN-PIT.md) · Why did Samuel Pepys bury papers near his house after sending his valuables to Bethnal Green?

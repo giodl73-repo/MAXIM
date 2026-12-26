@@ -9,6 +9,13 @@ status: in-review
 source_custody: partial
 current_path: religious-studies/48-IBADI-TRADITIONS-OMAN-NORTH-AFRICA.md
 canonical_path: religious-studies/48-IBADI-TRADITIONS-OMAN-NORTH-AFRICA.md
+backsource_ids: [proof-backfill:religious-studies:48-ibadi-traditions-oman-north-africa, git-history:religious-studies:48-ibadi-traditions-oman-north-africa]
+concepts: [ibadi, traditions, oman, north, africa]
+root_concepts: [ibadi, traditions]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
 ---
 # 48 — Ibadi Traditions in Oman and North Africa
 
@@ -34,3 +41,7 @@ Studies of the Omani imamate examine the selection of an imam and the relationsh
 The term *imamate* can name an institution of rule in an account of Oman. For a comparison across regions, identify whether the source describes political authority, legal teaching, or local community organization. [@r3IbadiImama] [@r3IbadiHoffman]
 
 See also [Islam](10-ISLAM.md).
+
+## States and settlements of Arabia
+
+- [A farmer’s turn at an irrigation channel in Oman](../social-history/A-FARMERS-TURN-AT-AN-IRRIGATION-CHANNEL-IN-OMAN.md) · Did an equal share of irrigation time give two Omani farms equal amounts of water?

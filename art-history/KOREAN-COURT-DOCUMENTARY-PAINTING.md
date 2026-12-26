@@ -9,3 +9,7 @@ In a procession picture, the order of figures and objects can give a reader evid
 ## See also
 
 - [Korean Literati Painting and Brushwork](36-KOREAN-LITERATI-PAINTING.md)
+
+## Work and leisure in painting
+
+- [A toffee seller beside Kim Hong-do’s wrestling match](A-TOFFEE-SELLER-BESIDE-KIM-HONG-DOS-WRESTLING-MATCH.md) · How do shoes and a vendor help complete the ring around two wrestlers?

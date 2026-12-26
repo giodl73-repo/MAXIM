@@ -13,3 +13,7 @@ At the annual Esala festival, Sri Dalada Maligawa, the Temple of the Sacred Toot
 ## See also
 
 - [Christian liturgical processions](193-CHRISTIAN-LITURGICAL-PROCESSIONS.md)
+
+## Streets and rivers of Edo
+
+- [Remembering a famine at the opening of Edo’s river season](../social-history/REMEMBERING-A-FAMINE-AT-THE-OPENING-OF-EDOS-RIVER-SEASON.md) · Why did fireworks accompany a memorial observance on the Sumida in 1733?

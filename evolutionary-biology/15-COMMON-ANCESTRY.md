@@ -1,3 +1,22 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:evolutionary-biology:common-ancestry
+kind: guide
+module: evolutionary-biology
+section: evolutionary-biology
+title: Common ancestry
+status: source-custody
+source_custody: partial
+current_path: evolutionary-biology/15-COMMON-ANCESTRY.md
+canonical_path: evolutionary-biology/15-COMMON-ANCESTRY.md
+backsource_ids: [proof-backfill:evolutionary-biology:15-common-ancestry, git-history:evolutionary-biology:15-common-ancestry]
+concepts: [common, ancestry]
+root_concepts: [common, ancestry]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
+---
 # Common ancestry
 
 **Common ancestry** means that two or more lineages descend from an ancestral population. A **homologous** structure is one shared through inheritance from a common ancestor, even when descendants use it differently. Biologists compare how a structure is organized, how it develops, and how it fits with other evidence. [@openstax-evolution-evidence-wave2]
@@ -13,3 +32,7 @@ A single resemblance can arise through convergence. A tree inferred from several
 ## See also
 
 - [Evolutionary Biology — Landscape and Taxonomy](00-OVERVIEW.md)
+
+## Evidence in the history of evolutionary thought
+
+- [Darwin’s fossil armor and living armadillos](DARWINS-FOSSIL-ARMOR-AND-LIVING-ARMADILLOS.md) · Why did the location of a giant armored fossil matter to Darwin’s argument about related species?

@@ -539,3 +539,11 @@ and for reimbursement.
 | Whether sport use should share the ADL device | Running blade for sport plus ESAR for daily living | Sport-specific devices optimize performance but are not general-purpose feet. |
 | Whether SCI exoskeleton is daily mobility | ReWalk/Ekso-style rehab program | Exoskeletons are therapy tools for many users, not full ADL replacements. |
 | Whether chronic socket problems justify bone anchoring | Osseointegration evaluation | Regulatory status, infection risk, loading, and local expertise decide fit. |
+
+## Prostheses in museum collections
+
+- [Four hammers for one prosthetic arm](../clinical-medicine/FOUR-HAMMERS-FOR-ONE-PROSTHETIC-ARM.md) · What does a set of exchangeable hammers tell us about the wearer of a prosthetic arm?
+
+## Objects in the history of surgery and eye care
+
+- [An artificial eye mounted on a wooden stand](../clinical-medicine/AN-ARTIFICIAL-EYE-MOUNTED-ON-A-WOODEN-STAND.md) · Why would a nineteenth-century artificial eye come with seven trial lenses?

@@ -16,3 +16,7 @@ Visitors and critics could form and circulate their own judgments about what the
 
 - [Art patronage and commissions](ART-PATRONAGE-AND-COMMISSIONS.md)
 - [Neoclassicism and Romanticism](05-NEOCLASSICISM-ROMANTICISM.md)
+
+## Industrial exhibitions in Meiji Japan
+
+- [Eight American cars at a national exhibition in Osaka](../economic-history/EIGHT-AMERICAN-CARS-AT-A-NATIONAL-EXHIBITION-IN-OSAKA.md) · What changed about who could exhibit in Japan in 1903?

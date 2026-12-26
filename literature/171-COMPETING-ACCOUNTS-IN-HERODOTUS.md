@@ -38,3 +38,11 @@ These opening chapters establish several voices with different responsibilities 
 ## History and observation in Greek prose
 
 - [Pausanias stops beside a ruined sanctuary](PAUSANIAS-STOPS-BESIDE-A-RUINED-SANCTUARY.md) · Why does a guide to a visible place sometimes spend more time on the absent object than on the surviving one?
+
+## Reading The Red True Story Book
+
+- [An exception in the promise of true adventures](../historiography/AN-EXCEPTION-IN-THE-PROMISE-OF-TRUE-ADVENTURES.md) · How can an account of a supernatural messenger belong in an editor’s collection of actual events?
+
+## Kingship in Achaemenid Iran
+
+- [The secret death behind Darius’s claim to the throne](../political-history/THE-SECRET-DEATH-BEHIND-DARIUSS-CLAIM-TO-THE-THRONE.md) · Why did Darius need to explain what the Persian people knew about the fate of a prince?

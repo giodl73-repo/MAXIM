@@ -9,6 +9,13 @@ status: in-review
 source_custody: partial
 current_path: historical-geography/82-HAUDENOSAUNEE-TOWNS-CONFEDERACY.md
 canonical_path: historical-geography/82-HAUDENOSAUNEE-TOWNS-CONFEDERACY.md
+backsource_ids: [proof-backfill:historical-geography:82-haudenosaunee-towns-confederacy, git-history:historical-geography:82-haudenosaunee-towns-confederacy]
+concepts: [haudenosaunee, towns, confederacy]
+root_concepts: [haudenosaunee, towns]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
 ---
 # 82 — Haudenosaunee Towns and Confederacy Geographies
 
@@ -41,3 +48,11 @@ A town symbol fixes one location for a particular time. Villages could contain p
 
 - [Indigenous Treaty Institutions](../public-administration/22-INDIGENOUS-TREATY-INSTITUTIONS.md) examines treaty relationships and institutions.
 - [The St. Lawrence Seigneuries and Settlement Form](81-ST-LAWRENCE-SEIGNEURIES-SETTLEMENT.md) describes the spatial organization of a French colonial tenure system.
+
+## Communities of the South Atlantic states
+
+- [The town Powhatan offered John Smith](THE-TOWN-POWHATAN-OFFERED-JOHN-SMITH.md) · What would moving the English settlement to Capahosic have meant for Powhatan’s authority?
+
+## Six Nations diplomacy
+
+- [Who steers in the Two Row Wampum account?](WHO-STEERS-IN-THE-TWO-ROW-WAMPUM-ACCOUNT.md) · Why does an early exchange over kinship terms matter to the Onondaga account of diplomacy with the Dutch?

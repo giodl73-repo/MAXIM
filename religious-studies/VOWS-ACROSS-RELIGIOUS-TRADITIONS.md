@@ -19,3 +19,7 @@ In Buddhist traditions governed by the Pali *Vinaya*, going forth as a novice an
 ## Related Religious Studies
 
 - [Temporary and Final Benedictine Profession](TEMPORARY-AND-FINAL-BENEDICTINE-PROFESSION.md)
+
+## Accounts of religious experience
+
+- [The effort behind an account of surrender](THE-EFFORT-BEHIND-AN-ACCOUNT-OF-SURRENDER.md) · Do years of deliberate practice contradict a report of sudden conversion?

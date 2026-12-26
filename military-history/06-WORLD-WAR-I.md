@@ -499,3 +499,19 @@ INTERWAR LESSON:
 **Poison gas was not the deciding factor** — by 1916-17, effective respirators existed on all sides. Gas was a logistics and psychological burden, not a war-winner. The British had better gas defenses by late 1917. Mustard gas was important in denying terrain and incapacitating troops, but never produced the breakthrough that chemical warfare enthusiasts predicted.
 
 **The 1918 Hundred Days is underappreciated.** Allied forces from August 8 to November 11, 1918 defeated Germany in 100 days — the most successful campaign of the war, using all the tactical innovations developed since 1914 in combination. This is the direct doctrinal ancestor of WWII combined arms warfare. The army that spent 1916-1917 being destroyed was by 1918 executing operations more sophisticated than anything the German army attempted.
+
+## European wars in civilian records
+
+- [Two kinds of Red Cross card in the First World War](TWO-KINDS-OF-RED-CROSS-CARD-IN-THE-FIRST-WORLD-WAR.md) · Why could a family’s letter and a prisoner list leave similar-looking numbers in the wartime index?
+
+## Siberia under imperial rule and in civil war
+
+- [The disputed railway east of Lake Baikal in 1919](THE-DISPUTED-RAILWAY-EAST-OF-LAKE-BAIKAL-IN-1919.md) · Why did guarding trains in Siberia bring American troops into conflict with Cossack forces?
+
+## Following relatives through Canadian records
+
+- [The troopship list and the battalion diary](../social-history/THE-TROOPSHIP-LIST-AND-THE-BATTALION-DIARY.md) · Why might a relative appear by name on the way overseas and disappear from the record of an entire campaign?
+
+## The wartime nursing workforce
+
+- [Australian nurses in two Indian hospitals](../clinical-medicine/AUSTRALIAN-NURSES-IN-TWO-INDIAN-HOSPITALS.md) · What can a Christmas ward photograph tell us about where Australian nurses served in the First World War?

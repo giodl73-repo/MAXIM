@@ -14,3 +14,7 @@ Ask “where does it happen?” or “where is it directed?” about the phrase 
 
 - [German language reference](05-GERMAN.md)
 - [German adjective endings](GERMAN-ADJECTIVE-ENDINGS.md)
+
+## Short German clauses at a station
+
+- [A platform and the German preposition that goes with it](A-PLATFORM-AND-THE-GERMAN-PREPOSITION-THAT-GOES-WITH-IT.md) · Why does auf appear before dem in a clause about a platform?

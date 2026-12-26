@@ -14,3 +14,11 @@ Cover figure 6 and the delivery-end view still shows where the cutter belongs. R
 
 - [02 — IP & Patent Law](../law/02-IP-PATENT.md)
 - [A machine with two named inventors](A-MACHINE-WITH-TWO-NAMED-INVENTORS.md) · What can correspondence reveal that the names on an invention record leave open?
+
+## Reading a patent record
+
+- [A teacup in broken lines](A-TEACUP-IN-BROKEN-LINES.md) · Why does a design patent drawing show parts of a cup the applicant leaves out of the claim?
+
+## Inside a patent collection
+
+- [The single claim printed in a weekly patent notice](THE-SINGLE-CLAIM-PRINTED-IN-A-WEEKLY-PATENT-NOTICE.md) · Does one claim in an Official Gazette entry tell you how many claims a patent contains?

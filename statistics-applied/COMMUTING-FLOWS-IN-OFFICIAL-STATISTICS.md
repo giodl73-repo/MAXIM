@@ -13,3 +13,7 @@ The Census Bureau produces flow tables based on non-overlapping five-year Americ
 ## See also
 
 - [Applied Statistics — Overview](00-OVERVIEW.md)
+
+## Population tables from Asian censuses
+
+- [Tokyo after the morning journey](TOKYO-AFTER-THE-MORNING-JOURNEY.md) · Why does Japan’s census give Tokyo a daytime population ratio of 119.2?

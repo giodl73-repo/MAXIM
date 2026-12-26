@@ -12,3 +12,7 @@ Scarcity raised a second problem. If the capital kept all available supplies for
 
 - [Mediterranean grain routes](215-MEDITERRANEAN-GRAIN-ROUTES.md)
 - [Land claims after the end of feudal rule in Sicily](LAND-CLAIMS-AFTER-THE-END-OF-FEUDAL-RULE-IN-SICILY.md) · Why could an old dispute over common pasture survive the abolition of feudal privileges?
+
+## The records of Italian merchants
+
+- [A world of business run from Prato](../economic-history/A-WORLD-OF-BUSINESS-RUN-FROM-PRATO.md) · Why does the best-documented merchant in Prato make a poor model for its ordinary shopkeepers?

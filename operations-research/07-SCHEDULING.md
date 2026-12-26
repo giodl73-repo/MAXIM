@@ -311,3 +311,7 @@ Critical path is the longest precedence chain (CPM, deterministic). Critical *ch
 ### "Job shop is just parallel scheduling with routes?"
 
 It's much harder. Parallel-machine makespan ($P||C_{max}$) is NP-hard but has good approximations and a PTAS. Job shop ($J||C_{max}$) is **strongly NP-hard** with no constant-factor approximation known for the general case, and small instances resisted solution for decades. The per-job routing and the disjunctive machine-sharing constraints make it qualitatively harder — which is why it's the domain of MIP solvers, constraint programming, and metaheuristics rather than clean approximation bounds.
+
+## Behind the hotel desk
+
+- [The trip between floors on a hotel work sheet](../organizational-behavior/THE-TRIP-BETWEEN-FLOORS-ON-A-HOTEL-WORK-SHEET.md) · Why might two room attendants with equal room counts receive different workloads?

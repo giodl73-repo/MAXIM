@@ -356,3 +356,7 @@ PHASE STRUCTURE NOTE:
 | Heaviest, most luxurious feel | Platinum |
 | Best tarnish resistance (silver) | Rhodium plate or Argentium |
 | Rose/pink color | 18k or 14k rose gold (high Cu) |
+
+## Federal authority in the early republic
+
+- [Whose silver went into the first federal coins?](../historical-geography/WHOSE-SILVER-WENT-INTO-THE-FIRST-FEDERAL-COINS.md) · Why did the Philadelphia Mint depend on private deposits even though it could purchase copper?

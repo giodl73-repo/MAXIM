@@ -38,3 +38,7 @@ Grading properties and service adjustments should be taken from the same applica
 See also [engineered wood](07-ENGINEERED-WOOD.md) for products with different manufacturing and design properties.
 
 See also [Timber Moisture Assessment](TIMBER-MOISTURE-ASSESSMENT.md).
+
+## Working timber into a building
+
+- [A smooth face on a split shingle](A-SMOOTH-FACE-ON-A-SPLIT-SHINGLE.md) · Why might the original surface of an old hand-split roof have looked surprisingly even?

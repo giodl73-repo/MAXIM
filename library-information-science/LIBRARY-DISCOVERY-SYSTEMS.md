@@ -18,3 +18,7 @@ Imagine searching for the history of a railway. The printed book result gives a 
 ## Related cataloging and collection topics
 
 - [Library discovery facets and search behavior](LIBRARY-DISCOVERY-FACETS-AND-SEARCH-BEHAVIOR.md)
+
+## Reading a MARC record at the desk
+
+- [An incorrect ISSN that still finds a journal](AN-INCORRECT-ISSN-THAT-STILL-FINDS-A-JOURNAL.md) · Why would a careful cataloger keep an identifier known to be wrong?

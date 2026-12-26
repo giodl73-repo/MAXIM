@@ -14,3 +14,7 @@ New York City's landmark account associates Minton's Playhouse in Harlem with ea
 
 - [Musical improvisation](31-MUSICAL-IMPROVISATION.md)
 - [Twentieth-century jazz](09-20TH-CENTURY-JAZZ.md)
+
+## The work behind an orchestral performance
+
+- [What an orchestral audition screen leaves audible](WHAT-AN-ORCHESTRAL-AUDITION-SCREEN-LEAVES-AUDIBLE.md) · Why ask a screened candidate for both a prepared excerpt and a first reading?

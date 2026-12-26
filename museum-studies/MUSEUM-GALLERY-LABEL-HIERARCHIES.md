@@ -9,3 +9,7 @@ In an exhibition about urban water systems, the introduction can pose the questi
 ## See also
 
 - [04 — Exhibition Labels and Object Interpretation](04-EXHIBITION-LABELS-OBJECT-INTERPRETATION.md)
+
+## Writing about unidentified sitters
+
+- [A new label for a young man in Venetian marble](A-NEW-LABEL-FOR-A-YOUNG-MAN-IN-VENETIAN-MARBLE.md) · What can a museum say about a sitter whose name and circumstances remain unknown?

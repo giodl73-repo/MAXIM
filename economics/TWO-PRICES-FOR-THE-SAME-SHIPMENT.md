@@ -14,3 +14,7 @@ In the example, deducting 640 from the import figure reconciles the two reports.
 
 - [Trade policy](TRADE-POLICY.md)
 - [The origin of a re-export](THE-ORIGIN-OF-A-RE-EXPORT.md) · Why do two trade tables disagree about which country supplied a cargo?
+
+## International exchange and trade rules
+
+- [A customs concession with a third beneficiary](A-CUSTOMS-CONCESSION-WITH-A-THIRD-BENEFICIARY.md) · Why might a bargain between two countries matter to a third exporter?

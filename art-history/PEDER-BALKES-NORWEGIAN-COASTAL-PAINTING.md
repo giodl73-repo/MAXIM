@@ -13,3 +13,11 @@ The physical size of the panel is small, but what it evokes is a much larger exp
 ## See also
 
 - [Landscape painting](54-LANDSCAPE-PAINTING.md)
+
+## Working landscapes of Norway and Finland
+
+- [The empty nest as a harvest in coastal Norway](../historical-geography/THE-EMPTY-NEST-AS-A-HARVEST-IN-COASTAL-NORWAY.md) · When did families on the Vega islands gather a crop from wild eiders?
+
+## Land and water in paintings
+
+- [A schooner on the edge of The Gulf Stream](A-SCHOONER-ON-THE-EDGE-OF-THE-GULF-STREAM.md) · How can a small vessel far from the main action change a viewer’s sense of what might happen next?

@@ -466,3 +466,7 @@ SIGNIFICANCE:
 **Naval broadside tactics were not chaotic.** The "fog of battle" in a fleet action was severe — gunpowder smoke, noise, sails obscuring sight. The line-ahead formation was a command and control solution: captains simply kept station on the ship ahead of them. With all ships in line, no friendly fire. Signal flags (Nelson's system) allowed tactical orders. The geometry of the line was the C2 architecture. Breaking the line (as Nelson did) traded C2 stability for tactical initiative — a calculated gamble with high variance.
 
 **Vauban's system made siege outcomes predictable.** When a skilled besieger applied Vauban's method systematically, the fortress commander often surrendered at a defined point — after the counterscarp was breached or the covered way taken — because both sides knew the remaining steps would follow with statistical certainty. Vauban actually developed a formal surrender protocol where a commander could surrender with "honor" (flags flying, arms shouldered) once the breach had been made and assault was imminent. This reduced casualties on both sides and was widely adopted.
+
+## Tlingit and Haida encounters
+
+- [The shallows beside Shís’gi Noow](../historical-geography/THE-SHALLOWS-BESIDE-SHISGI-NOOW.md) · What advantage did the new Tlingit position at the Indian River give the defenders of Sitka in 1804?

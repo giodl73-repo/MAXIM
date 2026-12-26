@@ -11,3 +11,7 @@ The passage moves from a coordinated harvest back to fighters who refuse to yiel
 ## See also
 
 - [Literature](00-OVERVIEW.md)
+
+## The pause before the next action
+
+- [A quarrel on the shield of Achilles](A-QUARREL-ON-THE-SHIELD-OF-ACHILLES.md) · Why does Homer put a public dispute beside a wedding on a warrior’s shield?

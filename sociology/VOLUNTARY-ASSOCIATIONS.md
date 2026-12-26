@@ -11,3 +11,7 @@ Participation can build relationships and give members practice organizing with 
 ## See also
 
 - [Civic participation](CIVIC-PARTICIPATION.md)
+
+## Local and national work in early Scouting
+
+- [Eight boys in a patrol in 1911](EIGHT-BOYS-IN-A-PATROL-IN-1911.md) · Does a list of twenty-four scouts establish the existence of a troop?

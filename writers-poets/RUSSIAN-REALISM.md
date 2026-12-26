@@ -13,3 +13,11 @@ Leo Tolstoy follows Anna and Levin through partly separate plots. Anna's positio
 ## See also
 
 - [Russian literature](05-RUSSIAN-LITERATURE.md)
+
+## The pause before the next action
+
+- [The hotel mirror in Chekhov’s The Lady with the Dog](../literature/THE-HOTEL-MIRROR-IN-CHEKHOVS-THE-LADY-WITH-THE-DOG.md) · Why does Gurov notice his own grey hair just as he tries to comfort Anna?
+
+## Records from eastern Europe
+
+- [Land after the emancipation of Russia’s serfs](../social-history/LAND-AFTER-THE-EMANCIPATION-OF-RUSSIAS-SERFS.md) · What could a newly emancipated household do with its field in 1861?

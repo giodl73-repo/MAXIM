@@ -9,3 +9,7 @@ In an illustrative table, suppose 12 of 20 people whose parent worked in one occ
 ## See also
 
 - [Absolute and relative social mobility](ABSOLUTE-AND-RELATIVE-SOCIAL-MOBILITY.md)
+
+## The social meanings of consumption in Veblen
+
+- [The attendant who must appear unoccupied](THE-ATTENDANT-WHO-MUST-APPEAR-UNOCCUPIED.md) · How can a worker display someone else’s leisure while doing a job?

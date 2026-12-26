@@ -17,3 +17,7 @@ The shogunate restricted travel and designated channels for foreign relations. C
 ## Japan’s readers in transition
 
 - [The lending libraries of Edo](THE-LENDING-LIBRARIES-OF-EDO.md) · How could a reader in Edo follow a story that filled seventy-five volumes?
+
+## Streets and rivers of Edo
+
+- [Where the roads of Tokugawa Japan began](WHERE-THE-ROADS-OF-TOKUGAWA-JAPAN-BEGAN.md) · Why did an Edo fish market stand close to the point from which highway distances were measured?

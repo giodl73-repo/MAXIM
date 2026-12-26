@@ -18,3 +18,7 @@ See also [Regional economic integration](REGIONAL-ECONOMIC-INTEGRATION.md).
 
 - [Two prices for the same shipment](TWO-PRICES-FOR-THE-SAME-SHIPMENT.md) · Why might the importing country report a higher trade value than the exporter?
 - [The origin of a re-export](THE-ORIGIN-OF-A-RE-EXPORT.md) · Why do two trade tables disagree about which country supplied a cargo?
+
+## International exchange and trade rules
+
+- [The space between a tariff schedule and a bill](THE-SPACE-BETWEEN-A-TARIFF-SCHEDULE-AND-A-BILL.md) · How can a customs payment differ from the rate in a schedule of concessions?

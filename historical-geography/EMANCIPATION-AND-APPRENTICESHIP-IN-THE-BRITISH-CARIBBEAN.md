@@ -19,3 +19,15 @@ Opposition to apprenticeship drew on testimony like Williams's, pressure from ab
 ## Comparisons across ocean routes
 
 - [Dating emancipation in the British Caribbean and Brazil](DATING-EMANCIPATION-IN-THE-BRITISH-CARIBBEAN-AND-BRAZIL.md)
+
+## Records of the Guianas
+
+- [The plantation bought by the founders of Victoria village](../social-history/THE-PLANTATION-BOUGHT-BY-THE-FOUNDERS-OF-VICTORIA-VILLAGE.md) · Who bought Northbrook in British Guiana in 1839, and where had the purchasers lived?
+
+## Enslavement and the scope of emancipation
+
+- [The Louisiana parishes left outside a proclamation](../social-history/THE-LOUISIANA-PARISHES-LEFT-OUTSIDE-A-PROCLAMATION.md) · Why does a map of states miss an essential part of the Emancipation Proclamation?
+
+## Political change in the British Caribbean
+
+- [The Jamaican assembly that voted itself out of existence](THE-JAMAICAN-ASSEMBLY-THAT-VOTED-ITSELF-OUT-OF-EXISTENCE.md) · Why did a protest at Morant Bay lead to less elected government in Jamaica?

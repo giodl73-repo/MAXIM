@@ -12,3 +12,7 @@ In the last three lines the poem grants death a succession of victories. The bod
 
 - [The Sicilian School and the early Italian sonnet](THE-SICILIAN-SCHOOL-AND-THE-EARLY-ITALIAN-SONNET.md)
 - [The mirrored affections of Feliciano and Lisardo in Sor Juana’s sonnet](THE-MIRRORED-AFFECTIONS-OF-FELICIANO-AND-LISARDO-IN-SOR-JUANAS-SONNET.md) · How does a mirrored sentence make an unequal relationship feel mathematically precise?
+
+## Turns in a poem’s argument
+
+- [The vanishing portrait in Sor Juana’s sonnet](THE-VANISHING-PORTRAIT-IN-SOR-JUANAS-SONNET.md) · How does a poem that points to a painting end up taking the picture away?

@@ -505,3 +505,7 @@ The transition from "imagery as scarce intelligence asset" to "imagery as commod
 | Free global coverage | Landsat, Sentinel | Best for research |
 | Daily monitoring | PlanetScope | 3m, free for research |
 | Building damage after event | SAR change detection | Available in hours |
+
+## Reading maps of other worlds
+
+- [The neutral patches on a map of Venus](THE-NEUTRAL-PATCHES-ON-A-MAP-OF-VENUS.md) · How can a reader distinguish a gap in radar coverage from a smooth patch of terrain?

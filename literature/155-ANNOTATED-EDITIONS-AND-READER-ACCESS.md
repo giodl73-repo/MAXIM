@@ -1,3 +1,22 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:literature:annotated-editions-and-reader-access
+kind: guide
+module: literature
+section: literature
+title: Annotated Editions and Reader Access
+status: source-custody
+source_custody: partial
+current_path: literature/155-ANNOTATED-EDITIONS-AND-READER-ACCESS.md
+canonical_path: literature/155-ANNOTATED-EDITIONS-AND-READER-ACCESS.md
+backsource_ids: [proof-backfill:literature:155-annotated-editions-and-reader-access, git-history:literature:155-annotated-editions-and-reader-access]
+concepts: [annotated, editions, and, reader, access]
+root_concepts: [annotated, editions]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
+---
 # Annotated Editions and Reader Access
 
 An annotated edition gives readers a text and editorial material that helps them interpret or verify it. Language notes can explain an unfamiliar expression. Textual notes record how editors choose among surviving readings or mark a departure from their base text. Both kinds of notes use locators so readers can return to the passage. [@r40FolgerRomeoIntro] [@r40FolgerRomeoTextNotes]
@@ -11,3 +30,7 @@ The textual notes for the same scene record a different kind of choice. At 1.1.7
 ## See also
 
 - [Literature](00-OVERVIEW.md)
+
+## Reading The Harvard Classics
+
+- [Two audiences for Franklin’s opening letter](../library-information-science/TWO-AUDIENCES-FOR-FRANKLINS-OPENING-LETTER.md) · What can the son addressed by Franklin remember that a reader of the anthology has to reconstruct?

@@ -346,3 +346,11 @@ This connects to Woodward's interventionism: intervening on the mental-level des
 **Counterfactual theory ≠ interventionist theory**: Both use "what if" reasoning. Lewis's account focuses on possible worlds; Woodward's on physical interventions. Woodward's is more empirically grounded; Lewis's is more metaphysically general.
 
 **Causal Bayes nets require a causal assumption**: The DAG structure must be specified; the arrows are not statistically derived — they encode causal assumptions. The statistical tests (conditional independence) check whether the assumed structure is consistent with data, not whether the assumed causation is correct.
+
+## What counts as an explanation of the past
+
+- [A law that would explain the survival of one office](../historiography/A-LAW-THAT-WOULD-EXPLAIN-THE-SURVIVAL-OF-ONE-OFFICE.md) · What would a historian need to show to explain the survival of a public office by a general rule?
+
+## Purpose in Aristotle’s Physics
+
+- [Incisors and the survival of a useful arrangement](../philosophy/INCISORS-AND-THE-SURVIVAL-OF-A-USEFUL-ARRANGEMENT.md) · What competing explanations does Aristotle consider for the fit between tooth shape and use?

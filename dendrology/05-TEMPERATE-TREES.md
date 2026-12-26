@@ -280,3 +280,11 @@ In North America, "poplar" in the lumber trade usually means tulip poplar (*Liri
 
 **Teak's silica content destroys cutting tools.**
 Teak (*Tectona grandis*) contains up to 1.4% amorphous silica. Carbide-tipped tools are mandatory; HSS tooling dulls almost immediately. This is a significant machining cost factor.
+
+## What a hardwood grade can tell a buyer
+
+- [The back of a white maple cutting](../woodworking/THE-BACK-OF-A-WHITE-MAPLE-CUTTING.md) · Why would a buyer of pale maple turn each clear cutting over to check the color?
+
+## What the branch carries
+
+- [The many fruits in a sycamore ball](../botany/THE-MANY-FRUITS-IN-A-SYCAMORE-BALL.md) · What comes apart when a brown ball drops from an American sycamore?

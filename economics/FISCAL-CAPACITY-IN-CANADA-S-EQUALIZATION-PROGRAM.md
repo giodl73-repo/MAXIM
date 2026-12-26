@@ -11,3 +11,7 @@ These figures illustrate the timing of one input. Computing the transfer itself 
 ## See also
 
 - [Fiscal equalization across regions](../public-administration/26-FISCAL-EQUALIZATION-ACROSS-REGIONS.md)
+
+## Smith on public revenue and public works
+
+- [Two taxpayers and the cost of protecting income](TWO-TAXPAYERS-AND-THE-COST-OF-PROTECTING-INCOME.md) · What denominator does Smith suggest for comparing contributions to government?

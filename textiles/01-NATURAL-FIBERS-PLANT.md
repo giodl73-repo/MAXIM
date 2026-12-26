@@ -373,3 +373,15 @@ RAMIE (China grass):
 **Combed vs carded cotton**: Both are from the same fiber. Combed cotton removes more short fibers → longer average staple → smoother, stronger yarn → better fabric. Combed is a subset of carded (carding always precedes combing).
 
 **Linen wrinkles are inherent**: Linen wrinkles because cellulose is stiff and the fiber lacks the crimp/elasticity that would allow it to spring back. No finish permanently prevents this. Polyester-linen blends trade linen's hand for reduced wrinkling.
+
+## Following fiber through a mill
+
+- [A mill’s loose fluff and twisted ends](A-MILLS-LOOSE-FLUFF-AND-TWISTED-ENDS.md) · Why keep two bins for scraps of cotton from the same bale?
+
+## The making of colonial Mexican towns
+
+- [The agave landscape before and after distillation](../historical-geography/THE-AGAVE-LANDSCAPE-BEFORE-AND-AFTER-DISTILLATION.md) · Which parts of Jalisco’s tequila country have a history older than the distilled drink?
+
+## Housework in a furnished home
+
+- [Who handled the fine linen at Hyde Park](../social-history/WHO-HANDLED-THE-FINE-LINEN-AT-HYDE-PARK.md) · How did the Vanderbilt household separate the care of expensive linens from routine laundry?

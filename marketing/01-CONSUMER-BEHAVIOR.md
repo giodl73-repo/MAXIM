@@ -361,3 +361,7 @@ broader (culture, family, perception, the full process) and applied. Behavioral
 economics is the rigorous, often experimental account of *systematic
 irrationality* with formal models (prospect theory). Read `01` for the process,
 `behavioral-economics/` for the mechanisms.
+
+## The travels of a trade card
+
+- [The schoolboy who wanted the rest of the series](THE-SCHOOLBOY-WHO-WANTED-THE-REST-OF-THE-SERIES.md) · How could a coffee advertisement recruit a child who had no coffee to buy?

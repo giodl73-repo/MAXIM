@@ -12,3 +12,7 @@ The Federal War began in 1859. A provincial leader could favor federalism to sec
 
 - [Venezuelan Independence](288-VENEZUELAN-INDEPENDENCE.md)
 - [A coffee mule train bound for La Guaira](A-COFFEE-MULE-TRAIN-BOUND-FOR-LA-GUAIRA.md) · How did a mountain road shape the price and timing of a shipment from the Caracas valley?
+
+## Markets and state authority in Venezuela
+
+- [The regional bosses behind Guzmán Blanco’s central authority](THE-REGIONAL-BOSSES-BEHIND-GUZMAN-BLANCOS-CENTRAL-AUTHORITY.md) · How did Antonio Guzmán Blanco consolidate power in Venezuela without dispensing with regional strongmen?

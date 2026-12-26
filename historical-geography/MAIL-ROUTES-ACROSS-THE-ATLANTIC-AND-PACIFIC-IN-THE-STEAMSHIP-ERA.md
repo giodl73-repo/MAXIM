@@ -11,3 +11,7 @@ Across the Pacific, an 1872 envelope from the United States postal agency in Sha
 - [Sorting mail in a railway carriage](SORTING-MAIL-IN-A-RAILWAY-CARRIAGE.md) · Why would a letter receive a postmark between two stations?
 - [The registration receipt and the missing envelope](THE-REGISTRATION-RECEIPT-AND-THE-MISSING-ENVELOPE.md) · Which part of a letter’s journey can a registration record actually confirm?
 - [The letter that missed the Boston packet](THE-LETTER-THAT-MISSED-THE-BOSTON-PACKET.md) · Why might a letter prepaid for a Boston sailing leave from Quebec three days later?
+
+## Around the world with Nellie Bly
+
+- [The mail train that made a visit to Jules Verne possible](../explorers/THE-MAIL-TRAIN-THAT-MADE-A-VISIT-TO-JULES-VERNE-POSSIBLE.md) · How could delayed letters help a world traveler keep an extra appointment?

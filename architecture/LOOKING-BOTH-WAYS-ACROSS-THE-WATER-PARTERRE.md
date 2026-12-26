@@ -15,3 +15,7 @@ The palace describes a second use for that light. Sunlight reflected from the po
 - [Garden Statuary and Sight Lines at Versailles](../art-history/49-VERSAILLES-GARDEN-STATUARY-AND-SIGHT-LINES.md)
 - [Walking beside the Hundred Fountains](WALKING-BESIDE-THE-HUNDRED-FOUNTAINS.md) · How can a long watercourse give a garden walk direction and still reward looking closely?
 - [A hedge with a deliberate gap](A-HEDGE-WITH-A-DELIBERATE-GAP.md) · How can a break in a hedge direct attention toward a second garden?
+
+## Reading a designed landscape
+
+- [Three levels of water at the Shalimar Gardens](THREE-LEVELS-OF-WATER-AT-THE-SHALIMAR-GARDENS.md) · What does a side view of Lahore’s Shalimar Gardens add to the pattern of pools on a plan?

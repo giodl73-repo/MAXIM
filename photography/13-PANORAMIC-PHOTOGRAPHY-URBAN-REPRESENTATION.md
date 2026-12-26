@@ -41,3 +41,7 @@ Start with the catalog description to identify viewpoint, date, and the copy tha
 
 - [Street Photography and the Public Realm](11-STREET-PHOTOGRAPHY-PUBLIC-REALM.md) covers urban observation at street level.
 - [Computational Photography](08-COMPUTATIONAL-PHOTOGRAPHY.md) introduces the combination of multiple images in digital capture.
+
+## Making a view from photographs
+
+- [Forty-five photographs or one fisheye view](FORTY-FIVE-PHOTOGRAPHS-OR-ONE-FISHEYE-VIEW.md) · Why might a night-sky survey change cameras when clouds are moving through?

@@ -13,3 +13,7 @@ In the IMF's 2023 report, Canada was classified as free floating. The same repor
 ## See also
 
 - [Macroeconomics](04-MACROECONOMICS.md)
+
+## Banking institutions in nineteenth-century argument
+
+- [A rumor travels faster than an application for credit](A-RUMOR-TRAVELS-FASTER-THAN-AN-APPLICATION-FOR-CREDIT.md) · Why does a single rejection matter to observers in Lombard Street?

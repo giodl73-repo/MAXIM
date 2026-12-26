@@ -552,3 +552,7 @@ See also [Dramatic staging](DRAMATIC-STAGING.md).
 ## Related articles
 
 - [Prompt books and stage management cues](PROMPT-BOOKS-AND-STAGE-MANAGEMENT-CUES.md)
+
+## Making a view from photographs
+
+- [Two performers in one photographic figure](../photography/TWO-PERFORMERS-IN-ONE-PHOTOGRAPHIC-FIGURE.md) · Can a publicity photograph establish how a Victorian stage illusion worked?

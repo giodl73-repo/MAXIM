@@ -431,3 +431,7 @@ MANAGEMENT:
   Physical removal: effective only at very early stage (Caulerpa CA success)
   Biological control: rarely viable in marine systems (can't contain the predator)
 ```
+
+## How mineral deposits accumulate
+
+- [Diatomite beds in a lake and on a continental shelf](../geology/DIATOMITE-BEDS-IN-A-LAKE-AND-ON-A-CONTINENTAL-SHELF.md) · Why might the more numerous kind of diatomite deposit hold the smaller resource?

@@ -12,3 +12,7 @@ Start the WDR performance at 8 minutes 35 seconds. That is the beginning of the 
 
 - [The recurring theme in Berlioz's Symphonie fantastique](29-THE-RECURRING-THEME-IN-BERLIOZS-SYMPHONIE-FANTASTIQUE.md)
 - [The extra bar in Brahms’s Variations on a Theme by Haydn](THE-EXTRA-BAR-IN-BRAHMSS-VARIATIONS-ON-A-THEME-BY-HAYDN.md) · How can counting the opening phrase help a listener hear the design of the finale?
+
+## How wind instruments work
+
+- [The altered holes on a Boston keyed bugle](THE-ALTERED-HOLES-ON-A-BOSTON-KEYED-BUGLE.md) · What could a surviving bugle tell us about a soloist’s involvement in its design?

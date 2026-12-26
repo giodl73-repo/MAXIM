@@ -11,3 +11,7 @@ The signal raises the probability from 1% to about 8.3%, so it confirms the faul
 ## See also
 
 - [Induction and underdetermination](29-INDUCTION-AND-UNDERDETERMINATION.md)
+
+## Mill’s methods of induction
+
+- [The exhibition rooms where labels curled](../logic/THE-EXHIBITION-ROOMS-WHERE-LABELS-CURLED.md) · Why collect examples without the effect after finding an apparent common cause?

@@ -9,3 +9,7 @@ The congress endorsed a union that reached beyond the areas directly represented
 - [Historical geography](00-OVERVIEW.md)
 
 See also [The Dissolution of Gran Colombia](286-DISSOLUTION-OF-GRAN-COLOMBIA.md).
+
+## Alliances across South American borders
+
+- [The armies that cooperated before Guayaquil](THE-ARMIES-THAT-COOPERATED-BEFORE-GUAYAQUIL.md) · Had the northern and southern forces for South American independence already worked together when their commanders met in 1822?

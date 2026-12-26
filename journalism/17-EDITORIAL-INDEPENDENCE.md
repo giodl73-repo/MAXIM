@@ -14,3 +14,7 @@ Consider a newsroom investigating a company that buys its advertising. Its publi
 
 - [News agencies](16-NEWS-AGENCIES.md)
 - [Public broadcasting](14-PUBLIC-BROADCASTING.md)
+
+## Following a British newspaper through its records
+
+- [A circulation claim in the Guardian archive](A-CIRCULATION-CLAIM-IN-THE-GUARDIAN-ARCHIVE.md) · How could a researcher check whether an editor’s imagined newspaper public resembled the paying one?

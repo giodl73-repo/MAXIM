@@ -43,3 +43,7 @@ Prichard gained early recognition for poetry through the National Eisteddfod. Th
 
 - [Welsh Language Transmission](../world-languages/21-WELSH-LANGUAGE-TRANSMISSION.md) examines the settings in which Welsh is learned and used.
 - [Modern Irish-Language Literary Traditions](70-MODERN-IRISH-LANGUAGE-LITERATURE.md) follows fiction and poetry through publishing and translation in Irish.
+
+## The courts of medieval Wales
+
+- [A Welsh succession meeting in a Norman foundation](../political-history/A-WELSH-SUCCESSION-MEETING-IN-A-NORMAN-FOUNDATION.md) · Why did Llywelyn ap Iorwerth choose Strata Florida for a gathering of Welsh princes in 1238?

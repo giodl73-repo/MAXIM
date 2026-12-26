@@ -11,3 +11,7 @@ United Methodist Communications presents the Ignatian practice to a Methodist au
 ## See also
 
 - [Christianity](09-CHRISTIANITY.md)
+
+## Reading The Imitation of Christ
+
+- [A delay before passing on a report](A-DELAY-BEFORE-PASSING-ON-A-REPORT.md) · Which habits of listening belong to prudence in The Imitation of Christ?

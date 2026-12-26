@@ -12,3 +12,7 @@ William Duane traveled the mountain road in the opposite direction during his vi
 
 - [Coffee estates in Guatemala’s Alta Verapaz](COFFEE-ESTATES-IN-GUATEMALAS-ALTA-VERAPAZ.md)
 - [Lake Maracaibo’s first oil settlements](LAKE-MARACAIBOS-FIRST-OIL-SETTLEMENTS.md) · How did a lakeside fishing community change when oil camps appeared on shore?
+
+## Markets and state authority in Venezuela
+
+- [The price behind a Venezuelan cacao revolt](THE-PRICE-BEHIND-A-VENEZUELAN-CACAO-REVOLT.md) · How could the Caracas Company succeed in its royal mission and provoke rebellion among growers?

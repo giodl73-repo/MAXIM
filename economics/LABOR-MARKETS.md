@@ -17,3 +17,15 @@ Participation concerns whether people are employed or seeking work under the sur
 See also [Unemployment](UNEMPLOYMENT.md).
 
 See also [Worker cooperatives](WORKER-COOPERATIVES.md).
+
+## Jobs and workers
+
+- [Two paychecks and one employed person](TWO-PAYCHECKS-AND-ONE-EMPLOYED-PERSON.md) · When can a second job add to payroll employment without adding an employed person?
+
+## Canada’s changing entry rules
+
+- [The first hundred workers in Canada’s West Indian domestic scheme](../historical-geography/THE-FIRST-HUNDRED-WORKERS-IN-CANADAS-WEST-INDIAN-DOMESTIC-SCHEME.md) · What did Ottawa’s verdict of success in 1956 measure about women recruited from Jamaica and Barbados?
+
+## Arguments about the organization of work
+
+- [When the reward is getting to do the work](WHEN-THE-REWARD-IS-GETTING-TO-DO-THE-WORK.md) · How does Morris answer an objection about effort in a society without wages?

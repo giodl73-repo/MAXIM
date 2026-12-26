@@ -15,3 +15,11 @@ Preaching and print carried arguments to readers and congregations. Confessions,
 - [Christianity](09-CHRISTIANITY.md)
 - [Lutheran confessional documents](28-LUTHERAN-CONFESSIONAL-DOCUMENTS.md)
 - [The Reformation in Scandinavian kingdoms](105-REFORMATION-SCANDINAVIAN-KINGDOMS.md)
+
+## Who could exercise a right in central Europe?
+
+- [Two confessions in an imperial city after Augsburg](../political-history/TWO-CONFESSIONS-IN-AN-IMPERIAL-CITY-AFTER-AUGSBURG.md) · Could an imperial city with two established confessions use the settlement of 1555 to abolish one of them?
+
+## England’s monasteries under Henry VIII
+
+- [The signatures that ended Furness Abbey](../political-history/THE-SIGNATURES-THAT-ENDED-FURNESS-ABBEY.md) · How freely did the monks of Furness surrender their abbey to Henry VIII in 1537?

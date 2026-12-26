@@ -21,3 +21,7 @@ See also [Public service delivery in remote regions](67-PUBLIC-SERVICES-IN-REMOT
 ## Related articles
 
 - [Street closures for local special events](STREET-CLOSURES-FOR-LOCAL-SPECIAL-EVENTS.md)
+
+## New England towns and their residents
+
+- [The disputed choice of a Black governor in Connecticut](../historical-geography/THE-DISPUTED-CHOICE-OF-A-BLACK-GOVERNOR-IN-CONNECTICUT.md) · Why did revolutionary officials investigate John Anderson’s selection in Hartford in 1776?

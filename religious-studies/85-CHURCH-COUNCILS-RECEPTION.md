@@ -29,3 +29,7 @@ See also [Ecumenical Dialogues on Baptism](93-ECUMENICAL-DIALOGUES-BAPTISM.md).
 See also [Christological Language at Chalcedon](CHRISTOLOGICAL-LANGUAGE-AT-CHALCEDON.md).
 
 See also [Church Synods and Their Proceedings](CHURCH-SYNODS-AND-THEIR-PROCEEDINGS.md).
+
+## Patterns of early Christian worship
+
+- [The reading that lasts as long as time permits](THE-READING-THAT-LASTS-AS-LONG-AS-TIME-PERMITS.md) · What fixes the boundary between reading and exhortation in Justin’s account?

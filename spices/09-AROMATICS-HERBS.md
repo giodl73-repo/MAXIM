@@ -426,3 +426,7 @@ PHENOLICS AS NATURAL PRESERVATIVES:
 **Thai basil ≠ Italian basil:** Methyl chavicol dominant in Thai basil → anise/tarragon note. Eugenol + linalool dominant in Italian basil → floral-clove. These are genuinely different flavor profiles, not just intensities.
 
 **"Herb" = mild, "Spice" = strong — false:** This stereotype doesn't hold. Fresh horseradish and fresh chili are more intense than many dried spices. Dried rosemary and sage are more intense than fresh dill. Character and intensity are compound-specific, not herb-vs-spice.
+
+## How the body responds
+
+- [Two ways to sense a bowl of soup](../human-biology/TWO-WAYS-TO-SENSE-A-BOWL-OF-SOUP.md) · Where does a sensory neuron first enter the chain when someone smells an herb and tastes salt?

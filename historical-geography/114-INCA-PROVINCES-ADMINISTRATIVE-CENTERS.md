@@ -11,3 +11,7 @@ One center offers a detailed example rather than a template for every province. 
 ## See also
 
 - [Historical geography](00-OVERVIEW.md)
+
+## Contested claims in Peruvian history
+
+- [The late arrivals at the division of Atahualpa’s ransom](THE-LATE-ARRIVALS-AT-THE-DIVISION-OF-ATAHUALPAS-RANSOM.md) · Why did the treasure brought to Cajamarca produce a dispute among the Spanish victors?

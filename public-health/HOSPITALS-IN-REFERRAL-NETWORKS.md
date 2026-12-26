@@ -14,3 +14,7 @@ Return can occur when the specialist service reviews an outpatient referral and 
 
 - [Health policy](08-HEALTH-POLICY.md)
 - [Emergency medical services as a system](EMERGENCY-MEDICAL-SERVICES-AS-A-SYSTEM.md)
+
+## Birth and infant mortality records
+
+- [A birth registered in one county and counted in another](A-BIRTH-REGISTERED-IN-ONE-COUNTY-AND-COUNTED-IN-ANOTHER.md) · Which county gets a birth when a family travels across a county line for delivery?

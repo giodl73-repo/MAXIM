@@ -409,3 +409,11 @@ RECENT DISRUPTION:
 
 - [Reading aloud in the Pepys household](READING-ALOUD-IN-THE-PEPYS-HOUSEHOLD.md) · Whose reading appears in a diary when one person holds the book and another listens?
 - [A cheap edition in a railway bookstall](A-CHEAP-EDITION-IN-A-RAILWAY-BOOKSTALL.md) · What changed about the expected reader when a long work became a pocket volume for travelers?
+
+## Advertising through the US mail
+
+- [When a duplicated sheet counted as printed matter](../historical-geography/WHEN-A-DUPLICATED-SHEET-COUNTED-AS-PRINTED-MATTER.md) · Why might a merchant check a postal rule before buying an office duplicator?
+
+## An Antwerp printing household
+
+- [Books in place of wages for Jan Moretus](../social-history/BOOKS-IN-PLACE-OF-WAGES-FOR-JAN-MORETUS.md) · How could an Antwerp printer’s son earn something from a decade of unpaid work?

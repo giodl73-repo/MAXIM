@@ -15,3 +15,7 @@ See also [Philosophy of Science](06-PHILOSOPHY-OF-SCIENCE.md).
 ## Related questions in epistemology
 
 - [The bad-lot objection to inference to the best explanation](THE-BAD-LOT-OBJECTION-TO-INFERENCE-TO-THE-BEST-EXPLANATION.md)
+
+## Mill’s methods of induction
+
+- [The unexplained weight in a shipment](../logic/THE-UNEXPLAINED-WEIGHT-IN-A-SHIPMENT.md) · When is a remainder evidence for a new contribution?

@@ -11,3 +11,7 @@ The heritage documentation also describes how changes in cattle raising and land
 ## See also
 
 - [Historical Geography](00-OVERVIEW.md)
+
+## Markets and state authority in Venezuela
+
+- [Who received land under Betancourt’s agrarian reform](WHO-RECEIVED-LAND-UNDER-BETANCOURTS-AGRARIAN-REFORM.md) · What did a provisional title tell a Venezuelan farming household about the wider policy behind it?

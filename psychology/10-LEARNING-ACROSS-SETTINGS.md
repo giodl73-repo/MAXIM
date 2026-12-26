@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: psychology/10-LEARNING-ACROSS-SETTINGS.md
 canonical_path: psychology/10-LEARNING-ACROSS-SETTINGS.md
-backsource_ids: [proof-backfill:psychology:10-learning-across-settings]
+backsource_ids: [proof-backfill:psychology:10-learning-across-settings, git-history:psychology:10-learning-across-settings]
 concepts: [learning, across, settings]
 root_concepts: [learning, across]
 index_roles: [guide, root-concept]

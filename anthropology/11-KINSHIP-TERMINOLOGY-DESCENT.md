@@ -21,3 +21,11 @@ Start from the person whose relationships are being described. In a diagram, pla
 ## Compare descent rules separately
 
 A patrilineal or matrilineal rule can assign membership through a specified line, while bilateral reckoning recognizes relations through both parents. None of those descriptions, on its own, establishes who lives together or assumes everyday care. To describe those arrangements, add observations of practice and any locally relevant rules to the diagram. [@r35KinOpen]
+
+## Canadian arms and flags
+
+- [Three shields for Marie-Éden Lafond](../social-history/THREE-SHIELDS-FOR-MARIE-EDEN-LAFOND.md) · How can three quite different heraldic designs identify the same daughter?
+
+## Following an Ojibwe dictionary entry
+
+- [A friend addressed as niijii](../world-languages/A-FRIEND-ADDRESSED-AS-NIIJII.md) · What would a reader miss by copying only the English gloss my friend?

@@ -17,3 +17,7 @@ A reader comparing emergencies should look at the source of authority, the scope
 ## Related articles
 
 - [Parliamentary confirmation under Canada’s Emergencies Act](../law/PARLIAMENTARY-CONFIRMATION-UNDER-CANADAS-EMERGENCIES-ACT.md)
+
+## Poland’s Constitution of May 1791
+
+- [Who governed if the Polish king became a prisoner](../political-history/WHO-GOVERNED-IF-THE-POLISH-KING-BECAME-A-PRISONER.md) · How did the May Constitution provide for a ruler captured in war?

@@ -15,3 +15,7 @@ Benedict XVI’s *Verbum Domini* presents the sequence in a modern Catholic sett
 ## Private Christian reading
 
 - [An imagined conversation in a devotional book](AN-IMAGINED-CONVERSATION-IN-A-DEVOTIONAL-BOOK.md) · Why does The Imitation of Christ alternate between a questioning disciple and an answering voice?
+
+## Reading The Imitation of Christ
+
+- [A devotional reader covers the author’s name](A-DEVOTIONAL-READER-COVERS-THE-AUTHORS-NAME.md) · Why would a manual of devotion ask readers to distrust literary prestige?

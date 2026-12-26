@@ -13,3 +13,7 @@ A household sample supplied a further check on the register-based counts. It hel
 ## See also
 
 - [18 — Population Registers and Register-Based Censuses](18-REGISTER-BASED-CENSUSES.md)
+
+## Population tables from Asian censuses
+
+- [Who was in Hong Kong at three in the morning?](WHO-WAS-IN-HONG-KONG-AT-THREE-IN-THE-MORNING.md) · How can the resident total exceed the number present even when visitors appear in the second count?

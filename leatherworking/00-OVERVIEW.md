@@ -258,3 +258,7 @@ leatherworking/
 **A "side" vs. a "hide" vs. a "bend"**: A full hide is the whole animal; a side is half the hide (split lengthwise — the more common purchase unit); a bend is the back section of a side (the premium portion). When buying from a leather supplier, know which cut you're getting.
 
 **Brain-tanned leather is distinct from modern commercial leathers.** Brain-tanned buckskin is a historical/artisanal product, very different from any commercial leather. It is machine-washable (uniquely), smoke-set, and extraordinarily soft. It is not available commercially at scale. It's a craft tradition in its own right, separate from commercial leatherworking.
+
+## From flat leather to a finished shoe
+
+- [Three reference points for shaping a shoe upper](THREE-REFERENCE-POINTS-FOR-SHAPING-A-SHOE-UPPER.md) · How can a machine-shaped toe and hand-worked sides belong to the same factory shoe?

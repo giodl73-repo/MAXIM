@@ -370,3 +370,7 @@ VENUS MISSION PORTFOLIO
 **"Crushing" surface pressure requires context**: 92 bar = pressure at ~900 m depth in Earth's ocean. Manageable for specially designed hardware, but Venera landers were only built to survive ~1-2 hours. Modern AREE (Venus surface rover proposals) use mechanical computers to avoid electronics destruction.
 
 **Global resurfacing ≠ plate tectonics**: Venus's young surface age (~500-800 Ma) could mean plates did turn over — but there's no clear evidence of subduction, mid-ocean ridges, or linear volcanic chains like on Earth. It could instead be volcanic flood resurfacing over a short period.
+
+## Apparent size and planetary phase
+
+- [A larger crescent and a smaller full Venus](../astronomy/A-LARGER-CRESCENT-AND-A-SMALLER-FULL-VENUS.md) · How can Venus look larger in a telescope at the same time that less of its face is lit?

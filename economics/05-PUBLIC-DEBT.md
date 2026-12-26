@@ -56,3 +56,7 @@ See also [macroeconomics](04-MACROECONOMICS.md).
 ## Related readings
 
 - [Public debt maturity and refinancing in government budgets](PUBLIC-DEBT-MATURITY-AND-REFINANCING-IN-GOVERNMENT-BUDGETS.md)
+
+## Federal authority in the early republic
+
+- [The merchant and the Loyalist in the Treaty of Paris](../historical-geography/THE-MERCHANT-AND-THE-LOYALIST-IN-THE-TREATY-OF-PARIS.md) · Did peace in 1783 give a British creditor and an owner of confiscated land the same route to recovery?

@@ -11,3 +11,7 @@ A dispute can arise later over whether the factory gave the required notice. A g
 ## See also
 
 - [Collective bargaining coverage](35-COLLECTIVE-BARGAINING-COVERAGE.md)
+
+## Work stoppages
+
+- [Four work stoppages in a month when only one began](FOUR-WORK-STOPPAGES-IN-A-MONTH-WHEN-ONLY-ONE-BEGAN.md) · How can a labour dispute appear in several monthly counts and only once in an annual count?

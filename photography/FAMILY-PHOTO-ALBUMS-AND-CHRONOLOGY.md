@@ -15,3 +15,11 @@ A chronology can record the caption as written, its level of precision, and the 
 ## Related articles
 
 - [The Scurlock family photograph album](THE-SCURLOCK-FAMILY-PHOTOGRAPH-ALBUM.md)
+
+## Recognizing early photographs
+
+- [The metal under a tintype portrait](THE-METAL-UNDER-A-TINTYPE-PORTRAIT.md) · How can a paper sleeve conceal the most useful evidence for identifying an early photograph?
+
+## Villages and crossings on the Great Plains
+
+- [The Freeman homestead beyond the famous log cabin](../historical-geography/THE-FREEMAN-HOMESTEAD-BEYOND-THE-FAMOUS-LOG-CABIN.md) · How many different houses could appear in photographs of one Nebraska homestead?

@@ -17,3 +17,7 @@ The gongs’ pattern and the placement of subdivisions can differ among forms. R
 ## Related forms and performance practices
 
 - [Comparing ketawang and ladrang gong cycles](COMPARING-KETAWANG-AND-LADRANG-GONG-CYCLES.md)
+
+## Hands at work on instruments
+
+- [The free hand at a Javanese saron](THE-FREE-HAND-AT-A-JAVANESE-SARON.md) · What job does the player’s other hand do after a metal key sounds?

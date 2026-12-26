@@ -55,3 +55,11 @@ See also [local government finance](02-LOCAL-GOVERNMENT-FINANCE.md).
 ## Related articles
 
 - [Cost of service in municipal electricity rates](COST-OF-SERVICE-IN-MUNICIPAL-ELECTRICITY-RATES.md)
+
+## Arabian ports and their hinterlands
+
+- [Moving the site of Bahrain’s new power house](../economic-history/MOVING-THE-SITE-OF-BAHRAINS-NEW-POWER-HOUSE.md) · What decisions were still open after Bahrain accepted an electricity contractor’s tender?
+
+## Connections in Qajar Iran
+
+- [A second life for Tehran’s gasworks](../economic-history/A-SECOND-LIFE-FOR-TEHRANS-GASWORKS.md) · What survived the failure to illuminate Tehran with coal gas?

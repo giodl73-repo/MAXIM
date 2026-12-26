@@ -507,3 +507,7 @@ Newton's achievement was not just deriving better formulas — it was providing 
 **The Church's position was not uniformly anti-science.** The Gregorian calendar reform (1582) used Copernican-influenced astronomical tables. Many clergy were enthusiastic natural philosophers. The Galileo case was exceptional.
 
 **Descartes' vortex theory was not obviously stupid.** He gave a contact-action mechanism for gravity (planets swept along in fluid vortices). This was philosophically consistent with mechanical philosophy. It was displaced by Newton's action-at-distance, which was philosophically embarrassing but mathematically superior.
+
+## How scientists worked together
+
+- [A letter and a demonstration in early experimental science](A-LETTER-AND-A-DEMONSTRATION-IN-EARLY-EXPERIMENTAL-SCIENCE.md) · How could a group committed to seeing things for itself make such extensive use of letters?

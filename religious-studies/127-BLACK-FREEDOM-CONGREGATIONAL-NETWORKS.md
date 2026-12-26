@@ -1,3 +1,22 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:religious-studies:black-freedom-congregational-networks
+kind: guide
+module: religious-studies
+section: religious-studies
+title: Congregational Networks in the Black Freedom Struggle
+status: source-custody
+source_custody: partial
+current_path: religious-studies/127-BLACK-FREEDOM-CONGREGATIONAL-NETWORKS.md
+canonical_path: religious-studies/127-BLACK-FREEDOM-CONGREGATIONAL-NETWORKS.md
+backsource_ids: [proof-backfill:religious-studies:127-black-freedom-congregational-networks, git-history:religious-studies:127-black-freedom-congregational-networks]
+concepts: [black, freedom, congregational, networks]
+root_concepts: [black, freedom]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
+---
 # Congregational Networks in the Black Freedom Struggle
 
 Black congregations furnished meeting spaces, relationships and leadership for many campaigns in the U.S. Black freedom struggle. The Southern Christian Leadership Conference grew out of organizing that brought ministers and movement leaders together across cities. Its formation gives a case for examining what local congregations could contribute to regional action. [@r35KingSCLC]
@@ -11,3 +30,11 @@ The strength and activity of these connections differed by place. Records of mee
 ## See also
 
 - [Christianity](09-CHRISTIANITY.md)
+
+## Local records of the south central United States
+
+- [The children who printed Freedom Summer in Hattiesburg](../historical-geography/THE-CHILDREN-WHO-PRINTED-FREEDOM-SUMMER-IN-HATTIESBURG.md) · What could an eleven-year-old contribute to a Mississippi voting campaign in 1964?
+
+## Trade and displacement in Alaska and Washington
+
+- [The church rebuilt by families removed from Unalaska](../historical-geography/THE-CHURCH-REBUILT-BY-FAMILIES-REMOVED-FROM-UNALASKA.md) · Why does an account of an internment camp say both that there was no church and that residents named one after their church at home?

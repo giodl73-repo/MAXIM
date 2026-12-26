@@ -21,3 +21,7 @@ The Metropolitan Museum of Art describes the central painting as preceding the w
 ## Religious scenes in paint
 
 - [The fenced garden in Fra Angelico’s Annunciation at San Marco](THE-FENCED-GARDEN-IN-FRA-ANGELICOS-ANNUNCIATION-AT-SAN-MARCO.md) · What does a wooden fence add to an open arcade in a painted Annunciation?
+
+## Looking across different kinds of art
+
+- [Balance without a mirror image](BALANCE-WITHOUT-A-MIRROR-IMAGE.md) · Can a design feel balanced when the two sides refuse to match?

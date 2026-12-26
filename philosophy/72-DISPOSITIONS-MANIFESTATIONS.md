@@ -11,3 +11,11 @@ A related case occurs when the stimulus causes the disposition to disappear befo
 ## See also
 
 - [Laws of nature and necessity](66-LAWS-OF-NATURE-NECESSITY.md)
+
+## Kinds of being in Aristotle’s Categories
+
+- [A grammar lesson inside a mind](A-GRAMMAR-LESSON-INSIDE-A-MIND.md) · How can a piece of knowledge be in a subject while a hand is part of one?
+
+## Purpose in Aristotle’s Physics
+
+- [The swallow builds without a blueprint](THE-SWALLOW-BUILDS-WITHOUT-A-BLUEPRINT.md) · Does explaining a nest by its purpose require a bird to deliberate about architecture?

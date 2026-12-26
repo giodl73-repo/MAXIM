@@ -401,3 +401,11 @@ IMPLICATION:
 ## Stories in circulation
 
 - [How a Grimm tale changed between its editions](HOW-A-GRIMM-TALE-CHANGED-BETWEEN-ITS-EDITIONS.md) · What changes when a spinning girl gives way to a household of toads in The Three Feathers?
+
+## Comparing folktale variants
+
+- [A rooster in a tale indexed under a donkey](A-ROOSTER-IN-A-TALE-INDEXED-UNDER-A-DONKEY.md) · How could a collector find Maud Long’s story without knowing what kind of animal Jack carried?
+
+## Fables in two English tellings
+
+- [Which way does the water run in the wolf’s accusation](WHICH-WAY-DOES-THE-WATER-RUN-IN-THE-WOLFS-ACCUSATION.md) · Can a familiar fable keep its outcome while changing the lamb’s strongest defense?

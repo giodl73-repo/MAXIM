@@ -13,3 +13,7 @@ The same cities might be a poor choice for explaining an exceptional result. A r
 - [Sociology](00-OVERVIEW.md)
 - [Research Methods](09-RESEARCH-METHODS.md)
 - [Deviant cases in comparative research](DEVIANT-CASES-IN-COMPARATIVE-RESEARCH.md)
+
+## Reading Jacob Riis as a field observer
+
+- [A garden survives in the name of a court](A-GARDEN-SURVIVES-IN-THE-NAME-OF-A-COURT.md) · How can a description of one lot preserve the stages of neighborhood change?

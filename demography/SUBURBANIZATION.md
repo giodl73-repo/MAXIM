@@ -14,3 +14,7 @@ Annexation can make a city appear larger without anyone moving. Adding counties 
 
 - [Urbanization](07-URBANIZATION.md)
 - [Urban primacy](URBAN-PRIMACY.md)
+
+## Florence in Villani’s chronicle
+
+- [Where visitors thought Florence began](../historical-geography/WHERE-VISITORS-THOUGHT-FLORENCE-BEGAN.md) · How far beyond the city walls could a traveller see the wealth of Florence around 1338?

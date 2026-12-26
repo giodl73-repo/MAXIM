@@ -474,3 +474,7 @@ Partially right, chronologically wrong. Roman monumental capitals: yes, that is 
 
 **Chinese script has never been alphabetized**
 Unlike Japanese (which borrowed Chinese characters and then developed phonetic kana), Chinese remained logographic. Various romanization systems exist (Pinyin, Wade-Giles) for transcription purposes, but the writing system itself never underwent alphabetization. This is not an oversight — the tonal, morphosyllabic structure of Chinese makes the logographic system well-suited to its language.
+
+## Learning to read and write in Frederick Douglass’s Narrative
+
+- [Letters on the shipwright’s timber](../education/LETTERS-ON-THE-SHIPWRIGHTS-TIMBER.md) · How did an industrial marking system supply the start of a writing lesson?

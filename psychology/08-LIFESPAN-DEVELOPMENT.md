@@ -9,7 +9,7 @@ status: in-review
 source_custody: partial
 current_path: psychology/08-LIFESPAN-DEVELOPMENT.md
 canonical_path: psychology/08-LIFESPAN-DEVELOPMENT.md
-backsource_ids: [proof-backfill:psychology:08-lifespan-development]
+backsource_ids: [proof-backfill:psychology:08-lifespan-development, git-history:psychology:08-lifespan-development]
 concepts: [lifespan, development]
 root_concepts: [lifespan, development]
 index_roles: [guide, root-concept]

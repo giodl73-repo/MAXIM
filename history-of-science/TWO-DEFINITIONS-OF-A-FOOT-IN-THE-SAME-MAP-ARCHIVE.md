@@ -14,3 +14,7 @@ Check the unit specified for the original coordinate system. The arithmetic here
 
 - [11 — Showing Uncertainty on Maps](../cartography/11-MAP-UNCERTAINTY.md)
 - [Reading the uncertainty on a calibration certificate](READING-THE-UNCERTAINTY-ON-A-CALIBRATION-CERTIFICATE.md) · What does a number in parentheses add to the stated value of a reference weight?
+
+## Reading SI notation on a label
+
+- [A comma in a shipment’s mass](A-COMMA-IN-A-SHIPMENTS-MASS.md) · How could a reader distinguish a decimal mark from a thousands separator?

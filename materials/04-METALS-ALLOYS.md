@@ -606,3 +606,7 @@ mechanisms (work hardening, solid solution, precipitation) trade strength for to
 Grain refinement (Hall-Petch) increases σ_y AND improves K_IC. This is why HSLA steels
 use controlled rolling with microalloying to refine grains rather than just adding more
 carbon or quenching.
+
+## Reading the old iron furnaces
+
+- [From a brittle pig to a spongy loop](../metalworking/FROM-A-BRITTLE-PIG-TO-A-SPONGY-LOOP.md) · Why did the first refined iron at a forge still look full of holes?

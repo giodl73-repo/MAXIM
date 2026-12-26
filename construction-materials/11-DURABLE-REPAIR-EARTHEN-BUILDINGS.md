@@ -36,3 +36,11 @@ Consider a historic adobe wall whose surface patch deteriorates after each rainy
 
 - [Prehistoric and Vernacular Construction Materials](01-PREHISTORIC-VERNACULAR.md)
 - [Vernacular Architecture](../architecture-history/08-VERNACULAR.md)
+
+## Changing institutions in Arizona, Nevada and Utah
+
+- [Two roofs over Casa Grande in Arizona](../historical-geography/TWO-ROOFS-OVER-CASA-GRANDE-IN-ARIZONA.md) · How can the material of a shelter help date an old photograph of Casa Grande?
+
+## Reading a wall in layers
+
+- [A polished surface over sun-dried brick](../masonry/A-POLISHED-SURFACE-OVER-SUN-DRIED-BRICK.md) · Could the smooth colored face of an earthen wall itself be made of earth?

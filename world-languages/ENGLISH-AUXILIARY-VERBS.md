@@ -14,3 +14,7 @@ Compare *She likes tea* with *Does she like tea?* and *She does not like tea*. T
 
 - [World Languages overview](00-OVERVIEW.md)
 - [English tag questions](ENGLISH-TAG-QUESTIONS.md)
+
+## English choices in short exchanges
+
+- [Three ways to offer a ride on Friday](THREE-WAYS-TO-OFFER-A-RIDE-ON-FRIDAY.md) · What does a choice of future form suggest about when the plan was made?

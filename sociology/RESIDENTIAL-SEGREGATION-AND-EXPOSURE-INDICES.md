@@ -14,3 +14,11 @@ The illustrative exposure of A to B is 0.75 × 0.40 plus 0.25 × 0.80, or **0.50
 ## See also
 
 - [Residential segregation](RESIDENTIAL-SEGREGATION.md)
+
+## Neighborhood decisions at Hull-House
+
+- [The evening inspection after a day of washing](THE-EVENING-INSPECTION-AFTER-A-DAY-OF-WASHING.md) · Which costs disappear when a neighborhood survey records only its findings?
+
+## The making of colonial Mexican towns
+
+- [Where Tlacotalpan’s two quarters met](../historical-geography/WHERE-TLACOTALPANS-TWO-QUARTERS-MET.md) · How did a river port on the Gulf coast give unequal districts a shared public centre?

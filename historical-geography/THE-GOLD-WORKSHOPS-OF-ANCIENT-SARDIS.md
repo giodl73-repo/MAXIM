@@ -12,3 +12,7 @@ Yet samples of natural gold from streams around Sardis have proved remarkably po
 
 - [128 — Aksumite Ports, Coinage, and Red Sea Exchange](128-AKSUM-PORTS-COINAGE-RED-SEA.md)
 - [A storeroom at Knossos](A-STOREROOM-AT-KNOSSOS.md) · What can a row of large storage jars establish about the movement of goods through a Cretan palace?
+
+## Anatolian cities and the people they drew
+
+- [The sculptors who carried the name of Aphrodisias abroad](../economic-history/THE-SCULPTORS-WHO-CARRIED-THE-NAME-OF-APHRODISIAS-ABROAD.md) · Does a statue signed by an Aphrodisian sculptor prove that its marble traveled from Caria?

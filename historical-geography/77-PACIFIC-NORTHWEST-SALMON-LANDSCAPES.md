@@ -9,6 +9,13 @@ status: in-review
 source_custody: partial
 current_path: historical-geography/77-PACIFIC-NORTHWEST-SALMON-LANDSCAPES.md
 canonical_path: historical-geography/77-PACIFIC-NORTHWEST-SALMON-LANDSCAPES.md
+backsource_ids: [proof-backfill:historical-geography:77-pacific-northwest-salmon-landscapes, git-history:historical-geography:77-pacific-northwest-salmon-landscapes]
+concepts: [pacific, northwest, salmon, landscapes]
+root_concepts: [pacific, northwest]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
 ---
 # 77 — Pacific Northwest Salmon Landscapes and Settlement
 
@@ -45,3 +52,15 @@ In 1957 the reservoir behind The Dalles Dam submerged Celilo Falls. The loss cha
 - [Gulf Pearling Towns](73-GULF-PEARLING-TOWNS.md) examines another relationship between seasonal harvest, settlement, and exchange.
 - [Intertidal Zonation and Rocky Shore Communities](../marine-biology/10-INTERTIDAL-ZONATION-ROCKY-SHORES.md) describes ecological patterns in a different Pacific coastal setting.
 - [The Columbia River Basin and Dam-Related Relocation](78-COLUMBIA-BASIN-DAM-RELOCATION.md) follows changes to communities upstream of Grand Coulee Dam.
+
+## Decisions about territory in Canada
+
+- [From the Lyell Island blockade to the Gwaii Haanas board](FROM-THE-LYELL-ISLAND-BLOCKADE-TO-THE-GWAII-HAANAS-BOARD.md) · What could the Council of the Haida Nation and Canada decide together while their positions on title differed?
+
+## The changing American West
+
+- [A second chapter for Washington’s Elwha River](A-SECOND-CHAPTER-FOR-WASHINGTONS-ELWHA-RIVER.md) · Why was the Lower Elwha Klallam Tribe still changing the river a decade after dam removal?
+
+## Tlingit and Haida encounters
+
+- [The trading canoes that stopped short of Sitka](THE-TRADING-CANOES-THAT-STOPPED-SHORT-OF-SITKA.md) · How did a Tlingit withdrawal in 1804 divert trade from Russian merchants?

@@ -15,3 +15,7 @@ Water discharging through a visible overflow scupper can indicate that the prima
 ## Related reading
 
 - [Water entry at wall and roof junctions](WATER-ENTRY-AT-WALL-AND-ROOF-JUNCTIONS.md)
+
+## Identifying historic roof coverings
+
+- [An open strip of metal between two slate slopes](../construction-materials/AN-OPEN-STRIP-OF-METAL-BETWEEN-TWO-SLATE-SLOPES.md) · Does exposed metal in the valley of a slate roof mean pieces have fallen away?

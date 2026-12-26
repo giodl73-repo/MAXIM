@@ -14,3 +14,7 @@ A sentence such as *By noon she had read the report* places the reading before a
 
 - [World Languages overview](00-OVERVIEW.md)
 - [English counterfactual conditionals](ENGLISH-COUNTERFACTUAL-CONDITIONALS.md)
+
+## English choices in short exchanges
+
+- [The parcel still hasn’t arrived](THE-PARCEL-STILL-HASNT-ARRIVED.md) · What changes when yet moves out of a delivery complaint and still comes in?

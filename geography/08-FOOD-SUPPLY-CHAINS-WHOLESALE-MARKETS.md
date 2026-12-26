@@ -39,3 +39,11 @@ Suppose a market receives tomatoes from several farms in the morning. Buyers can
 - [Postharvest Grain Storage and Loss Measurement](../agriculture/10-POSTHARVEST-GRAIN-STORAGE-LOSSES.md)
 
 See also [Reading Wholesale Produce Price Reports](11-WHOLESALE-PRODUCE-PRICE-REPORTS.md).
+
+## People and records on British railways
+
+- [A milk churn at King’s Cross by night](../historical-geography/A-MILK-CHURN-AT-KINGS-CROSS-BY-NIGHT.md) · What can a recollection of noise add to a railway freight history?
+
+## The goods in the 1893 sale statute
+
+- [Twenty extra crates on the platform](../law/TWENTY-EXTRA-CRATES-ON-THE-PLATFORM.md) · Which choices did a delivery of 120 crates give a buyer who ordered 100?

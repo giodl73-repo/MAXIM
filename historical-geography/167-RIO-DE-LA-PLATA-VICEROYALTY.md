@@ -13,3 +13,7 @@ The viceroyalty's boundaries do not correspond to a single modern country's bord
 - [Historical geography](00-OVERVIEW.md)
 
 See also [Plazas in Paraguayan Mission Towns](PLAZAS-IN-PARAGUAYAN-MISSION-TOWNS.md).
+
+## Alliances across South American borders
+
+- [Two meanings of independence on the eastern bank of the Plata](TWO-MEANINGS-OF-INDEPENDENCE-ON-THE-EASTERN-BANK-OF-THE-PLATA.md) · Why did a declaration of independence in 1825 still leave the future of Uruguay unsettled?

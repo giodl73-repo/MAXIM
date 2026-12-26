@@ -9,3 +9,7 @@ On two images taken years apart, align fixed features before comparing the outli
 ## See also
 
 - [Coastal dune succession](COASTAL-DUNE-SUCCESSION.md)
+
+## European settlements at the water’s edge
+
+- [A forest between two shores on the Curonian Spit](../geography/A-FOREST-BETWEEN-TWO-SHORES-ON-THE-CURONIAN-SPIT.md) · Why does a route along the Curonian Lagoon pass settlements protected by work on the Baltic shore?

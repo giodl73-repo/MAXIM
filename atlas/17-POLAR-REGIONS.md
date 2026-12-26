@@ -1,3 +1,22 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:atlas:polar-regions
+kind: guide
+module: atlas
+section: atlas
+title: Polar regions
+status: source-custody
+source_custody: partial
+current_path: atlas/17-POLAR-REGIONS.md
+canonical_path: atlas/17-POLAR-REGIONS.md
+backsource_ids: [proof-backfill:atlas:17-polar-regions, git-history:atlas:17-polar-regions]
+concepts: [polar, regions]
+root_concepts: [polar, regions]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
+---
 # Polar regions
 
 The Arctic centers on an ocean bordered by continents. Antarctica is a continent surrounded by the Southern Ocean. A polar map showing coastlines gives a different comparison from a map showing the outer reach of sea ice on a particular date. [@nsidc-polar-sea-ice-wave2]
@@ -14,3 +33,7 @@ The Arctic and Antarctic circles are geographic lines defined by latitude. Scien
 
 - [05 — Global Biomes & Ecoregions](05-GLOBAL-BIOMES.md)
 - [Deserts](16-DESERTS.md)
+
+## Settlements and stations in the polar regions
+
+- [Two periods of farming in southern Greenland](../historical-geography/TWO-PERIODS-OF-FARMING-IN-SOUTHERN-GREENLAND.md) · Did the same farming tradition continue unbroken at Kujataa?

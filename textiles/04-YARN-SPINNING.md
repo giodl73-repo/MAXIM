@@ -370,3 +370,15 @@ OPEN-END / ROTOR SPINNING (1963, development from ~1960s):
 **Worsted is a spinning system AND a yarn weight**: Worsted spinning = combed, parallel-aligned fibers → smooth yarn. "Worsted weight" knitting yarn = medium-weight (NOT necessarily worsted-spun). Context matters.
 
 **Twist angle affects everything**: Low twist = soft, fuzzy, absorbent (good for towels), weak. High twist = hard, smooth, strong, but less absorbent. Crepe fabrics use very high-twist yarn → characteristic pebbled texture + stretch. This is why towels and dress shirts feel completely different even if made from similar cotton.
+
+## Color at the textile mill
+
+- [A heather gray yarn and a gray stripe](A-HEATHER-GRAY-YARN-AND-A-GRAY-STRIPE.md) · At what point in cloth production does the mill have to choose the colors for a heather and a stripe?
+
+## Following fiber through a mill
+
+- [Six cotton strands entering a drawing frame](SIX-COTTON-STRANDS-ENTERING-A-DRAWING-FRAME.md) · How can combining several lengths of cotton help a mill produce an even yarn?
+
+## Industrial settlements in England and Wales
+
+- [The cotton towns that followed the Derwent](../historical-geography/THE-COTTON-TOWNS-THAT-FOLLOWED-THE-DERWENT.md) · Why did factory owners in rural Derbyshire need to build housing as well as mills?

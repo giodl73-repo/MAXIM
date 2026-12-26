@@ -9,3 +9,11 @@ Imagine a small press issues a local history. Deposit puts a copy into a designa
 For electronic publications, collecting and making a copy available can involve different systems from those used for print. Deposit does not itself grant permission to share a file publicly. The formats covered and terms of access depend on the jurisdiction and institution.
 
 See also [National Bibliographies](16-NATIONAL-BIBLIOGRAPHIES.md).
+
+## Learning and statehood in Ukraine
+
+- [How an older Kyiv collection entered a new national library](../social-history/HOW-AN-OLDER-KYIV-COLLECTION-ENTERED-A-NEW-NATIONAL-LIBRARY.md) · Why might a book published before 1918 belong to a library founded that year in Ukraine?
+
+## Library buildings
+
+- [How legal deposit changed a library roof](../architecture/HOW-LEGAL-DEPOSIT-CHANGED-A-LIBRARY-ROOF.md) · Why did Trinity College Dublin raise the roof of the Long Room in 1860?

@@ -442,3 +442,11 @@ Low-coherence interferometry for depth sectioning. The medical equivalent of ult
 **OCT depth vs. confocal depth**: OCT axial resolution (5-15 um) is set by source bandwidth, not NA. Confocal axial resolution is set by NA (depth of focus). OCT can image deeper (mm scale in tissue) than confocal (100-200 um) because it uses coherent gating, not pinhole spatial filtering.
 
 **Adaptive optics "correction" means wavefront, not all aberrations**: AO corrects wavefront phase errors (the "blurring" aberrations). It doesn't correct for geometric distortions, vignetting, or scattering (multiply-scattered light is lost regardless). In thick scattering tissue, AO is less effective because scattering creates truly random, uncorrelatable wavefronts.
+
+## Tracing light through familiar scenes
+
+- [The sideways step inside a pair of binoculars](THE-SIDEWAYS-STEP-INSIDE-A-PAIR-OF-BINOCULARS.md) · How can light enter a wide front lens and emerge through an eyepiece much closer to the center?
+
+## What an eye test measures
+
+- [A circular map of the field of view](../clinical-medicine/A-CIRCULAR-MAP-OF-THE-FIELD-OF-VIEW.md) · Why did a patient punch a chart during an examination with a McHardy perimeter?

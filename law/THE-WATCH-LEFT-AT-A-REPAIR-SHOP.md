@@ -15,3 +15,7 @@ Now put the watch back on the bench. A claim against the driver and a disagreeme
 - [Private law](PRIVATE-LAW.md)
 - [A right of way in a missing deed](A-RIGHT-OF-WAY-IN-A-MISSING-DEED.md) · How could a historical right of way survive a change in the owner of the land?
 - [Allocating a scarce berth in a public port](../public-administration/ALLOCATING-A-SCARCE-BERTH-IN-A-PUBLIC-PORT.md) · Who sets the queue when passenger and cargo vessels compete for limited space?
+
+## The goods in the 1893 sale statute
+
+- [The watch sent on approval](THE-WATCH-SENT-ON-APPROVAL.md) · When could keeping an object speak for the customer?

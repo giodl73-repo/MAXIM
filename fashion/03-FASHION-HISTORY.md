@@ -382,3 +382,11 @@ seam or an off-grain cut. The simplest clothes demand the most skill.
 | Japanese avant-garde claim | Yamamoto/Kawakubo 1981 and deconstructed body politics | It challenged Paris from inside the Paris system |
 | Streetwear-luxury claim | Sneakers, logos, drops, collaboration, and reference culture | Abloh is pivotal, but the shift had many roots |
 | Sustainability/digital-era claim | Volume, labor, materials, resale, virtual goods, and platform culture | Pledges do not equal reduced production volume |
+
+## Florence in Villani’s chronicle
+
+- [A squirrel-lined cloak in thrifty Florence](../social-history/A-SQUIRREL-LINED-CLOAK-IN-THRIFTY-FLORENCE.md) · Why does an expensive-looking cloak appear in praise of Florentine simplicity?
+
+## Wearing what a portrait leaves out
+
+- [Three places for Lady Clapham’s belongings](THREE-PLACES-FOR-LADY-CLAPHAMS-BELONGINGS.md) · Did handbags begin where separate pockets ended?

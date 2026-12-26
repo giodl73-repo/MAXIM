@@ -13,3 +13,7 @@ As temporary operations wind down, records still need to explain what the grante
 ## See also
 
 - [27 — Public Program Take-Up and Administrative Burden](27-PROGRAM-TAKE-UP-ADMINISTRATIVE-BURDEN.md)
+
+## The administration of old-age assistance in 1935
+
+- [An estate payment traveling back to the Treasury](../sociology/AN-ESTATE-PAYMENT-TRAVELING-BACK-TO-THE-TREASURY.md) · What happened to money recovered after an old-age assistance recipient died?

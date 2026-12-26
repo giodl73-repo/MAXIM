@@ -18,3 +18,7 @@ Imagine that an editorial calls for a city to extend a bus route. It may cite ri
 ## Related reading
 
 - [Letters to the editor and moderation](LETTERS-TO-THE-EDITOR-AND-MODERATION.md)
+
+## Departments of American magazines
+
+- [Harper’s Easy Chair as a promise to readers](../printing-publishing/HARPERS-EASY-CHAIR-AS-A-PROMISE-TO-READERS.md) · Where should a reader look for the informal treatment of a political figure in Harper’s?

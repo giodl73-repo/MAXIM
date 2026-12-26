@@ -11,3 +11,7 @@ The Allegheny and Monongahela meet at Pittsburgh to form the Ohio River. The Bri
 ## European settlement and transport
 
 - [Water routes and settlement in the Danube delta](WATER-ROUTES-AND-SETTLEMENT-IN-THE-DANUBE-DELTA.md)
+
+## South American landscapes from above
+
+- [The short way between two rivers at Manaus](THE-SHORT-WAY-BETWEEN-TWO-RIVERS-AT-MANAUS.md) · Where can a boat leave the Solimões for the Negro before the main rivers meet?

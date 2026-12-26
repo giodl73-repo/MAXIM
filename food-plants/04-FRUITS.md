@@ -346,3 +346,11 @@ ETHYLENE APPLICATIONS:
 **All apples taste different because of grafting, not seed.** A Honeycrisp from Washington and one from New Zealand are genetically identical clones. Taste differences come from terroir (soil, climate, elevation), not genetics.
 
 **Citrus "species" names are mostly historical accidents.** What we call "lemon" or "orange" were named before genetic analysis. The "species" distinctions are conveniences, not evolutionary realities — they're all interfertile hybrids.
+
+## Reading a fruit harvest
+
+- [Why some cranberry harvests stay dry](../agriculture/WHY-SOME-CRANBERRY-HARVESTS-STAY-DRY.md) · What does a photograph of floating cranberries reveal about their likely destination?
+
+## Ports and islands in Florida history
+
+- [Two islands in the history of the Jones family](../historical-geography/TWO-ISLANDS-IN-THE-HISTORY-OF-THE-JONES-FAMILY.md) · Why does a family farming district in Biscayne National Park include both Porgy and Totten Keys?

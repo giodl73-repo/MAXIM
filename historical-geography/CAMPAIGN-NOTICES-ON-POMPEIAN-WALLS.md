@@ -12,3 +12,7 @@ Three notices by neighboring doorways complicate Vatia’s case. They offer him 
 
 - [Workshops in Roman Pompeii and the Fullonica of Stephanus](WORKSHOPS-IN-ROMAN-POMPEII-AND-THE-FULLONICA-OF-STEPHANUS.md)
 - [The neighborhood shrines of Augustan Rome](THE-NEIGHBORHOOD-SHRINES-OF-AUGUSTAN-ROME.md) · How did a street corner become a meeting point for local officials and imperial observance?
+
+## Work and households in the last years of Pompeii
+
+- [Old reception rooms in a house under repair at Pompeii](OLD-RECEPTION-ROOMS-IN-A-HOUSE-UNDER-REPAIR-AT-POMPEII.md) · Why would dating the wall paintings give the wrong answer about the last work in the House of Orion?

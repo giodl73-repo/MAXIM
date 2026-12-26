@@ -41,3 +41,7 @@ Map the communities named in the collection, including Arvin, Shafter, Visalia, 
 
 - [Crop Systems](../agriculture/02-CROP-SYSTEMS.md) describes the production systems behind seasonal farm work.
 - [Return Migration and Household Decisions](../demography/15-RETURN-MIGRATION-HOUSEHOLD-DECISIONS.md) considers housing and work across moves.
+
+## Work and settlement in California
+
+- [The invitation that widened the Delano grape strike](THE-INVITATION-THAT-WIDENED-THE-DELANO-GRAPE-STRIKE.md) · Why did Larry Itliong seek out another farmworkers’ organization after fifteen hundred workers walked out?

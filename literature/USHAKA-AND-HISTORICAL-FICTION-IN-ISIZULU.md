@@ -13,3 +13,7 @@ Wright documents specific connections for UShaka and distinguishes them from pos
 ## See also
 
 - [African historical novels](AFRICAN-HISTORICAL-NOVELS.md)
+
+## Testing a historical inference
+
+- [A poet’s golden gates in a town inventory](../historiography/A-POETS-GOLDEN-GATES-IN-A-TOWN-INVENTORY.md) · What can an imagined gate tell a researcher about actual materials and buildings?

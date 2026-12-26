@@ -371,3 +371,7 @@ EXACT SAME PATTERN:
 **Latex paint cannot be applied in cold weather**: Below MFFT (~50°F / 10°C for most formulas), polymer particles don't coalesce → chalky, peeling film. Check can for minimum application temperature. Oil-based/alkyd can be applied in cooler weather (but takes longer to dry).
 
 **"Self-priming" doesn't replace all priming**: Self-priming paints contain more solids and can fill minor texture on previously painted surfaces. On raw drywall, bare wood, or problem surfaces (stains, bare metal), dedicated primer is still required for best results.
+
+## Reading an interior finish
+
+- [A turn in the brush marks around a panel](A-TURN-IN-THE-BRUSH-MARKS-AROUND-A-PANEL.md) · Why do the fine lines in old paint change direction at the corners of a raised panel?

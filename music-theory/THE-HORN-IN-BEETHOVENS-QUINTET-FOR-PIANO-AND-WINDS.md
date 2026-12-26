@@ -12,3 +12,7 @@ In the next episode the horn gets a song of its own. Its sound can seem to come 
 
 - [11 — Chamber Music and Small Ensembles](11-CHAMBER-MUSIC-SMALL-ENSEMBLES.md)
 - [The extra bass in Schubert’s Trout Quintet](THE-EXTRA-BASS-IN-SCHUBERTS-TROUT-QUINTET.md) · What can the cello do when a double bass takes the lowest line?
+
+## How wind instruments work
+
+- [The extra tubing of an omnitonic horn](THE-EXTRA-TUBING-OF-AN-OMNITONIC-HORN.md) · Why build several loops into a horn when a player could carry separate pieces?

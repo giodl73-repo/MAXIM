@@ -11,3 +11,11 @@ An embarkation port does not necessarily identify a person's home or place of ca
 ## See also
 
 - [Historical geography](00-OVERVIEW.md)
+
+## Households and civic life in the Dutch Republic
+
+- [Two people called Thomas in a Dutch diplomat’s portrait](../social-history/TWO-PEOPLE-CALLED-THOMAS-IN-A-DUTCH-DIPLOMATS-PORTRAIT.md) · Whose freedom did the Dutch diplomat Thomas Hees work to secure?
+
+## Congress and the expansion of slavery
+
+- [A coastwise manifest after the ban on importing enslaved people](A-COASTWISE-MANIFEST-AFTER-THE-BAN-ON-IMPORTING-ENSLAVED-PEOPLE.md) · Why could a federal customs officer still record the shipment of enslaved people to New Orleans in 1820?

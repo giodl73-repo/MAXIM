@@ -422,3 +422,7 @@ Both are expensive to resize. Channel: must cut shank, spread or compress, poten
 | Art Deco or vintage look | Calibré channel or invisible setting |
 | Men's band | Flush, channel, or bezel |
 | Vintage reproduction | V-prong, illusion, or closed-back bezel |
+
+## Details in gold jewelry
+
+- [Flowers on both faces of an Indian necklace](FLOWERS-ON-BOTH-FACES-OF-AN-INDIAN-NECKLACE.md) · Why might a jeweler decorate the back of a necklace as carefully as the front?

@@ -39,3 +39,7 @@ See also [Ports and hinterlands](../geography/PORTS-AND-HINTERLANDS.md).
 ## Water at the edge of a city
 
 - [Where the water for a summit canal comes from](../infrastructure-systems/WHERE-THE-WATER-FOR-A-SUMMIT-CANAL-COMES-FROM.md) · Why is the highest stretch often the first part of a canal to run short of water?
+
+## Local power in the American Northeast
+
+- [A Dutch contract after New Amsterdam changed hands](A-DUTCH-CONTRACT-AFTER-NEW-AMSTERDAM-CHANGED-HANDS.md) · Which parts of a merchant’s legal world survived the English takeover of 1664?

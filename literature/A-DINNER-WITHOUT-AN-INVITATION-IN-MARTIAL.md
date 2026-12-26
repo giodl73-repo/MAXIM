@@ -12,3 +12,11 @@ Count the baths on his route. He tries even a dark, cramped one and a windy one,
 
 - [Martial and the Roman epigram](MARTIAL-AND-THE-ROMAN-EPIGRAM.md)
 - [The skeptical first reader of Persius’s Satires](THE-SKEPTICAL-FIRST-READER-OF-PERSIUSS-SATIRES.md) · Why does Persius imagine an unsympathetic reader before making his first attack?
+
+## Who knows what on the stage of Plautus
+
+- [Why the household god tells the audience about the gold](WHY-THE-HOUSEHOLD-GOD-TELLS-THE-AUDIENCE-ABOUT-THE-GOLD.md) · How does the first shout from Euclio’s house test the prologue’s promise?
+
+## Fígaro’s essays on Spanish manners
+
+- [Fourteen guests at Braulio’s table](FOURTEEN-GUESTS-AT-BRAULIOS-TABLE.md) · How does Larra measure the distance between hospitality and comfort?

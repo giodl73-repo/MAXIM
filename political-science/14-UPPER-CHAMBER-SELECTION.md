@@ -15,3 +15,11 @@ Selection rules are one component of bicameralism. To determine what an upper ch
 ## Related political institutions and procedures
 
 - [Chamber bicameral disagreements](CHAMBER-BICAMERAL-DISAGREEMENTS.md)
+
+## Reforming the Westminster Parliament
+
+- [The peers William IV never had to create](../political-history/THE-PEERS-WILLIAM-IV-NEVER-HAD-TO-CREATE.md) · How could a proposal to enlarge the House of Lords change the outcome of the Reform Bill in 1832?
+
+## Reforming federal institutions
+
+- [The popular vote before the Seventeenth Amendment](../historical-geography/THE-POPULAR-VOTE-BEFORE-THE-SEVENTEENTH-AMENDMENT.md) · How could Americans help choose United States senators before the Constitution gave them a direct vote?

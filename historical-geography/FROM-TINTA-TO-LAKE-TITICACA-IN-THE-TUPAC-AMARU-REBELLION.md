@@ -13,3 +13,7 @@ Expansion did not make every district part of a uniform movement. Different plac
 ## See also
 
 - [Historical Geography & the Feudal World — Overview](00-OVERVIEW.md)
+
+## Contested claims in Peruvian history
+
+- [Two political futures after Peru’s student and worker protests](TWO-POLITICAL-FUTURES-AFTER-PERUS-STUDENT-AND-WORKER-PROTESTS.md) · Where did Mariátegui and Haya de la Torre look for allies beyond the urban workforce?

@@ -319,3 +319,7 @@ these properties — the same economics that govern software.
 ## Related encyclopedia entries
 
 - [Bibliographies as Research Tools](10-BIBLIOGRAPHIES-AS-RESEARCH-TOOLS.md)
+
+## Comparing general encyclopedias
+
+- [What two encyclopedias do with air](WHAT-TWO-ENCYCLOPEDIAS-DO-WITH-AIR.md) · Why does the same referral to Atmosphere leave a reader with different answers about older terminology?

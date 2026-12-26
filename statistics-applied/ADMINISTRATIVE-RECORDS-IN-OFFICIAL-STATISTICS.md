@@ -13,3 +13,7 @@ The Office for National Statistics describes qualitative investigation as a way 
 ## See also
 
 - [32 — Administrative Records Retention Schedules](../public-administration/32-ADMINISTRATIVE-RECORDS-RETENTION.md)
+
+## Assigning census residents to a place
+
+- [A long institutional stay that has just begun](../demography/A-LONG-INSTITUTIONAL-STAY-THAT-HAS-JUST-BEGUN.md) · Can expected duration matter more than the number of nights already spent away?

@@ -14,3 +14,7 @@ A narrator can also step back from an already past reference point. In *Quand je
 
 - [French language reference](04-FRENCH.md)
 - [French agreement in compound tenses](FRENCH-AGREEMENT-IN-COMPOUND-TENSES.md)
+
+## Time, quantity and comparison in everyday speech
+
+- [A French lesson that started two years ago](A-FRENCH-LESSON-THAT-STARTED-TWO-YEARS-AGO.md) · How does a French speaker distinguish years spent studying from hours spent in each lesson?

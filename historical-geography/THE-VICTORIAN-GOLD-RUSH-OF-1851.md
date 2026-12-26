@@ -15,3 +15,7 @@ Victoria began issuing miners' licences on 1 September 1851 at 30 shillings per 
 - [Australian pastoral land tenure](169-AUSTRALIAN-PASTORAL-LAND-TENURE.md)
 
 See also [The Australian Gold Rushes](240-THE-AUSTRALIAN-GOLD-RUSHES.md).
+
+## Trade and displacement in Alaska and Washington
+
+- [The value of waiting for a ship in Seattle](THE-VALUE-OF-WAITING-FOR-A-SHIP-IN-SEATTLE.md) · How could Seattle merchants profit from a gold rush before their customers ever reached the Yukon?

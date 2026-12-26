@@ -13,3 +13,7 @@ Consider an adult who welcomes visits while recovering at home. The visitor can 
 ## The work of a minister
 
 - [How Spurgeon addressed disagreement in a sermon](HOW-SPURGEON-ADDRESSED-DISAGREEMENT-IN-A-SERMON.md) · What can a minister do in a single address when two groups in the pews hear the same words as competing claims?
+
+## Paired counsels in Gregory’s Pastoral Rule
+
+- [The poor and rich hear different warnings](THE-POOR-AND-RICH-HEAR-DIFFERENT-WARNINGS.md) · How does Gregory change an address when the listeners’ material circumstances differ?

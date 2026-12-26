@@ -27,3 +27,11 @@ See also [Interpretation in U.S. Immigration Court](19-INTERPRETATION-IN-US-IMMI
 ## Related articles
 
 - [Modes of courtroom interpretation](MODES-OF-COURTROOM-INTERPRETATION.md)
+
+## Changing governments in Central America
+
+- [The language commission in Guatemala’s peace timetable](../historical-geography/THE-LANGUAGE-COMMISSION-IN-GUATEMALAS-PEACE-TIMETABLE.md) · How did Guatemala’s peace agreements connect recognition of Indigenous languages to a future courtroom?
+
+## Paths through a criminal trial
+
+- [Who enters the pool in Taylor v. Louisiana](WHO-ENTERS-THE-POOL-IN-TAYLOR-V-LOUISIANA.md) · Would a tally of the twelve seated jurors reveal the selection defect?

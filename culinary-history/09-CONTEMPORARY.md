@@ -353,3 +353,7 @@ ACTUAL USE:
 **Fermented food ≠ always probiotic.** Fermented foods (sauerkraut, kimchi, sourdough bread, wine, vinegar) have had microbial activity. Most don't contain live cultures in the amounts delivered to gut in sufficient doses. Actual probiotic benefit requires: specific strains, sufficient viable counts, and delivery to gut. Many fermented foods are beneficial for other reasons (organic acids, bioavailability, flavor) but "probiotic" specifically requires evidence for live culture survival.
 
 **"Natural flavors" = extract or compound from natural source, not necessarily better than "artificial."** FDA definition: derived from natural source by any processing. Vanilla from Castoreum (beaver anal glands) is "natural flavor." Vanillin synthesized from guaiacol (coal tar) is "artificial vanilla." Both taste the same; neither has significant health difference.
+
+## A place at the table
+
+- [Pudding before dessert at Buckingham Palace](PUDDING-BEFORE-DESSERT-AT-BUCKINGHAM-PALACE.md) · Why does the menu for a state banquet list seasonal fruit after an elaborate ice cream?

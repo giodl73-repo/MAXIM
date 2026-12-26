@@ -17,3 +17,11 @@ A longer study of Uruguayan fiscal geography finds a persistent concentration of
 - [Uruguay’s old-age pension law of 1919](URUGUAYS-OLD-AGE-PENSION-LAW-OF-1919.md)
 - [Montevideo’s port during the siege of 1843](MONTEVIDEOS-PORT-DURING-THE-SIEGE-OF-1843.md)
 - [Public leases and private estates in Uruguay, 1830–1836](PUBLIC-LEASES-AND-PRIVATE-ESTATES-IN-URUGUAY-1830-1836.md)
+
+## Public places and records in South America
+
+- [From meat extract to frozen cargo at Fray Bentos](../economic-history/FROM-MEAT-EXTRACT-TO-FROZEN-CARGO-AT-FRAY-BENTOS.md) · How did the products shipped from an industrial settlement on the Uruguay River change?
+
+## Authority along the Río de la Plata
+
+- [The presidency that survived Uruguay’s plan for a council](THE-PRESIDENCY-THAT-SURVIVED-URUGUAYS-PLAN-FOR-A-COUNCIL.md) · Who would have dealt with a school question and a foreign ministry appointment under Uruguay’s constitutional compromise?

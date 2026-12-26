@@ -15,3 +15,7 @@ The rules and the extent of parish participation have changed over time. A recor
 ## Related parish life and ministry
 
 - [Churchwardens and parish stewardship](CHURCHWARDENS-AND-PARISH-STEWARDSHIP.md)
+
+## Village demands in Swabia in 1525
+
+- [The pastor’s share of a Swabian grain tithe](../social-history/THE-PASTORS-SHARE-OF-A-SWABIAN-GRAIN-TITHE.md) · Where did the peasants of 1525 want the rest of the grain to go after supporting a pastor?

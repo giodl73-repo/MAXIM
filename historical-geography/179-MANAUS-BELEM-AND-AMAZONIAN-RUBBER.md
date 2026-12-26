@@ -11,3 +11,7 @@ A port’s export totals describe the volume or value of cargo recorded there. T
 ## See also
 
 - [Historical Geography](00-OVERVIEW.md)
+
+## Land, livelihoods and authority in Bolivia
+
+- [A railway promise in the settlement over Acre](A-RAILWAY-PROMISE-IN-THE-SETTLEMENT-OVER-ACRE.md) · Why did a Bolivian agreement surrendering territory to Brazil also specify passage around river rapids?

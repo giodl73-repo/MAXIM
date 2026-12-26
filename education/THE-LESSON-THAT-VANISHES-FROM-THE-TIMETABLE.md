@@ -14,3 +14,7 @@ A blank week can prompt that inquiry. It would take a record covering the whole 
 
 - [Curriculum sequencing across grades](CURRICULUM-SEQUENCING-ACROSS-GRADES.md)
 - [One river in three school subjects](ONE-RIVER-IN-THREE-SCHOOL-SUBJECTS.md) · What does a curriculum map reveal when geography, history and science all teach the same river?
+
+## Connections in Dewey’s school curriculum
+
+- [Two speeds on a spinning wheel](TWO-SPEEDS-ON-A-SPINNING-WHEEL.md) · What could a pupil’s diagram add to a piece of finished yarn?

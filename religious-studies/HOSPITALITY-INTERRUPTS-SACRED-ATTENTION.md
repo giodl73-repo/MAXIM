@@ -13,3 +13,7 @@ The discussion in *Shabbat* 127a draws a general lesson about hospitality from t
 - [Jewish biblical interpretation and midrash](JEWISH-BIBLICAL-INTERPRETATION-AND-MIDRASH.md)
 - [Repair before worship](REPAIR-BEFORE-WORSHIP.md) · What do Jewish and Christian texts ask a worshipper to do before religious observance can be complete?
 - [The family wage in Rerum Novarum](THE-FAMILY-WAGE-IN-RERUM-NOVARUM.md) · What reason does the encyclical give for questioning a wage both parties accepted?
+
+## Accounts of religious experience
+
+- [A changed center of religious concern](A-CHANGED-CENTER-OF-RELIGIOUS-CONCERN.md) · What makes an altered sense of belonging visible in everyday decisions?

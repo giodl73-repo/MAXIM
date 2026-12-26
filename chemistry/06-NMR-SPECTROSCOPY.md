@@ -251,3 +251,7 @@ materials — the bridge to `08` (which pins the same solids by diffraction).
   resonance backbone assignment, relaxation) is different — that is `biophysics/03`.
 - **DEPT shows no quaternary carbons at all.** A "missing" carbonyl or ipso carbon in
   DEPT is expected, not an error; find it in the plain ¹³C.
+
+## Which molecular drawings are different?
+
+- [A double bond that admits two drawings](A-DOUBLE-BOND-THAT-ADMITS-TWO-DRAWINGS.md) · Which change to a drawing of 2-butene actually gives a different compound?

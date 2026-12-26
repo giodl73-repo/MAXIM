@@ -367,3 +367,7 @@ Painted for Pope Julius II in the Vatican, this is the summation of Renaissance 
 **The Renaissance "recovered" classical art** — The Renaissance didn't have access to classical painting (almost none survives). It had classical sculpture (Roman copies of Greek originals) and classical texts about painting (Pliny, Vitruvius). The Renaissance visual style is not a recovery — it is a reconstruction based on texts and sculpture, which is why Renaissance painting looks quite different from the Greek vase painting and mosaics that actually survived.
 
 **Raphael was merely a synthesizer** — Raphael's synthesis is itself an intellectual achievement. His composition of the School of Athens manages 50 figures in a coherent space without any figure being subordinated or crowded. His color harmonies and psychological groupings in the Madonna paintings were studied for centuries. Synthesis at this level requires mastery of everything it synthesizes.
+
+## The sitter and the portrait
+
+- [Where Ginevra’s hands might have rested](../art-history/WHERE-GINEVRAS-HANDS-MIGHT-HAVE-RESTED.md) · How far can a reconstruction of Leonardo’s portrait of Ginevra de’ Benci go beyond the surviving panel?

@@ -13,3 +13,11 @@ Personal bathing and swimming required different spaces. Individual baths accomm
 ## See also
 
 - [Architecture History — Overview: Frozen Technology](00-OVERVIEW.md)
+
+## Water in designed landscapes
+
+- [The Forbidden Spring in a modern garden](../architecture/THE-FORBIDDEN-SPRING-IN-A-MODERN-GARDEN.md) · Which parts of the bathing garden at Fort Canning describe an earlier water source?
+
+## Industrial settlements in England and Wales
+
+- [The hierarchy behind Saltaire’s orderly streets](../social-history/THE-HIERARCHY-BEHIND-SALTAIRES-ORDERLY-STREETS.md) · What did the layout of a Victorian mill village offer workers beyond a place to sleep?

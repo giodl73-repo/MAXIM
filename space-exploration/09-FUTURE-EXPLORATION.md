@@ -495,3 +495,7 @@ LONG-HORIZON: SETTLEMENT SCENARIOS
 **Terraforming Mars is not a near-term option**: The atmospheric mass deficit, absence of a global magnetic field, and lack of nitrogen make full terraforming implausible with any technology in the next century. The practical discussion is about enclosed habitats and local ISRU, not making Mars Earth-like.
 
 **Starship on Mars is not solved**: SpaceX has demonstrated Starship orbital flight and booster catch on Earth. Mars landing requires atmospheric entry at interplanetary velocity, heat shield performance, supersonic retropropulsion in 1% of Earth's atmospheric density, and precision landing with 100+ tonnes payload — none of which have been tested in the Mars environment. It is a plausible architecture, not a proven one.
+
+## Making a view from photographs
+
+- [A stereo pair from one camera on a rover arm](../photography/A-STEREO-PAIR-FROM-ONE-CAMERA-ON-A-ROVER-ARM.md) · How can a camera with one viewpoint at a time supply a three-dimensional record of a rock?

@@ -14,3 +14,7 @@ Local groups need accessible information about available funds, rules for select
 
 - [Public Budget Hearings](62-PUBLIC-BUDGET-HEARINGS.md)
 - [Participatory Budgeting](09-PARTICIPATORY-BUDGETING.md)
+
+## Experiments at Hull-House
+
+- [An unplanned lesson at the settlement looms](../sociology/AN-UNPLANNED-LESSON-AT-THE-SETTLEMENT-LOOMS.md) · How did disappointed visitors become the most knowledgeable people in the room?

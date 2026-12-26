@@ -14,3 +14,7 @@ MCC's Laws of Cricket supply the shared framework. Competition playing condition
 
 - [Team Sports History](05-TEAM-SPORTS.md)
 - [Association football](12-ASSOCIATION-FOOTBALL.md)
+
+## The adventures in The True Story Book
+
+- [The third match in a collection promising two](../historiography/THE-THIRD-MATCH-IN-A-COLLECTION-PROMISING-TWO.md) · What is a cricket match from 1891 doing at the end of Two Great Matches?

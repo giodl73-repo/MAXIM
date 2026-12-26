@@ -23,3 +23,7 @@ In a hypothetical registry, one version includes people with a documented diagno
 A registry may cover participating providers or an entire jurisdiction. Its numerator may be useful without a population rate, especially if no defensible denominator is available. Before presenting a rate, match the denominator to who could have entered the registry during the period. Distinguish eligibility from how completely eligible cases were found. [@r35RegistryAhrq]
 
 See also [standardization in diagnostic laboratory measurements](../pathology/12-LABORATORY-MEASUREMENT-TRACEABILITY.md).
+
+## Birth and infant mortality records
+
+- [When a birth certificate allows more than one race](WHEN-A-BIRTH-CERTIFICATE-ALLOWS-MORE-THAN-ONE-RACE.md) · Why does a form revision dated 2003 matter to a US birth table with a break in 2016?

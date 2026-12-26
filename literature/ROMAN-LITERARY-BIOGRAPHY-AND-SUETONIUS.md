@@ -18,3 +18,7 @@ When an anecdote appears under a topic, ask what trait it is being used to show 
 ## History and observation in Greek prose
 
 - [The opening pair of Plutarch’s Alexander and Caesar](THE-OPENING-PAIR-OF-PLUTARCHS-ALEXANDER-AND-CAESAR.md) · What difference does a small gesture make to a biographer who could describe a battle?
+
+## The pause before the next action
+
+- [Who crosses the Rubicon before Caesar?](WHO-CROSSES-THE-RUBICON-BEFORE-CAESAR.md) · Why does Suetonius put a stranger on the far bank before Caesar gives the order to advance?

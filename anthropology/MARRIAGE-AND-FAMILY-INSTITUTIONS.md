@@ -13,3 +13,7 @@ Hoineilhing Sitlhou's study of the Thadou Kukis, summarized by OpenStax, describ
 ## See also
 
 - [Kinship terminologies and descent](11-KINSHIP-TERMINOLOGY-DESCENT.md)
+
+## The Union at war and in reconstruction
+
+- [Why a freed couple might appear in one federal register and miss another](../historical-geography/WHY-A-FREED-COUPLE-MIGHT-APPEAR-IN-ONE-FEDERAL-REGISTER-AND-MISS-ANOTHER.md) · How did the same 1865 marriage instruction lead to different records in Alabama and Arkansas?

@@ -398,3 +398,7 @@ Thin-walled approximation (r_i/t > 10):
 - [Movement joints in masonry walls](MOVEMENT-JOINTS-IN-MASONRY-WALLS.md)
 - [The serviceability limit state](THE-SERVICEABILITY-LIMIT-STATE.md)
 - [Connection stiffness in timber frames](CONNECTION-STIFFNESS-IN-TIMBER-FRAMES.md)
+
+## Reading a bridge in profile
+
+- [A main cable seen at three scales](A-MAIN-CABLE-SEEN-AT-THREE-SCALES.md) · How can a Golden Gate Bridge drawing show two main cables, sixty-one strands and thousands of wires?

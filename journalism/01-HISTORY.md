@@ -365,3 +365,11 @@ WATERGATE (1972-1974)
 **The "muckraker" label was initially pejorative.** Theodore Roosevelt applied it in a 1906 speech, comparing them to the Man with the Muck-rake in Pilgrim's Progress who could only look downward. He acknowledged the necessity of such journalism while warning against journalists who only saw corruption everywhere. The press reclaimed "muckraker" as a badge of honor.
 
 See also [Wire-service syndication](WIRE-SERVICE-SYNDICATION.md).
+
+## Around the world with Nellie Bly
+
+- [Two arrival stories for Nellie Bly in Hong Kong](../explorers/TWO-ARRIVAL-STORIES-FOR-NELLIE-BLY-IN-HONG-KONG.md) · Was Bly two days early or exactly on schedule when she reached Hong Kong?
+
+## Following a British newspaper through its records
+
+- [The London newspaper that began in Oxford](THE-LONDON-NEWSPAPER-THAT-BEGAN-IN-OXFORD.md) · Why does an official newspaper named for London have an Oxford first issue?

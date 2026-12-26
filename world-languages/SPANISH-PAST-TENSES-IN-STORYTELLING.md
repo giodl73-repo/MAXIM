@@ -14,3 +14,7 @@ In *Cuando llegué, ya habían cerrado*, the pluperfect places the closing befor
 
 - [Spanish language reference](02-SPANISH.md)
 - [Spanish verbal periphrases](SPANISH-VERBAL-PERIPHRASES.md)
+
+## A Spanish conversation about a trip
+
+- [Sharing an ending in vendré and hablaré](SHARING-AN-ENDING-IN-VENDRE-AND-HABLARE.md) · Where should a reader look for the irregularity in a Spanish future?

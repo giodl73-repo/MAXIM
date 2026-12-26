@@ -11,3 +11,7 @@ This approach asks how a world organized around possible actions is experienced.
 ## See also
 
 - [Philosophy](00-OVERVIEW.md)
+
+## Pragmatism in William James’s lectures
+
+- [The clock that keeps a lecture on time](THE-CLOCK-THAT-KEEPS-A-LECTURE-ON-TIME.md) · How much of a clock must an idea copy to guide a lecturer?

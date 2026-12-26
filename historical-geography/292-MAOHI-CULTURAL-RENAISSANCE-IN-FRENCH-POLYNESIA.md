@@ -17,3 +17,7 @@ The Maison de la culture provided a different setting for renewal, where perform
 ## Related reading
 
 - [Papeʻete and Tuamotu copra shipments in French Polynesia](PAPEETE-AND-TUAMOTU-COPRA-SHIPMENTS-IN-FRENCH-POLYNESIA.md)
+
+## Pacific islands from the shoreline in
+
+- [The airstrip on the rim of Maupiti](../geography/THE-AIRSTRIP-ON-THE-RIM-OF-MAUPITI.md) · Which part of Maupiti would an arriving passenger see across water after landing?

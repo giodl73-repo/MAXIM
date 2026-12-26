@@ -14,3 +14,7 @@ Change the example by giving B a factory that transforms imported parts into fin
 
 - [Trade policy](TRADE-POLICY.md)
 - [Two prices for the same shipment](TWO-PRICES-FOR-THE-SAME-SHIPMENT.md) · Why might the importing country report a higher trade value than the exporter?
+
+## International exchange and trade rules
+
+- [A shipment that crosses a country without entering its market](A-SHIPMENT-THAT-CROSSES-A-COUNTRY-WITHOUT-ENTERING-ITS-MARKET.md) · How does a transit definition depend on the endpoints of a journey?

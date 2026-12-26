@@ -12,3 +12,7 @@ Cyrano turns the delay into a compliment. Her words travel downhill. His have to
 
 - [Dramatic staging](../theater-performance/DRAMATIC-STAGING.md)
 - [Who delivers the message in Waiting for Godot?](WHO-DELIVERS-THE-MESSAGE-IN-WAITING-FOR-GODOT.md) · Why does the boy need so few words to deliver his message the second time?
+
+## Reading Madame de Sévigné’s letters to her daughter
+
+- [Three voices and a haircut in a letter from Paris](THREE-VOICES-AND-A-HAIRCUT-IN-A-LETTER-FROM-PARIS.md) · Why do detailed instructions for following the fashion end in advice to leave it alone?

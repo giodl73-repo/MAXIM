@@ -14,3 +14,7 @@ The ambulance service can communicate with the receiving facility before arrival
 
 - [Health policy](08-HEALTH-POLICY.md)
 - [Hospitals in referral networks](HOSPITALS-IN-REFERRAL-NETWORKS.md)
+
+## The wartime nursing workforce
+
+- [Lanterns among the nursing supplies at Antietam](../clinical-medicine/LANTERNS-AMONG-THE-NURSING-SUPPLIES-AT-ANTIETAM.md) · Why did Clara Barton’s wagon matter a second time when night fell?

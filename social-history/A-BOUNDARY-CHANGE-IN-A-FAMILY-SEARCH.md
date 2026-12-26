@@ -12,3 +12,11 @@ Use the event date and record type to build a timeline. A baptism may follow ecc
 
 - [92 — Parish Registers and Pastoral Administration](../religious-studies/92-PARISH-REGISTERS.md)
 - [The second surname on a Spanish marriage record](THE-SECOND-SURNAME-ON-A-SPANISH-MARRIAGE-RECORD.md) · What can the order of names suggest about a family line, and what needs a separate record?
+
+## Following families through administrative records
+
+- [Finding a will after the year of death](FINDING-A-WILL-AFTER-THE-YEAR-OF-DEATH.md) · Why might a family will appear in a later calendar with no image attached?
+
+## Following a family through Scottish registers
+
+- [The missing lighthouse keepers in a later register](THE-MISSING-LIGHTHOUSE-KEEPERS-IN-A-LATER-REGISTER.md) · Why do three deaths dated December 1900 appear in the 1901 index for Carloway?

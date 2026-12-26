@@ -59,3 +59,15 @@ See also [Swahili Coast ports](19-SWAHILI-COAST-PORTS.md).
 - [The clove trade in the Comoros](THE-CLOVE-TRADE-IN-THE-COMOROS.md) · How much of the price of exported cloves reached a grower on Anjouan in 2015?
 - [The Seychelles after emancipation](THE-SEYCHELLES-AFTER-EMANCIPATION.md) · What do land and labor records reveal about freedom on the islands after slavery?
 - [The 1947 uprising in Madagascar](THE-1947-UPRISING-IN-MADAGASCAR.md) · Why do railway towns and rural districts enter different accounts of the revolt?
+
+## Following an ancient sailing guide
+
+- [A coast measured in days and nights](A-COAST-MEASURED-IN-DAYS-AND-NIGHTS.md) · How can an ancient traveller describe six days of sailing along a coast without a harbour?
+
+## Arabian ports in an ancient sailing guide
+
+- [The island traders who brought rice to Socotra](THE-ISLAND-TRADERS-WHO-BROUGHT-RICE-TO-SOCOTRA.md) · Why does an ancient account of Socotra give imported food almost as much attention as the shells that drew merchants there?
+
+## Freedom and labor in the Mascarene Islands
+
+- [The meaning of a free recruit bound for Réunion](THE-MEANING-OF-A-FREE-RECRUIT-BOUND-FOR-REUNION.md) · How could a person recorded as free at recruitment have been enslaved just beforehand?

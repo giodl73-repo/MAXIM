@@ -450,3 +450,7 @@ A paint TDS is a product specification document — equivalent to an API referen
 **More coats ≠ thicker film per coat**: Apply each coat at manufacturer-specified wet mil thickness. Two thin coats are better than one thick coat (thick coats sag, trap solvent, don't cure properly). Total DFT target = number of coats × single coat DFT.
 
 **Full cure takes weeks, not hours**: Touch-dry (30 min) ≠ recoatable (4 hr) ≠ washable (1 week) ≠ fully cured (2-4 weeks). Don't scrub new paint before 2 weeks; don't wax floors before 30 days. The polymer network is still crosslinking.
+
+## Reading an interior finish
+
+- [A marble pattern on a wooden stair](A-MARBLE-PATTERN-ON-A-WOODEN-STAIR.md) · How could the same veining appear on a wooden riser and a slate fireplace surround?

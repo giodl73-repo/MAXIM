@@ -12,3 +12,7 @@ Notice who filled out the survey. Every family in the comparison already include
 
 - [Religious education](RELIGIOUS-EDUCATION.md)
 - [An Armenian primer joins literacy and Christian instruction](AN-ARMENIAN-PRIMER-JOINS-LITERACY-AND-CHRISTIAN-INSTRUCTION.md) · How did an Armenian primer connect learning to read with Christian teaching?
+
+## Objects as witnesses in biblical narratives
+
+- [The son absent from Samuel’s inspection](THE-SON-ABSENT-FROM-SAMUELS-INSPECTION.md) · How does the order of the brothers change the reader’s judgment about a future king?

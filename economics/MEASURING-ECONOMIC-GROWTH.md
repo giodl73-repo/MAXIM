@@ -11,3 +11,7 @@ Now suppose hours worked in the same economy rise from 2 to 2.04 billion. Real o
 ## See also
 
 - [Growth theory](../development-studies/02-GROWTH-THEORY.md)
+
+## Output and working time
+
+- [A bakery makes fewer loaves per week and more per hour](A-BAKERY-MAKES-FEWER-LOAVES-PER-WEEK-AND-MORE-PER-HOUR.md) · How can a fall in production accompany a rise in labour productivity?

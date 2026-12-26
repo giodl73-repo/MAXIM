@@ -303,3 +303,7 @@ Primarily piracy with strategic goals. Drake looted Spanish ships and ports on t
 
 **"Anson's voyage was a failure."**
 As a military operation, partially. As a catalyst for naval reform: highly significant. The systematic provisioning reforms that followed Anson's losses (and Lind's 1747 experiments) ultimately eliminated scurvy from the British Navy — which contributed to British naval dominance in the late 18th and 19th centuries.
+
+## Around the world with Nellie Bly
+
+- [How much of seventy-two days was spent waiting?](HOW-MUCH-OF-SEVENTY-TWO-DAYS-WAS-SPENT-WAITING.md) · What proportion of Nellie Bly’s journey around the world disappears if a reader counts only time in motion?

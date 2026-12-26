@@ -39,3 +39,11 @@ Ireland’s Employment Regulation Order process illustrates the distinction betw
 - [Labor Inspection and Workplace Compliance](20-LABOR-INSPECTION-WORKPLACE-COMPLIANCE.md)
 
 See also [Collective Bargaining Coverage](35-COLLECTIVE-BARGAINING-COVERAGE.md).
+
+## Across Eurasia and North Africa in the later Middle Ages
+
+- [A wage ceiling in England and a building boom in Egypt](../historical-geography/A-WAGE-CEILING-IN-ENGLAND-AND-A-BUILDING-BOOM-IN-EGYPT.md) · Why did surviving workers face such different prospects after the Black Death?
+
+## The revolution inside Mexico
+
+- [The shorter night in Mexico’s 1917 constitution](../historical-geography/THE-SHORTER-NIGHT-IN-MEXICOS-1917-CONSTITUTION.md) · How much does the familiar eight-hour day leave out of the labour settlement at Querétaro?

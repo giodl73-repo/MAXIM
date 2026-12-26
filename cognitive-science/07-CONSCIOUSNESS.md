@@ -388,3 +388,7 @@ The visual system processes color, orientation, motion, shape in different areas
 **"Neural correlates of consciousness" ≠ explanation of consciousness**: Finding that fronto-parietal activation correlates with conscious reports is not the same as explaining *why* that activation is accompanied by experience. The NCC research program is progress on the easy problems; it doesn't solve the hard problem.
 
 **Cross-reference**: For the neural correlates of sleep/wake/anesthesia (implementing aspects of GWT and IIT predictions), see `neuroscience/02-SYSTEMS-CIRCUITS.md`. For philosophy of mind (functionalism, Chinese Room, eliminative materialism), see `philosophy/04-PHILOSOPHY-OF-MIND.md` (planned). Predictive processing connects to Bayesian models — see `cognitive-science/08-COMPUTATIONAL-MODELS.md`.
+
+## Reports from the edge of sleep
+
+- [Already awake when the bell rang](../psychology/ALREADY-AWAKE-WHEN-THE-BELL-RANG.md) · What makes the first moments of waking so difficult to report in order?

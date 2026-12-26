@@ -1,3 +1,22 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:library-information-science:primary-and-secondary-sources
+kind: guide
+module: library-information-science
+section: library-information-science
+title: Primary and secondary sources
+status: source-custody
+source_custody: partial
+current_path: library-information-science/26-PRIMARY-AND-SECONDARY-SOURCES.md
+canonical_path: library-information-science/26-PRIMARY-AND-SECONDARY-SOURCES.md
+backsource_ids: [proof-backfill:library-information-science:26-primary-and-secondary-sources, git-history:library-information-science:26-primary-and-secondary-sources]
+concepts: [primary, and, secondary, sources]
+root_concepts: [primary, and]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
+---
 # Primary and secondary sources
 
 A primary source gives you direct evidence for a question you are asking. A secondary source explains, interprets, or summarizes evidence about that question. The same item can take either role when the question changes. A newspaper report, for example, can be direct evidence of what a newspaper told its readers and a secondhand account of what happened at the event it covered. [@r42LocPrimarySources, definitions] [@r42BrownPrimarySources]
@@ -19,3 +38,11 @@ The label describes the relationship between the source and the question. A firs
 
 - [Library and Information Science](00-OVERVIEW.md)
 - [Information Literacy](09-INFORMATION-LITERACY.md)
+
+## The shape of an event collection
+
+- [Counting witnesses under a single event heading](../historiography/COUNTING-WITNESSES-UNDER-A-SINGLE-EVENT-HEADING.md) · What does the number of names below an event title tell us about the number of witnesses?
+
+## Comparing general encyclopedias
+
+- [Two degrees of doubt about the word almanac](TWO-DEGREES-OF-DOUBT-ABOUT-THE-WORD-ALMANAC.md) · What disappears when two encyclopedias are condensed into a single confident etymology?

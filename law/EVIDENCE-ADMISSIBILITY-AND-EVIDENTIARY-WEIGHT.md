@@ -9,3 +9,7 @@ If a witness’s testimony is admitted, the fact finder may still give it little
 ## See also
 
 - [Law Overview](00-OVERVIEW.md)
+
+## The working year of the Athenian city
+
+- [Two sealed urns on the way to an Athenian jury](../political-history/TWO-SEALED-URNS-ON-THE-WAY-TO-AN-ATHENIAN-JURY.md) · Could a party introduce a newly discovered witness after an Athenian arbitrator delivered a decision?

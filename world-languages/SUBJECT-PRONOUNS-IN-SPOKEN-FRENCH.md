@@ -14,3 +14,7 @@ In a constructed example such as *Paul, il arrive demain*, the first expression 
 
 - [French language reference](04-FRENCH.md)
 - [Address and politeness in French](ADDRESS-AND-POLITENESS-IN-FRENCH.md)
+
+## What a French pronoun replaces
+
+- [Two sets of photographs on the table](TWO-SETS-OF-PHOTOGRAPHS-ON-THE-TABLE.md) · How can a speaker point to several French photographs without repeating the noun?

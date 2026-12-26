@@ -9,3 +9,11 @@ A school may be a short straight-line distance from homes on the other side of a
 ## See also
 
 - [Urban Planning — The Landscape](00-OVERVIEW.md)
+
+## Reading a city plan
+
+- [A shopping street across the boundary of a sector](A-SHOPPING-STREET-ACROSS-THE-BOUNDARY-OF-A-SECTOR.md) · How could a neighborhood in Chandigarh function as a local unit and still connect to the next one?
+
+## Neighborhood change in midwestern cities
+
+- [The bridges Rondo won over Interstate 94](../historical-geography/THE-BRIDGES-RONDO-WON-OVER-INTERSTATE-94.md) · What did neighborhood organizing change when residents of St. Paul could not stop a freeway?

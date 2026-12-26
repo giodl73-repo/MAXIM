@@ -55,3 +55,7 @@ See also [Irish dialects and Gaeltacht language use](22-IRISH-DIALECTS-GAELTACHT
 ## Related language structure
 
 - [Scottish Gaelic definite article forms](SCOTTISH-GAELIC-DEFINITE-ARTICLE-FORMS.md)
+
+## Following a family through Scottish registers
+
+- [A fishing boat’s name in a Scottish family search](../social-history/A-FISHING-BOATS-NAME-IN-A-SCOTTISH-FAMILY-SEARCH.md) · Why might George Cowie appear in a valuation roll under the name Helldom?

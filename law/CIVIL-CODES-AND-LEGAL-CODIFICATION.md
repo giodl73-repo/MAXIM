@@ -12,3 +12,7 @@ In January 2020, France's Cour de cassation applied former Article 1382, the pre
 
 - [Private law](PRIVATE-LAW.md)
 - [Overruling and distinguishing precedent](OVERRULING-AND-DISTINGUISHING-PRECEDENT.md)
+
+## Tracing a US statute through the books
+
+- [One provision numbered both 401 and 601](ONE-PROVISION-NUMBERED-BOTH-401-AND-601.md) · Why does the Social Security Act’s section 401 have a different address in the Code?

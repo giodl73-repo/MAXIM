@@ -407,3 +407,11 @@ PUMP-AND-TREAT LIMITATIONS:
 - [Groundwater Recharge Estimation](12-GROUNDWATER-RECHARGE-ESTIMATION.md)
 - [Groundwater Age and Residence Time](14-GROUNDWATER-AGE-AND-RESIDENCE-TIME.md)
 - [Salinity in Coastal Aquifers](15-SALINITY-IN-COASTAL-AQUIFERS.md)
+
+## Evidence for divination
+
+- [What counts as a hit for a water dowser?](../history-of-science/WHAT-COUNTS-AS-A-HIT-FOR-A-WATER-DOWSER.md) · How much can a string of successful wells tell us about a forked stick?
+
+## Water in the wake of glaciers
+
+- [A pond with no stream on the map](../geology/A-POND-WITH-NO-STREAM-ON-THE-MAP.md) · Where does the water in a glacial kettle pond come from after the buried ice has melted?

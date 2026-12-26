@@ -15,3 +15,7 @@ An old place name can appear in later land or administrative records with bounda
 ## Related reading
 
 - [Ahupuaʻa and watershed boundaries in Hawaiʻi](AHUPUAA-AND-WATERSHED-BOUNDARIES-IN-HAWAII.md)
+
+## Pacific island families and administrations
+
+- [The relatives who went to Kalawao](THE-RELATIVES-WHO-WENT-TO-KALAWAO.md) · What does Jonathan Napela’s journey with his wife reveal about the labor behind isolation in the Hawaiian Islands?

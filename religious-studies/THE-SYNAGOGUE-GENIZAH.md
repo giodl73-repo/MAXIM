@@ -13,3 +13,7 @@ Fragments from the Cairo Genizah now belong to several collections. Cambridge Un
 ## See also
 
 - [Burial Accounts in the Cairo Geniza](142-BURIAL-ACCOUNTS-IN-THE-CAIRO-GENIZA.md)
+
+## Egypt in the Cairo Geniza
+
+- [A preacher’s lease in Fustat in 1032](../historical-geography/A-PREACHERS-LEASE-IN-FUSTAT-IN-1032.md) · Can the identity of a landlord tell us which community occupied a medieval Egyptian street?

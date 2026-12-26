@@ -35,3 +35,7 @@ Pick a short stretch of the Canal de Roubaix and compare an industrial-era map w
 ## Related articles
 
 - [Historic Rail Corridors](44-HISTORIC-RAIL-CORRIDORS.md)
+
+## French towns and their trades
+
+- [Beyond the pit gates in northern France](BEYOND-THE-PIT-GATES-IN-NORTHERN-FRANCE.md) · Why would a history of the Nord-Pas de Calais coalfield include schools and town halls?

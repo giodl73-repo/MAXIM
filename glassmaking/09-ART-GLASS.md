@@ -429,3 +429,7 @@ After Emile Gallé's death, the factory continued production under his name (and
 | Who brought Murano technique to US studio movement | Lino Tagliapietra |
 | Czech cast glass masters | Stanislav Libenský + Jaroslava Brychtová |
 | World's largest glass collection | Corning Museum of Glass |
+
+## Drawing with glass
+
+- [White threads inside a clear vessel](WHITE-THREADS-INSIDE-A-CLEAR-VESSEL.md) · What gives Carlo Scarpa’s Mezza Filigrana glass the appearance of a fine textile?

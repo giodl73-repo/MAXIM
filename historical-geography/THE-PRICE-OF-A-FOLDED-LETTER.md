@@ -14,3 +14,7 @@ The reforms of 1839 and 1840 shifted the calculation toward uniform rates based 
 
 - [Mail routes across the Atlantic and Pacific in the steamship era](MAIL-ROUTES-ACROSS-THE-ATLANTIC-AND-PACIFIC-IN-THE-STEAMSHIP-ERA.md)
 - [Sorting mail in a railway carriage](SORTING-MAIL-IN-A-RAILWAY-CARRIAGE.md) · Why would a letter receive a postmark between two stations?
+
+## Advertising through the US mail
+
+- [Why the printer had to pay in advance](WHY-THE-PRINTER-HAD-TO-PAY-IN-ADVANCE.md) · What problem could prepayment solve for an office full of unclaimed circulars?

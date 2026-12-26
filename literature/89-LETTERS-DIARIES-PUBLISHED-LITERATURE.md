@@ -51,3 +51,7 @@ The Emily Dickinson Museum describes Mabel Loomis Todd’s 1894 edition of Dicki
 ## Letters in Spanish
 
 - [The imagined reader of Bolívar’s Jamaica Letter](THE-IMAGINED-READER-OF-BOLIVARS-JAMAICA-LETTER.md) · Which parts of the reply seem aimed at a wider audience than the original questioner?
+
+## The Great Fire of London
+
+- [The keyboard instruments leaving London by boat](../social-history/THE-KEYBOARD-INSTRUMENTS-LEAVING-LONDON-BY-BOAT.md) · Could Samuel Pepys count musical households by watching the Thames during the Great Fire?

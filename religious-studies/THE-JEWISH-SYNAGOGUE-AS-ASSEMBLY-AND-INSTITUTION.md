@@ -9,3 +9,7 @@ At a service with Torah reading, the ark and reading platform help make the sequ
 ## See also
 
 - [Judaism](11-JUDAISM.md)
+
+## Historic communities in Slovakia and Moravia
+
+- [Life above the shops in the Jewish quarter of Třebíč](../social-history/LIFE-ABOVE-THE-SHOPS-IN-THE-JEWISH-QUARTER-OF-TREBIC.md) · How much of the history of Třebíč’s Jewish community lies outside its residential streets?

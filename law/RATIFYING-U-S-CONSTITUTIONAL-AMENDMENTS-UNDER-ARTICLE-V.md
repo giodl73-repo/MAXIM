@@ -13,3 +13,7 @@ The proposal stage determines the wording sent to the states. At the ratificatio
 ## See also
 
 - [09 — Comparative Constitutional Amendment Procedures](../political-science/09-CONSTITUTIONAL-AMENDMENT-PROCEDURES.md)
+
+## Constitutional text and vacancies
+
+- [A temporary seat in an elected Senate](A-TEMPORARY-SEAT-IN-AN-ELECTED-SENATE.md) · How can a voter’s right to choose a senator coexist with a temporary appointment?

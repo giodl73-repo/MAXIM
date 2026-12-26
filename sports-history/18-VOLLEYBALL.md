@@ -13,3 +13,7 @@ Rotation establishes serving order and assigns front-row and back-row status. Pl
 ## See also
 
 - [Team Sports History](05-TEAM-SPORTS.md)
+
+## Clues on the scoreboard
+
+- [A contrasting jersey in volleyball’s back row](A-CONTRASTING-JERSEY-IN-VOLLEYBALLS-BACK-ROW.md) · Why can the same defender appear behind different teammates across several rotations?

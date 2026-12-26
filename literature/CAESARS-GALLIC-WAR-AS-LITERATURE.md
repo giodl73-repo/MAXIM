@@ -14,3 +14,7 @@ Start by outlining who acts in a paragraph, what reason the narrator supplies, a
 
 - [Literature overview](00-OVERVIEW.md)
 - [Tacitus's Annals](TACITUSS-ANNALS.md)
+
+## Gallic communities in Caesar’s campaigns
+
+- [The people missing from Caesar’s return count](../historical-geography/THE-PEOPLE-MISSING-FROM-CAESARS-RETURN-COUNT.md) · Can the difference between two totals in Caesar’s account tell us how many Helvetii died?

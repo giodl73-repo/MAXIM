@@ -20,3 +20,7 @@ Suppose B trades two stools for three baskets. A gives up three hours to make th
 - [Microeconomics — Markets, Equilibrium, Welfare](01-MICROECONOMICS.md)
 
 See also [Trade policy](TRADE-POLICY.md).
+
+## International exchange and trade rules
+
+- [When England improves its own wine](WHEN-ENGLAND-IMPROVES-ITS-OWN-WINE.md) · How could a technical improvement reverse one of Ricardo’s trade examples?

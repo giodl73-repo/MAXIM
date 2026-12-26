@@ -44,3 +44,7 @@ Novel experiences may be encoded or rehearsed more often. Identity formation may
 - [Psychology of Collective Memory](../psychology/17-PSYCHOLOGY-COLLECTIVE-MEMORY.md) examines how recollections circulate among people.
 
 See also [Prospective Studies of Childhood Amnesia](../psychology/PROSPECTIVE-STUDIES-OF-CHILDHOOD-AMNESIA.md).
+
+## What belongs in a life?
+
+- [How long should a biographer wait?](../historiography/HOW-LONG-SHOULD-A-BIOGRAPHER-WAIT.md) · Why might both a hurried memoir and a carefully delayed life lose the same small incident?

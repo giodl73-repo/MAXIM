@@ -21,3 +21,7 @@ The Scottish Liturgy 1982 can be read alongside its alternative Eucharistic pray
 ## Connect the service to the institution
 
 A church’s description of its identity places a service in its denominational and historical context. A parish record or service leaflet supplies evidence for actual use on a date. Reading these together lets a comparison of Anglican churches account for shared relationships and local liturgical decisions. [@r35ScottishEpiscopal] [@r35ScottishLiturgy]
+
+## Following a family through Scottish registers
+
+- [The divorce attached to an earlier Scottish marriage](../social-history/THE-DIVORCE-ATTACHED-TO-AN-EARLIER-SCOTTISH-MARRIAGE.md) · Why should someone tracing a second marriage read the margin of the first one?

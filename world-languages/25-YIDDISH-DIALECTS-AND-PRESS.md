@@ -41,3 +41,7 @@ See also [historical linguistics](../linguistics/06-HISTORICAL-LINGUISTICS.md) a
 - Start with the issue image and an exact locator.
 - Identify the written convention separately from the dialect comparison.
 - Use speech evidence to support claims about pronunciation.
+
+## Learning and statehood in Ukraine
+
+- [A school network and a surviving Yiddish imprint in Ukraine](../social-history/A-SCHOOL-NETWORK-AND-A-SURVIVING-YIDDISH-IMPRINT-IN-UKRAINE.md) · How could a Kultur Lige book appear after the organization had lost its schools?

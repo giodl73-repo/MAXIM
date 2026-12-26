@@ -13,3 +13,7 @@ A single exposed surface can remain available for multiple crossings. Similar pr
 ## See also
 
 - [Trace Fossils and Behavior](13-TRACE-FOSSILS-AND-BEHAVIOR.md)
+
+## Mapping the survival of trace fossils
+
+- [The stretch of dinosaur country that survives in a spillway](THE-STRETCH-OF-DINOSAUR-COUNTRY-THAT-SURVIVES-IN-A-SPILLWAY.md) · What does a map of fossil footprints from Colorado to New Mexico leave out about the old coastal plain?

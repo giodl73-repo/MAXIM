@@ -9,3 +9,7 @@ A wall section can show where cladding terminates and what lies behind it. The s
 ## See also
 
 - [Architecture Design Process](05-DESIGN-PROCESS.md)
+
+## Reading measured building drawings
+
+- [A bend in the section line](A-BEND-IN-THE-SECTION-LINE.md) · Could a building section show two windows that do not face each other?

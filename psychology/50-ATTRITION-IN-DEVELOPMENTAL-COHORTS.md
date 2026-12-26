@@ -15,3 +15,7 @@ A prevalence estimate can change if the people still participating differ from t
 ## Related lifespan development
 
 - [The Dunedin Study and developmental trajectories](THE-DUNEDIN-STUDY-AND-DEVELOPMENTAL-TRAJECTORIES.md)
+
+## Reading childhood growth records
+
+- [Six months of growth at two ages](../clinical-medicine/SIX-MONTHS-OF-GROWTH-AT-TWO-AGES.md) · Why do two rows marked as six-month intervals give different median gains in length?

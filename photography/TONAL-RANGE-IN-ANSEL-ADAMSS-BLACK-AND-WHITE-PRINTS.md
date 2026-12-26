@@ -17,3 +17,7 @@ The negative records the scene in a form the photographer can print in different
 ## Landscape, still life and photographic essays
 
 - [Twilight in Steichen’s The Pond—Moonrise](TWILIGHT-IN-STEICHENS-THE-PONDMOONRISE.md)
+
+## Recognizing early photographs
+
+- [A silver paper that promised the appearance of platinum](A-SILVER-PAPER-THAT-PROMISED-THE-APPEARANCE-OF-PLATINUM.md) · Why might an old reference to Platino Matte Surface mislead someone identifying a photograph?

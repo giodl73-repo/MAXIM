@@ -564,3 +564,7 @@ diameter = 1/8 of member thickness) are empirical safety factors derived from
 centuries of observation, equivalent in function to a code safety factor. The
 buildings that failed were demolished; the ones with correct proportions survived.
 Selection pressure over centuries IS engineering optimization.
+
+## Carpentry in historic buildings
+
+- [The projecting ends at a log cabin corner](THE-PROJECTING-ENDS-AT-A-LOG-CABIN-CORNER.md) · Can the length of a projecting log end identify the joint that holds two walls together?

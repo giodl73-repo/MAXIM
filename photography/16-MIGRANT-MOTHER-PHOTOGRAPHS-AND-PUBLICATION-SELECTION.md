@@ -1,3 +1,22 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:photography:migrant-mother-photographs-and-publication-selection
+kind: guide
+module: photography
+section: photography
+title: The Migrant Mother photographs and publication selection
+status: source-custody
+source_custody: partial
+current_path: photography/16-MIGRANT-MOTHER-PHOTOGRAPHS-AND-PUBLICATION-SELECTION.md
+canonical_path: photography/16-MIGRANT-MOTHER-PHOTOGRAPHS-AND-PUBLICATION-SELECTION.md
+backsource_ids: [proof-backfill:photography:16-migrant-mother-photographs-and-publication-selection, git-history:photography:16-migrant-mother-photographs-and-publication-selection]
+concepts: [migrant, mother, photographs, and, publication]
+root_concepts: [migrant, mother]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
+---
 # The Migrant Mother photographs and publication selection
 
 Dorothea Lange made several exposures of Florence Owens Thompson and members of her family at Nipomo, California, in March 1936. The photograph most widely known as *Migrant Mother* is one frame from that series. The Library of Congress catalog preserves related exposures that show how the choice of frame changes what a viewer can see. [@loc-migrant-mother-series-wave2]
@@ -13,3 +32,11 @@ Comparing the photographs reveals these visual differences. It does not tell us,
 ## See also
 
 - [12 — Photographic Contact Sheets and Editorial Selection](12-CONTACT-SHEETS-EDITORIAL-SELECTION.md)
+
+## A source on the classroom table
+
+- [The thumb in a classroom photograph](../historiography/THE-THUMB-IN-A-CLASSROOM-PHOTOGRAPH.md) · How can students tell a second exposure from a second version of the same photograph?
+
+## City photographs in context
+
+- [One face turned outward in White Angel Breadline](ONE-FACE-TURNED-OUTWARD-IN-WHITE-ANGEL-BREADLINE.md) · How does Dorothea Lange distinguish one man from a tightly packed crowd without naming him?

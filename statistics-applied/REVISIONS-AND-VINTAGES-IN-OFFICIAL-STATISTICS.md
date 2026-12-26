@@ -13,3 +13,7 @@ Both cells refer to the same quarter and the same year-on-year growth measure. T
 ## See also
 
 - [14 — National Statistical Offices and Institutional Independence](../public-administration/14-NATIONAL-STATISTICAL-OFFICES.md)
+
+## The 2021 census in England and Wales
+
+- [Why the household total gained fewer digits](../demography/WHY-THE-HOUSEHOLD-TOTAL-GAINED-FEWER-DIGITS.md) · How should a reader subtract a rounded census estimate from an earlier detailed count?

@@ -300,3 +300,7 @@ Earlier women wrote on the topic: Christine de Pizan (15th century), Margaret Ca
 
 **"Stanton and Anthony were racist."**
 Accurately: they used racist arguments in the specific context of the 15th Amendment debate (1869). This is historically documented, not exaggerated. It reflects the reality that the women's suffrage movement was predominantly white, often excluded Black women from organizing, and made tactical accommodations to Southern white racism in the campaign for the 19th Amendment. Ida B. Wells (civil rights activist) was explicitly marginalized in suffrage organizing. The movement's racial history is complicated and must not be elided.
+
+## Communities of the Plains and Mountain West
+
+- [The first recorded ballot by a woman in Wyoming](../historical-geography/THE-FIRST-RECORDED-BALLOT-BY-A-WOMAN-IN-WYOMING.md) · How much can we establish about who arrived first at Wyoming’s polls in September 1870?

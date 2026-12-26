@@ -9,3 +9,7 @@ In the fifteenth-century illustrated example presented by American University, t
 ## See also
 
 - [Christianity](09-CHRISTIANITY.md)
+
+## Paired counsels in Gregory’s Pastoral Rule
+
+- [Two listeners on opposite sides of a lament](TWO-LISTENERS-ON-OPPOSITE-SIDES-OF-A-LAMENT.md) · Why does Gregory place a warning beside a promise of consolation?

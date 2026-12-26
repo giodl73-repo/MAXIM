@@ -395,3 +395,7 @@ Both have very low CTE but via different mechanisms. Fused silica: pure SiO₂, 
 | Ceramic stovetop panel | LAS glass-ceramic (Schott Ceran) |
 | Machinable high-vacuum component | Macor (Corning) |
 | Cut crystal decanter (lead-free) | BaO/ZnO crystallin glass |
+
+## Reading a baking experiment
+
+- [The hard corner of a glass-pan brownie](../culinary-history/THE-HARD-CORNER-OF-A-GLASS-PAN-BROWNIE.md) · What did a side-by-side brownie test reveal about pan material and shape?

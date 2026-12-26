@@ -11,3 +11,7 @@ Empirical studies compare affected properties with properties facing a different
 ## See also
 
 - [economics](00-OVERVIEW.md)
+
+## Street and housing services in reform accounts
+
+- [Four rooms below and two rooms above](../sociology/FOUR-ROOMS-BELOW-AND-TWO-ROOMS-ABOVE.md) · Can two rents in a model tenement identify the price of a floor?

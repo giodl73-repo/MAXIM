@@ -44,3 +44,7 @@ The count-and-weigh method sorts a sample into damaged and apparently undamaged 
 - [Agricultural Censuses and Holding Definitions](../statistics-applied/16-AGRICULTURAL-CENSUSES-HOLDING-DEFINITIONS.md) explains how agricultural production units are counted.
 
 - [Refrigerated Supply Chains for Fresh Produce](12-REFRIGERATED-SUPPLY-CHAINS-FRESH-PRODUCE.md) follows temperature control through a perishable supply chain.
+
+## Fieldwork before the modern combine
+
+- [Grain ready for the bag in a single pass](GRAIN-READY-FOR-THE-BAG-IN-A-SINGLE-PASS.md) · Which separate harvest jobs came together in Australia’s Sunshine harvester?

@@ -430,3 +430,7 @@ IN-PROCESS GAUGING:
 **Feed rate in rapids**: G00 ignores F word — always moves at maximum rapid rate. Never program a cutting move with G00. G01 at an appropriate F is always required for material removal.
 
 **Cutter compensation and the "lead-in" requirement**: G41/G42 must be activated on a non-cutting move (typically a linear move into the part). You cannot activate CRC while already in contact — the control cannot compute compensation without the "look-ahead" block. Always program lead-in arcs.
+
+## What crossed between design systems
+
+- [An imaginary cube in an assembly check](AN-IMAGINARY-CUBE-IN-AN-ASSEMBLY-CHECK.md) · Why would a model exchange report give a heavy base and a light cover equal weight?

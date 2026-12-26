@@ -56,3 +56,7 @@ See also [collective bargaining](../law/08-COLLECTIVE-BARGAINING.md).
 See also [Informal Labor Markets](08-INFORMAL-LABOR-MARKETS.md).
 
 See also [Remittances and Household Economies](09-REMITTANCES-HOUSEHOLD-ECONOMIES.md).
+
+## Work in northeastern industrial towns
+
+- [Who built the boardinghouses and who lived in Lowell’s Acre](../historical-geography/WHO-BUILT-THE-BOARDINGHOUSES-AND-WHO-LIVED-IN-LOWELLS-ACRE.md) · How did Irish builders help shape a neighborhood outside the company housing they built?

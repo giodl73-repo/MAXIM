@@ -14,3 +14,7 @@ Workers per resident can help compare areas, but a district-level ratio can conc
 
 - [Health Workforce](21-HEALTH-WORKFORCE.md)
 - [Rural Health Outreach Clinics](RURAL-HEALTH-OUTREACH-CLINICS.md)
+
+## The wartime nursing workforce
+
+- [What the Cadet Nurse Corps paid for](../clinical-medicine/WHAT-THE-CADET-NURSE-CORPS-PAID-FOR.md) · How could one wartime scholarship program add nurses to civilian as well as military services?

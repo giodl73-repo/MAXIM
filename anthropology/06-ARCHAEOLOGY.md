@@ -628,3 +628,7 @@ tribal consultation and can require repatriation — but it does not prohibit
 research per se. Many tribes have collaborated on ancient DNA research with
 protocols they designed. The issue is consent and control, not absolute
 prohibition. Some tribes opt in; some opt out. Researcher must consult.
+
+## Interpreting Stone Age excavations
+
+- [Both sides of a missing stone flake](../archaeology/BOTH-SIDES-OF-A-MISSING-STONE-FLAKE.md) · Why might an archaeologist count one blow as the source of two cutting edges?

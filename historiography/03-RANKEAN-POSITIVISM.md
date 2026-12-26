@@ -266,3 +266,11 @@ SOCIAL SCIENCE HISTORY (1950s-1970s)
 **Quellenkritik did not originate with Ranke** -- Systematic textual criticism was developed by classical philologists (Bentley, Wolf) and biblical scholars (Eichhorn's source criticism of the Pentateuch, de Wette) before Ranke applied it specifically to archives. Ranke transferred philological methods from texts to documents.
 
 **The seminar model exported unevenly** -- When the German PhD model was exported to the United States (Johns Hopkins, 1876), it was adapted to American conditions. The British historical tradition remained more essay-based and less strictly archival until the 20th century. French academic history had its own parallel development.
+
+## Work and households in New Kingdom Egypt
+
+- [The family writings caught in a Theban rainstorm](../social-history/THE-FAMILY-WRITINGS-CAUGHT-IN-A-THEBAN-RAINSTORM.md) · Can a letter about wet papers locate a surviving Egyptian library?
+
+## The questions Polybius asks of history
+
+- [When a historian has good reason to praise an enemy](WHEN-A-HISTORIAN-HAS-GOOD-REASON-TO-PRAISE-AN-ENEMY.md) · What pattern of praise would worry Polybius even if a writer never deliberately lied?

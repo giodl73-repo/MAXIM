@@ -13,3 +13,7 @@ The libraries communicate about availability, use conditions, and return arrange
 ## See also
 
 - [14 — Union Catalogs and Interlibrary Discovery](14-UNION-CATALOGS-INTERLIBRARY-DISCOVERY.md)
+
+## Reading a MARC record at the desk
+
+- [The gap concealed by a holdings range](THE-GAP-CONCEALED-BY-A-HOLDINGS-RANGE.md) · When can volumes one through eighty-six leave a request for one issue unanswered?

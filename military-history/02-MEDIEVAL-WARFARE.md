@@ -500,3 +500,19 @@ SWISS PIKE SQUARE vs CAVALRY:
 **Mongol withdrawal from Europe (1241-42) was not due to military defeat.** They withdrew after Ogedei Khan died — Batu Khan had to return to participate in the election of a new Great Khan. Europe was saved by Mongol succession politics, not military resistance. No European force had been able to defeat the Mongols in pitched battle by that point. Hungary and Poland had been devastated.
 
 **The feudal military system was financially rational** — it was free to the king when it worked. The problem was strategic: you couldn't pursue objectives that took longer than 40 days. This is a classic cost-optimization trap: a system optimized for cheapness that fails under strategic stress. When kings needed longer campaigns, they paid (scutage) or borrowed — both economically distorting.
+
+## Records of England and Wales
+
+- [The town inside Edward I’s walls at Conwy](../historical-geography/THE-TOWN-INSIDE-EDWARD-IS-WALLS-AT-CONWY.md) · What did the new defenses in north Wales have to protect beyond the castle?
+
+## Joan of Arc’s journeys in the trial record
+
+- [The standard Joan carried at Orléans](THE-STANDARD-JOAN-CARRIED-AT-ORLEANS.md) · How did a question about a banner turn into testimony about Joan’s conduct in an attack?
+
+## England in the Anglo-Saxon Chronicle
+
+- [The army Harold sent home before the invasion of 1066](THE-ARMY-HAROLD-SENT-HOME-BEFORE-THE-INVASION-OF-1066.md) · Why did England’s summer watch on the coast end while an invasion was still possible?
+
+## Ireland in the Annals of Ulster
+
+- [The victory at Tara that supposedly ended foreign power](../political-history/THE-VICTORY-AT-TARA-THAT-SUPPOSEDLY-ENDED-FOREIGN-POWER.md) · How well does an Irish annalist’s sweeping verdict on the battle of 980 survive a later entry?

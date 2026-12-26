@@ -9,6 +9,13 @@ status: in-review
 source_custody: partial
 current_path: art-history/23-WEST-AFRICAN-STRIP-WEAVING.md
 canonical_path: art-history/23-WEST-AFRICAN-STRIP-WEAVING.md
+backsource_ids: [proof-backfill:art-history:23-west-african-strip-weaving, git-history:art-history:23-west-african-strip-weaving]
+concepts: [west, african, strip, weaving]
+root_concepts: [west, african]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
 ---
 # 23 — West African Strip-Weaving and Pattern Assembly
 
@@ -38,3 +45,7 @@ Use the seams to establish strip boundaries before describing the textile's repe
 See also [weave structures](../textiles/06-WEAVE-STRUCTURES.md).
 
 [Andean woven cloth as a record of technique](24-ANDEAN-WOVEN-CLOTH-TECHNIQUE.md) compares how different weave structures produce color boundaries.
+
+## Reading woven patterns
+
+- [A repeat in royal Asante kente](../textiles/A-REPEAT-IN-ROYAL-ASANTE-KENTE.md) · Which stripes distinguish one royal kente design from another?

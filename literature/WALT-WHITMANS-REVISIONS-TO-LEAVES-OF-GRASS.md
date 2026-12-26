@@ -11,3 +11,7 @@ The later text also makes the opening a numbered section. Section numbers give r
 ## See also
 
 - [---](02-EPIC-AND-LYRIC.md)
+
+## How a sentence changes direction
+
+- [The future storyteller in Frost’s The Road Not Taken](THE-FUTURE-STORYTELLER-IN-FROSTS-THE-ROAD-NOT-TAKEN.md) · When does the speaker decide that one road was less travelled?

@@ -15,3 +15,7 @@ Workers and families also created their own social and political institutions. T
 ## Related articles
 
 - [Bolivian recruitment for Chilean nitrate towns](BOLIVIAN-RECRUITMENT-FOR-CHILEAN-NITRATE-TOWNS.md)
+
+## Travel and work along southern inland routes
+
+- [From saltpeter mining to guiding at Mammoth Cave](FROM-SALTPETER-MINING-TO-GUIDING-AT-MAMMOTH-CAVE.md) · What changed for Black workers in Kentucky’s Mammoth Cave after the War of 1812?

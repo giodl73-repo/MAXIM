@@ -13,3 +13,7 @@ A street name is useful for locating the property, while a block and lot number 
 ## See also
 
 - [11 — Street Photography and the Public Realm](11-STREET-PHOTOGRAPHY-PUBLIC-REALM.md)
+
+## City photographs in context
+
+- [The stairs in Abbott’s New York album](THE-STAIRS-IN-ABBOTTS-NEW-YORK-ALBUM.md) · What changes when a photograph of an elevated railway staircase goes back into an album?

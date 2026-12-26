@@ -11,3 +11,7 @@ A chronology of the line can distinguish agreements and corporate transfers from
 ## See also
 
 - [Historical Geography](00-OVERVIEW.md)
+
+## Land, livelihoods and authority in Bolivia
+
+- [Chilean wheat on sale in La Paz](CHILEAN-WHEAT-ON-SALE-IN-LA-PAZ.md) · How could a railway designed to export Bolivian minerals expose farmers in Cochabamba to competition at home?

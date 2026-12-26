@@ -9,3 +9,7 @@ Suppose an essay has its own record and the same title appears in another collec
 ## See also
 
 - [Cataloging & Metadata — Describing the Item](02-CATALOGING-AND-METADATA.md)
+
+## A French collection of quotations
+
+- [One remark by Jules Verne on two pages](ONE-REMARK-BY-JULES-VERNE-ON-TWO-PAGES.md) · If the same words appear under a writer and a subject, how many sources have you found?

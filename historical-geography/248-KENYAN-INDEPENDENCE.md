@@ -18,3 +18,7 @@ Kenya became a republic in 1964. Further amendments strengthened national instit
 ## Related reading
 
 - [Nakuru and railway market access in colonial Kenya](NAKURU-AND-RAILWAY-MARKET-ACCESS-IN-COLONIAL-KENYA.md)
+
+## Political claims in eastern and central Africa
+
+- [The challenge Kenyatta put to the Nyeri branch](../political-history/THE-CHALLENGE-KENYATTA-PUT-TO-THE-NYERI-BRANCH.md) · What could listeners at a Kenya African Union rally do that very day to demonstrate political unity?

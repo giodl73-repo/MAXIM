@@ -14,3 +14,7 @@ Follow how a meeting changes the traveler rather than taking each person he enco
 
 - [The Sicilian School and the early Italian sonnet](THE-SICILIAN-SCHOOL-AND-THE-EARLY-ITALIAN-SONNET.md)
 - [103 — Reading the Divine Comedy Through Its Opening Geography](103-DANTE-INFERNO-OPENING-GEOGRAPHY.md)
+
+## Turns in a poem’s argument
+
+- [The page Francesca and Paolo stop reading](THE-PAGE-FRANCESCA-AND-PAOLO-STOP-READING.md) · What happens to the word we at the turning point of Francesca’s account in the Inferno?

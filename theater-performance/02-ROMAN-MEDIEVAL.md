@@ -447,3 +447,11 @@ Everyman is dramatically effective because the allegory IS the story — when Fe
 
 **The mystery plays were not crude folk theater**
 The Second Shepherd's Play demonstrates sophisticated dramatic technique: the comic subplot parallels the sacred narrative, the inversion (sheep as false infant) frames and intensifies the real Nativity, and the shift in register from comic to devotional is dramatically managed. This is not naivete — it is craft.
+
+## Ancient architectural forms
+
+- [A temple above the audience in Rome](../architecture-history/A-TEMPLE-ABOVE-THE-AUDIENCE-IN-ROME.md) · How did the first permanent theater in Rome make room for a general’s military victories?
+
+## Promises and public works under Augustus
+
+- [The audience outside the boats in Augustus’ mock sea battle](../historical-geography/THE-AUDIENCE-OUTSIDE-THE-BOATS-IN-AUGUSTUS-MOCK-SEA-BATTLE.md) · How many people were left out of the emperor’s count of three thousand fighters?

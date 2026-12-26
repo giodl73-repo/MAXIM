@@ -314,3 +314,11 @@ MATERIAL SURVIVAL RULE OF THUMB
   Papyrus ────── survives only in extreme dry (Egypt)
   Bark / leaf ── almost always lost
 ```
+
+## New Mexico places and their changing uses
+
+- [The pool below the inscriptions at El Morro](../historical-geography/THE-POOL-BELOW-THE-INSCRIPTIONS-AT-EL-MORRO.md) · Why did people centuries apart leave signs of their presence on the same New Mexico rock?
+
+## Reading a bronze cast
+
+- [A signature made twice on a bronze](../art-history/A-SIGNATURE-MADE-TWICE-ON-A-BRONZE.md) · How can one letter preserve evidence of writing in wax and later work in metal?

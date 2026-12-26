@@ -361,3 +361,7 @@ INCA MASONRY CHARACTERISTICS
 **Inca dry-stone is not primitive.** At Sacsayhuaman, some stones have been measured at tolerances tighter than modern machined parts. The polygonal fitting system is arguably the most seismically sophisticated masonry ever built — modern engineers only began to understand the seismic self-resetting mechanism in the late 20th century.
 
 **Medieval builders understood thrust, even without calculus.** Gothic structural innovations — pointed arch, rib vault, flying buttress — are the correct engineering solutions to managing masonry thrust. Medieval master builders arrived at these solutions empirically over 200 years of experimentation, not from mathematical analysis. The analysis came from Robert Hooke and Charles-Augustin de Coulomb centuries later.
+
+## Reading a wall in layers
+
+- [The masonry joints drawn into Tudor Place](THE-MASONRY-JOINTS-DRAWN-INTO-TUDOR-PLACE.md) · Which lines on a sandstone-colored wall might never have separated blocks?

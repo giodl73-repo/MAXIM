@@ -23,3 +23,7 @@ The Boston terminal fruit report for April 14, 2026 lists SHINKO apple pears fro
 A low-to-high quote summarizes what the service reports for the specified item and package. To estimate a market-wide weighted price, additional information about transaction volumes and coverage would be needed. For a comparison across markets, check the report definitions and units first, then record whether the ranges reflect comparable packages, grades, and dates. [@r35AmsTypes] [@r35AmsBoston]
 
 See also [food supply chains and wholesale markets](08-FOOD-SUPPLY-CHAINS-WHOLESALE-MARKETS.md).
+
+## The goods in the 1893 sale statute
+
+- [A matched swatch and a misleading description](../law/A-MATCHED-SWATCH-AND-A-MISLEADING-DESCRIPTION.md) · Could a whole delivery match a sample yet fail the bargain?

@@ -13,3 +13,7 @@ A museum display can show the carving, paint, and pāua shell of a single post. 
 ## See also
 
 - [Māori religious traditions](../religious-studies/170-MAORI-RELIGIOUS-TRADITIONS.md)
+
+## Authority in Aotearoa New Zealand
+
+- [The practical cost of hosting the first Māori king](../historical-geography/THE-PRACTICAL-COST-OF-HOSTING-THE-FIRST-MAORI-KING.md) · Why did the food resources of Waikato matter in the search for a king?

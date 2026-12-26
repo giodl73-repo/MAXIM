@@ -15,3 +15,7 @@ Moving animals among paddocks on one farm can give grazed plants time to recover
 ## See also
 
 - [Livestock systems](07-LIVESTOCK-SYSTEMS.md)
+
+## Livelihoods in Hammurabi’s Babylonian laws
+
+- [The hired ox that never returned](../economic-history/THE-HIRED-OX-THAT-NEVER-RETURNED.md) · Why did the owner bear one loss in the field while a hirer had to replace another ox outright?

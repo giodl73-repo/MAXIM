@@ -14,3 +14,7 @@ A table with a single column for acceptance or rejection would lose that distinc
 
 - [Sources of international law](SOURCES-OF-INTERNATIONAL-LAW.md)
 - [The separate opinion in an international judgment](THE-SEPARATE-OPINION-IN-AN-INTERNATIONAL-JUDGMENT.md) · How can readers tell whether a judge writing separately supported the court’s decision?
+
+## A treaty from conference to archive
+
+- [Joining a convention years after the signing ceremony](JOINING-A-CONVENTION-YEARS-AFTER-THE-SIGNING-CEREMONY.md) · Where could a state find authority to join by accession?

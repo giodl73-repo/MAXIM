@@ -34,3 +34,7 @@ Findspots and publication histories complicate the reconstruction. Texts from a 
 ## Ancient island and Anatolian cities
 
 - [The archives of Hattusa](../historical-geography/THE-ARCHIVES-OF-HATTUSA.md) · How do tablets from different rooms of the capital reveal the work of Hittite government?
+
+## The working accounts of the Third Dynasty of Ur
+
+- [Seven months of straw in a clay envelope at Drehem](../economic-history/SEVEN-MONTHS-OF-STRAW-IN-A-CLAY-ENVELOPE-AT-DREHEM.md) · Why does a receipt dated in the eighth month have a case covering the first seven months?

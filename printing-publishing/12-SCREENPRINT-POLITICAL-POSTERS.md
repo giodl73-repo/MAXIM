@@ -11,3 +11,7 @@ An archive can preserve a poster long after it leaves the setting for which it w
 ## See also
 
 - [printing publishing](00-OVERVIEW.md)
+
+## Color printing in layers
+
+- [An arrow through a printing screen](../art-history/AN-ARROW-THROUGH-A-PRINTING-SCREEN.md) · Why does an arrow point the same way on a screen stencil and on the resulting print?

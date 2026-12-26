@@ -20,3 +20,11 @@ The coalition defeated Napoleon in 1814, and he abdicated. The restored Bourbon 
 
 - [Historical geography overview](00-OVERVIEW.md)
 - [The French Revolution](THE-FRENCH-REVOLUTION.md)
+
+## Evidence from Scandinavian kingdoms
+
+- [Norway’s two constitutional decisions in 1814](../political-history/NORWAYS-TWO-CONSTITUTIONAL-DECISIONS-IN-1814.md) · What happened to Norway’s May constitution when the country entered union with Sweden?
+
+## Revolution around the Atlantic
+
+- [A British attack on Buenos Aires before Napoleon took Madrid](A-BRITISH-ATTACK-ON-BUENOS-AIRES-BEFORE-NAPOLEON-TOOK-MADRID.md) · Why does a defense of Buenos Aires in 1806 belong in a history of European war?

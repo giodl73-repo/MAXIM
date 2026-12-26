@@ -1,3 +1,22 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:historical-geography:apalachee-and-mission-san-luis
+kind: guide
+module: historical-geography
+section: historical-geography
+title: Apalachee and Mission San Luis
+status: source-custody
+source_custody: partial
+current_path: historical-geography/178-APALACHEE-AND-MISSION-SAN-LUIS.md
+canonical_path: historical-geography/178-APALACHEE-AND-MISSION-SAN-LUIS.md
+backsource_ids: [proof-backfill:historical-geography:178-apalachee-and-mission-san-luis, git-history:historical-geography:178-apalachee-and-mission-san-luis]
+concepts: [apalachee, and, mission, san, luis]
+root_concepts: [apalachee, and]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
+---
 # Apalachee and Mission San Luis
 
 From 1656 to 1704, Mission San Luis served as the western headquarters of Spanish Florida’s mission system. It was also an Apalachee community and the seat of an important Apalachee chief. The Spanish deputy governor lived there alongside Franciscan friars and other inhabitants. The settlement brought several forms of authority into close physical proximity. [@r40FloridaSanLuis]
@@ -11,3 +30,7 @@ The present site includes reconstructed buildings, and the archaeological deposi
 ## See also
 
 - [Historical Geography](00-OVERVIEW.md)
+
+## Communities of the South Atlantic states
+
+- [A free Black settlement on the approach to St Augustine](A-FREE-BLACK-SETTLEMENT-ON-THE-APPROACH-TO-ST-AUGUSTINE.md) · Why did the Spanish governor locate Fort Mose two miles north of St Augustine?

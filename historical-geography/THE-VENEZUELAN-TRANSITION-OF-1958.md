@@ -12,3 +12,7 @@ Who had a say in making those rules? Business, labor and student representatives
 
 - [08 — Coalition Agreements and Cabinet Formation](../political-science/08-COALITION-AGREEMENTS-CABINET-FORMATION.md)
 - [The Federal War and the Venezuelan countryside](THE-FEDERAL-WAR-AND-THE-VENEZUELAN-COUNTRYSIDE.md) · Why did an argument over the organization of the state attract rural supporters with different aims?
+
+## Markets and state authority in Venezuela
+
+- [The assembly Venezuelans elected before choosing a president](THE-ASSEMBLY-VENEZUELANS-ELECTED-BEFORE-CHOOSING-A-PRESIDENT.md) · What office was on the ballot when Venezuela opened its national electorate to women in 1946?

@@ -11,3 +11,7 @@ A book built from spoken accounts involves choices about who speaks, what is sel
 ## See also
 
 - [Aboriginal australian writing](ABORIGINAL-AUSTRALIAN-WRITING.md)
+
+## Australian rights and public decisions
+
+- [The vote in Moree that sent the Freedom Ride back](../historical-geography/THE-VOTE-IN-MOREE-THAT-SENT-THE-FREEDOM-RIDE-BACK.md) · Why did the 1965 Freedom Riders decide to return after a public meeting backed an end to segregation at the pool?

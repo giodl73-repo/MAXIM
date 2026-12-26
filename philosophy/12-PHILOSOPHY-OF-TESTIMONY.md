@@ -59,3 +59,7 @@ See also [epistemology](02-EPISTEMOLOGY.md).
 See also [Transmission of Testimonial Knowledge](TRANSMISSION-OF-TESTIMONIAL-KNOWLEDGE.md).
 
 See also [Rebutting and Undercutting Defeat](REBUTTING-AND-UNDERCUTTING-DEFEAT.md).
+
+## Reading reports of protest and violence
+
+- [A police chief’s changing degrees of certainty](../historiography/A-POLICE-CHIEFS-CHANGING-DEGREES-OF-CERTAINTY.md) · Why can an official report be useful about one cause of violence and much weaker about another?

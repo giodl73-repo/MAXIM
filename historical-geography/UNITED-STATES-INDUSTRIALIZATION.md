@@ -13,3 +13,11 @@ Expanding production also brought disputes over pay, hours, safety, and control 
 - [Farming in Wisconsin’s lead district in the 1830s](FARMING-IN-WISCONSINS-LEAD-DISTRICT-IN-THE-1830S.md)
 - [Passengers and grain on the Illinois and Michigan Canal](PASSENGERS-AND-GRAIN-ON-THE-ILLINOIS-AND-MICHIGAN-CANAL.md)
 - [Cleveland’s two-cent municipal baths](CLEVELANDS-TWO-CENT-MUNICIPAL-BATHS.md)
+
+## Local power in the American Northeast
+
+- [The boarding bill behind the Lowell turnout](THE-BOARDING-BILL-BEHIND-THE-LOWELL-TURNOUT.md) · Why did a higher charge for meals and lodging lead Lowell mill workers to strike in 1836?
+
+## Reforming federal institutions
+
+- [The steel strike behind a New Deal court decision](THE-STEEL-STRIKE-BEHIND-A-NEW-DEAL-COURT-DECISION.md) · Why did a 1919 dispute help the Supreme Court decide the reach of a federal labour law in 1937?

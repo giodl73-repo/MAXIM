@@ -383,3 +383,7 @@ with iron gall ink (FeSO4 + tannic acid reaction product) are acidic and
 catalytically oxidative. The ink itself attacks the paper at the ink-paper
 interface. Requires specific treatment protocols (calcium phytate, etc.),
 not just standard deacidification.
+
+## Reading an interior finish
+
+- [An unused roll and a strip from the original room](../coatings/AN-UNUSED-ROLL-AND-A-STRIP-FROM-THE-ORIGINAL-ROOM.md) · Which wallpaper sample gives the stronger evidence for a particular finish in the Texas White House?

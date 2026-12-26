@@ -1,3 +1,22 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:demography:forced-migration
+kind: guide
+module: demography
+section: demography
+title: Forced migration
+status: source-custody
+source_custody: partial
+current_path: demography/19-FORCED-MIGRATION.md
+canonical_path: demography/19-FORCED-MIGRATION.md
+backsource_ids: [proof-backfill:demography:19-forced-migration, git-history:demography:19-forced-migration]
+concepts: [forced, migration]
+root_concepts: [forced, migration]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
+---
 # Forced migration
 
 Forced migration describes movement in which people have little or no choice about leaving. Armed conflict, persecution, and disasters can force people from their homes. Where a person goes and the circumstances of their flight matter for the protection and statistical categories that apply. [@r42UNHCRDefinitions] [@r42UNHCRRefugees]
@@ -16,3 +35,11 @@ A flood may force people to evacuate within their country and become internally 
 - [International migration and temporary mobility](22-INTERNATIONAL-MIGRATION-AND-TEMPORARY-MOBILITY.md)
 
 See also [Vietnamese refugee sponsorship in Canada](VIETNAMESE-REFUGEE-SPONSORSHIP-IN-CANADA.md).
+
+## Records of the Guianas
+
+- [Two destinations for prisoners arriving in French Guiana](../social-history/TWO-DESTINATIONS-FOR-PRISONERS-ARRIVING-IN-FRENCH-GUIANA.md) · Why might a prisoner who landed at Saint-Laurent appear in a register from Saint-Jean?
+
+## Cherokee removal and its records
+
+- [Where the Cherokee trail began before the depots](../historical-geography/WHERE-THE-CHEROKEE-TRAIL-BEGAN-BEFORE-THE-DEPOTS.md) · What part of forced removal disappears when a map begins at one of three official trailheads?

@@ -9,3 +9,7 @@ If a federal judgment resolves a dispute in one district and the relevant assets
 ## See also
 
 - [Enforcement of civil money judgments in California](ENFORCEMENT-OF-CIVIL-MONEY-JUDGMENTS-IN-CALIFORNIA.md)
+
+## Four questions for a federal civil court
+
+- [Shoe samples in Washington hotel rooms](SHOE-SAMPLES-IN-WASHINGTON-HOTEL-ROOMS.md) · Why did orders accepted in Missouri matter to a court in Washington?

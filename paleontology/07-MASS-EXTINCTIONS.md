@@ -631,3 +631,7 @@ IMPORTANT DISTINCTION:
 **Survival ≠ evolutionary success**: Many K-Pg survivors were merely lucky in the short term. Crocodilians survived — but they are not more evolutionarily "successful" than the non-avian dinosaurs they outlasted. The post-K-Pg world was dominated by the radiation of the survivors (mammals, birds), not by any inherent superiority. Evolution doesn't reward the deserving; it rewards whoever happened to be standing when the dust settled.
 
 **The "Sixth Extinction" rate is real but the framing is complicated**: Current extinction rates are genuinely elevated 100–1000× above background. But the Big Five comparison requires caution: we have millions of years of post-event fossil record to measure the Big Five; we have ~300 years of post-1500 recorded extinctions to measure the Sixth. Undocumented extinctions are substantial. The rate metric is solid; the severity comparison to the Big Five is a projection, not a measured outcome.
+
+## Reconstructing fossil vertebrates
+
+- [The last teeth of megalodon](THE-LAST-TEETH-OF-MEGALODON.md) · Why does the absence of recent teeth tell us more than the absence of a complete shark skeleton?

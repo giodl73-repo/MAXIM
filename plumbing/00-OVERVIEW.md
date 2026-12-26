@@ -229,3 +229,7 @@ Legacy (remove)      Galvanized steel    Corrodes internally, restricts flow
 **PRV location**: Pressure-reducing valve is on the supply main entering the house, right after the meter. If pipes hammer, showers pulsate, or appliances fail early from overpressure — check PRV first.
 
 **Copper vs PEX**: Both are correct. Copper costs more, lasts longer in aggressive water, and is antimicrobial. PEX installs faster, handles freezing better (expands ~8% vs copper bursting), and is quieter. Most new residential construction uses PEX.
+
+## Household utility labels and bills
+
+- [Flow rate and spray force in a shower](FLOW-RATE-AND-SPRAY-FORCE-IN-A-SHOWER.md) · How can a showerhead limit the water it uses and still be tested for a strong spray?

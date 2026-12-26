@@ -15,3 +15,7 @@ On a second reading, count the exchanges between the sonnet and Alceste’s expl
 ## French drama and the audience
 
 - [Who can hear whom in Molière’s The Misanthrope?](WHO-CAN-HEAR-WHOM-IN-MOLIERES-THE-MISANTHROPE.md) · How do three stage directions change the audience’s sense of who is listening?
+
+## Reversals in European storytelling
+
+- [Five beginnings for Monsieur Jourdain’s love note](FIVE-BEGINNINGS-FOR-MONSIEUR-JOURDAINS-LOVE-NOTE.md) · What has Jourdain learned when his philosophy teacher chooses his first draft over four alternatives?

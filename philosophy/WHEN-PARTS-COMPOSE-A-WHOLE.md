@@ -12,3 +12,7 @@ The question also differs from whether the bench survives replacement of a plank
 
 - [Metaphysics](03-METAPHYSICS.md)
 - [Persistence and Temporal Parts](47-PERSISTENCE-TEMPORAL-PARTS.md)
+
+## Arguments from the early Greek philosophers
+
+- [The painter’s palette in Empedocles](THE-PAINTERS-PALETTE-IN-EMPEDOCLES.md) · How can a few enduring ingredients furnish so many different things?

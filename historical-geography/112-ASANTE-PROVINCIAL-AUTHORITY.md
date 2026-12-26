@@ -27,3 +27,7 @@ See also [Salaga and the Asante Kola Trade](SALAGA-AND-THE-ASANTE-KOLA-TRADE.md)
 ## Related reading
 
 - [Elmina and its Gold Coast trading hinterland](ELMINA-AND-ITS-GOLD-COAST-TRADING-HINTERLAND.md)
+
+## West African leadership in public memory
+
+- [A stool with a chair of its own at Kumasi](A-STOOL-WITH-A-CHAIR-OF-ITS-OWN-AT-KUMASI.md) · How did Asante court histories and ceremonies place a symbol of government above an individual officeholder?

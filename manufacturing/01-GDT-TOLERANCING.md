@@ -382,3 +382,7 @@ Bolt holes:    ⌀0.020 M ⊕ A B C   (position at MMC)
 **Virtual condition and gauging**: A fixed-size gauge checks whether the feature at its worst case (MMC + maximum positional error) would still assemble. That worst-case envelope IS the virtual condition. Go gauges = check virtual condition (will the mating part fit?). No-Go gauges = check that the feature hasn't exceeded LMC (wall too thin?).
 
 See also [Manufacturing tolerances](MANUFACTURING-TOLERANCES.md).
+
+## What crossed between design systems
+
+- [A tolerance the viewer shows and the inspector cannot query](A-TOLERANCE-THE-VIEWER-SHOWS-AND-THE-INSPECTOR-CANNOT-QUERY.md) · How could a dimension survive a design file transfer yet disappear from a machine-readable inspection plan?

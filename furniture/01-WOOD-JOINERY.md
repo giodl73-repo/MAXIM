@@ -437,3 +437,11 @@ Why no glue? Traditional Japanese buildings are designed to flex in earthquakes.
 **Mortise-and-tenon is not just for wood**: the principle — a tongue fitting into a hole — appears in IKEA's wooden dowel alignment pegs, in precast concrete connections, in injection molds, and in printed circuit board edge connectors. It's a universal fastening geometry.
 
 See also [Chinese hardwood furniture joinery](CHINESE-HARDWOOD-FURNITURE-JOINERY.md).
+
+## Constructions with a straightedge and compass
+
+- [Finding the center of a round tabletop](../mathematics/FINDING-THE-CENTER-OF-A-ROUND-TABLETOP.md) · How can a single straight cut across the outline lead to the missing center of a circle?
+
+## Inside a bentwood chair
+
+- [The chair with three rests in one piece](THE-CHAIR-WITH-THREE-RESTS-IN-ONE-PIECE.md) · Where should a parts drawing put the joints between the arms and the back of a Thonet 209?

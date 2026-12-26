@@ -9,6 +9,13 @@ status: in-review
 source_custody: partial
 current_path: historical-geography/132-RECONSTRUCTION-LOCAL-GOVERNMENT.md
 canonical_path: historical-geography/132-RECONSTRUCTION-LOCAL-GOVERNMENT.md
+backsource_ids: [proof-backfill:historical-geography:132-reconstruction-local-government, git-history:historical-geography:132-reconstruction-local-government]
+concepts: [reconstruction, local, government]
+root_concepts: [reconstruction, local]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
 ---
 # 132 — U.S. Reconstruction and Local Government
 
@@ -21,3 +28,11 @@ The constitution establishes a framework for public education. To find out how i
 ## Compare participation and durability
 
 Local officials and voters could exercise new rights while also facing resistance and violence. The history of an office should distinguish when its powers changed, who held it, and what was actually carried out. Tracking those dates makes room for differences among places and for changes after the formal end of Reconstruction. [@r35NpsReconstruction]
+
+## Communities of the South Atlantic states
+
+- [A school on the move on St Helena Island](A-SCHOOL-ON-THE-MOVE-ON-ST-HELENA-ISLAND.md) · Which building should mark the beginning of Penn School on a map of wartime South Carolina?
+
+## The Union at war and in reconstruction
+
+- [The two tests behind a Union supply claim](THE-TWO-TESTS-BEHIND-A-UNION-SUPPLY-CLAIM.md) · Why might a Southern farmer prove that Union soldiers took supplies and still receive no compensation?

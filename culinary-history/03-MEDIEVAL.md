@@ -294,3 +294,7 @@ Transmitted: Spice trade management and routes
 **Lent was economic, not just spiritual.** 150+ meatless days per year × entire population = enormous demand for fish, dried legumes, oil. The Church's fasting calendar was an unintentional economic stimulus for fishing industries, salt production, and spice trade (to flavor otherwise bland fasting food).
 
 **Medieval sugar was medicine.** Sugar arrived in Europe as a pharmaceutical (Arab transmission). It was kept in apothecaries, prescribed in small doses, and used in spiced wine. Large-scale confectionery sugar use came later, after Caribbean plantation expansion.
+
+## Arabian ports in an ancient sailing guide
+
+- [The open heaps of incense at Moscha](../economic-history/THE-OPEN-HEAPS-OF-INCENSE-AT-MOSCHA.md) · How could a ruler control a valuable Arabian export that seemed to have no guard?

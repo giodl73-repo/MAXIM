@@ -11,3 +11,7 @@ The Post Office, employers, and labor organizations helped distribute or collect
 ## See also
 
 - [Public Administration and Public Finance](00-OVERVIEW.md)
+
+## Financing unemployment compensation in 1935
+
+- [A federal tax bill after state contributions](../economics/A-FEDERAL-TAX-BILL-AFTER-STATE-CONTRIBUTIONS.md) · How far could payment to a state unemployment fund reduce an employer’s original federal levy?

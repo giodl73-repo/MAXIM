@@ -13,3 +13,7 @@ A useful citation retains the title-page credit and adds a note identifying the 
 - [Bibliographies of anonymous works](BIBLIOGRAPHIES-OF-ANONYMOUS-WORKS.md)
 - [Who wrote Federalist No. 55?](WHO-WROTE-FEDERALIST-NO-55.md) · How should a catalog describe a Federalist essay claimed by two authors?
 - [Robinson Crusoe as a prize for Greek](../printing-publishing/ROBINSON-CRUSOE-AS-A-PRIZE-FOR-GREEK.md) · Which details identify one pupil’s prize among copies of the same edition?
+
+## A French collection of quotations
+
+- [The unnamed princess in a famous quotation](THE-UNNAMED-PRINCESS-IN-A-FAMOUS-QUOTATION.md) · What does a French source actually establish about the speaker of the brioche remark?

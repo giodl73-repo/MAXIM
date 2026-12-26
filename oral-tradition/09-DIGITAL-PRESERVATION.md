@@ -443,3 +443,7 @@ DECOLONIZATION FRAMEWORK:
 **Community consent for digital archives is not a legal formality.** It determines what future researchers can access, protects communities from misuse of sacred material, and determines whether the community can actually benefit from the archive. Consent frameworks designed for Western research do not transfer to Indigenous community contexts.
 
 **The Endangered Languages Project is a directory, not an archive.** It links to materials; it doesn't hold them. For research purposes, go directly to AILLA, PARADISEC, ELAR, or ELAR's predecessor DOBES materials.
+
+## An office record through time
+
+- [The folder that every team called final](../public-administration/THE-FOLDER-THAT-EVERY-TEAM-CALLED-FINAL.md) · Why does a shared drive need an agreed place for the office record as well as consistent filenames?

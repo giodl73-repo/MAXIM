@@ -13,3 +13,7 @@ The painter and printmaker had different roles. Naming Rubens can identify the s
 ## See also
 
 - [Verrocchio’s workshop and painting attribution](VERROCCHIOS-WORKSHOP-AND-PAINTING-ATTRIBUTION.md)
+
+## Color printing in layers
+
+- [Small dots on the crusaders’ faces](SMALL-DOTS-ON-THE-CRUSADERS-FACES.md) · Can a viewer count the printing stones in a chromolithograph by counting the colors that appear?

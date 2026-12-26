@@ -431,3 +431,7 @@ The dance form in its current presentation is a 20th-century reconstruction. Its
 
 **The Ballroom community created Voguing as self-defense and community, not performance art.**
 Before Madonna's appropriation made Vogue a global commodity, ballroom was a survival structure for Black and Latino queer youth. The houses, the balls, the categories -- these were about belonging and recognition in a world that offered none. Understanding Voguing without understanding this context is understanding only the surface.
+
+## Following the action on stage
+
+- [Speech and judgment in the Rabinal Achí](../theater-performance/SPEECH-AND-JUDGMENT-IN-THE-RABINAL-ACHI.md) · What changes between the first two acts of this Maya dance drama when a captured warrior speaks?

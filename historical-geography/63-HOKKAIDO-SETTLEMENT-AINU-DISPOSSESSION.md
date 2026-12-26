@@ -41,3 +41,7 @@ See also [Taiwan’s plains settlements and migration](62-TAIWAN-PLAINS-SETTLEME
 ## Further reading in MAXIM
 
 - [The Bering Strait and Cross-Strait Communities](76-BERING-STRAIT-CROSS-STRAIT-COMMUNITIES.md)
+
+## The Klondike beyond the rush
+
+- [The move from Tr’ochëk to Moosehide](THE-MOVE-FROM-TROCHEK-TO-MOOSEHIDE.md) · Who chose a new home for the Tr’ondëk Hwëch’in as newcomers crowded the mouth of the Klondike?

@@ -455,3 +455,11 @@ Terry v. Ohio (1968): police can stop and frisk based on "reasonable suspicion" 
 
 **Use of Force "Objective Reasonableness" Standard**
 Graham v. Connor's "objective reasonableness" is more permissive than many people assume. It does not require that officers make the best possible decision -- only a reasonable one by an officer in the situation. This standard creates wide deference and is a major point of contention in reform debates.
+
+## Reading crime statistics
+
+- [One incident appears under two offences](ONE-INCIDENT-APPEARS-UNDER-TWO-OFFENCES.md) · How can a change of reporting system add an offence to the statistics without adding another incident?
+
+## Changing governments in Central America
+
+- [The first recruits for El Salvador’s new civilian police](../historical-geography/THE-FIRST-RECRUITS-FOR-EL-SALVADORS-NEW-CIVILIAN-POLICE.md) · How did the Chapultepec agreement try to keep either former combatant force from dominating recruitment?

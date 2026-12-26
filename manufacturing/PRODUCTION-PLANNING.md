@@ -12,3 +12,7 @@ The schedule must also fit available work at each stage. If a workstation cannot
 
 - [Manufacturing](00-OVERVIEW.md)
 - [Manufacturing tolerances](MANUFACTURING-TOLERANCES.md)
+
+## What a warehouse label identifies
+
+- [A taller carton with the same contents](A-TALLER-CARTON-WITH-THE-SAME-CONTENTS.md) · Why does a detergent carton’s height matter to a product catalog even when its contents stay constant?

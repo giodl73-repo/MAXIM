@@ -13,3 +13,7 @@ The cupboard, basket, and figures establish the activity that gives the scene it
 ## See also
 
 - [The Dutch painting market in the seventeenth century](57-THE-DUTCH-PAINTING-MARKET-IN-THE-SEVENTEENTH-CENTURY.md)
+
+## Housework in a furnished home
+
+- [Why the bedrooms waited until later in the morning](../social-history/WHY-THE-BEDROOMS-WAITED-UNTIL-LATER-IN-THE-MORNING.md) · What determined the order in which rooms were cleaned at the Vanderbilt mansion?

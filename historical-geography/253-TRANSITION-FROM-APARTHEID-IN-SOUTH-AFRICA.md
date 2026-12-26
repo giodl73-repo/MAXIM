@@ -14,3 +14,7 @@ The interim constitution provided the rules for the 1994 election and the transi
 
 - [Decolonization in Africa](242-DECOLONIZATION-IN-AFRICA.md)
 - [Namibian Independence](251-NAMIBIAN-INDEPENDENCE.md)
+
+## Gatherings and resistance in South Africa
+
+- [More signatures than marchers in Pretoria](../political-history/MORE-SIGNATURES-THAN-MARCHERS-IN-PRETORIA.md) · Why did the 1956 women’s march against passes leave officials with far more signatures than people outside the Union Buildings?

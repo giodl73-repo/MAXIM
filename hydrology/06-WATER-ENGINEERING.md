@@ -479,3 +479,7 @@ Water hammer (transient flow) Acoustic pressure wave in pipe
 ## Water at the edge of a city
 
 - [Reading a spillway profile](../infrastructure-systems/READING-A-SPILLWAY-PROFILE.md) · Where does fast water lose its energy before returning to the river?
+
+## Changing institutions in Arizona, Nevada and Utah
+
+- [Two wartime towns beside Hoover Dam](../historical-geography/TWO-WARTIME-TOWNS-BESIDE-HOOVER-DAM.md) · Why did one Nevada town receive a military police battalion while a neighboring town received a magnesium plant?

@@ -14,3 +14,7 @@ Being treated as a landmark reflects the history of reading and teaching the poe
 
 - [Nepali Poetry and Print Institutions](53-NEPALI-POETRY-PRINT-INSTITUTIONS.md)
 - [Modern Nepali Literature](MODERN-NEPALI-LITERATURE.md)
+
+## Childhood games in Tagore’s The Crescent Moon
+
+- [Gold that falls from trees in Tagore’s The Merchant](GOLD-THAT-FALLS-FROM-TREES-IN-TAGORES-THE-MERCHANT.md) · How can a child bring home treasure without ever naming a price?

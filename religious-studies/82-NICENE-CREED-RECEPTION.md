@@ -23,3 +23,7 @@ The 325 creed confesses the Son’s relation to the Father using a term usually 
 Christians can share much of the confession and differ in liturgical wording. A familiar example is the Western addition called the *Filioque*, concerning the procession of the Holy Spirit. The World Council of Churches’ published text provides a reference point for comparison with a specific denomination’s liturgical version. The comparison helps distinguish the historical formulation of a creed from the ways churches authorize and recite it. [@r35NiceneWcc] [@r35NiceneAp]
 
 See also [Christianity](09-CHRISTIANITY.md) and [Eastern Orthodox Christianity and conciliar authority](25-EASTERN-ORTHODOX-CONCILIAR-AUTHORITY.md).
+
+## God in the Westminster Confession
+
+- [One substance and three persons at Westminster](ONE-SUBSTANCE-AND-THREE-PERSONS-AT-WESTMINSTER.md) · What does the confession count once and what does it count three times?

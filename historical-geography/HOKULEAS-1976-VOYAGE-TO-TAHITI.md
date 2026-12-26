@@ -11,3 +11,7 @@ A modern voyage can test what a vessel and crew can accomplish. Archaeological s
 ## See also
 
 - [Pacific island settlement](31-PACIFIC-ISLAND-SETTLEMENT.md)
+
+## Pacific islands from the shoreline in
+
+- [Two outlines and a narrow waist on Tahiti](../geography/TWO-OUTLINES-AND-A-NARROW-WAIST-ON-TAHITI.md) · Which side of round Tahiti-Nui would have the taller skyline?

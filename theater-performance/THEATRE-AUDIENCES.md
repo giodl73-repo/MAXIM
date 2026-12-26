@@ -16,3 +16,7 @@ Reviews, questionnaires, and observations record different aspects of reception.
 ## Related articles
 
 - [Matinees and theater audiences in late Victorian London](MATINEES-AND-THEATER-AUDIENCES-IN-LATE-VICTORIAN-LONDON.md)
+
+## The performer and the audience
+
+- [An actor at the edge of the Globe stage](AN-ACTOR-AT-THE-EDGE-OF-THE-GLOBE-STAGE.md) · What happens to a direct address when one listener is at the actor’s feet and another is high in the gallery?
