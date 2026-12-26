@@ -42,4 +42,4 @@ A statutory account describes the powers and structure of territorial government
 
 ## Caribbean histories of freedom and displacement
 
-- [Two plans for Palm Sunday in Ponce](TWO-PLANS-FOR-PALM-SUNDAY-IN-PONCE.md) · Why does the time on a letter withdrawing permission for an evening meeting matter for an afternoon march in Ponce?
+- [Two plans for Palm Sunday in Ponce](TWO-PLANS-FOR-PALM-SUNDAY-IN-PONCE.md) · Why did the time the letter arrived matter for the afternoon march in Ponce?

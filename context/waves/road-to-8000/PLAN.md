@@ -40,7 +40,7 @@ Try the same test on a frontispiece, a proclamation, a manuscript ending and a m
 
 ## 2. A child in the time book
 
-An inspector finds a ten-year-old on a payroll. What would it take to say that the employer broke the law?
+A historian finds a ten-year-old on a colliery payroll. What would it take to say that the employer broke the law?
 
 Begin with [20 — Labor Inspection and Workplace Compliance](../../../economics/20-LABOR-INSPECTION-WORKPLACE-COMPLIANCE.md). Make a row for the child, a second for the workplace and a third for the household. Add the date and the rule governing each entry.
 
@@ -106,7 +106,7 @@ Begin with [Japan's Postwar Occupation and Constitutional Settlement](../../../h
 
 **Before moving on**
 
-Which record could establish who voted first, and which could establish what the vote decided?
+Whose ballot came first in the surviving Wyoming reports? Which record tells you what an electorate decided?
 
 **Check your inference.** Thirty-nine women won seats in Japan’s election. To calculate turnout among women, use the number who voted and the number eligible. To attribute a change to the poster, find out who encountered it.
 

@@ -8,7 +8,7 @@ Parliament’s account of the 1842 Act specifies underground work. It describes 
 
 The 1860 Act raised the general minimum to twelve after 1 July 1861. Suppose a boy aged ten years and six months worked underground in 1865. Look for a schoolmaster’s certificate of literacy or the prescribed certificates of attendance. Either could bring him within an exception to the new rule. [@r80b2g019s2, sections I and II, pp. 677–678]
 
-An inspector’s report might give the place of work. The appointment of coal mine inspectors under the Home Office dates to 1850. A schoolmaster could supply a different piece of the evidence. [@r80b2g019s1, passage on the inspection Act of 1850]
+An inspector’s report might give the place of work. The Coal Mines Inspection Act of 1850 set out inspectors’ powers and duties for mine safety. A schoolmaster could supply a different piece of the evidence. [@r80b2g019s1, passage on the inspection Act of 1850]
 
 ## See also
 

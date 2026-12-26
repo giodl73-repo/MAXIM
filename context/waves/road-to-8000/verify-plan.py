@@ -321,6 +321,24 @@ def verify_delivery(old, rows):
     return sources, {k: refs[k]["URL"] for k in used}
 
 
+def verify_source_review(rows, sources, bibliography):
+    reviewed = read(WAVE / "SOURCE-REVIEW.tsv")
+    guides = {r["key"]: r["entry_path"] for r in rows}
+    require(len(reviewed) == len({r["source_id"] for r in reviewed}) == 40, "Source follow-up count")
+    counts = Counter()
+    for row in reviewed:
+        identifier, key = row["source_id"], row["article_keys"]
+        anchor, check = row["cited_url"], row["checked_url"]
+        require(key in guides and bibliography.get(identifier) == anchor
+                and identifier in {s for s, _ in sources[guides[key]][1]}, f"Source review mismatch for {key}")
+        require(urlsplit(check).scheme == "https" and urlsplit(check).hostname and row["evidence"].strip()
+                and bool(row["alternate_label"]) == (check != anchor), f"Invalid review record for {key}")
+        counts[row["access"]] += 1
+    require(counts == {"publisher-text": 25, "publisher-pdf": 2, "institutional-copy": 9,
+                       "licensed-copy": 1, "attributed-reprint": 1, "indexed": 2}
+            and sum(bool(row["alternate_label"]) for row in reviewed) == 20, "Evidence status discrepancy")
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--final", action="store_true", help="Require exact agreement with the live catalog")
@@ -334,6 +352,7 @@ def main():
     earlier = baseline()
     new = read(WAVE / "CANDIDATES.tsv")
     sources, bibliography = verify_delivery(earlier, new)
+    verify_source_review(new, sources, bibliography)
     before = verify_sections(earlier, new)
     verify_reading_paths(new, before, args.site)
     full = earlier + new

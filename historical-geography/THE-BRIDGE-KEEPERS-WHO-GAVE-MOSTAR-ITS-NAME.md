@@ -13,4 +13,4 @@ If both pictures show a route between the same streets, describe that continuity
 ## See also
 
 - [The Ottoman Empire in Europe](THE-OTTOMAN-EMPIRE-IN-EUROPE.md)
-- [The Bulgarian houses beside Nessebar’s medieval churches](THE-BULGARIAN-HOUSES-BESIDE-NESSEBARS-MEDIEVAL-CHURCHES.md) · Which centuries shaped the streetscape of Nessebar on the Black Sea?
+- [The Bulgarian houses beside Nessebar’s medieval churches](THE-BULGARIAN-HOUSES-BESIDE-NESSEBARS-MEDIEVAL-CHURCHES.md) · Which parts of Nessebar’s streetscape are medieval, and which belong to the Bulgarian Revival?

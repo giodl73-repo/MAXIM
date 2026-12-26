@@ -60,13 +60,13 @@ Give an event its own row. Which convention could move it, duplicate it or make 
 
 ## 10. Which season did this come from?
 
-Make a calendar with separate marks for planting, growth, harvesting and observation. Which mark could explain an unfamiliar appearance?
+Make a calendar with separate marks for planting, growth, harvesting and observation. Where does the calendar explain an unfamiliar appearance? Where does it stop helping?
 
 [A winter cover for the rhubarb patch](../../../horticulture/A-WINTER-COVER-FOR-THE-RHUBARB-PATCH.md) → [The brief darkness of white asparagus](../../../horticulture/THE-BRIEF-DARKNESS-OF-WHITE-ASPARAGUS.md) → [A small potato and a new potato](../../../horticulture/A-SMALL-POTATO-AND-A-NEW-POTATO.md) → [A maple without the familiar maple leaf](../../../botany/A-MAPLE-WITHOUT-THE-FAMILIAR-MAPLE-LEAF.md) → [A blue fish in an old field book](../../../ecology/A-BLUE-FISH-IN-AN-OLD-FIELD-BOOK.md)
 
 ## 11. The recipe and the table
 
-Track one vessel as a measure, a tool, an object in a painting and a surface for writing. Which evidence can tell you how much it holds?
+Compare the measuring cup, the cooking vessels, the painted goblet and the inscribed bowl. Which source tells you how much a vessel holds?
 
 [A level cup in Fannie Farmer’s kitchen](../../../culinary-history/A-LEVEL-CUP-IN-FANNIE-FARMERS-KITCHEN.md) → [Where the sweetness goes in two apple dishes](../../../culinary-history/WHERE-THE-SWEETNESS-GOES-IN-TWO-APPLE-DISHES.md) → [The flour in a pot of creamy cocoa](../../../culinary-history/THE-FLOUR-IN-A-POT-OF-CREAMY-COCOA.md) → [An untouched roll beside Heda’s broken glass](../../../art-history/AN-UNTOUCHED-ROLL-BESIDE-HEDAS-BROKEN-GLASS.md) → [A line of good wishes around a bowl](../../../ceramics/A-LINE-OF-GOOD-WISHES-AROUND-A-BOWL.md)
 
@@ -84,7 +84,7 @@ Locate a repeat, then find a seam, corner or turn where the maker had a choice.
 
 ## 14. A choice of viewpoint
 
-Draw the position of the observer before explaining why a line, shape or apparent size has changed.
+Choose a reference for each comparison. What changes when you hold the sheet of paper, a grid line or the angle of sunlight fixed?
 
 [Three heights in Hokusai’s Great Wave](../../../art-history/THREE-HEIGHTS-IN-HOKUSAIS-GREAT-WAVE.md) → [Two slants of rain on Hiroshige’s bridge](../../../art-history/TWO-SLANTS-OF-RAIN-ON-HIROSHIGES-BRIDGE.md) → [Twelve positions of a horse on one sheet](../../../photography/TWELVE-POSITIONS-OF-A-HORSE-ON-ONE-SHEET.md) → [The two red edges of a double rainbow](../../../optics/THE-TWO-RED-EDGES-OF-A-DOUBLE-RAINBOW.md) → [The height of a post from two shadows](../../../mathematics/THE-HEIGHT-OF-A-POST-FROM-TWO-SHADOWS.md)
 
@@ -112,7 +112,7 @@ Draw the difference in height first. Which plans depend on a long detour, a mech
 
 [A slower descent through Kicking Horse Pass](../../../historical-geography/A-SLOWER-DESCENT-THROUGH-KICKING-HORSE-PASS.md) → [A longer climb around Horseshoe Curve](../../../infrastructure-systems/A-LONGER-CLIMB-AROUND-HORSESHOE-CURVE.md) → [Six sets of gates at Bingley Five Rise](../../../infrastructure-systems/SIX-SETS-OF-GATES-AT-BINGLEY-FIVE-RISE.md) → [A canal boat on rails above the Potomac](../../../infrastructure-systems/A-CANAL-BOAT-ON-RAILS-ABOVE-THE-POTOMAC.md) → [Three levels of water at the Shalimar Gardens](../../../architecture/THREE-LEVELS-OF-WATER-AT-THE-SHALIMAR-GARDENS.md)
 
-## 19. Who qualifies to vote?
+## 19. Who counts in a vote?
 
 Separate eligibility, number of ballots, choice of question and effect of the result.
 

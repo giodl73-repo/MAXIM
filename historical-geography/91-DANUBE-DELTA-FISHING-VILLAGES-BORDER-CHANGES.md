@@ -47,4 +47,4 @@ Place Vylkove on the Kilia branch and mark earlier fishing grounds to its south.
 
 ## Communities and borders in Europe
 
-- [The Bulgarian houses beside Nessebar’s medieval churches](THE-BULGARIAN-HOUSES-BESIDE-NESSEBARS-MEDIEVAL-CHURCHES.md) · Which centuries shaped the streetscape of Nessebar on the Black Sea?
+- [The Bulgarian houses beside Nessebar’s medieval churches](THE-BULGARIAN-HOUSES-BESIDE-NESSEBARS-MEDIEVAL-CHURCHES.md) · Which parts of Nessebar’s streetscape are medieval, and which belong to the Bulgarian Revival?

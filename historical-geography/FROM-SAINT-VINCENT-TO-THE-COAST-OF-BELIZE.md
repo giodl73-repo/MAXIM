@@ -13,4 +13,4 @@ The two stages also change the regional picture. A town on the Central American 
 ## See also
 
 - [The history of Central America](THE-HISTORY-OF-CENTRAL-AMERICA.md)
-- [Two plans for Palm Sunday in Ponce](TWO-PLANS-FOR-PALM-SUNDAY-IN-PONCE.md) · Why does the time on a letter withdrawing permission for an evening meeting matter for an afternoon march in Ponce?
+- [Two plans for Palm Sunday in Ponce](TWO-PLANS-FOR-PALM-SUNDAY-IN-PONCE.md) · Why did the time the letter arrived matter for the afternoon march in Ponce?

@@ -12,4 +12,4 @@ Try cataloguing the scene under a place and then under a person. In a town histo
 
 - [Ancient Mesoamerica](197-ANCIENT-MESOAMERICA.md)
 - [A change in the wares of Tlatelolco’s merchants](A-CHANGE-IN-THE-WARES-OF-TLATELOLCOS-MERCHANTS.md) · How does the Florentine Codex place the arrival of turquoise in a history of trade?
-- [Two plans for Palm Sunday in Ponce](TWO-PLANS-FOR-PALM-SUNDAY-IN-PONCE.md) · Why does the time on a letter withdrawing permission for an evening meeting matter for an afternoon march in Ponce?
+- [Two plans for Palm Sunday in Ponce](TWO-PLANS-FOR-PALM-SUNDAY-IN-PONCE.md) · Why did the time the letter arrived matter for the afternoon march in Ponce?
