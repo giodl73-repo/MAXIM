@@ -1174,3 +1174,7 @@ A nautical mile = 1 arcminute of latitude (by definition). This links distance d
 ## Standards people can share
 
 - [The international nautical mile](../history-of-science/THE-INTERNATIONAL-NAUTICAL-MILE.md) · Why did seafarers need an agreed length for a mile if charts already showed minutes of latitude?
+
+## Markets on the ancient Indian coast
+
+- [The different fleets calling on India’s eastern coast](../social-history/THE-DIFFERENT-FLEETS-CALLING-ON-INDIAS-EASTERN-COAST.md) · Did an Egyptian product in a port such as Poduca have to arrive on a ship from Egypt?

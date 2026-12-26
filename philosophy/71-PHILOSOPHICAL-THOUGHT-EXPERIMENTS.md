@@ -13,3 +13,11 @@ A reader can test the reasoning by naming the assumptions that produce each pred
 - [Philosophy](00-OVERVIEW.md)
 
 See also [The experience machine in Anarchy, State, and Utopia](../ethics/THE-EXPERIENCE-MACHINE.md).
+
+## Exercises in teaching philosophy
+
+- [The table seen from two seats](THE-TABLE-SEEN-FROM-TWO-SEATS.md) · How can a classroom distinguish an appearance from a claim about an object?
+
+## Dream interpretation in Herodotus
+
+- [Artabanus tries the royal bed](../mythology/ARTABANUS-TRIES-THE-ROYAL-BED.md) · What would a second dreamer prove about a royal warning?

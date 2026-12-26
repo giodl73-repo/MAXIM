@@ -7,3 +7,7 @@ Consider a family that filed for land in 1910. A search organized only by the da
 ## Decisions about territory in Canada
 
 - [The promise of an assembly for Nunavut](THE-PROMISE-OF-AN-ASSEMBLY-FOR-NUNAVUT.md) · Why does the history of Nunavut need a date for an agreement and another for the opening of a legislature?
+
+## When the same name covers different ground
+
+- [Four prairie districts beneath two provincial names](FOUR-PRAIRIE-DISTRICTS-BENEATH-TWO-PROVINCIAL-NAMES.md) · Which two names disappear from the prairie map when Alberta and Saskatchewan become provinces?

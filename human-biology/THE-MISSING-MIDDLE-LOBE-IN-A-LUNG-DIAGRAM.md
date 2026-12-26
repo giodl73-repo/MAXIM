@@ -14,3 +14,7 @@ Put the notch and the two-lobe outline together on the page. In the view describ
 
 - [Respiratory System](03-RESPIRATORY.md)
 - [The cords below a heart valve](THE-CORDS-BELOW-A-HEART-VALVE.md) · What does a strand running from a valve flap to the wall of a ventricle connect?
+
+## Landmarks on a skeleton
+
+- [Which end of a floating rib is free](WHICH-END-OF-A-FLOATING-RIB-IS-FREE.md) · How can the last two pairs of ribs be both false and floating?

@@ -17,3 +17,7 @@ The superintendent and district staff may then develop procedures for putting th
 ## Related articles
 
 - [California charter school authorization](CALIFORNIA-CHARTER-SCHOOL-AUTHORIZATION.md)
+
+## Inside Jacob Abbott’s school
+
+- [The red wrapper on the teacher’s desk](THE-RED-WRAPPER-ON-THE-TEACHERS-DESK.md) · What could a schoolgirl put before the assembly without rising to speak?

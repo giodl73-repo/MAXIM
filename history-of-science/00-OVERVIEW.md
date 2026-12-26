@@ -587,3 +587,7 @@ The Strong Programme's claim — that scientific consensus is partly a social ac
 - Replication crisis and p-hacking: `09-CONTEMPORARY-SCIENCE.md` — these are practical failures of Mertonian norms
 - Manhattan Project and Big Science: `08-BIG-SCIENCE.md` — government funding vs Mertonian disinterestedness
 - Kuhnian case studies in detail: `03-SCIENTIFIC-REVOLUTION.md` through `07-BIOLOGY-REVOLUTION.md`
+
+## How scientists worked together
+
+- [A scientific medal without a place in the fellowship](A-SCIENTIFIC-MEDAL-WITHOUT-A-PLACE-IN-THE-FELLOWSHIP.md) · Would a list of elected scientists show when women began presenting their own work in London?

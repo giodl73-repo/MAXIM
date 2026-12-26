@@ -14,3 +14,7 @@ The ordinary negative of a hortatory subjunctive is *nē*. A negative alone is a
 
 - [Latin language reference](14-LATIN-CONSTRUCTED.md)
 - [Latin relative clauses](LATIN-RELATIVE-CLAUSES.md)
+
+## Questions in Latin dialogue
+
+- [The answer invited by nōnne](THE-ANSWER-INVITED-BY-NONNE.md) · How can a Latin speaker make agreement sound likely before anyone replies?

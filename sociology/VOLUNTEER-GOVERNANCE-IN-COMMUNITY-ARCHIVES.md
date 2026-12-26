@@ -13,3 +13,11 @@ A volunteer handbook can record roles, responsibilities, and policies. Keeping d
 ## See also
 
 - [Community Archive Accession Agreements](../library-information-science/21-COMMUNITY-ARCHIVE-ACCESSION-AGREEMENTS.md)
+
+## Recording oral history in Aotearoa New Zealand
+
+- [A dozen volunteer hours for an oral history project](../historiography/A-DOZEN-VOLUNTEER-HOURS-FOR-AN-ORAL-HISTORY-PROJECT.md) · Can a volunteer group produce full transcripts of four half-hour interviews in twelve hours?
+
+## Local and national work in early Scouting
+
+- [A local recommendation and a national certificate](A-LOCAL-RECOMMENDATION-AND-A-NATIONAL-CERTIFICATE.md) · Who could make an assistant scout master’s appointment official?

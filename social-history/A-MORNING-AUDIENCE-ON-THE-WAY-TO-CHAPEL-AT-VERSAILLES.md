@@ -14,3 +14,12 @@ Place a petitioner on the plan where the procession met that wider audience. The
 
 - [Garden Statuary and Sight Lines at Versailles](../art-history/49-VERSAILLES-GARDEN-STATUARY-AND-SIGHT-LINES.md)
 - [How Paris replaced the registers lost in 1871](HOW-PARIS-REPLACED-THE-REGISTERS-LOST-IN-1871.md) · Why might a record of a Paris birth in 1840 have been created decades later?
+
+## Displays of power at Versailles
+
+- [A backward departure from the king of France](../political-history/A-BACKWARD-DEPARTURE-FROM-THE-KING-OF-FRANCE.md) · How much did a successful royal audience win France in Siam in 1686?
+- [A disputed Persian credential at Versailles](../political-history/A-DISPUTED-PERSIAN-CREDENTIAL-AT-VERSAILLES.md) · Why was a second audience in 1715 poor evidence for what credentials the ambassador had brought?
+
+## Power at the Byzantine court
+
+- [Petitions before breakfast in the Byzantine palace](../political-history/PETITIONS-BEFORE-BREAKFAST-IN-THE-BYZANTINE-PALACE.md) · How does Anna Comnena make her grandmother’s nights of prayer part of a history of government?

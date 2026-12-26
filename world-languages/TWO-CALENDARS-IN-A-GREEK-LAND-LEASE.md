@@ -14,3 +14,7 @@ Imagine the edge of the Duke papyrus broken away after the year number. You woul
 
 - [Attic Greek and the Koine](ATTIC-GREEK-AND-THE-KOINE.md)
 - [The missing augment in Homeric Greek](THE-MISSING-AUGMENT-IN-HOMERIC-GREEK.md) · Why can two forms of the same past verb fit different places in a verse?
+
+## Everyday rules after the Russian Revolution
+
+- [A February pay envelope in revolutionary Russia](../social-history/A-FEBRUARY-PAY-ENVELOPE-IN-REVOLUTIONARY-RUSSIA.md) · What did a clerk owe a monthly worker when thirteen dates vanished in February 1918?

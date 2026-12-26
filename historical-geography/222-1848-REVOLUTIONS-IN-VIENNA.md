@@ -36,3 +36,7 @@ In October, an attempt to send troops against the Hungarian revolution helped tr
 ## Who could exercise a right in central Europe?
 
 - [Dividing a common bill between Austria and Hungary](../political-history/DIVIDING-A-COMMON-BILL-BETWEEN-AUSTRIA-AND-HUNGARY.md) · How would the financial terms of the 1867 Compromise affect a shared expense of a thousand florins?
+
+## The Habsburg court in Vienna
+
+- [Breakfast for five hundred at the Hofburg](../social-history/BREAKFAST-FOR-FIVE-HUNDRED-AT-THE-HOFBURG.md) · Where did the employees of Franz Joseph’s court eat if the palace had no canteen?

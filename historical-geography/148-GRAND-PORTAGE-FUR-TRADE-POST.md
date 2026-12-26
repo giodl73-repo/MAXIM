@@ -38,3 +38,7 @@ At the reconstructed depot, the buildings give a view of the functions that coul
 ## Siberia under imperial rule and in civil war
 
 - [Furs owed to the tsar in western Siberia](../economic-history/FURS-OWED-TO-THE-TSAR-IN-WESTERN-SIBERIA.md) · How could a bundle of pelts and a return gift belong to an act of conquest?
+
+## Tlingit and Haida encounters
+
+- [A market the Kiks.ádi would defend at Sitka](A-MARKET-THE-KIKS-ADI-WOULD-DEFEND-AT-SITKA.md) · Why did interest in Russian goods coexist with Tlingit hostility to the Russian American Company?

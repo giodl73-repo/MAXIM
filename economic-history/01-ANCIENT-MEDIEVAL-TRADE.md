@@ -556,3 +556,7 @@ EASTERN EUROPE (serfdom tightened = "Second Serfdom"):
 ## Public business in classical Athens
 
 - [An island grain tax on its way to Athens](AN-ISLAND-GRAIN-TAX-ON-ITS-WAY-TO-ATHENS.md) · When did responsibility for a cargo of island grain pass from a contractor to the Athenian city?
+
+## French towns and their trades
+
+- [The walls that protected a fair at Provins](../historical-geography/THE-WALLS-THAT-PROTECTED-A-FAIR-AT-PROVINS.md) · Which parts of a medieval town would matter to a merchant bringing cloth to a fair in Champagne?

@@ -38,3 +38,8 @@ See also [Palmyra and Caravan Trade in Roman Syria](PALMYRA-AND-CARAVAN-TRADE-IN
 ## Government in imperial Rome
 
 - [A Roman householder’s right to aqueduct water](../political-history/A-ROMAN-HOUSEHOLDERS-RIGHT-TO-AQUEDUCT-WATER.md) · What would a Roman water commissioner need to see before accepting a private connection?
+
+## Ports and inland towns of ancient North Africa
+
+- [The two civic communities of Thugga](../political-history/THE-TWO-CIVIC-COMMUNITIES-OF-THUGGA.md) · Did the residents of one Roman-looking town in North Africa all belong to the same civic body?
+- [Roman stones in the Byzantine fort at Timgad](ROMAN-STONES-IN-THE-BYZANTINE-FORT-AT-TIMGAD.md) · Why would a block from a Roman public monument turn up inside a fort built in 539?

@@ -264,3 +264,11 @@ Float glass as it comes off the line is annealed flat glass — the highest-risk
 | When is glass an art medium rather than commodity material? | Color, light, craft process, and architectural setting | `09-ART-GLASS` / `10-GLASS-TRADES` |
 
 See also [Glass annealing](11-GLASS-ANNEALING.md).
+
+## Drawing with glass
+
+- [A blue spiral and four separate trails](A-BLUE-SPIRAL-AND-FOUR-SEPARATE-TRAILS.md) · How many threads of colored glass form the ornament on a Roman bottle?
+
+## How a glass bottle took shape
+
+- [A machine-blown bottle with a seam below the lip](A-MACHINE-BLOWN-BOTTLE-WITH-A-SEAM-BELOW-THE-LIP.md) · Does a side seam have to reach the mouth on every machine-blown container?

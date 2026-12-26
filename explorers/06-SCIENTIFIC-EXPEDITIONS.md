@@ -316,3 +316,7 @@ He was a systematic scientist who happened to do his fieldwork by traveling. The
 ## Settlements and stations in the polar regions
 
 - [The mining settlement that became a research station on Svalbard](../economic-history/THE-MINING-SETTLEMENT-THAT-BECAME-A-RESEARCH-STATION-ON-SVALBARD.md) · When did the work of Ny-Ålesund shift from coal to scientific research?
+
+## How scientists worked together
+
+- [A second scientific life for the Challenger collections](../history-of-science/A-SECOND-SCIENTIFIC-LIFE-FOR-THE-CHALLENGER-COLLECTIONS.md) · What could a later scientist learn from a nineteenth-century expedition that its crew never set out to measure?

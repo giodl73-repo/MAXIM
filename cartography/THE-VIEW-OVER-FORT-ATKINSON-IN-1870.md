@@ -15,3 +15,7 @@ Write directions using only turns, intersections and the order of landmarks. Mar
 - [10 — Cartographic Design](10-CARTOGRAPHIC-DESIGN.md)
 - [Four years in the margin of a topographic sheet](FOUR-YEARS-IN-THE-MARGIN-OF-A-TOPOGRAPHIC-SHEET.md) · What could distinguish two maps bearing the same year in their lower right corners?
 - [Three towns on the eve of Budapest](../social-history/THREE-TOWNS-ON-THE-EVE-OF-BUDAPEST.md) · Does an address in Ofen followed by one in Budapest prove that a family moved in 1873?
+
+## Settlements and livelihoods in the Rocky Mountain West
+
+- [The New Mexico workers who built Fort John in Wyoming](../historical-geography/THE-NEW-MEXICO-WORKERS-WHO-BUILT-FORT-JOHN-IN-WYOMING.md) · Which walls at Fort Laramie were already standing when the United States Army arrived?

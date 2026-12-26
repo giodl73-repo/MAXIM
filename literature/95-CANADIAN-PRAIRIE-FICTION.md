@@ -23,3 +23,7 @@ When a journal entry describes a street, a building, or a stretch of open land, 
 Map the entries in which Mrs. Bentley moves between a domestic room and a more public setting. Identify who enters each space, whom she can observe there, and what she can only infer about other people. That map gives a concrete way to read place in the novel. Comparing it with another prairie novel would require attention to each work’s period, narrator, and particular settlement. [@r35RossCompton] [@r35RossToronto]
 
 See also [narrative theory](01-NARRATIVE-THEORY.md).
+
+## Canada’s changing entry rules
+
+- [The plough team at Thunder Hill Colony](../historical-geography/THE-PLOUGH-TEAM-AT-THUNDER-HILL-COLONY.md) · What can a photograph of Doukhobor women working the soil add to Canada’s Prairie settlement story?

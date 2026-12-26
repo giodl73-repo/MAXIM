@@ -14,3 +14,7 @@ A flow counts migration events or people moving over a period under a defined ru
 
 - [Population and urban geography](05-POPULATION-URBAN.md)
 - [Migration stocks and flows](../demography/12-MIGRATION-STOCKS-AND-FLOWS.md)
+
+## Villages and crossings on the Great Plains
+
+- [Choosing a way past Scotts Bluff in 1851](../historical-geography/CHOOSING-A-WAY-PAST-SCOTTS-BLUFF-IN-1851.md) · Would a wagon party crossing Nebraska in 1851 have followed the old road through Robidoux Pass?

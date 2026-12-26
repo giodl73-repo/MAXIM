@@ -12,3 +12,7 @@ Reverse the puzzle. Hearing three pipes, could you tell how many stops the organ
 
 - [Orchestration](08-ORCHESTRATION.md)
 - [How a clavichord tangent keeps shaping the note](HOW-A-CLAVICHORD-TANGENT-KEEPS-SHAPING-THE-NOTE.md) · Why can a clavichord player alter a note after its string begins to sound?
+
+## What sets the sound in motion
+
+- [An organ that folds into a book](AN-ORGAN-THAT-FOLDS-INTO-A-BOOK.md) · How can a small folding keyboard instrument carry enough sound for a sizeable ensemble?

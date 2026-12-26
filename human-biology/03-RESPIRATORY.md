@@ -373,3 +373,7 @@ Total dead space = anatomical (airways, fixed ~150 mL) + alveolar (ventilated bu
 ## Reading an anatomical drawing
 
 - [The missing middle lobe in a lung diagram](THE-MISSING-MIDDLE-LOBE-IN-A-LUNG-DIAGRAM.md) · How can the shape of a lung tell you which side of the chest it belongs on?
+
+## Reading a joint or a passage
+
+- [The open side of a windpipe ring](THE-OPEN-SIDE-OF-A-WINDPIPE-RING.md) · Why can a cross section of the windpipe show a C-shaped support inside a closed wall?

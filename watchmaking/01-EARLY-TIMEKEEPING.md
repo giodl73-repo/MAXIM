@@ -449,3 +449,7 @@ Medieval people knew canonical time extremely well — they had bells, regulated
 
 **"The first clocks showed time on a dial."**
 The first mechanical clocks had no dials. They rang bells. Dials came later, and displaying the hours required solving the additional mechanical problem of translating the escapement's counting into the position of a hand on a face. The word "clock" derives from the French cloche (bell) and Latin clocca — it originally meant "bell machine," not "time display."
+
+## Unfamiliar clocks and hands
+
+- [An hour hand that passes twelve four times a day](AN-HOUR-HAND-THAT-PASSES-TWELVE-FOUR-TIMES-A-DAY.md) · Why does William Bartram’s silver watch put seven in the same place as one?

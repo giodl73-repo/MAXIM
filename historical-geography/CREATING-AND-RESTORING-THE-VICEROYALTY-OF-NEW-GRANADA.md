@@ -13,3 +13,7 @@ The 1739 instructions to Sebastián de Eslava named the provinces under the rest
 ## See also
 
 - [New Granada and Regional Jurisdictions](150-NEW-GRANADA-REGIONAL-JURISDICTIONS.md)
+
+## Political participation in Colombia
+
+- [From a protest in Socorro to the defenses of Cartagena](FROM-A-PROTEST-IN-SOCORRO-TO-THE-DEFENSES-OF-CARTAGENA.md) · How did Spain’s war with Britain provoke a tax rebellion inland in New Granada?

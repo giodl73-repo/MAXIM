@@ -505,3 +505,7 @@ Refractive index varies with wavelength (dispersion). Two types:
 ## Following light through a material
 
 - [The two red edges of a double rainbow](THE-TWO-RED-EDGES-OF-A-DOUBLE-RAINBOW.md) · Which colors face each other across the gap between a primary and a secondary rainbow?
+
+## What an eye test measures
+
+- [Why a case of trial lenses needs a frame](../clinical-medicine/WHY-A-CASE-OF-TRIAL-LENSES-NEEDS-A-FRAME.md) · How did an optometrist use interchangeable lenses to separate refraction from simply reading a chart?

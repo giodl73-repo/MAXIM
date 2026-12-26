@@ -13,3 +13,7 @@ Lagoon entrances, shoreline conditions, and the size of an islet affect where th
 - [Island Capitals and Centralization](47-ISLAND-CAPITALS-CENTRALIZATION.md)
 
 See also [Atafu and Tokelau Settlement History](ATAFU-AND-TOKELAU-SETTLEMENT-HISTORY.md).
+
+## Pacific islands from the shoreline in
+
+- [A short walk across Majuro and a long view across its lagoon](../geography/A-SHORT-WALK-ACROSS-MAJURO-AND-A-LONG-VIEW-ACROSS-ITS-LAGOON.md) · How can a person cross Majuro on foot in minutes and still face nearly 300 square kilometres of water?

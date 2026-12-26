@@ -34,3 +34,11 @@ A scientist’s contribution can appear as a paper in the transactions, while pr
 ## How historical societies work
 
 - [A historical association reports to the Smithsonian](../historiography/A-HISTORICAL-ASSOCIATION-REPORTS-TO-THE-SMITHSONIAN.md) · How did letters from a Mexican general find their way into an American learned society’s annual report?
+
+## How American learned institutions worked
+
+- [The secretary between an experiment and its readers](THE-SECRETARY-BETWEEN-AN-EXPERIMENT-AND-ITS-READERS.md) · What could change between a letter read to Franklin’s proposed society and the account a member received?
+
+## The Royal Historical Society archives
+
+- [How the Camden name outlived the Camden Society](../historiography/HOW-THE-CAMDEN-NAME-OUTLIVED-THE-CAMDEN-SOCIETY.md) · Why does a historical society still publish editions under the name of a group it absorbed in 1897?

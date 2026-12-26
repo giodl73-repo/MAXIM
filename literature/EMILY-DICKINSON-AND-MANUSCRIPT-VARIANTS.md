@@ -11,3 +11,7 @@ Start a comparison by identifying the witness and recording which stanza follows
 ## See also
 
 - [---](02-EPIC-AND-LYRIC.md)
+
+## Reading a national biography collection
+
+- [A household worker among fifty Irish lives in America](../historiography/A-HOUSEHOLD-WORKER-AMONG-FIFTY-IRISH-LIVES-IN-AMERICA.md) · What does Margaret Maher’s inclusion reveal about the range of an emigrant biography collection?

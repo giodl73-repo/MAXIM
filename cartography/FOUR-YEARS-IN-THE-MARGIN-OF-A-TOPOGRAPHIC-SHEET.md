@@ -16,3 +16,7 @@ Keep the two sheets side by side. Even a dated revision leaves a question for th
 
 - [11 — Showing Uncertainty on Maps](11-MAP-UNCERTAINTY.md)
 - [A Roman road network on a long strip](A-ROMAN-ROAD-NETWORK-ON-A-LONG-STRIP.md) · How does the shape of the Peutinger map change the way a reader follows a road?
+
+## Reading maps of other worlds
+
+- [Ten kilometers of relief on a polar map of Mercury](TEN-KILOMETERS-OF-RELIEF-ON-A-POLAR-MAP-OF-MERCURY.md) · Can the largest height difference on a map tell us how steep the walls of a crater are?

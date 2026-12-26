@@ -150,3 +150,7 @@ Chemical bond theory       Lewis, Pauling           Materials science, drug-rece
 pH, ionization             Arrhenius, Henderson    Battery chemistry, semiconductor fab
 Chirality                  Pasteur                 Drug design (thalidomide tragedy)
 ```
+
+## What belongs in a life?
+
+- [Four lives and the limits of a Victorian portrait](../historiography/FOUR-LIVES-AND-THE-LIMITS-OF-A-VICTORIAN-PORTRAIT.md) · What kind of picture of an age can a deliberately small collection of biographies provide?

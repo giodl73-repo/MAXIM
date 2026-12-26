@@ -554,3 +554,7 @@ IOC REVENUE STRUCTURE (typical quadrennium):
 **"East German athletes knew they were doping"** -- The Stasi documents reveal that many athletes, particularly younger ones, were not told what they were being given ("vitamins," "supplements"). Coaches and doctors knew; athletes varied. The subsequent health damage (particularly to female athletes) was documented but not compensated for decades.
 
 **"The Olympic Games provide economic benefit to host cities"** -- The academic consensus is that hosting the Olympics rarely produces the forecast economic benefits. Cost overruns are systematic. Venue white elephants (Athens's empty velodrome, Rio's green diving pool) are standard. The primary beneficiary is the IOC's revenue structure, not the host city.
+
+## Reading equestrian results
+
+- [The last starters in the Paris eventing final](THE-LAST-STARTERS-IN-THE-PARIS-EVENTING-FINAL.md) · How could the rider with the smallest score start last and still finish first?

@@ -64,3 +64,11 @@ See also [Public Records and Administrative Transparency](03-PUBLIC-RECORDS-TRAN
 ## Related administrative procedures and measures
 
 - [Public procurement needs assessments](PUBLIC-PROCUREMENT-NEEDS-ASSESSMENTS.md)
+
+## Supplying a Civil War army
+
+- [Why the hay belongs in the transport account](../military-history/WHY-THE-HAY-BELONGS-IN-THE-TRANSPORT-ACCOUNT.md) · How did an army’s means of carrying supplies itself generate freight?
+
+## Republican Rome through the eyes of Polybius
+
+- [The families behind a Roman public contract](../political-history/THE-FAMILIES-BEHIND-A-ROMAN-PUBLIC-CONTRACT.md) · How could a decision of the Roman Senate affect someone who had never bid for public work?

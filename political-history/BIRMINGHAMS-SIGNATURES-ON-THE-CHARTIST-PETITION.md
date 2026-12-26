@@ -14,3 +14,7 @@ Keep the rival claims together under 1848. Neither supplies a fresh count for 18
 
 - [E-Petitions and Committee Referral in the UK Parliament](../political-science/E-PETITIONS-AND-COMMITTEE-REFERRAL.md)
 - [An employment exchange inside the Clapham shelter](../social-history/AN-EMPLOYMENT-EXCHANGE-INSIDE-THE-CLAPHAM-SHELTER.md) · How did a London shelter help some Windrush passengers find work outside the capital?
+
+## Reforming the Westminster Parliament
+
+- [The women still outside the electorate after 1918](THE-WOMEN-STILL-OUTSIDE-THE-ELECTORATE-AFTER-1918.md) · What did the Equal Franchise Act change ten years after millions of British women first gained the vote?

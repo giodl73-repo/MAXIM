@@ -15,3 +15,7 @@ Later claims could draw on treaties with African rulers, accounts of existing po
 ## See also
 
 - [African Kingdoms — West, East, and Central Africa](13-AFRICA-KINGDOMS.md)
+
+## African unity at Cairo in 1964
+
+- [A different independence date for each African border](../political-history/A-DIFFERENT-INDEPENDENCE-DATE-FOR-EACH-AFRICAN-BORDER.md) · Which historical moment did the Organization of African Unity choose for judging inherited borders?

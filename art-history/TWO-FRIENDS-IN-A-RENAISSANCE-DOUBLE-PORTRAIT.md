@@ -12,3 +12,7 @@ A broken string and an arithmetic lesson in division share the shelf. Against th
 
 - [03 — The Renaissance](03-RENAISSANCE.md)
 - [The changing scale of a court portrait](THE-CHANGING-SCALE-OF-A-COURT-PORTRAIT.md) · How does a full-length figure communicate rank differently from a miniature meant to be held?
+
+## City photographs in context
+
+- [Two dates in the history of a Harlem portrait](../photography/TWO-DATES-IN-THE-HISTORY-OF-A-HARLEM-PORTRAIT.md) · Why would a label for a 1924 photograph by James Van Der Zee also mention 1969?

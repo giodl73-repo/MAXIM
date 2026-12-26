@@ -661,3 +661,11 @@ thinking.
 ## Related buildings and building traditions
 
 - [Ottoman mosque complexes](OTTOMAN-MOSQUE-COMPLEXES.md)
+
+## Architectural fragments
+
+- [A painted corner beneath a dome](A-PAINTED-CORNER-BENEATH-A-DOME.md) · What would several small pieces of painted stucco do at the top of a room?
+
+## Drawing with glass
+
+- [The repeated word on a glass mosque lamp](../glassmaking/THE-REPEATED-WORD-ON-A-GLASS-MOSQUE-LAMP.md) · Why might an ornate enameled lamp have been made before a particular buyer was known?

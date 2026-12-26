@@ -15,3 +15,7 @@ The nomination compares the map with urban rail diagrams. Use that analogy to tr
 - [01 — Ancient Maps](01-ANCIENT-MAPS.md)
 - [North Africa on two maps by Waldseemüller](NORTH-AFRICA-ON-TWO-MAPS-BY-WALDSEEMULLER.md) · What else changed when Waldseemüller redrew the Mediterranean shore of Africa?
 - [A slower descent through Kicking Horse Pass](../historical-geography/A-SLOWER-DESCENT-THROUGH-KICKING-HORSE-PASS.md) · How could slower downhill trains help the Canadian Pacific keep to schedule?
+
+## Promises and public works under Augustus
+
+- [Two bridges missing from Augustus’ road account](../historical-geography/TWO-BRIDGES-MISSING-FROM-AUGUSTUS-ROAD-ACCOUNT.md) · Who was responsible for the highways into Rome beyond the route to Ariminum?

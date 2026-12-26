@@ -343,3 +343,7 @@ IBN KHALDUN'S THEORETICAL FRAMEWORK
 ## How historians explain a change
 
 - [Two promises in the history of Thucydides](TWO-PROMISES-IN-THE-HISTORY-OF-THUCYDIDES.md) · What does Thucydides ask us to believe about a speech he heard himself?
+
+## What counts as an explanation of the past
+
+- [The work remaining after Sima Qian collected the stories](THE-WORK-REMAINING-AFTER-SIMA-QIAN-COLLECTED-THE-STORIES.md) · What did Sima Qian want his 130 chapters to explain about success and failure?

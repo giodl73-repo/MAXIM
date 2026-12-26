@@ -43,3 +43,7 @@ The pair shows how a letter can answer one person's request and take on another 
 ## Early Christian communities in Roman sources
 
 - [An unsigned list of Christians reaches Pliny](../religious-studies/AN-UNSIGNED-LIST-OF-CHRISTIANS-REACHES-PLINY.md) · Which of the people named in a governor’s letter could the emperor’s reply make harder to find?
+
+## Letters and requests at Vindolanda
+
+- [The visit Claudia Severa tried to arrange at Vindolanda](../historical-geography/THE-VISIT-CLAUDIA-SEVERA-TRIED-TO-ARRANGE-AT-VINDOLANDA.md) · Did Claudia Severa’s promise to stay at Briga establish where her family lived?

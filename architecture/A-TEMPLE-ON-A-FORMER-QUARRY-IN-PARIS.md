@@ -14,3 +14,7 @@ Both scenes draw on the site’s industrial history. The contrast between a dist
 
 - [Landscape grading](LANDSCAPE-GRADING.md)
 - [Three levels of water at the Shalimar Gardens](THREE-LEVELS-OF-WATER-AT-THE-SHALIMAR-GARDENS.md) · What does a side view of Lahore’s Shalimar Gardens add to the pattern of pools on a plan?
+
+## Structures along a garden walk
+
+- [A cave and a hilltop in the same garden](A-CAVE-AND-A-HILLTOP-IN-THE-SAME-GARDEN.md) · How can structures at Stourhead alternate between enclosing a walker and opening a view?

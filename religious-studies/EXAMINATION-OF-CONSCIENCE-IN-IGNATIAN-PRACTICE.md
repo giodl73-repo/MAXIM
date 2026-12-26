@@ -13,3 +13,7 @@ The general examen begins with thanksgiving and a request for the grace to recog
 ## See also
 
 - [Christianity](09-CHRISTIANITY.md)
+
+## Ethical choices in the Sermon on the Mount
+
+- [Two builders hear the same teaching](TWO-BUILDERS-HEAR-THE-SAME-TEACHING.md) · What distinguishes the two houses at the end of Matthew’s sermon?

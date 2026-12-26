@@ -18,3 +18,7 @@ Comparison with neighboring collections can show where titles are duplicated and
 
 - [Public library weeding decisions](PUBLIC-LIBRARY-WEEDING-DECISIONS.md)
 - [Collection mapping by reader interest](COLLECTION-MAPPING-BY-READER-INTEREST.md)
+
+## Neighborhood decisions at Hull-House
+
+- [A survey begins beside a garbage box](../sociology/A-SURVEY-BEGINS-BESIDE-A-GARBAGE-BOX.md) · Whose daily journey made a problem of refuse visible to settlement workers?

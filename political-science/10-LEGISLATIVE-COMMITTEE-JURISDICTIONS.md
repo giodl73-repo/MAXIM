@@ -33,3 +33,7 @@ See also [E-Petitions and Committee Referral in the UK Parliament](E-PETITIONS-A
 See also [Legislative oversight](LEGISLATIVE-OVERSIGHT.md).
 
 See also [Clause-by-clause review in parliament](../public-administration/55-CLAUSE-BY-CLAUSE-REVIEW-IN-PARLIAMENT.md).
+
+## Evidence and decisions in legislatures
+
+- [A witness and a specialist adviser at Westminster](A-WITNESS-AND-A-SPECIALIST-ADVISER-AT-WESTMINSTER.md) · Why might two experts involved in one inquiry appear in different records?

@@ -12,3 +12,7 @@ Try timing Zanetto’s turn away from Rosaura. The sooner he starts looking for 
 
 - [Goldoni's theater reform](GOLDONIS-THEATER-REFORM.md)
 - [A question that cannot be settled in Pirandello’s Right You Are](A-QUESTION-THAT-CANNOT-BE-SETTLED-IN-PIRANDELLOS-RIGHT-YOU-ARE.md) · Why does inviting the last witness to speak fail to end a neighborhood dispute about identity?
+
+## Who knows what on the stage of Plautus
+
+- [The plural that saves a friendship in Bacchides](THE-PLURAL-THAT-SAVES-A-FRIENDSHIP-IN-BACCHIDES.md) · Why is admitting an attachment to Bacchis compatible with a claim of innocence?

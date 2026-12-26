@@ -15,3 +15,7 @@ The earlier date tells a historian when an observing station existed on the isla
 - [Observation Systems — Radiosonde, Doppler Radar, Satellites](../meteorology/08-OBSERVATION-SYSTEMS.md)
 - [The Antarctic claims left open in 1959](../political-history/THE-ANTARCTIC-CLAIMS-LEFT-OPEN-IN-1959.md) · How could countries with overlapping Antarctic claims agree to cooperate at research stations?
 - [What a historian can say about 1618](../historiography/WHAT-A-HISTORIAN-CAN-SAY-ABOUT-1618.md) · How can a historian know something about a day that even a perfect observer of that day could not have known?
+
+## Relocation and building in the polar regions
+
+- [The wireless link at Port Lockroy](../historical-geography/THE-WIRELESS-LINK-AT-PORT-LOCKROY.md) · How did a British wartime foothold become a communications center for Antarctic stations farther south?

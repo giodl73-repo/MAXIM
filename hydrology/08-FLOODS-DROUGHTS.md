@@ -505,3 +505,11 @@ Non-stationarity in extremes  Concept drift / distribution shift
 **The design flood is not the worst possible flood**: PMF (Probable Maximum Flood) is the theoretical maximum, not the "worst possible." PMF is derived from PMP (Probable Maximum Precipitation) × runoff factors — the theoretical upper bound given atmospheric physics. Actual floods exceeding PMF have been recorded in locations where PMP was poorly estimated. Treat PMF as a very high upper bound, not an absolute ceiling.
 
 **Flash flood vs. dam break flood**: Flash floods from rainfall are stochastic; dam break floods are determined by dam geometry, failure mode, and downstream topography. Dam break floods (HEC-RAS dambreak modeling) generate very steep, fast-moving flood waves — often worse than natural flash floods for downstream communities near the dam. Dam safety regulations are stricter precisely because failure is catastrophic.
+
+## Public decisions in the mid-Atlantic states
+
+- [The missing pipes at South Fork Dam](../historical-geography/THE-MISSING-PIPES-AT-SOUTH-FORK-DAM.md) · Who removed the outlets from the dam above Johnstown before the flood of 1889?
+
+## Water in the wake of glaciers
+
+- [A glacial lake with a canyon downstream](../geology/A-GLACIAL-LAKE-WITH-A-CANYON-DOWNSTREAM.md) · How can the same ice sheet account for quiet layers of sediment and channels cut into solid basalt?

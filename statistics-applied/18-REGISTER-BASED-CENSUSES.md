@@ -35,3 +35,7 @@ See also [Household Surveys After Displacement](19-HOUSEHOLD-SURVEYS-AFTER-DISPL
 ## Related articles
 
 - [Population register checks in Germany’s 2022 census](POPULATION-REGISTER-CHECKS-IN-GERMANYS-2022-CENSUS.md)
+
+## United States census comparisons
+
+- [The two populations released on apportionment day](../demography/THE-TWO-POPULATIONS-RELEASED-ON-APPORTIONMENT-DAY.md) · Why can two totals from the same United States census count different people?

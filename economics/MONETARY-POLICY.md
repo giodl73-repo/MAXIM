@@ -16,3 +16,7 @@ Fiscal policy changes taxation and public spending. Monetary policy works throug
 ## The denominations of money
 
 - [Making change when gold ran short in 1797](MAKING-CHANGE-WHEN-GOLD-RAN-SHORT-IN-1797.md) · What could five one-pound notes do that a single five-pound note could not?
+
+## Banking institutions in nineteenth-century argument
+
+- [The missing reserve behind a banker’s deposit](THE-MISSING-RESERVE-BEHIND-A-BANKERS-DEPOSIT.md) · What happens when a bank’s own ready resource is a claim on another bank?

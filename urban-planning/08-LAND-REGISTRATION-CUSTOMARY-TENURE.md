@@ -50,3 +50,11 @@ See also [land use and zoning](01-LAND-USE.md) for the separate question of how 
 ## Local power in Italy
 
 - [Land claims after the end of feudal rule in Sicily](../historical-geography/LAND-CLAIMS-AFTER-THE-END-OF-FEUDAL-RULE-IN-SICILY.md) · Why could an old dispute over common pasture survive the abolition of feudal privileges?
+
+## Classical arguments about value and rent
+
+- [The first ten quarters of rent](../economics/THE-FIRST-TEN-QUARTERS-OF-RENT.md) · Why does a second field generate a payment on the first in Ricardo’s model?
+
+## Tlingit and Haida encounters
+
+- [The mountains above the rebuilt Tlingit village](../historical-geography/THE-MOUNTAINS-ABOVE-THE-REBUILT-TLINGIT-VILLAGE.md) · What did the Kiks.ádi assert about hunting when they returned to Sitka in 1822?

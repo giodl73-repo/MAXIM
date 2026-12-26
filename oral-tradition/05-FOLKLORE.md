@@ -415,3 +415,7 @@ Key distinction from Ong's "secondary orality":
 ## Photographic evidence of fairies
 
 - [The hatpins behind the Cottingley fairies](../history-of-science/THE-HATPINS-BEHIND-THE-COTTINGLEY-FAIRIES.md) · What could an inspection of the original negative miss about the figures by the beck?
+
+## Fables in two English tellings
+
+- [Two interruptions at the town mouse’s table](TWO-INTERRUPTIONS-AT-THE-TOWN-MOUSES-TABLE.md) · How much danger must a storyteller show before the country mouse goes home?

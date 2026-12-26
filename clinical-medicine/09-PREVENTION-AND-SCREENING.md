@@ -431,3 +431,7 @@ describes *how* a screening decision is reasoned and structured as a shared deci
 schedule and no personal advice. Real ages and intervals are set by named bodies, are dated, change
 over time, and differ by country — read them as attributed guidance, and make personal decisions with
 a qualified clinician.
+
+## Reading childhood growth records
+
+- [A percentile beside a child’s weight](A-PERCENTILE-BESIDE-A-CHILDS-WEIGHT.md) · What information is missing from the statement that a child is at the 85th percentile?

@@ -13,3 +13,7 @@ The accompanying player can use circular breathing to maintain the sound across 
 ## See also
 
 - [Orchestration](08-ORCHESTRATION.md)
+
+## How wind instruments work
+
+- [Counting the drones on a silk-covered musette](COUNTING-THE-DRONES-ON-A-SILK-COVERED-MUSETTE.md) · Why would five sliding controls give a bagpipe player at most four drones?

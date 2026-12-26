@@ -18,3 +18,11 @@ Consider two courses that draw pupils from the same group. Moving one may remove
 
 - [Sharing a secondary school on Ghana’s double track](SHARING-A-SECONDARY-SCHOOL-ON-GHANAS-DOUBLE-TRACK.md) · How could a shared campus offer fewer school days and more scheduled teaching hours?
 - [When two sixth-form choices share a column](WHEN-TWO-SIXTH-FORM-CHOICES-SHARE-A-COLUMN.md) · How can a Welsh school offer both chemistry and history yet rule out taking them together?
+
+## Inside Jacob Abbott’s school
+
+- [A card that licensed conversation](A-CARD-THAT-LICENSED-CONVERSATION.md) · Who decided how often pupils in Abbott’s school could speak freely?
+
+## Connections in Dewey’s school curriculum
+
+- [Dewey’s kitchen on a diagram of the school](DEWEYS-KITCHEN-ON-A-DIAGRAM-OF-THE-SCHOOL.md) · Which connections survive if the rooms in a school are rearranged?

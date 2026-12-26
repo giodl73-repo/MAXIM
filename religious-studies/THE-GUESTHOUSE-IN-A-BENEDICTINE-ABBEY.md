@@ -18,3 +18,11 @@ Following one guest through those three rooms shows how much can change even wit
 ## Monastic responsibilities
 
 - [A tool changes hands in the Rule of Benedict](A-TOOL-CHANGES-HANDS-IN-THE-RULE-OF-BENEDICT.md) · Why keep an inventory after choosing a trustworthy monk?
+
+## England’s monasteries under Henry VIII
+
+- [Charcoal beneath the dining hall at Rievaulx](../economic-history/CHARCOAL-BENEATH-THE-DINING-HALL-AT-RIEVAULX.md) · Why did an industrial enterprise need part of a Yorkshire monastery after its closure?
+
+## Life under the Rule of Benedict
+
+- [A monastery’s gate as a permanent post](A-MONASTERYS-GATE-AS-A-PERMANENT-POST.md) · Why does Benedict provide a room near the gate for one member of the house?

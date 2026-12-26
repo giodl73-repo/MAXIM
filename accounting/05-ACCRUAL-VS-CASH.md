@@ -286,3 +286,7 @@ amortizes monthly — it doesn't all hit the income statement on the payment dat
 They never touch cash. Cash already moved (deferrals) or hasn't yet (accruals). Adjusting
 entries move amounts between a balance-sheet buffer and an income-statement recognition
 account — they realign *timing*, not money.
+
+## Following a transaction through the books
+
+- [A sale on Monday and a payment on Friday](A-SALE-ON-MONDAY-AND-A-PAYMENT-ON-FRIDAY.md) · Which special journal records a credit sale, and where does the later payment belong?

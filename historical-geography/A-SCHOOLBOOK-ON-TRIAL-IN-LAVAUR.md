@@ -12,3 +12,11 @@ In January 1883 the prefect of the Tarn suspended the pay of five priests who ha
 
 - [Compulsory schooling](../education/33-COMPULSORY-SCHOOLING.md)
 - [The Liberation of Paris in neighborhood records](THE-LIBERATION-OF-PARIS-IN-NEIGHBORHOOD-RECORDS.md) · Why might a citywide date tell only part of the story of liberation on a particular street?
+
+## An Antwerp printing household
+
+- [Reading for girls in an Antwerp school in 1579](../social-history/READING-FOR-GIRLS-IN-AN-ANTWERP-SCHOOL-IN-1579.md) · Why did a schoolmaster ask an Antwerp printer for a French book that warned against some kinds of reading?
+
+## Everyday rules after the Russian Revolution
+
+- [Standing to recite in Vladimir in 1918](../social-history/STANDING-TO-RECITE-IN-VLADIMIR-IN-1918.md) · What did a local education official in revolutionary Russia hope to change by letting pupils stay seated?

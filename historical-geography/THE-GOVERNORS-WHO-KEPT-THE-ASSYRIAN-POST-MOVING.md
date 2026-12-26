@@ -14,3 +14,11 @@ A travel estimate based on distance alone misses both the demands of a particula
 
 - [Neo-Assyrian Provincial Organization](155-NEO-ASSYRIAN-PROVINCES.md)
 - [The cities named in the Cyrus Cylinder](../political-history/THE-CITIES-NAMED-IN-THE-CYRUS-CYLINDER.md) · Which restorations does Cyrus actually claim after taking Babylon?
+
+## Government under Ashoka
+
+- [Carrying urgent business into Ashoka’s bedroom](../political-history/CARRYING-URGENT-BUSINESS-INTO-ASHOKAS-BEDROOM.md) · When could a reporter interrupt the Mauryan king with a dispute in council?
+
+## Inside the Assyrian royal court
+
+- [The private gardens of an Assyrian palace scribe](../political-history/THE-PRIVATE-GARDENS-OF-AN-ASSYRIAN-PALACE-SCRIBE.md) · What separates an official’s private purchases from the business he conducted for the king?

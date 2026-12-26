@@ -9,3 +9,7 @@ When people call a person good, they may refer to acquired dispositions or actio
 ## See also
 
 - [Philosophy of Religion](05-PHILOSOPHY-RELIGION.md)
+
+## Accounts of religious experience
+
+- [When a feeling seems to teach something](WHEN-A-FEELING-SEEMS-TO-TEACH-SOMETHING.md) · What does James mean by the noetic quality of a religious experience?

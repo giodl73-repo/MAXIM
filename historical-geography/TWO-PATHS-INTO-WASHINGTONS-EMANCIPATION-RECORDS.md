@@ -14,3 +14,7 @@ A family history can now distinguish the date Congress acted from the date a res
 
 - [The United States Civil War](THE-UNITED-STATES-CIVIL-WAR.md)
 - [A school on the move on St Helena Island](A-SCHOOL-ON-THE-MOVE-ON-ST-HELENA-ISLAND.md) · Which building should mark the beginning of Penn School on a map of wartime South Carolina?
+
+## Routes out of slavery around Chesapeake Bay
+
+- [The southward start of the Pearl’s escape voyage](THE-SOUTHWARD-START-OF-THE-PEARLS-ESCAPE-VOYAGE.md) · Why did a schooner bound for freedom carry seventy-seven people south from Washington?

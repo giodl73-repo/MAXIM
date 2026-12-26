@@ -11,3 +11,7 @@ A researcher studying one school can use the national documents to identify expe
 ## See also
 
 - [Language-of-Instruction Policy in Multilingual Schools](../education/15-LANGUAGE-INSTRUCTION-MULTILINGUAL-SCHOOLS.md)
+
+## Coast and highlands in Ecuador
+
+- [Schools and citizenship under García Moreno](../historical-geography/SCHOOLS-AND-CITIZENSHIP-UNDER-GARCIA-MORENO.md) · How could expanding education in nineteenth-century Ecuador go together with a tighter religious test for citizenship?

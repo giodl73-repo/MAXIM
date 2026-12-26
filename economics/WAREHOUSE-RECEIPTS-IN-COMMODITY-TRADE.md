@@ -13,3 +13,11 @@ When studying a transaction, distinguish the goods received, the person entitled
 - [Economics](00-OVERVIEW.md)
 
 See also [Stock Reconciliation in Small Warehouses](STOCK-RECONCILIATION-IN-SMALL-WAREHOUSES.md).
+
+## The goods in the 1893 sale statute
+
+- [Ten sacks in a warehouse of a hundred](../law/TEN-SACKS-IN-A-WAREHOUSE-OF-A-HUNDRED.md) · How much would a receipt saying ten sacks tell us about ownership under the 1893 Act?
+
+## New England towns and their residents
+
+- [The tea Salem merchants wanted to leave in storage](../historical-geography/THE-TEA-SALEM-MERCHANTS-WANTED-TO-LEAVE-IN-STORAGE.md) · How did a customs bill in 1790 make a warehouse attractive to Elias Hasket Derby?

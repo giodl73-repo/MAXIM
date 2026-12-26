@@ -19,3 +19,7 @@ Local participation involves decisions about what to collect, who speaks in inte
 ## Related reading
 
 - [Oral histories alongside museum objects](ORAL-HISTORIES-ALONGSIDE-MUSEUM-OBJECTS.md)
+
+## Canadian historical societies
+
+- [Three anniversaries behind one British Columbia history fund](../historiography/THREE-ANNIVERSARIES-BEHIND-ONE-BRITISH-COLUMBIA-HISTORY-FUND.md) · Why does a historical federation founded in 1922 trace its centennial fund to 2017?

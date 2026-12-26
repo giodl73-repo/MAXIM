@@ -14,3 +14,7 @@ The matching dimensions suggest that planning knowledge travelled across the reg
 
 - [113 — Mississippian Polities and Regional Centers](113-MISSISSIPPIAN-POLITIES-CENTERS.md)
 - [The years between Pike’s meeting and Fort Snelling](THE-YEARS-BETWEEN-PIKES-MEETING-AND-FORT-SNELLING.md) · Why is a signature from 1805 insufficient to explain the US military presence at Bdote?
+
+## Reading historic places in the upper Mississippi region
+
+- [The hill before Washburn Observatory](THE-HILL-BEFORE-WASHBURN-OBSERVATORY.md) · How much of the older burial landscape on Madison’s Observatory Hill can still be seen?

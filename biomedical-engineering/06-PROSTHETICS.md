@@ -543,3 +543,7 @@ and for reimbursement.
 ## Prostheses in museum collections
 
 - [Four hammers for one prosthetic arm](../clinical-medicine/FOUR-HAMMERS-FOR-ONE-PROSTHETIC-ARM.md) · What does a set of exchangeable hammers tell us about the wearer of a prosthetic arm?
+
+## Objects in the history of surgery and eye care
+
+- [An artificial eye mounted on a wooden stand](../clinical-medicine/AN-ARTIFICIAL-EYE-MOUNTED-ON-A-WOODEN-STAND.md) · Why would a nineteenth-century artificial eye come with seven trial lenses?

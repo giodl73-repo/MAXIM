@@ -301,3 +301,11 @@ See also [Fiber blends and yarn construction](FIBER-BLENDS-AND-YARN-CONSTRUCTION
 ## From cutting room to finished garment
 
 - [A seam drawing with the stitch left blank](A-SEAM-DRAWING-WITH-THE-STITCH-LEFT-BLANK.md) · Why can a sewing specification need two numbers for one join?
+
+## Printing a length of cotton
+
+- [A roller and its printed swatch](A-ROLLER-AND-ITS-PRINTED-SWATCH.md) · Which way should a motif face when comparing an engraved textile roller with a cotton sample?
+
+## A closer look at home sewing
+
+- [A flatter edge at a pillowcase border](A-FLATTER-EDGE-AT-A-PILLOWCASE-BORDER.md) · How does cutting several seam allowances to different widths reduce a ridge?

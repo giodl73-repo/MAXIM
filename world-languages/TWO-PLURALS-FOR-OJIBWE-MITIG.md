@@ -14,3 +14,7 @@ For a reading exercise, cover the drawings and leave the plurals. A partner can 
 
 - [Shona noun classes and narratives](SHONA-NOUN-CLASSES-AND-NARRATIVES.md)
 - [Whose question is it in Cuzco Quechua?](WHOSE-QUESTION-IS-IT-IN-CUZCO-QUECHUA.md) · How can a Quechua question signal that someone else supplied the question or might supply the answer?
+
+## Following an Ojibwe dictionary entry
+
+- [Two Ojibwe verbs behind English see](TWO-OJIBWE-VERBS-BEHIND-ENGLISH-SEE.md) · Why does a dictionary send the reader from waabam to waabandan?

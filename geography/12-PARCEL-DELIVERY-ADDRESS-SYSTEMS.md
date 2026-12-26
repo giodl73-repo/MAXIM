@@ -21,3 +21,7 @@ At an earlier stage, a locality and postcode may help route an item to the right
 ## Separate formatting and delivery
 
 An address can follow a format and still be incomplete or out of date. A reference database can help confirm that a combination is recognized, while successful delivery depends on accessibility and arrangements at the location. Compare systems by asking which elements are required and what evidence a sorting or delivery stage actually uses. [@r35UpuAddress]
+
+## People and records on British railways
+
+- [The missing trunk in Tom Baker’s diary](../historical-geography/THE-MISSING-TRUNK-IN-TOM-BAKERS-DIARY.md) · Why did a station master return to a baggage inquiry after leaving duty?

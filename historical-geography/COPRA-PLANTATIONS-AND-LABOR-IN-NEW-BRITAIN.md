@@ -13,3 +13,7 @@ Plantations, villages, and shipping points formed a district tied to overseas tr
 ## See also
 
 - [Pacific labor migration to New Zealand](PACIFIC-LABOR-MIGRATION-TO-NEW-ZEALAND.md)
+
+## New Guinea and the Solomon Islands
+
+- [The hire cars on Rabaul’s road to Nodup](THE-HIRE-CARS-ON-RABAULS-ROAD-TO-NODUP.md) · Why did a beach outside Rabaul become a gathering place for thousands during the 1937 eruptions?

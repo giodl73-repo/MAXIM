@@ -14,3 +14,7 @@ Imagine a case reaching court near the end of one person’s observation period.
 
 - [Comparative Criminology and International Systems](09-COMPARATIVE.md)
 - [How many people stand behind a victimization rate?](HOW-MANY-PEOPLE-STAND-BEHIND-A-VICTIMIZATION-RATE.md) · Why do 22.5 violent victimizations per thousand and a prevalence of 1.36 per cent belong in the same report?
+
+## The changing regime at Eastern State
+
+- [The kitchen and the print shop at Eastern State](THE-KITCHEN-AND-THE-PRINT-SHOP-AT-EASTERN-STATE.md) · What could a prison job assignment reveal about racial segregation?

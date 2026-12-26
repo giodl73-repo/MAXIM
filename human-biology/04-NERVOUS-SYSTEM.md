@@ -426,3 +426,7 @@ Different roots. Disc herniation at L4-5 affects L5 root (not L4) — compresses
 
 **NMDA receptor and memory**
 NMDA receptors require both ligand (glutamate) AND depolarization (Mg²⁺ block removed) to open — "coincidence detector." This temporal coincidence is the molecular basis of Hebbian synaptic plasticity and LTP (long-term potentiation), the cellular correlate of memory formation.
+
+## How the body responds
+
+- [A held tilt and a quick turn](A-HELD-TILT-AND-A-QUICK-TURN.md) · Which parts of the inner ear help tell a sideways tilt from the start of a turn?

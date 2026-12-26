@@ -14,3 +14,7 @@ Use the plans to locate the fort in relation to the old town and the coast. For 
 
 - [19 — Swahili Coast Ports](19-SWAHILI-COAST-PORTS.md)
 - [The Portuguese walls of El Jadida after 1769](THE-PORTUGUESE-WALLS-OF-EL-JADIDA-AFTER-1769.md) · Why does a Portuguese fort still mark the center of a Moroccan trading town?
+
+## Trade and displacement in Alaska and Washington
+
+- [The eighteen years away from Sitka after the battle of 1804](THE-EIGHTEEN-YEARS-AWAY-FROM-SITKA-AFTER-THE-BATTLE-OF-1804.md) · How did the Kiks.ádi keep pressure on the Russian settlement after withdrawing from their fort?

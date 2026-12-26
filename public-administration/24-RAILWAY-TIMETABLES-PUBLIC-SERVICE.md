@@ -51,3 +51,11 @@ See also [port authorities and terminal governance](23-PORT-AUTHORITIES-TERMINAL
 ## Bus service reliability
 
 - [A longer wait for the same six buses](../transportation/A-LONGER-WAIT-FOR-THE-SAME-SIX-BUSES.md) · Why can the average passenger wait more than half the average gap between buses?
+
+## People and records on British railways
+
+- [Why Bradshaw needed two issues in 1839](../historical-geography/WHY-BRADSHAW-NEEDED-TWO-ISSUES-IN-1839.md) · What did combining northern and southern train times offer a traveler?
+
+## Short German clauses at a station
+
+- [Um acht and gegen acht on a German platform](../world-languages/UM-ACHT-AND-GEGEN-ACHT-ON-A-GERMAN-PLATFORM.md) · Which speaker has committed to eight o’clock?

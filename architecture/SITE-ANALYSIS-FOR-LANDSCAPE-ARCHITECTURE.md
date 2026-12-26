@@ -13,3 +13,7 @@ Suppose a survey shows an existing low area and an observation map shows a pedes
 ## Trees and shrubs in designed spaces
 
 - [Trees framing a historic façade](TREES-FRAMING-A-HISTORIC-FACADE.md) · What happens to a designed view when replacement trees grow to different heights?
+
+## New landscapes on old sites
+
+- [A new headland modeled on an earlier shore](A-NEW-HEADLAND-MODELED-ON-AN-EARLIER-SHORE.md) · What kind of evidence could guide designers rebuilding a headland on an industrial waterfront?

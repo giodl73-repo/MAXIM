@@ -16,3 +16,11 @@ Copy a comparable handwritten pair onto a sketch. Draw one room with two family 
 - [Finding a will after the year of death](FINDING-A-WILL-AFTER-THE-YEAR-OF-DEATH.md) · Why might a family will appear in a later calendar with no image attached?
 - [The attendance record that splits at a school transfer](../education/THE-ATTENDANCE-RECORD-THAT-SPLITS-AT-A-SCHOOL-TRANSFER.md) · Can the same pupil cross an absence threshold at one school and fall below it over the whole year?
 - [A household average that survives the wrong numerator](../statistics-applied/A-HOUSEHOLD-AVERAGE-THAT-SURVIVES-THE-WRONG-NUMERATOR.md) · How can two calculations reproduce the same published average household size in the Philippines?
+
+## Following relatives through Canadian records
+
+- [A dash and two small strokes on a Canadian census page](A-DASH-AND-TWO-SMALL-STROKES-ON-A-CANADIAN-CENSUS-PAGE.md) · When can a family historian carry an answer down from the line above?
+
+## Ireland in the 1910s
+
+- [The crowded rooms behind Dublin’s housing figures](THE-CROWDED-ROOMS-BEHIND-DUBLINS-HOUSING-FIGURES.md) · Why did the 1911 census record sixty one-room tenements for every hundred inhabited houses in Dublin?

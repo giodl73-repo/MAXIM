@@ -13,3 +13,7 @@ Now read *iai* as two syllables, as Martzloff proposes. The division helps him h
 - [Word division across scripts](../linguistics/WORD-DIVISION-ACROSS-SCRIPTS.md)
 - [The Latin apex over a vowel](THE-LATIN-APEX-OVER-A-VOWEL.md) · When can a small mark on stone settle a disagreement about vowel length?
 - [Two calendars in a Greek land lease](TWO-CALENDARS-IN-A-GREEK-LAND-LEASE.md) · Why does a lease from Ptolemaic Egypt give two different days for one contract?
+
+## Decisions of Republican Rome on bronze and stone
+
+- [The lawsuits waiting for three captains who served Rome](../political-history/THE-LAWSUITS-WAITING-FOR-THREE-CAPTAINS-WHO-SERVED-ROME.md) · What could a captain do about a judgment delivered at home while he was away fighting for Rome?

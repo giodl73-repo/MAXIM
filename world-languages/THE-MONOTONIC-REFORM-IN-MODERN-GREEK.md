@@ -11,3 +11,7 @@ Some literary and scholarly writers continued using the older spelling. A polyto
 ## See also
 
 - [Greek from Katharevousa to Demotic](30-GREEK-KATHAREVOUSA-DEMOTIC.md)
+
+## Reading the marks in Attic Greek
+
+- [A breathing beside the capital letter](A-BREATHING-BESIDE-THE-CAPITAL-LETTER.md) · Where does the sign for an initial h go when a Greek word begins a sentence?

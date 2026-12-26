@@ -14,3 +14,7 @@ For the second crew, a field inspection now has two jobs. It must establish what
 
 - [Public Administration of Fisheries](68-PUBLIC-ADMINISTRATION-OF-FISHERIES.md)
 - [Assigning drought duties across a river basin](ASSIGNING-DROUGHT-DUTIES-ACROSS-A-RIVER-BASIN.md) · Which decisions can a basin authority coordinate when several local agencies run the canals?
+
+## Administering a land grant for colleges
+
+- [Land scrip for a state short of land](LAND-SCRIP-FOR-A-STATE-SHORT-OF-LAND.md) · How could a state receive a federal land grant without finding enough eligible parcels at home?

@@ -11,3 +11,11 @@ A proposed map records what a review considered or recommended. The map in force
 ## See also
 
 - [Local Elections and Ballot Design](15-LOCAL-ELECTIONS-BALLOT-DESIGN.md)
+
+## United States census comparisons
+
+- [A national average of 761,169 people per seat](../demography/A-NATIONAL-AVERAGE-OF-761-169-PEOPLE-PER-SEAT.md) · Which population belongs above the line in a calculation of representation?
+
+## When the same name covers different ground
+
+- [Maine in a census thirty years before statehood](../historical-geography/MAINE-IN-A-CENSUS-THIRTY-YEARS-BEFORE-STATEHOOD.md) · Where should a map of Massachusetts put the people counted separately in Maine in 1790?

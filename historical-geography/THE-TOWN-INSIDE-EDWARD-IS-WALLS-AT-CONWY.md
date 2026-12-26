@@ -14,3 +14,7 @@ Edward organized the conquered territory into counties and intended Conwy for a 
 
 - [Medieval Warfare: Castles, Knights, Longbows, and the Mongol System](../military-history/02-MEDIEVAL-WARFARE.md)
 - [Birmingham’s signatures on the Chartist petition](../political-history/BIRMINGHAMS-SIGNATURES-ON-THE-CHARTIST-PETITION.md) · Which national petition carried the 43,000 signatures attributed to Birmingham?
+
+## The courts of medieval Wales
+
+- [The hall where a prince of Gwynedd held court](THE-HALL-WHERE-A-PRINCE-OF-GWYNEDD-HELD-COURT.md) · What would it take to identify a residence of the Welsh princes at Abergwyngregyn?

@@ -9,3 +9,7 @@ A limit on possessions becomes concrete when a person specifies what is included
 ## See also
 
 - [Jainism](13-JAINISM.md)
+
+## Reading Buddhist verses and travel accounts
+
+- [The bee that leaves a flower intact](THE-BEE-THAT-LEAVES-A-FLOWER-INTACT.md) · How does the Dhammapada use a foraging insect to describe a visit to a village?

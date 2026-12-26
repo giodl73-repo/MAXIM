@@ -16,3 +16,7 @@ Use the event date and record type to build a timeline. A baptism may follow ecc
 ## Following families through administrative records
 
 - [Finding a will after the year of death](FINDING-A-WILL-AFTER-THE-YEAR-OF-DEATH.md) · Why might a family will appear in a later calendar with no image attached?
+
+## Following a family through Scottish registers
+
+- [The missing lighthouse keepers in a later register](THE-MISSING-LIGHTHOUSE-KEEPERS-IN-A-LATER-REGISTER.md) · Why do three deaths dated December 1900 appear in the 1901 index for Carloway?

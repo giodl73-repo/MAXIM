@@ -11,3 +11,7 @@ Court records therefore reveal more about agreed obligations or subsequent enfor
 ## See also
 
 - [law](00-OVERVIEW.md)
+
+## Work and memory in the southern Appalachians
+
+- [Two attempted arrests after the Matewan evictions](../historical-geography/TWO-ATTEMPTED-ARRESTS-AFTER-THE-MATEWAN-EVICTIONS.md) · Why did a dispute over miners’ housing end in gunfire near a West Virginia railroad station?

@@ -13,3 +13,11 @@ If Westminster proceeds despite consent being withheld, the refusal and the deci
 - [International Institutions](05-INSTITUTIONS.md)
 
 See also [Legislative consent in Scottish devolution](LEGISLATIVE-CONSENT-IN-SCOTTISH-DEVOLUTION.md).
+
+## Poland’s Constitution of May 1791
+
+- [The royal tutor who had to report to the Diet](../political-history/THE-ROYAL-TUTOR-WHO-HAD-TO-REPORT-TO-THE-DIET.md) · Why did the Polish Constitution of 1791 give a legislature an interest in a prince’s schoolwork?
+
+## The founding of the Italian Republic
+
+- [A peace treaty inside Italy’s constitutional calendar](../political-history/A-PEACE-TREATY-INSIDE-ITALYS-CONSTITUTIONAL-CALENDAR.md) · What else did Italy’s Constituent Assembly decide while debating the new constitution in 1947?

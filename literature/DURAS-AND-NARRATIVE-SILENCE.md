@@ -11,3 +11,7 @@ In the later scenes involving Tatiana and Jacques, compare what the narrator des
 ## See also
 
 - [---](01-NARRATIVE-THEORY.md)
+
+## Reading Madame de Sévigné’s letters to her daughter
+
+- [Where the news overtakes Sévigné’s account of Chantilly](WHERE-THE-NEWS-OVERTAKES-SEVIGNES-ACCOUNT-OF-CHANTILLY.md) · How does a letter preserve a version of the evening that its writer can no longer sustain?

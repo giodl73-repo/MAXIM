@@ -9,3 +9,7 @@ Consider plaster stained by a leaking roof. Making the roof watertight and asses
 ## See also
 
 - [Spatial Design Principles](01-SPATIAL-DESIGN.md)
+
+## Reading a wall in layers
+
+- [A wooden grid between logs and stucco](../masonry/A-WOODEN-GRID-BETWEEN-LOGS-AND-STUCCO.md) · Why are horizontal strips visible on top of vertical strips in a photograph of a log house?

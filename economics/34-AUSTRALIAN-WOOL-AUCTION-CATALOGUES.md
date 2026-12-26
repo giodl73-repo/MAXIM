@@ -11,3 +11,11 @@ A buyer can use the catalogue to identify lots with similar measured characteris
 ## See also
 
 - [Economics](00-OVERVIEW.md)
+
+## Reading historic places in the upper Mississippi region
+
+- [Why the Amana mills needed wool from outside Iowa](../historical-geography/WHY-THE-AMANA-MILLS-NEEDED-WOOL-FROM-OUTSIDE-IOWA.md) · How could a religious community with thousands of sheep still need wool from Australia?
+
+## The goods in the 1893 sale statute
+
+- [Two lots and one fall of the hammer](../law/TWO-LOTS-AND-ONE-FALL-OF-THE-HAMMER.md) · Could a bidder still withdraw while the auctioneer moved on to the second lot?

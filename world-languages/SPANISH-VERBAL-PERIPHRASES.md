@@ -14,3 +14,7 @@ Compare *lo voy a leer* and *voy a leerlo*. The object belongs to *leer* in both
 
 - [Spanish language reference](02-SPANISH.md)
 - [Spanish past tenses in storytelling](SPANISH-PAST-TENSES-IN-STORYTELLING.md)
+
+## A Spanish conversation about a trip
+
+- [A Spanish future that guesses the present](A-SPANISH-FUTURE-THAT-GUESSES-THE-PRESENT.md) · How could estará answer a question about someone’s whereabouts right now?

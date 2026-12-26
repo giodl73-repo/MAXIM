@@ -17,3 +17,7 @@ Records of phosphate shipments can show where producers sold the mineral. Banaba
 ## South Atlantic island communities
 
 - [The vote to return to Tristan da Cunha](../social-history/THE-VOTE-TO-RETURN-TO-TRISTAN-DA-CUNHA.md) · What had to happen between the evacuation of Tristan da Cunha and the islanders’ return?
+
+## The Klondike beyond the rush
+
+- [Fort Reliance and the longer Canadian occupation of the Klondike](FORT-RELIANCE-AND-THE-LONGER-CANADIAN-OCCUPATION-OF-THE-KLONDIKE.md) · Why begin a history of colonial change on the Yukon River in 1874, two decades before the gold strike?

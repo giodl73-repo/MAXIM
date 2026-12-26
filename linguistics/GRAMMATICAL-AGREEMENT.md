@@ -18,3 +18,7 @@ In varieties of English that allow “the committee are divided,” the noun has
 ## Related Grammar Entry
 
 - [Grammatical Gender and Noun Classes](GRAMMATICAL-GENDER-AND-NOUN-CLASSES.md)
+
+## Changing one piece of a sentence
+
+- [One marker moves when the farmer becomes a group](ONE-MARKER-MOVES-WHEN-THE-FARMER-BECOMES-A-GROUP.md) · Why does pluralizing one participant change the verb while pluralizing the other leaves it alone?

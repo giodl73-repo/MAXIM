@@ -11,3 +11,7 @@ A useful description records the mark's design, its location on the leaf, and th
 ## See also
 
 - [Rare Book Provenance and Ownership Marks](13-RARE-BOOK-PROVENANCE-OWNERSHIP-MARKS.md)
+
+## From rag sorting to the wet sheet
+
+- [The shadow in a watermark portrait](../papermaking/THE-SHADOW-IN-A-WATERMARK-PORTRAIT.md) · How can a papermaker produce a shaded cheek inside a white sheet without printing a tone?

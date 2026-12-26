@@ -34,3 +34,11 @@ The land office made a federal policy operate through documents, witnesses and l
 ## Communities of the Plains and Mountain West
 
 - [A railway boom before the tracks reached Nicodemus](A-RAILWAY-BOOM-BEFORE-THE-TRACKS-REACHED-NICODEMUS.md) · Why did buildings leave a Kansas town that had just enjoyed a commercial boom?
+
+## Lakota country and the United States
+
+- [A permanent home and a buffalo hunt](A-PERMANENT-HOME-AND-A-BUFFALO-HUNT.md) · Could Lakota families still hunt beyond the reservation under the Fort Laramie treaty?
+
+## Registers of homestead land
+
+- [Two witnesses after the fifth harvest](../public-administration/TWO-WITNESSES-AFTER-THE-FIFTH-HARVEST.md) · Which years did witnesses have to account for on an ordinary homestead proof?

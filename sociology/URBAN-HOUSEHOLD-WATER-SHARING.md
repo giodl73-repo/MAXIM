@@ -13,3 +13,7 @@ Sharing can help bridge a temporary shortage, but the households able to give wa
 ## See also
 
 - [10 — Informal Care Networks and Social Support](10-INFORMAL-CARE-NETWORKS-SOCIAL-SUPPORT.md)
+
+## Housework in a furnished home
+
+- [What came before the washboard](../social-history/WHAT-CAME-BEFORE-THE-WASHBOARD.md) · How much of a household washday took place away from the scrubbing board?

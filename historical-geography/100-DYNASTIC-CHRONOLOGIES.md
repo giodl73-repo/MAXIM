@@ -34,3 +34,11 @@ See also [East Asia’s dynastic and political history](15-EAST-ASIA-FEUDAL.md).
 ## The shape of an event collection
 
 - [An event that lasts longer than the next chapter](../historiography/AN-EVENT-THAT-LASTS-LONGER-THAN-THE-NEXT-CHAPTER.md) · Why does a chronological collection jump backward after a presidential farewell?
+
+## The Habsburg court in Vienna
+
+- [The languages missing from Maria Theresa’s lessons](../political-history/THE-LANGUAGES-MISSING-FROM-MARIA-THERESAS-LESSONS.md) · What does the education of Charles VI’s daughter reveal about the succession plans at Vienna?
+
+## Inside Larned’s historical encyclopaedia
+
+- [Three endings for the Middle Ages in one dictionary entry](../historiography/THREE-ENDINGS-FOR-THE-MIDDLE-AGES-IN-ONE-DICTIONARY-ENTRY.md) · Why does an entry that seems to end the Middle Ages in 1453 soon offer two more dates?

@@ -12,3 +12,7 @@ Imagine instead a visitor who blocks the view from the first instant to the last
 
 - [The Epistemology of Photographs](../philosophy/62-EPISTEMOLOGY-OF-PHOTOGRAPHS.md)
 - [The hatpins behind the Cottingley fairies](THE-HATPINS-BEHIND-THE-COTTINGLEY-FAIRIES.md) · What could an inspection of the original negative miss about the figures by the beck?
+
+## Dream interpretation in Herodotus
+
+- [The child who had already been king](../mythology/THE-CHILD-WHO-HAD-ALREADY-BEEN-KING.md) · Why did a village game reassure the interpreters of Astyages’ dream?

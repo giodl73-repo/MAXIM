@@ -19,3 +19,7 @@ Jalalabad lies beside the Kabul River and connects the pass route with other roa
 ## African landscapes and regional connections
 
 - [Two passes south from Marrakech across the High Atlas](TWO-PASSES-SOUTH-FROM-MARRAKECH-ACROSS-THE-HIGH-ATLAS.md)
+
+## Travel and work along southern inland routes
+
+- [Two very different reports on Cumberland Gap](../historical-geography/TWO-VERY-DIFFERENT-REPORTS-ON-CUMBERLAND-GAP.md) · Was Cumberland Gap an obvious choice for settlers heading west into Kentucky?

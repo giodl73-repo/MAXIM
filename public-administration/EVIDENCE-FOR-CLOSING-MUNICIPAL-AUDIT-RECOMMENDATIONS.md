@@ -9,3 +9,7 @@ If a recommendation calls for periodic review of purchasing approvals, a new pol
 ## See also
 
 - [Public Audits and Legislative Follow-Through](12-PUBLIC-AUDITS-FOLLOW-THROUGH.md)
+
+## Administering a land grant for colleges
+
+- [Who made good a loss in the college fund](WHO-MADE-GOOD-A-LOSS-IN-THE-COLLEGE-FUND.md) · What was the state expected to preserve when an investment went wrong?

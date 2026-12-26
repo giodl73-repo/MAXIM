@@ -13,3 +13,7 @@ Keep a checklist of dates, amounts, contact routes, and eligibility conditions f
 ## See also
 
 - [Terminology Banks for Public Translation](TERMINOLOGY-BANKS-FOR-PUBLIC-TRANSLATION.md)
+
+## An office record through time
+
+- [The rejected wording in a policy draft](../public-administration/THE-REJECTED-WORDING-IN-A-POLICY-DRAFT.md) · What can an annotated draft preserve after an office has published the final text?

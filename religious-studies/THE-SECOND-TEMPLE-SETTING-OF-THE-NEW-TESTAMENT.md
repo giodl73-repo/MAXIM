@@ -13,3 +13,7 @@ Josephus presents Pharisees, Sadducees, and Essenes as schools or groups in acco
 ## See also
 
 - [Second Temple Judaism](171-SECOND-TEMPLE-JUDAISM.md)
+
+## Jerusalem in the war of 70 CE
+
+- [The neighborhood beyond Jerusalem’s second wall](../historical-geography/THE-NEIGHBORHOOD-BEYOND-JERUSALEMS-SECOND-WALL.md) · Why did the expansion of Jerusalem raise a political problem for King Agrippa?

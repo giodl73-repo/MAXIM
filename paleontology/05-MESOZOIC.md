@@ -346,3 +346,7 @@ CONSEQUENCE:
 **Pterosaurs are not dinosaurs**: Pterosaurs are archosaurs (and Avemetatarsalia, the bird-line), but they're not Dinosauria. Dinosauria is defined by specific hip structure, upright stance, and other characters that pterosaurs lack. Pterosaurs are the sister group of dinosaurs — closely related but a separate evolutionary lineage. Both originated in the Triassic from a common archosaur ancestor.
 
 **Archaeopteryx is not the "missing link" anymore**: Archaeopteryx was long considered the "first bird" — a direct ancestor of all modern birds. Modern phylogenetic analysis shows it's an early avialian (near the base of the bird lineage), but multiple feathered dinosaur discoveries (Anchiornis, Xiaotingia) show the transition was more complex and gradual. Archaeopteryx is one of many intermediate forms along the dinosaur-to-bird spectrum, not a unique ancestor.
+
+## Reconstructing fossil vertebrates
+
+- [The spike that moved from nose to hand](THE-SPIKE-THAT-MOVED-FROM-NOSE-TO-HAND.md) · Why would a life-size Iguanodon sculpture have a horn where a museum skeleton has none?

@@ -13,3 +13,7 @@ Recognition of the republic and negotiation of the canal treaty were distinct ac
 ## See also
 
 - [The Dissolution of Gran Colombia](286-DISSOLUTION-OF-GRAN-COLOMBIA.md)
+
+## Work and power in Central America
+
+- [An easy payroll in the Panama Canal Zone](AN-EASY-PAYROLL-IN-THE-PANAMA-CANAL-ZONE.md) · What did a clerk’s comparison of errors reveal about the silver roll in 1915?

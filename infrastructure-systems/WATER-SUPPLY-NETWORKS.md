@@ -25,3 +25,7 @@ See also [Water service connections and meters](../environmental-engineering/20-
 
 - [Leak detection in municipal water mains](LEAK-DETECTION-IN-MUNICIPAL-WATER-MAINS.md)
 - [Singapore’s NEWater distribution pathways](SINGAPORES-NEWATER-DISTRIBUTION-PATHWAYS.md)
+
+## Public decisions in the mid-Atlantic states
+
+- [The two Manhattan stops on the Croton water route](../historical-geography/THE-TWO-MANHATTAN-STOPS-ON-THE-CROTON-WATER-ROUTE.md) · Why does a history of Manhattan’s drinking water lead to a lawn and a public library?

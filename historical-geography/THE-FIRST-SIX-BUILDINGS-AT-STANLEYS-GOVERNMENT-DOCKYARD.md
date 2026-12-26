@@ -14,3 +14,7 @@ A count of structures offers a useful measure of construction. A history of the 
 
 - [Patagonian Frontier Settlement in Magallanes](151-MAGALLANES-FRONTIER-SETTLEMENT.md)
 - [The decline of shore whaling on South Georgia](../economic-history/THE-DECLINE-OF-SHORE-WHALING-ON-SOUTH-GEORGIA.md) · Why did the fortunes of South Georgia’s shore stations become less reliable as a measure of whaling?
+
+## South Atlantic island settlements
+
+- [The thousand cattle a corral near Stanley could hold](THE-THOUSAND-CATTLE-A-CORRAL-NEAR-STANLEY-COULD-HOLD.md) · Why did ranch workers in the Falkland Islands need stone walls on open grazing land?

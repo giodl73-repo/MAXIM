@@ -11,3 +11,7 @@ The establishment of a governor-general and the arrival of Tomé de Sousa in 154
 ## See also
 
 - [134 — The Brazilian Mining Captaincies](134-BRAZILIAN-MINING-CAPTAINCIES.md)
+
+## Brazilian regions and national power
+
+- [Dutch credit and the revolt of Pernambuco’s planters](DUTCH-CREDIT-AND-THE-REVOLT-OF-PERNAMBUCOS-PLANTERS.md) · Why might a sugar planter borrow from the very regime he later fought to expel?

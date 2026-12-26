@@ -14,3 +14,7 @@ Suppose a notebook records twelve white crosses. It gives you a count of twelve 
 
 - [Flowers and Reproduction — Pollination, Double Fertilization, and Seed Dispersal](05-FLOWERS-REPRODUCTION.md)
 - [A maple without the familiar maple leaf](A-MAPLE-WITHOUT-THE-FAMILIAR-MAPLE-LEAF.md) · What can a pair of winged fruits tell you about a tree with compound leaves?
+
+## What the branch carries
+
+- [The flowers hidden inside a fig](THE-FLOWERS-HIDDEN-INSIDE-A-FIG.md) · How could a tree with no visible blossoms receive a visit from a pollinating wasp?

@@ -11,3 +11,11 @@ London also had specialist adult education providers such as Morley College, fou
 ## See also
 
 - [Education](00-OVERVIEW.md)
+
+## School work in Booker T. Washington’s memoir
+
+- [An evening class with its own certificate](AN-EVENING-CLASS-WITH-ITS-OWN-CERTIFICATE.md) · What did membership in the Plucky Class signify at Hampton?
+
+## Everyday rules after the Russian Revolution
+
+- [Two hours to learn to read in Soviet Russia](../social-history/TWO-HOURS-TO-LEARN-TO-READ-IN-SOVIET-RUSSIA.md) · Which workers could study during paid time under the Russian literacy decree of 1919?

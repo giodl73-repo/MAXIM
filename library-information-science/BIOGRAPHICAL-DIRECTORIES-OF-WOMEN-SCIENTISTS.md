@@ -11,3 +11,7 @@ A profile can supply names, dates, institutions, and publications to search in o
 ## See also
 
 - [Library and Information Science](00-OVERVIEW.md)
+
+## What belongs in a life?
+
+- [The long Life behind a short portrait of Florence Nightingale](../historiography/THE-LONG-LIFE-BEHIND-A-SHORT-PORTRAIT-OF-FLORENCE-NIGHTINGALE.md) · Can a biographer reject the usual form of a memorial volume while relying on one for evidence?

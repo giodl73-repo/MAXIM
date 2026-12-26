@@ -18,3 +18,7 @@ In *un amico* the masculine article *un* carries no apostrophe. In *un’amica* 
 ## Time, quantity and comparison in everyday speech
 
 - [Two Italian comparisons in a furniture shop](TWO-ITALIAN-COMPARISONS-IN-A-FURNITURE-SHOP.md) · When should an Italian speaker switch from più di to più che?
+
+## Small changes in an Italian noun phrase
+
+- [Some bread and some roses in Italian](SOME-BREAD-AND-SOME-ROSES-IN-ITALIAN.md) · What changes between an unspecified amount of bread and an unspecified number of flowers?

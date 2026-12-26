@@ -13,3 +13,8 @@ The account ends by advising later rulers about conquest and restraint. A histor
 - [The Maurya Empire](../historical-geography/190-THE-MAURYA-EMPIRE.md)
 - [A Roman weight standard on gold from the Kushan realm](../economic-history/A-ROMAN-WEIGHT-STANDARD-ON-GOLD-FROM-THE-KUSHAN-REALM.md) · What evidence on a coin distinguishes a shared monetary convention from political control?
 - [Two promises in the history of Thucydides](../historiography/TWO-PROMISES-IN-THE-HISTORY-OF-THUCYDIDES.md) · What does Thucydides ask us to believe about a speech he heard himself?
+
+## Government under Ashoka
+
+- [The last two peacocks in Ashoka’s kitchen](../social-history/THE-LAST-TWO-PEACOCKS-IN-ASHOKAS-KITCHEN.md) · What can the animals still being killed for a king tell us about change at his court?
+- [Three days to appeal a sentence under Ashoka](THREE-DAYS-TO-APPEAL-A-SENTENCE-UNDER-ASHOKA.md) · Who could intervene after a Mauryan official had imposed a death sentence?

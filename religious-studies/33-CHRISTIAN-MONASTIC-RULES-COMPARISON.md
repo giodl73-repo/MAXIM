@@ -63,3 +63,7 @@ See also [Gelati Monastery in Medieval Georgia](GELATI-MONASTERY-IN-MEDIEVAL-GEO
 ## Life in religious communities
 
 - [The guesthouse in a Benedictine abbey](THE-GUESTHOUSE-IN-A-BENEDICTINE-ABBEY.md) · How could an order welcome travelers while protecting the rhythm of the cloister?
+
+## Life under the Rule of Benedict
+
+- [The novice hears the rule again](THE-NOVICE-HEARS-THE-RULE-AGAIN.md) · Why does a monastic rule prescribe repeated readings before admission?

@@ -62,3 +62,11 @@ See also [Children’s Use of Visual Access in Conflicting Testimony](CHILDREN-A
 ## A source on the classroom table
 
 - [Two prints of the Boston Massacre in a source lesson](../historiography/TWO-PRINTS-OF-THE-BOSTON-MASSACRE-IN-A-SOURCE-LESSON.md) · When do similar pictures give a history class only one line of evidence?
+
+## Joan of Arc’s journeys in the trial record
+
+- [The escort Joan took from Vaucouleurs](../social-history/THE-ESCORT-JOAN-TOOK-FROM-VAUCOULEURS.md) · Who helped a young woman from Domrémy begin her journey to the French king?
+
+## Testing a historical inference
+
+- [The historian who passes the first test](../historiography/THE-HISTORIAN-WHO-PASSES-THE-FIRST-TEST.md) · Why should a reliable account of a march still leave room to doubt the council scene that precedes it?

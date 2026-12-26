@@ -14,3 +14,7 @@ A count of livestock might still suggest a valuable resource. The boy’s accoun
 
 - [94 — Icelandic Fishing Stations and Harbor Towns](../historical-geography/94-ICELANDIC-FISHING-STATIONS-HARBOR-TOWNS.md)
 - [Repeated stays in Irish workhouses during the Great Famine](REPEATED-STAYS-IN-IRISH-WORKHOUSES-DURING-THE-GREAT-FAMINE.md) · How many people do a hundred workhouse admissions represent?
+
+## European settlements at the water’s edge
+
+- [Where the slopes open out on Hirta](../geography/WHERE-THE-SLOPES-OPEN-OUT-ON-HIRTA.md) · What does Village Bay reveal about the distribution of human activity across St Kilda?

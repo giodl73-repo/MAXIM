@@ -328,3 +328,7 @@ LAUNCH SITE CONSIDERATIONS
 **Thrust ≠ capability**: Saturn V had 33.5 MN thrust and 140 t to LEO. Starship has ~70-80 MN thrust (full stack) and aims for 150+ t. But thrust alone doesn't determine payload — the entire mass ratio, Isp, and staging strategy determine payload fraction.
 
 **Rideshare is not always cheaper for the customer**: Rideshare (sharing a launch with many others) is cheap per kg but you must wait for a launch that goes to your desired orbit at the right time. Dedicated launch costs more per kg but guarantees the orbit and schedule you need. For constellations, rideshare works; for time-sensitive or unique orbit requirements, dedicated is necessary.
+
+## Colonial power in the Guianas
+
+- [The three openings of the spaceport at Kourou](../historical-geography/THE-THREE-OPENINGS-OF-THE-SPACEPORT-AT-KOUROU.md) · What had already happened in French Guiana before its first orbital launch in 1970?

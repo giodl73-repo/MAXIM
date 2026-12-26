@@ -9,3 +9,7 @@ For an extended ceremony, organizing the occasion includes preparing a suitable 
 ## See also
 
 - [Theravada Lay and Monastic Relations](54-THERAVADA-LAY-MONASTIC-RELATIONS.md)
+
+## Reading Buddhist verses and travel accounts
+
+- [A flower whose fragrance is missing](A-FLOWER-WHOSE-FRAGRANCE-IS-MISSING.md) · Why are two equally colorful flowers given different moral force?

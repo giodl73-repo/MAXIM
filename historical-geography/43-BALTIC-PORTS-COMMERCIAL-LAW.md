@@ -61,3 +61,11 @@ See also [Vistula Grain and the Port of Gdańsk](VISTULA-GRAIN-AND-THE-PORT-OF-G
 ## Northern seas and settlements
 
 - [The merchants of medieval Visby](THE-MERCHANTS-OF-MEDIEVAL-VISBY.md) · How did the walled town’s access to Baltic trade affect its relationship with the farmers of Gotland?
+
+## Making peace at Westphalia
+
+- [The borrowed wagons that carried a war home](../social-history/THE-BORROWED-WAGONS-THAT-CARRIED-A-WAR-HOME.md) · Who had to supply transport when occupying armies withdrew after 1648?
+
+## Historic communities in Slovakia and Moravia
+
+- [A Saxon capital on the road through Spiš](A-SAXON-CAPITAL-ON-THE-ROAD-THROUGH-SPIS.md) · How did the status of Levoča change between the arrival of German settlers and royal recognition in 1323?

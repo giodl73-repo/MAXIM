@@ -14,3 +14,7 @@ Try splitting each heading in two. Which events could now fit between the two pa
 
 - [100 — Historical Periodization and Dynastic Chronologies](../historical-geography/100-DYNASTIC-CHRONOLOGIES.md)
 - [How a frontispiece changes the first event](HOW-A-FRONTISPIECE-CHANGES-THE-FIRST-EVENT.md) · Which scene meets a reader before the opening narrative of a collection of historical events?
+
+## The adventures in The True Story Book
+
+- [How Mexico came to occupy a hundred pages of adventures](HOW-MEXICO-CAME-TO-OCCUPY-A-HUNDRED-PAGES-OF-ADVENTURES.md) · Why does one conquest take more space than many shorter adventures combined in Andrew Lang’s collection?

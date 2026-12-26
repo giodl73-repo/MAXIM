@@ -14,3 +14,7 @@ Give each item a place in an exhibition of preparations. The letter shows an app
 
 - [Multipart Singing at Baltic Festivals](../music-theory/MULTIPART-SINGING-AT-BALTIC-FESTIVALS.md)
 - [Ukraine’s declaration in August and referendum in December](UKRAINES-DECLARATION-IN-AUGUST-AND-REFERENDUM-IN-DECEMBER.md) · Why do two dates in 1991 figure in accounts of Ukrainian independence?
+
+## Building the Baltic republics
+
+- [Noon on the first day of Latvia’s Saeima](NOON-ON-THE-FIRST-DAY-OF-LATVIAS-SAEIMA.md) · Which Latvian institution adopted the constitution and which one brought it into operation?

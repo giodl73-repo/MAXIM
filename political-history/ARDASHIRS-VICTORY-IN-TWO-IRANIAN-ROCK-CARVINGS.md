@@ -14,3 +14,7 @@ The second carving uses that balance to give the change of dynasty a cosmic mean
 
 - [Zoroastrian Fire Temples in Iran and India](../religious-studies/ZOROASTRIAN-FIRE-TEMPLES-IN-IRAN-AND-INDIA.md)
 - [The rejected copper in an Old Babylonian letter](../economic-history/THE-REJECTED-COPPER-IN-AN-OLD-BABYLONIAN-LETTER.md) · Why did Nanni insist on choosing copper ingots himself?
+
+## Kingship in Achaemenid Iran
+
+- [The missing royal audience on the stairs at Persepolis](THE-MISSING-ROYAL-AUDIENCE-ON-THE-STAIRS-AT-PERSEPOLIS.md) · Why do visitors approaching the central panel of the Apadana now find eight soldiers?

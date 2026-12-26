@@ -458,3 +458,7 @@ Cartier-Bresson's book was titled "Images à la Sauvette" (Images on the Sly / S
 Every photograph since the 1880s has involved optical, chemical, or digital processing. The question of what counts as "photography" has always been contested. Ansel Adams' zone system involved extensive darkroom manipulation. Every printed newspaper photograph was retouched before 1970. Multi-frame computational photography is a new form of processing — the argument about authenticity is a legitimate aesthetic discussion, not an objective technical distinction.
 
 See also [Photographic Books](10-PHOTOGRAPHIC-BOOKS.md).
+
+## Recognizing early photographs
+
+- [A second face on a daguerreotype](A-SECOND-FACE-ON-A-DAGUERREOTYPE.md) · Why might a museum visitor see a different face over a portrait as the viewing angle changes?

@@ -14,3 +14,7 @@ Give a shopkeeper and a church member separate destinations on the map. A busine
 
 - [Great Plains Homesteading and Land Offices](113-GREAT-PLAINS-HOMESTEAD-LAND-OFFICES.md)
 - [Why miners’ families spent a winter in tents at Ludlow](WHY-MINERS-FAMILIES-SPENT-A-WINTER-IN-TENTS-AT-LUDLOW.md) · How did a Colorado coal strike turn into a struggle over where children could live?
+
+## Villages and crossings on the Great Plains
+
+- [Opposing hotels on Fort Scott’s old parade ground](OPPOSING-HOTELS-ON-FORT-SCOTTS-OLD-PARADE-GROUND.md) · How did two former military buildings come to advertise opposite sides in the struggle over slavery in Kansas?

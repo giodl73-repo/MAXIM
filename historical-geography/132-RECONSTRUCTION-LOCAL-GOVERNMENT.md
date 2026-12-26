@@ -32,3 +32,7 @@ Local officials and voters could exercise new rights while also facing resistanc
 ## Communities of the South Atlantic states
 
 - [A school on the move on St Helena Island](A-SCHOOL-ON-THE-MOVE-ON-ST-HELENA-ISLAND.md) · Which building should mark the beginning of Penn School on a map of wartime South Carolina?
+
+## The Union at war and in reconstruction
+
+- [The two tests behind a Union supply claim](THE-TWO-TESTS-BEHIND-A-UNION-SUPPLY-CLAIM.md) · Why might a Southern farmer prove that Union soldiers took supplies and still receive no compensation?

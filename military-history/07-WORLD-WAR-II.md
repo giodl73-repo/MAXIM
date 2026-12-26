@@ -552,3 +552,12 @@ The organizational lesson: **tempo is architecture**. France lost not because Fr
 ## Public life in France
 
 - [The Liberation of Paris in neighborhood records](../historical-geography/THE-LIBERATION-OF-PARIS-IN-NEIGHBORHOOD-RECORDS.md) · Why might a citywide date tell only part of the story of liberation on a particular street?
+
+## Public action in New Zealand
+
+- [The missing names in New Zealand’s wartime labor records](../historical-geography/THE-MISSING-NAMES-IN-NEW-ZEALANDS-WARTIME-LABOR-RECORDS.md) · Why could a government that had raised a Māori battalion struggle to identify Māori available for wartime service at home?
+
+## The first day in Normandy
+
+- [The backlog at Allied headquarters on D-Day](THE-BACKLOG-AT-ALLIED-HEADQUARTERS-ON-D-DAY.md) · How could the invasion be well under way while Eisenhower still knew little about the beaches?
+- [The missing cargo at Omaha on June 6](THE-MISSING-CARGO-AT-OMAHA-ON-JUNE-6.md) · How far did supplies unloaded in the American V Corps sector fall short of the D-Day plan?

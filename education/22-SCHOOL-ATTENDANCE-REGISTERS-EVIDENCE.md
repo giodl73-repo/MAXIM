@@ -36,3 +36,11 @@ Record the school, date, volume, and any gaps or access restrictions. An apparen
 ## School attendance
 
 - [The attendance record that splits at a school transfer](THE-ATTENDANCE-RECORD-THAT-SPLITS-AT-A-SCHOOL-TRANSFER.md) · Can the same pupil cross an absence threshold at one school and fall below it over the whole year?
+
+## The Habsburg court in Vienna
+
+- [Winter lessons and evening classes under the Habsburgs](../social-history/WINTER-LESSONS-AND-EVENING-CLASSES-UNDER-THE-HABSBURGS.md) · How could a government promote schooling while encouraging the employment of children?
+
+## Black communities and public power in the lower South
+
+- [A year without public high schools in Little Rock](../historical-geography/A-YEAR-WITHOUT-PUBLIC-HIGH-SCHOOLS-IN-LITTLE-ROCK.md) · Why might a Little Rock student disappear from local attendance records in the autumn of 1958?

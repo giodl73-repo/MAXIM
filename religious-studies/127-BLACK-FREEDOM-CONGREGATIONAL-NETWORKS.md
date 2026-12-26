@@ -34,3 +34,7 @@ The strength and activity of these connections differed by place. Records of mee
 ## Local records of the south central United States
 
 - [The children who printed Freedom Summer in Hattiesburg](../historical-geography/THE-CHILDREN-WHO-PRINTED-FREEDOM-SUMMER-IN-HATTIESBURG.md) · What could an eleven-year-old contribute to a Mississippi voting campaign in 1964?
+
+## Trade and displacement in Alaska and Washington
+
+- [The church rebuilt by families removed from Unalaska](../historical-geography/THE-CHURCH-REBUILT-BY-FAMILIES-REMOVED-FROM-UNALASKA.md) · Why does an account of an internment camp say both that there was no church and that residents named one after their church at home?

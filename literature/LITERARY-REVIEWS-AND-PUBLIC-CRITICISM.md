@@ -14,3 +14,11 @@ An early review shows how a particular critic or publication responded at a part
 
 - [Canon and Institutions](09-CANON-INSTITUTIONS.md)
 - [Anthologies of New Writing](ANTHOLOGIES-OF-NEW-WRITING.md)
+
+## Letters home from Samuel Clemens
+
+- [The newspaper clipping pasted into a family letter](THE-NEWSPAPER-CLIPPING-PASTED-INTO-A-FAMILY-LETTER.md) · What does a piece of borrowed praise do after Twain dismisses his own story?
+
+## Schiller writes to August Wilhelm Schlegel
+
+- [A criticism Schiller asks his reader to keep private](A-CRITICISM-SCHILLER-ASKS-HIS-READER-TO-KEEP-PRIVATE.md) · How does the tone change between a formal judgment and a confidential aside?

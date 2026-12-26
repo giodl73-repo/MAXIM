@@ -16,3 +16,11 @@ Now sort by what a scribe wrote. The surviving texts range from diplomatic and a
 ## Records from ancient Anatolia
 
 - [A request for garments in the trading settlement of Kanesh](../economic-history/A-REQUEST-FOR-GARMENTS-IN-THE-TRADING-SETTLEMENT-OF-KANESH.md) · Why should two mentions of textiles in a merchant’s letter go on different lines of a trade ledger?
+
+## Work and households in New Kingdom Egypt
+
+- [The Hittite queen in a list of Egyptian textiles](../social-history/THE-HITTITE-QUEEN-IN-A-LIST-OF-EGYPTIAN-TEXTILES.md) · What evidence connects a diplomatic marriage to the Egyptian settlement of Gurob?
+
+## The royal city at Amarna
+
+- [The foreign chariot at Egypt’s diplomatic door](../political-history/THE-FOREIGN-CHARIOT-AT-EGYPTS-DIPLOMATIC-DOOR.md) · What did the Egyptian king have to offer a visitor who brought two horses and a chariot?

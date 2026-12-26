@@ -424,3 +424,7 @@ crew.
   authority. The honest output is *covered, bounded evidence*, not a certification.
 
 See also [Cognitive task analysis](COGNITIVE-TASK-ANALYSIS.md).
+
+## How kitchens worked
+
+- [The labeled bins of the Frankfurt Kitchen](../culinary-history/THE-LABELED-BINS-OF-THE-FRANKFURT-KITCHEN.md) · Why did a kitchen designed around measured movements need several different kinds of storage?

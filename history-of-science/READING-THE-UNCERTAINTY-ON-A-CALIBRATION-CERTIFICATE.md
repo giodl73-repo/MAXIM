@@ -14,3 +14,7 @@ Two certificates can therefore print different numbers beside identical mass est
 
 - [Precision Metrology](../metalworking/09-PRECISION-METROLOGY.md)
 - [The international nautical mile](THE-INTERNATIONAL-NAUTICAL-MILE.md) · Why did seafarers need an agreed length for a mile if charts already showed minutes of latitude?
+
+## Reading SI notation on a label
+
+- [The second slash in a unit label](THE-SECOND-SLASH-IN-A-UNIT-LABEL.md) · Does a reading in metres per second per second mean acceleration or length?

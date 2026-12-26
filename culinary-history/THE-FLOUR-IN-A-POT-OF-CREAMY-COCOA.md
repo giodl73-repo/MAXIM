@@ -15,3 +15,11 @@ Mark both the ingredient and its place in the method. They agree. The flour supp
 - [Carbohydrates](../nutrition/01-CARBOHYDRATES.md)
 - [Where the sweetness goes in two apple dishes](WHERE-THE-SWEETNESS-GOES-IN-TWO-APPLE-DISHES.md) · What does the order of work tell us about two historical recipes that each start with six apples?
 - [An untouched roll beside Heda’s broken glass](../art-history/AN-UNTOUCHED-ROLL-BESIDE-HEDAS-BROKEN-GLASS.md) · How does a still life suggest a meal has passed when some of the food looks untouched?
+
+## Reading a baking experiment
+
+- [The cocoa choice hidden in the leavening](THE-COCOA-CHOICE-HIDDEN-IN-THE-LEAVENING.md) · Why might a cake formula pair natural cocoa with soda and Dutch-process cocoa with baking powder?
+
+## What leaves a grain mill
+
+- [Two kinds of rolls on the way to flour](TWO-KINDS-OF-ROLLS-ON-THE-WAY-TO-FLOUR.md) · Why does a wheat mill diagram show a change from grooved to smooth rolls?

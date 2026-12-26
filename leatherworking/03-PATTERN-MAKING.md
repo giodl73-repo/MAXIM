@@ -287,3 +287,7 @@ YIELD CALCULATION:
 **Silver pen vs. pencil vs. awl for marking.** Pencil: lead can transfer to the leather surface (especially on light leather); hard to see. Silver/white pen (like a Staedtler silver pen): visible; doesn't transfer; recommended. Light awl scratch: leaves a permanent groove (fine if it's exactly on a cut line; not if it's an exploratory mark). Use silver pen for all layout except the final cutting line (awl for that if precision needed).
 
 **Layout accounts for stretch direction.** Even in veg-tan, leather has a slight directional stretch — typically more stretch across the back (perpendicular to spine) than along it. For straps and belts, this matters: align the long axis of the strap along the spine direction (minimum stretch direction) so the strap stays at its intended length under load.
+
+## What happened to the hide
+
+- [A side and a split in a tannery inventory](A-SIDE-AND-A-SPLIT-IN-A-TANNERY-INVENTORY.md) · Can two pieces called sides come from the same hide without any reduction in thickness?

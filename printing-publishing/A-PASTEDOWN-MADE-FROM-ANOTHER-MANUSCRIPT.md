@@ -13,3 +13,7 @@ To make the fragment findable, a cataloguer can name both the host volume and th
 - [Describing manuscript fragments reused as bindings](../library-information-science/DESCRIBING-MANUSCRIPT-FRAGMENTS-REUSED-AS-BINDINGS.md)
 - [A book made for a single patron](A-BOOK-MADE-FOR-A-SINGLE-PATRON.md) · How do a portrait and a painted border give a particular reader a place in a prayer book?
 - [Two baptisms for children named Samuel White](../social-history/TWO-BAPTISMS-FOR-CHILDREN-NAMED-SAMUEL-WHITE.md) · How can a marriage date test a proposed link between two baptism registers?
+
+## Inside a hand binding
+
+- [The lining inside a book board](THE-LINING-INSIDE-A-BOOK-BOARD.md) · When should a binder call the material inside a cover a doublure?

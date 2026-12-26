@@ -346,3 +346,7 @@ Water column total Hg concentrations that trigger ecological concern are orders 
 
 **Removing Daphnia predators does not always restore the phytoplankton-Daphnia link.**
 In hypereutrophic lakes, phytoplankton biomass exceeds Daphnia grazing capacity even at maximum Daphnia density. The grazer becomes food-limited (can't graze all algae) and nutrient-limited (algal quality is poor). Biomanipulation works best when TP < ~50–80 µg/L.
+
+## Communities in transition
+
+- [Two kelp forests after the return of sea otters](../ecology/TWO-KELP-FORESTS-AFTER-THE-RETURN-OF-SEA-OTTERS.md) · How can a predator have sharply different effects in two places even when its average influence looks similar?

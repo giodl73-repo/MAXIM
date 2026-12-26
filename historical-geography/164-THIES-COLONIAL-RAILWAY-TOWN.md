@@ -11,3 +11,11 @@ Urban growth had causes beyond the railway, including administrative decisions a
 ## See also
 
 - [Historical geography](00-OVERVIEW.md)
+
+## Work in northeastern industrial towns
+
+- [The locomotives inside a Manchester textile story](THE-LOCOMOTIVES-INSIDE-A-MANCHESTER-TEXTILE-STORY.md) · What was a New Hampshire textile company doing building steam locomotives?
+
+## African unity at Cairo in 1964
+
+- [A continental commission for mail and transport](../political-history/A-CONTINENTAL-COMMISSION-FOR-MAIL-AND-TRANSPORT.md) · Why did African leaders put postal services, air routes and maritime transport on the same agenda in 1964?

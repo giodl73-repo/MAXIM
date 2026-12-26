@@ -459,3 +459,7 @@ Graham v. Connor's "objective reasonableness" is more permissive than many peopl
 ## Reading crime statistics
 
 - [One incident appears under two offences](ONE-INCIDENT-APPEARS-UNDER-TWO-OFFENCES.md) · How can a change of reporting system add an offence to the statistics without adding another incident?
+
+## Changing governments in Central America
+
+- [The first recruits for El Salvador’s new civilian police](../historical-geography/THE-FIRST-RECRUITS-FOR-EL-SALVADORS-NEW-CIVILIAN-POLICE.md) · How did the Chapultepec agreement try to keep either former combatant force from dominating recruitment?

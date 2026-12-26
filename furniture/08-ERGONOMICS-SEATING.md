@@ -429,3 +429,7 @@ LOUNGE CHAIR (Eames 670):
 **"Sitting is the new smoking" is hyperbole**: the risks of sedentary behavior are real but comparing office sitting to cigarette smoking overstates the case. The harm from sedentary behavior is largely mitigable through regular activity; smoking harms persist regardless of other behaviors.
 
 **Active seating devices have inconsistent evidence**: kneeling chairs, exercise balls, balance boards — most have weak evidence for superiority over a well-adjusted task chair for all-day office work. Exercise balls in particular have been shown to increase muscle fatigue without commensurate benefit in short-term studies. The exception: short-duration use (20–30 min) to vary posture has consistent support.
+
+## Housework in a furnished home
+
+- [The narrow tool beside a vacuum cleaner hose](../social-history/THE-NARROW-TOOL-BESIDE-A-VACUUM-CLEANER-HOSE.md) · Why did a single room call for several attachments on a Hoover Constellation?

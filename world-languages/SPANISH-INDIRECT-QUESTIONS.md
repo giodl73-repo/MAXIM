@@ -14,3 +14,7 @@ In *¿Sabes dónde vive?*, the written question marks belong to the question add
 
 - [Spanish language reference](02-SPANISH.md)
 - [Spanish relative clauses and prepositions](SPANISH-RELATIVE-CLAUSES-AND-PREPOSITIONS.md)
+
+## A Spanish conversation about a trip
+
+- [Dos calles tan largas como la avenida](DOS-CALLES-TAN-LARGAS-COMO-LA-AVENIDA.md) · Does a Spanish comparison rank the streets or place them on a level?

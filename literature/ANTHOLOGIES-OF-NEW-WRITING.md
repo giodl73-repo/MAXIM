@@ -17,3 +17,7 @@ A collection of new work gives evidence about one moment of publication and rece
 ## A French collection of quotations
 
 - [The missing half of a remark about friendship](../library-information-science/THE-MISSING-HALF-OF-A-REMARK-ABOUT-FRIENDSHIP.md) · What does the opening omission in a French quotation about friendship remove from the scene?
+
+## Schiller writes to August Wilhelm Schlegel
+
+- [The novel behind two almanac poems](THE-NOVEL-BEHIND-TWO-ALMANAC-POEMS.md) · How much of an unwritten publishing agreement can two printed poems reveal?

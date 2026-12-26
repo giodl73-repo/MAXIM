@@ -14,3 +14,7 @@ For a town history, follow a dispute from the making of the agreement to the lat
 
 - [The Erie Canal and New York’s hinterland](201-THE-ERIE-CANAL-AND-NEW-YORKS-HINTERLAND.md)
 - [Who wrote the history of Philadelphia’s fever year?](WHO-WROTE-THE-HISTORY-OF-PHILADELPHIAS-FEVER-YEAR.md) · Why does the edition of Mathew Carey’s account matter when tracing Black relief work in 1793?
+
+## Sites of colonial settlement on the southern Atlantic coast
+
+- [The Swedish landing that outlasted New Sweden](THE-SWEDISH-LANDING-THAT-OUTLASTED-NEW-SWEDEN.md) · What survived of the Delaware settlement when Fort Christina changed hands twice?

@@ -14,3 +14,7 @@ A family repertoire and a child’s memory of blockade rations can sit side by s
 
 - [18 — Basque Dialect Diversity and Standardization](../world-languages/18-BASQUE-DIALECTS-STANDARDIZATION.md)
 - [The workings of a caliphal capital outside Córdoba](../historical-geography/THE-WORKINGS-OF-A-CALIPHAL-CAPITAL-OUTSIDE-CORDOBA.md) · How far beyond the palace did the builders of Medina Azahara have to reach?
+
+## A changing front in the Spanish Civil War
+
+- [The coastal town that divided Republican Spain](../historical-geography/THE-COASTAL-TOWN-THAT-DIVIDED-REPUBLICAN-SPAIN.md) · Why did the capture of Vinaroz in April 1938 change the position of Catalonia?

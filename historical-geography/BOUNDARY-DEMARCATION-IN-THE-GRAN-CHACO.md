@@ -11,3 +11,7 @@ A marker answers where the international boundary was placed. To investigate how
 ## See also
 
 - [Historical Atlas Border Conventions](117-HISTORICAL-ATLAS-BORDER-CONVENTIONS.md)
+
+## Alliances across South American borders
+
+- [Why victory in the Chaco failed to protect a government](WHY-VICTORY-IN-THE-CHACO-FAILED-TO-PROTECT-A-GOVERNMENT.md) · How could both winning and losing the Chaco War undermine political authority at home?

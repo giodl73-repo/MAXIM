@@ -7,3 +7,7 @@ Sydney’s North Head station also began operating in 1832, on harbor land near 
 ## Changing states in southeastern Europe
 
 - [The island quarantine outside Ragusa](THE-ISLAND-QUARANTINE-OUTSIDE-RAGUSA.md) · How did Ragusa regulate the movement of residents as well as arrivals at its trading port?
+
+## Australian rights and public decisions
+
+- [Who chose the language at Australia’s immigration barrier](WHO-CHOSE-THE-LANGUAGE-AT-AUSTRALIAS-IMMIGRATION-BARRIER.md) · How could an applicant able to read and write still face almost certain failure under Australia’s dictation test?

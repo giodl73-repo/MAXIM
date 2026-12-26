@@ -13,3 +13,7 @@ A vote on how to use a surplus, a membership share and a right to a payment are 
 ## The purposes of a cooperative
 
 - [The opening stock of the Rochdale Pioneers](THE-OPENING-STOCK-OF-THE-ROCHDALE-PIONEERS.md) · Where would you look for the cooperative’s plans to build homes if the store inventory lists flour and butter?
+
+## Experiments at Hull-House
+
+- [The coal yard at the end of the third winter](../sociology/THE-COAL-YARD-AT-THE-END-OF-THE-THIRD-WINTER.md) · How did a thriving membership come to collect its investment in fuel?

@@ -17,3 +17,7 @@ One alignment keeps the surroundings fixed. The other follows the animal. Both r
 - [12 — Photographic Contact Sheets and Editorial Selection](12-CONTACT-SHEETS-EDITORIAL-SELECTION.md)
 - [A seaweed silhouette with a handwritten name](A-SEAWEED-SILHOUETTE-WITH-A-HANDWRITTEN-NAME.md) · How does a page from Anna Atkins’s photographic book hold a specimen and a name together?
 - [The two red edges of a double rainbow](../optics/THE-TWO-RED-EDGES-OF-A-DOUBLE-RAINBOW.md) · Which colors face each other across the gap between a primary and a secondary rainbow?
+
+## Reading equestrian results
+
+- [The gait behind a harness racing result](../sports-history/THE-GAIT-BEHIND-A-HARNESS-RACING-RESULT.md) · How could you tell a pacer from a trotter in a sequence of racing photographs?

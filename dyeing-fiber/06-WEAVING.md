@@ -304,3 +304,7 @@ EXAMPLE: 2/2 twill on 4 shafts, 4 treadles
 **"4-shaft" does not mean "4 treadle"** -- Shafts and treadles are independent. A 4-shaft loom can have 4, 6, or 8 treadles. Each treadle activates a combination of shafts (per the tie-up). More treadles = more combinations available without re-tying.
 
 **Sett is not constant across structures** -- A thread used at 10 EPI for plain weave should be used at 14 EPI for 2/2 twill (same thread, different interlacement frequency). The formula changes because denser interlacement requires tighter sett to beat evenly. Weaving the wrong sett for the structure produces either a brick-like cloth (too tight) or an unstable loose cloth (too open).
+
+## Following fiber through a mill
+
+- [A power loom designed to stop](../textiles/A-POWER-LOOM-DESIGNED-TO-STOP.md) · How could a loom that stopped itself on a broken thread save work in a weaving shed?

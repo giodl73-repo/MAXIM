@@ -17,3 +17,7 @@ The Met catalogs its impression of Mary Cassatt’s *Gathering Fruit* as drypoin
 ## Work and leisure in painting
 
 - [Sharing the view into Mary Cassatt’s washbasin](SHARING-THE-VIEW-INTO-MARY-CASSATTS-WASHBASIN.md) · How does Cassatt give a standing viewer a place in a seated pair’s routine?
+
+## The lithographic stone
+
+- [Drawing pale lines with a scraper](DRAWING-PALE-LINES-WITH-A-SCRAPER.md) · Why might a light stroke in a lithograph record an active drawing gesture?

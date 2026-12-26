@@ -11,3 +11,7 @@ The gain in precision depends on the relevance of the auxiliary data and how wel
 ## See also
 
 - [statistics applied](00-OVERVIEW.md)
+
+## The 2021 census in England and Wales
+
+- [A coastal district in the age rankings](../demography/A-COASTAL-DISTRICT-IN-THE-AGE-RANKINGS.md) · How much does a district’s share of older residents exceed the national share?

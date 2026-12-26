@@ -40,3 +40,7 @@ See also [Red Sea pilgrimage ports and seasonal movement](57-RED-SEA-PILGRIMAGE-
 - [Himalayan Salt and Grain Routes](68-HIMALAYAN-SALT-GRAIN-ROUTES.md)
 
 See also [The Horn of Africa](THE-HORN-OF-AFRICA.md).
+
+## Authority and urban life in the Horn of Africa
+
+- [The five gates that divided Harar](THE-FIVE-GATES-THAT-DIVIDED-HARAR.md) · Why would following today’s main streets into Harar give a misleading picture of the old neighborhoods?

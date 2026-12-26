@@ -11,3 +11,7 @@ Examining the base, rim, and joins can show how an object was constructed. A col
 ## See also
 
 - [Indigenous basketry and museum attribution](25-INDIGENOUS-BASKETRY-MUSEUM-ATTRIBUTION.md)
+
+## New England towns and their residents
+
+- [The Wabanaki guides of Frenchman Bay](../historical-geography/THE-WABANAKI-GUIDES-OF-FRENCHMAN-BAY.md) · What work brought Wabanaki people and wealthy summer residents together on Mount Desert Island?

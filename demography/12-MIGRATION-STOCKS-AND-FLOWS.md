@@ -56,3 +56,7 @@ Check whether the stock uses country of birth or citizenship and which reference
 ## Measuring migration
 
 - [A county line between two tax returns](A-COUNTY-LINE-BETWEEN-TWO-TAX-RETURNS.md) · Why can one family move appear in two county tables and leave the state totals untouched?
+
+## United States census comparisons
+
+- [The metropolitan share moves one point](THE-METROPOLITAN-SHARE-MOVES-ONE-POINT.md) · Why did a nine percent increase move the metropolitan share from 85 to 86 percent?

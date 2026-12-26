@@ -14,3 +14,7 @@ The distinction matters for a protest that lasted about three months. A worker c
 
 - [The history of South Africa](../historical-geography/THE-HISTORY-OF-SOUTH-AFRICA.md)
 - [The few miles of railway behind the Pullman boycott](../historical-geography/THE-FEW-MILES-OF-RAILWAY-BEHIND-THE-PULLMAN-BOYCOTT.md) · How did Chicago factory workers qualify for a railway union that could interrupt traffic across the United States?
+
+## Gatherings and resistance in South Africa
+
+- [The three days missing from Sophiatown’s removal notice](../political-history/THE-THREE-DAYS-MISSING-FROM-SOPHIATOWNS-REMOVAL-NOTICE.md) · Why was February 12, 1955 too late to document the start of forced removals in Sophiatown?

@@ -13,3 +13,7 @@ The Federal Records Centers guidance describes an agency request to lift a freez
 ## See also
 
 - [Administrative Records Retention Schedules](32-ADMINISTRATIVE-RECORDS-RETENTION.md)
+
+## Offices of the Northwest Territory
+
+- [A half-year bundle for Congress](A-HALF-YEAR-BUNDLE-FOR-CONGRESS.md) · Why might a territorial record have one date locally and another far away?

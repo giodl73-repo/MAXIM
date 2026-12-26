@@ -14,3 +14,7 @@ Date the pictures separately. The series was painted in the seventeenth century.
 
 - [Nahuatl Prose in the Annals of Tlatelolco](../literature/139-ANNALS-TLATELOLCO-NAHUATL-PROSE.md)
 - [The time Puebla bought for Juárez](THE-TIME-PUEBLA-BOUGHT-FOR-JUAREZ.md) · What can a presidential letter written in March 1863 add to the story of Cinco de Mayo?
+
+## Jerusalem in the war of 70 CE
+
+- [Rome’s retreat through Jerusalem’s cloth market](../military-history/ROMES-RETREAT-THROUGH-JERUSALEMS-CLOTH-MARKET.md) · How did Jerusalem’s commercial streets help defenders recover a captured wall?

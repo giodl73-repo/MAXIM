@@ -394,3 +394,7 @@ Yes, with combustible materials (paper, wood chips, carbon-heavy materials) in a
 | Whether bright commercial colors matter | Low-fire electric plus stains or overglaze enamels | Low fire gives palette but usually less durability than high-fire ware. |
 | Whether maximum density/strength matters | High-fire stoneware around Cone 10 | Strength also depends on vitrification, body fit, and thermal shock behavior. |
 | Whether white translucent porcelain is required | Cone 10 or higher oxidation/neutral porcelain | Translucency trades against warping, pyroplastic deformation, and firing cost. |
+
+## Evidence from the pottery works
+
+- [The finished figure that missed a glaze firing](THE-FINISHED-FIGURE-THAT-MISSED-A-GLAZE-FIRING.md) · Why could an unglazed porcelain figure cost more than a brightly decorated version?

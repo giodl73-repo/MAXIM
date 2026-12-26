@@ -14,3 +14,7 @@ A fourth item, a petition to put a federal law to a popular vote, raises a quest
 
 - [Swiss Cantons under the Helvetic Republic](../historical-geography/SWISS-CANTONS-UNDER-THE-HELVETIC-REPUBLIC.md)
 - [The bridge keepers who gave Mostar its name](../historical-geography/THE-BRIDGE-KEEPERS-WHO-GAVE-MOSTAR-ITS-NAME.md) · How can a crossing in Bosnia be centuries older than the bridge visible today?
+
+## Swiss routes and communications
+
+- [The Swiss letter that cost more without a stamp](../social-history/THE-SWISS-LETTER-THAT-COST-MORE-WITHOUT-A-STAMP.md) · Why did the federal post office leave one group of customers little reason to buy stamps in 1862?

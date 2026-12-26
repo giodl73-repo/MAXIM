@@ -14,3 +14,7 @@ The two phrases look similar on the page. Check the sound that begins the next w
 
 - [Latin vowel quantity](LATIN-VOWEL-QUANTITY.md)
 - [A Roman inscription with no spaces](A-ROMAN-INSCRIPTION-WITH-NO-SPACES.md) · How can a reader test two possible word divisions in a carved line?
+
+## Inside a Latin vocabulary entry
+
+- [The dash inside an entry for good](THE-DASH-INSIDE-AN-ENTRY-FOR-GOOD.md) · How does a Latin word list save space without dropping two genders?

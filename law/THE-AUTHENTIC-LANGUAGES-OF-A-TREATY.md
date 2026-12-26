@@ -14,3 +14,15 @@ In 2001 the Court concluded that its orders indicating provisional measures have
 
 - [Sources of international law](SOURCES-OF-INTERNATIONAL-LAW.md)
 - [A reservation at the moment of ratification](A-RESERVATION-AT-THE-MOMENT-OF-RATIFICATION.md) · What can the depositary record show about the promise a state understood itself to be making?
+
+## Authority in Aotearoa New Zealand
+
+- [The change of harbor at signature thirty-three](../historical-geography/THE-CHANGE-OF-HARBOR-AT-SIGNATURE-THIRTY-THREE.md) · Why are there thirty-nine signatures on the Waikato-Manukau treaty sheet when the missionary described thirty-two signers?
+
+## A treaty from conference to archive
+
+- [An error found after the treaty text is settled](AN-ERROR-FOUND-AFTER-THE-TREATY-TEXT-IS-SETTLED.md) · Why would an archive hold a separate record of a corrected digit?
+
+## Decisions of Republican Rome on bronze and stone
+
+- [A treaty on Rome’s Capitol and a stone at Callatis](../political-history/A-TREATY-ON-ROMES-CAPITOL-AND-A-STONE-AT-CALLATIS.md) · Why does a treaty preserved on stone call for its terms to be written on bronze?

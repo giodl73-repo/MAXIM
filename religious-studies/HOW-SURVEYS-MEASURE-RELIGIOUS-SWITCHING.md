@@ -13,3 +13,7 @@ A retention rate starts with everyone who says they were raised in a group and a
 ## See also
 
 - [23 — Religious Conversion and Community Formation](23-RELIGIOUS-CONVERSION-COMMUNITY.md)
+
+## Studying accounts of religion
+
+- [The collector behind a first-person conversion story](THE-COLLECTOR-BEHIND-A-FIRST-PERSON-CONVERSION-STORY.md) · Whose decisions stand between an experience and its appearance in a lecture?

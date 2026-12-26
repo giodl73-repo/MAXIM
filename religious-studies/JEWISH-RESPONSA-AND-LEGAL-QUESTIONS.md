@@ -13,3 +13,7 @@ A question can preserve details such as what a community already did or why peop
 ## See also
 
 - [-](11-JUDAISM.md)
+
+## Egypt in the Cairo Geniza
+
+- [Six and a quarter dinars for a Fustat repair](../economic-history/SIX-AND-A-QUARTER-DINARS-FOR-A-FUSTAT-REPAIR.md) · Why could a property owner recover more than one quarter of a building bill from a communal endowment?

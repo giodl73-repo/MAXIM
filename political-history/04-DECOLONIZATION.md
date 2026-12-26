@@ -458,3 +458,7 @@ DECOLONIZATION — CHANGE MATRIX
 **Belgian Congo vs. British Africa timing**: Belgium decolonized the Congo faster than Britain decolonized most of its Africa — and with far less preparation. The Belgians had trained no Congolese civil servants, doctors, or officers of any seniority by 1960. British colonial education policy, for all its paternalism, produced a class of educated nationalists who could govern. The outcome gap between Congo and Ghana reflected this institutional preparation difference.
 
 See also [Haitian Revolution](../historical-geography/18-HAITIAN-REVOLUTION.md).
+
+## From Bandung to Belgrade
+
+- [The countries without seats at Bandung](../historical-geography/THE-COUNTRIES-WITHOUT-SEATS-AT-BANDUNG.md) · Who spoke for people still under colonial government at the Asian-African Conference of 1955?

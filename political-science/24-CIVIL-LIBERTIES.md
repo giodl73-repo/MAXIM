@@ -12,3 +12,7 @@ Suppose an authority changes the route of a march because of a specific safety p
 
 - [00 — Law Overview](../law/00-OVERVIEW.md)
 - [Constitutional conventions](22-CONSTITUTIONAL-CONVENTIONS.md)
+
+## Paths through a criminal trial
+
+- [A sixty-day sentence and the right to a jury](../law/A-SIXTY-DAY-SENTENCE-AND-THE-RIGHT-TO-A-JURY.md) · Which sentence mattered when Duncan asked for a jury?

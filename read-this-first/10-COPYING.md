@@ -566,3 +566,7 @@ If you can only make a limited number of copies, prioritize in this order:
 *The other 52 books are waiting.*
 
 *You have what you need to begin.*
+
+## Inside The American Cyclopædia
+
+- [Why the Cyclopædia was set in type again](../library-information-science/WHY-THE-CYCLOPAEDIA-WAS-SET-IN-TYPE-AGAIN.md) · How can a reader test a publisher’s claim to have rebuilt an encyclopedia?

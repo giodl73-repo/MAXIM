@@ -627,3 +627,7 @@ Pre-registration reduces p-hacking and HARKing by requiring researchers to speci
 
 **"The replication crisis means psychology (or social science) is junk."**
 The replication crisis is a scientific self-correction process, not evidence that the entire field is worthless. It exposed methodological weaknesses (small N, p-hacking, inadequate reporting) that are now being systematically addressed. Many findings do replicate; the failed replications cluster in specific research areas and methodologies. The appropriate response is reform (power analysis, pre-registration, data sharing) not dismissal of entire fields.
+
+## Professional judgment in libraries and archives
+
+- [A historian’s privileged afternoon in a closed archive](A-HISTORIANS-PRIVILEGED-AFTERNOON-IN-A-CLOSED-ARCHIVE.md) · What should a historian disclose when the decisive evidence came through a favor?

@@ -11,3 +11,7 @@ The site also contained a later temple from the Eighteenth Dynasty, which was re
 ## See also
 
 - [Middle Kingdom Egypt and Nile Frontier Forts](121-MIDDLE-KINGDOM-NILE-FORTS.md)
+
+## The courts of medieval Wales
+
+- [The three rulers who strengthened Cricieth](../military-history/THE-THREE-RULERS-WHO-STRENGTHENED-CRICIETH.md) · Which parts of Cricieth Castle defended Welsh princes and which served an English king?

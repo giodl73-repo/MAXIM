@@ -15,3 +15,11 @@ The result was a timetable without the proposed extra day. Reporting the Speaker
 - [Chamber bicameral disagreements](CHAMBER-BICAMERAL-DISAGREEMENTS.md)
 - [A temporary seat in an elected Senate](../law/A-TEMPORARY-SEAT-IN-AN-ELECTED-SENATE.md) · How can a voter’s right to choose a senator coexist with a temporary appointment?
 - [One ambassador in Prague as the federation dissolved](../international-relations/ONE-AMBASSADOR-IN-PRAGUE-AS-THE-FEDERATION-DISSOLVED.md) · How could the same American ambassador serve in Prague before and after the end of Czechoslovakia?
+
+## Counting in the US Constitution
+
+- [A state delegation with one vote for President](../law/A-STATE-DELEGATION-WITH-ONE-VOTE-FOR-PRESIDENT.md) · How does the unit of counting change when an election reaches Congress?
+
+## Evidence and decisions in legislatures
+
+- [A vote recorded by name at the request of a minority](A-VOTE-RECORDED-BY-NAME-AT-THE-REQUEST-OF-A-MINORITY.md) · How does the original US Constitution distinguish winning a question from recording individual votes?

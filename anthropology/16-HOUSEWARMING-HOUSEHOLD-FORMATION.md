@@ -34,3 +34,7 @@ A history of a housewarming can distinguish the start of construction, first occ
 ## New Year visiting customs
 
 - [The first visitor after midnight at Hogmanay](THE-FIRST-VISITOR-AFTER-MIDNIGHT-AT-HOGMANAY.md) · What would a household diary need to record to identify its first foot?
+
+## Visiting cards in Emily Post’s world
+
+- [The visiting card that fitted a longer name](THE-VISITING-CARD-THAT-FITTED-A-LONGER-NAME.md) · How closely could card size identify a caller in Emily Post’s etiquette book?

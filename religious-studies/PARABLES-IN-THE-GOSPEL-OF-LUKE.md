@@ -15,3 +15,7 @@ Luke 15 begins with a complaint about Jesus welcoming sinners. The stories of th
 ## Related New Testament studies
 
 - [Meals in the Gospel of Luke](MEALS-IN-THE-GOSPEL-OF-LUKE.md)
+
+## Reading decisions in Hebrew narrative
+
+- [The threatened division in Solomon’s court](THE-THREATENED-DIVISION-IN-SOLOMONS-COURT.md) · Which response gives Solomon evidence that the first two speeches lack?

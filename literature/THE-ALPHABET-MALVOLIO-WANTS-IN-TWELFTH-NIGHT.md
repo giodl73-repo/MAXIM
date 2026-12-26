@@ -15,3 +15,7 @@ Give one reader the slip and leave a second reader without it. Even a perfectly 
 - [Masks and misdirection in Aphra Behn’s The Rover](MASKS-AND-MISDIRECTION-IN-APHRA-BEHN-S-THE-ROVER.md)
 - [The sound of a falling pen in Persuasion](THE-SOUND-OF-A-FALLING-PEN-IN-PERSUASION.md) · How does Jane Austen let Anne Elliot hear that someone may be listening to her?
 - [The page Francesca and Paolo stop reading](THE-PAGE-FRANCESCA-AND-PAOLO-STOP-READING.md) · What happens to the word we at the turning point of Francesca’s account in the Inferno?
+
+## Who overhears what in Much Ado About Nothing
+
+- [The poems produced before Beatrice and Benedick can retreat](THE-POEMS-PRODUCED-BEFORE-BEATRICE-AND-BENEDICK-CAN-RETREAT.md) · Why does handwriting count for more than the lovers’ words in the final scene?

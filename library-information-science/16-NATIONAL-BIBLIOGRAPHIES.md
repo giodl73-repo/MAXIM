@@ -48,3 +48,7 @@ See also [Legal deposit libraries](25-LEGAL-DEPOSIT-LIBRARIES.md).
 - [Five titles on the cover of The Swiss Book](FIVE-TITLES-ON-THE-COVER-OF-THE-SWISS-BOOK.md) · When do a French title and a German title describe the same issue?
 - [An online serial beside its printed counterpart](AN-ONLINE-SERIAL-BESIDE-ITS-PRINTED-COUNTERPART.md) · Why might an online publication appear in Germany’s catalogue yet be missing from Series O?
 - [Tracing an Australian title through a change of service](TRACING-AN-AUSTRALIAN-TITLE-THROUGH-A-CHANGE-OF-SERVICE.md) · Where does the printed Australian National Bibliography leave off and later catalog coverage begin?
+
+## Historical inquiries in Papers Past
+
+- [Why the first twenty digitized books make a poor sample](../historiography/WHY-THE-FIRST-TWENTY-DIGITIZED-BOOKS-MAKE-A-POOR-SAMPLE.md) · Can a list of online New Zealand books support an estimate of what the country published in a decade?

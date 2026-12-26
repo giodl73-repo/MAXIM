@@ -13,3 +13,7 @@ The three-part structure is evidence about how da Cunha chose to explain the con
 ## See also
 
 - [Brazil from empire to republic](../historical-geography/BRAZIL-FROM-EMPIRE-TO-REPUBLIC.md)
+
+## Brazilian regions and national power
+
+- [The political return from Canudos](../historical-geography/THE-POLITICAL-RETURN-FROM-CANUDOS.md) · Why did the end of fighting in Bahia bring a crisis to the Brazilian president’s doorstep?

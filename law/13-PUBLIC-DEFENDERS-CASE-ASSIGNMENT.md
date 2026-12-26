@@ -25,3 +25,7 @@ To describe institutional access, distinguish eligibility, time of appointment, 
 ## Related articles
 
 - [Assignment of cases to federal judges](ASSIGNMENT-OF-CASES-TO-FEDERAL-JUDGES.md)
+
+## Paths through a criminal trial
+
+- [An entire bar appointed for arraignment](AN-ENTIRE-BAR-APPOINTED-FOR-ARRAIGNMENT.md) · Why did the judge’s account of appointing so many lawyers trouble the Court in Powell?

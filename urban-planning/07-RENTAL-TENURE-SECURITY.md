@@ -37,3 +37,7 @@ The OECD lists Germany among countries where most rental contracts are open-ende
 For example, two open-ended leases might perform differently when an owner seeks to recover a dwelling. In a comparison of the two institutional settings, record the relevant grounds and notice period before drawing an inference from the lease term. If the question is whether households actually stay longer, use evidence about observed outcomes as well as the published rules. [@r3OecdRental]
 
 See also [housing economics and policy](03-HOUSING.md).
+
+## Classical arguments about value and rent
+
+- [A barn in the rent receipt](../economics/A-BARN-IN-THE-RENT-RECEIPT.md) · Could an annual payment rise without any difference in the underlying soil?

@@ -21,3 +21,7 @@ The passes were made as part of an administrative system for recruiting and movi
 ## Records of the Guianas
 
 - [The ship commemorated in Georgetown’s Indian Arrival Monument](../social-history/THE-SHIP-COMMEMORATED-IN-GEORGETOWNS-INDIAN-ARRIVAL-MONUMENT.md) · Why does one bronze ship represent decades of migration to British Guiana?
+
+## Freedom and labor in the Mascarene Islands
+
+- [The immigration records that took different paths in Mauritius](THE-IMMIGRATION-RECORDS-THAT-TOOK-DIFFERENT-PATHS-IN-MAURITIUS.md) · Why might a researcher looking for a migrant’s marriage and an official letter have needed two offices in 1951?

@@ -14,3 +14,7 @@ Gao was a political and trading center before Songhai's imperial expansion. As M
 
 - [Sahelian river cities](30-SAHELIAN-RIVER-CITIES.md)
 - [The Maghreb](THE-MAGHREB.md)
+
+## Rulers and writers of the western Sahel
+
+- [A claim to freedom in Timbuktu’s manuscripts](A-CLAIM-TO-FREEDOM-IN-TIMBUKTUS-MANUSCRIPTS.md) · How did general arguments about enslavement differ from proof that a particular woman was freed?

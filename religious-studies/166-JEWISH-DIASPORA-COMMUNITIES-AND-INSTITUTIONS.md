@@ -20,3 +20,7 @@ Ashkenazi traditions developed among Jewish communities in central and eastern E
 ## Related Jewish practices and institutions
 
 - [Jewish communal charity institutions](JEWISH-COMMUNAL-CHARITY-INSTITUTIONS.md)
+
+## Ottoman towns in local testimony
+
+- [Counting the congregations of Ottoman Constantinople](../historical-geography/COUNTING-THE-CONGREGATIONS-OF-OTTOMAN-CONSTANTINOPLE.md) · What kind of growth did Elijah Capsali see in the city after Mehmed II’s conquest?

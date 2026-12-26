@@ -424,3 +424,7 @@ Snow's pump investigation was not decisive on its own — the outbreak was alrea
 
 **"Salk's vaccine ended polio."**
 His vaccine was the breakthrough. The near-eradication of polio globally took 70 more years of sustained public health infrastructure — cold chain logistics, community health workers, surveillance systems, political will across 150+ countries. The vaccine was the necessary condition; delivery infrastructure was also necessary.
+
+## Nursing in nineteenth-century accounts
+
+- [What a good night meant to two patients](../clinical-medicine/WHAT-A-GOOD-NIGHT-MEANT-TO-TWO-PATIENTS.md) · How did Nightingale turn a vague report of sleep into a lesson about nursing observation?

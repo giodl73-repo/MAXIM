@@ -36,3 +36,7 @@ See also [Collective Biography of London Aldermen](17-COLLECTIVE-BIOGRAPHY-OF-LO
 ## Reading a life in a national dictionary
 
 - [A biographical nomination for a community organiser](A-BIOGRAPHICAL-NOMINATION-FOR-A-COMMUNITY-ORGANISER.md) · What case can a local historian make for including a relatively little-known person in a national biography?
+
+## Reading a national biography collection
+
+- [The six novels behind a four-book entry](THE-SIX-NOVELS-BEHIND-A-FOUR-BOOK-ENTRY.md) · How did a reference to Geraldine Penrose Fitzgerald among someone else’s correspondents change a biographical search?

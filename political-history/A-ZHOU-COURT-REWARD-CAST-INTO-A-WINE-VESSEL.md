@@ -12,3 +12,11 @@ Count the independent reports of the event before using this record to confirm i
 
 - [Ancestral Rites in Ping Shan Lineage Halls](../religious-studies/ANCESTRAL-RITES-IN-PING-SHAN-LINEAGE-HALLS.md)
 - [Two shapes for the first Qin emperor’s measuring standard](TWO-SHAPES-FOR-THE-FIRST-QIN-EMPERORS-MEASURING-STANDARD.md) · What could an imperial inspector learn from the same inscription on two differently shaped bronze measures?
+
+## Dawenkou and Anyang burials
+
+- [The name on Fu Hao’s great bronze vessel](../social-history/THE-NAME-ON-FU-HAOS-GREAT-BRONZE-VESSEL.md) · Why would a vessel bearing a royal woman’s title be difficult to identify as her own tableware?
+
+## Households of the Zhou lords
+
+- [A bell from Chu in the tomb of a smaller ruler](A-BELL-FROM-CHU-IN-THE-TOMB-OF-A-SMALLER-RULER.md) · What can thirty-one characters tell us about the relationship between Chu and Zeng?

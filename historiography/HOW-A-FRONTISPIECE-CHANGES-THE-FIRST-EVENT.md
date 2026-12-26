@@ -15,3 +15,7 @@ Take a slip of paper and write a one-line description of each volume based solel
 - [Wood Engraving in Illustrated Newspapers](../printing-publishing/10-NEWSPAPER-WOOD-ENGRAVING.md)
 - [An event that only makes the chronology](AN-EVENT-THAT-ONLY-MAKES-THE-CHRONOLOGY.md) · How do you find an event a collection records without giving it a chapter?
 - [The parenthesis in an encyclopedia transcription](THE-PARENTHESIS-IN-AN-ENCYCLOPEDIA-TRANSCRIPTION.md) · What qualification disappears when a proclamation is reduced to a one-sentence reference note?
+
+## The illustrations in a world history
+
+- [The English garden at the end of a world history](THE-ENGLISH-GARDEN-AT-THE-END-OF-A-WORLD-HISTORY.md) · Why does an English garden follow an aircraft in the final illustrations of Wells’s world history?

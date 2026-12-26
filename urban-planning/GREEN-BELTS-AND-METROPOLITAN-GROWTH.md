@@ -9,3 +9,7 @@ On a metropolitan map, mark the green belt, existing built areas, and the places
 ## See also
 
 - [Urban Planning — The Landscape](00-OVERVIEW.md)
+
+## Reading a city plan
+
+- [A belt of parkland and a set of squares](A-BELT-OF-PARKLAND-AND-A-SET-OF-SQUARES.md) · Why would drawing a green ring around central Adelaide leave part of the plan unexplained?

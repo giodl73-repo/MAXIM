@@ -715,3 +715,7 @@ See also [The End of the British Mandate in Iraq](276-END-OF-THE-BRITISH-MANDATE
 ## Comparisons across ocean routes
 
 - [Mail routes across the Atlantic and Pacific in the steamship era](MAIL-ROUTES-ACROSS-THE-ATLANTIC-AND-PACIFIC-IN-THE-STEAMSHIP-ERA.md)
+
+## Historic communities in Slovakia and Moravia
+
+- [The avenues that joined two Moravian estates](THE-AVENUES-THAT-JOINED-TWO-MORAVIAN-ESTATES.md) · How did Lednice and Valtice become parts of a single aristocratic landscape?

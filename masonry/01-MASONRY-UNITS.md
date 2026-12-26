@@ -354,3 +354,11 @@ Absorption governs freeze-thaw durability: high-absorption units saturate, water
 ## Reading a masonry wall
 
 - [Behind the glaze on a terra-cotta facade](BEHIND-THE-GLAZE-ON-A-TERRA-COTTA-FACADE.md) · How did a hollow block become part of a projecting ornament on a tall building?
+
+## The making of colonial Mexican towns
+
+- [The earthen supports of Padre Tembleque’s aqueduct](../historical-geography/THE-EARTHEN-SUPPORTS-OF-PADRE-TEMBLEQUES-AQUEDUCT.md) · Whose building knowledge made the aqueduct at Tepeyahualco possible in sixteenth-century Mexico?
+
+## The material behind a familiar surface
+
+- [The brick and the joint in a wall survey](../construction-materials/THE-BRICK-AND-THE-JOINT-IN-A-WALL-SURVEY.md) · Which features of an old brick wall belong in a record of the material itself?

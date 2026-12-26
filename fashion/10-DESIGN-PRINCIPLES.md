@@ -716,3 +716,7 @@ THE PROTOTYPING PROCESS
 ---
 
 *The Editor's voice: A garment is an argument made in cloth. Every seam is a sentence. Every dart is a clause. The silhouette is the thesis. If the thesis is unclear, no amount of embellishment saves it. If the construction is sloppy, the argument falls apart under scrutiny. Cut what does not serve the thesis. Make every seam earn its place.*
+
+## Wearing what a portrait leaves out
+
+- [A pocket with its own waistband](A-POCKET-WITH-ITS-OWN-WAISTBAND.md) · Why does an opening in an eighteenth-century skirt sometimes lead to no sewn pocket?

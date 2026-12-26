@@ -19,3 +19,7 @@ Choosing Latin letters alone would not settle these decisions. Readers learn whe
 - [Word division across scripts](WORD-DIVISION-ACROSS-SCRIPTS.md)
 - [Unicode normalization in written text](UNICODE-NORMALIZATION-IN-WRITTEN-TEXT.md)
 - [Arabic and Latin text on the same line](ARABIC-AND-LATIN-TEXT-ON-THE-SAME-LINE.md)
+
+## What a symbol can carry in Sapir’s account
+
+- [The clicks an experienced operator hears](THE-CLICKS-AN-EXPERIENCED-OPERATOR-HEARS.md) · Does understanding a telegram require picturing every letter first?

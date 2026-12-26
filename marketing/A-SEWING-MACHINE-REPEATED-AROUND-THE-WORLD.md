@@ -14,3 +14,7 @@ The larger display makes the claim feel cumulative. Each scene supplies another 
 
 - [Branding and Brand Equity](03-BRANDING.md)
 - [A circus poster with room for any circus](A-CIRCUS-POSTER-WITH-ROOM-FOR-ANY-CIRCUS.md) · How could a printer sell an advertisement before knowing which circus would use it?
+
+## Work and wages in imperial Germany
+
+- [Two women behind each sewing machine in Berlin](../economic-history/TWO-WOMEN-BEHIND-EACH-SEWING-MACHINE-IN-BERLIN.md) · How did a Berlin shirt factory divide one wage between two workers in the 1870s?

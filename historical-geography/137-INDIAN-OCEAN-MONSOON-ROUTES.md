@@ -15,3 +15,15 @@ A seasonal stay can give traders reasons to use warehouses, seek credit and main
 ## Comparisons across ocean routes
 
 - [Port Louis and the routes of indentured migration](PORT-LOUIS-AND-THE-ROUTES-OF-INDENTURED-MIGRATION.md)
+
+## A voyage across ninth-century Asia
+
+- [A Gulf ship with possible repairs in Indonesia](A-GULF-SHIP-WITH-POSSIBLE-REPAIRS-IN-INDONESIA.md) · Why might the planks and packing in the Belitung wreck point to different regions of Asia?
+
+## Following an ancient sailing guide
+
+- [Waiting for the river on the approach to Barygaza](WAITING-FOR-THE-RIVER-ON-THE-APPROACH-TO-BARYGAZA.md) · Why would a crew already inside the river stop several times before reaching Barygaza?
+
+## Arabian ports in an ancient sailing guide
+
+- [The cargoes that once met at Eudaemon Arabia](THE-CARGOES-THAT-ONCE-MET-AT-EUDAEMON-ARABIA.md) · What became of an Arabian stopover when merchants could sail farther without changing ships?

@@ -14,3 +14,7 @@ Now write a mixture of symbols down the pad before looking. Each position still 
 
 - [Measure-Theoretic Probability Foundations](../probability-statistics/01-PROBABILITY-FOUNDATIONS.md)
 - [What counts as a hit for a water dowser?](WHAT-COUNTS-AS-A-HIT-FOR-A-WATER-DOWSER.md) · How much can a string of successful wells tell us about a forked stick?
+
+## Dream interpretation in Herodotus
+
+- [The second visit to Xerxes](../mythology/THE-SECOND-VISIT-TO-XERXES.md) · What changes when a warning returns after the dreamer has publicly changed course?

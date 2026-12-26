@@ -14,3 +14,7 @@ A linguist can compare otherwise similar phrases or sentences using nouns from d
 
 - [Grammatical Agreement](GRAMMATICAL-AGREEMENT.md)
 - [Nominal Classifiers and Agreement](NOMINAL-CLASSIFIERS-AND-AGREEMENT.md)
+
+## Women in the French Revolution
+
+- [A revolution in the wording of French contracts](../political-history/A-REVOLUTION-IN-THE-WORDING-OF-FRENCH-CONTRACTS.md) · Why did a petition about public office also ask deputies to change a familiar marriage clause?

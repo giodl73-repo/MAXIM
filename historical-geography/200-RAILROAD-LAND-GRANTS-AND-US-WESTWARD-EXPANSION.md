@@ -38,3 +38,11 @@ Section 2 directed the United States to extinguish Indigenous title to lands nee
 ## The changing American West
 
 - [Two railroad grades at Promontory Summit](TWO-RAILROAD-GRADES-AT-PROMONTORY-SUMMIT.md) · Why did workers prepare parallel routes for railroads meant to meet in Utah?
+
+## Registers of homestead land
+
+- [The smaller claim on higher-priced land](../public-administration/THE-SMALLER-CLAIM-ON-HIGHER-PRICED-LAND.md) · Why might an eighty-acre entry represent the full allowance under the Homestead Act?
+
+## Black communities and public power in the lower South
+
+- [A railroad agent enters the story of Mound Bayou](A-RAILROAD-AGENT-ENTERS-THE-STORY-OF-MOUND-BAYOU.md) · How did a family’s failed cotton venture lead toward the founding of a Black town in the Mississippi Delta?

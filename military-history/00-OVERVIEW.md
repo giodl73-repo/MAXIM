@@ -366,3 +366,15 @@ These failure modes appear across centuries, cultures, and technologies:
 **Strategic bombing's theory-reality gap.** Giulio Douhet (1921) predicted air bombardment would break civilian morale and end wars within days. WWII showed German and Japanese civilian morale did not collapse under bombing — it often hardened. What did work was destroying oil and transport infrastructure (Operation Pointblank against ball bearings/oil, 1944). The mechanism that actually worked was different from the mechanism that was theorized. This matters because doctrine built on the wrong mechanism will fail in the next war.
 
 **Nuclear weapons did not end conventional military relevance.** After 1945, every major power continued conventional military development at enormous cost. Nuclear weapons raised the threshold for large-scale conventional war between nuclear states but did not eliminate sub-nuclear conflict. Korea, Vietnam, the Falklands, Gulf War, and every subsequent conflict were all fought with conventional forces under a nuclear shadow. Deterrence created stability at the top of the escalation ladder while leaving all rungs below it contested.
+
+## The working year of the Athenian city
+
+- [The wheel on an Athenian cavalry horse](../historical-geography/THE-WHEEL-ON-AN-ATHENIAN-CAVALRY-HORSE.md) · Which faults cost a rider part of his grain allowance and which ended a horse’s service?
+
+## The War of 1812 in the Canadas
+
+- [The date on the Niagara battle honour](../historical-geography/THE-DATE-ON-THE-NIAGARA-BATTLE-HONOUR.md) · Why does an honour for fighting on the Niagara frontier begin more than a year after Queenston?
+
+## Supplying a Civil War army
+
+- [A river below the camp at Nelson](A-RIVER-BELOW-THE-CAMP-AT-NELSON.md) · What stood between a Kentucky riverbank and the daily use of water in camp?

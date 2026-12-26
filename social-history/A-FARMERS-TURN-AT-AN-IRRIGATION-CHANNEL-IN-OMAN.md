@@ -14,3 +14,11 @@ As watches came into use some farmers set them to twelve at sunset. [@r80b3g085s
 
 - [48 — Ibadi Traditions in Oman and North Africa](../religious-studies/48-IBADI-TRADITIONS-OMAN-NORTH-AFRICA.md)
 - [The city that rose above the wadi at Shibam](../historical-geography/THE-CITY-THAT-ROSE-ABOVE-THE-WADI-AT-SHIBAM.md) · Why do the tall houses of Shibam and its Friday mosque carry different dates?
+
+## Arabian ports and their hinterlands
+
+- [Chinese goods at a frankincense port in Oman](../historical-geography/CHINESE-GOODS-AT-A-FRANKINCENSE-PORT-IN-OMAN.md) · How long did Al Baleed remain connected to overseas trade after attacks in the thirteenth century?
+
+## Water and settlement across Asia
+
+- [Finding the edge of an oasis at Al Ain](../geography/FINDING-THE-EDGE-OF-AN-OASIS-AT-AL-AIN.md) · Where does an oasis end if some of its water arrives through underground channels?

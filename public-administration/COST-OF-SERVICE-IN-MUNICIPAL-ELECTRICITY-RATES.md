@@ -13,3 +13,11 @@ An energy charge depends on electricity consumed, while a demand charge depends 
 ## See also
 
 - [07 — Public Utilities and Tariff Setting](07-PUBLIC-UTILITY-TARIFFS.md)
+
+## Registers of homestead land
+
+- [A land officer’s fee in two installments](A-LAND-OFFICERS-FEE-IN-TWO-INSTALLMENTS.md) · Why might the same entry produce two payments years apart?
+
+## Household utility labels and bills
+
+- [What an appliance label assumes about the electric bill](../energy-systems/WHAT-AN-APPLIANCE-LABEL-ASSUMES-ABOUT-THE-ELECTRIC-BILL.md) · Why could two neighbors with identical refrigerators pay different amounts to run them?

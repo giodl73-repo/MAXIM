@@ -443,3 +443,7 @@ The neutral mask is a tool for discovering physical expressiveness, not physical
 ## The performer and the audience
 
 - [A slight tilt of a Noh mask](A-SLIGHT-TILT-OF-A-NOH-MASK.md) · How can an actor suggest a smile without changing a single carved feature?
+
+## Following the action on stage
+
+- [One actor and several characters in Kutiyattam](ONE-ACTOR-AND-SEVERAL-CHARACTERS-IN-KUTIYATTAM.md) · How can a single performer carry an encounter between several characters in Sanskrit theatre from Kerala?

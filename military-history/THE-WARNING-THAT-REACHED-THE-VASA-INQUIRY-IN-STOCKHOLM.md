@@ -14,3 +14,7 @@ The evidence takes knowledge of a dangerous roll back before the voyage. It leav
 
 - [Hydrostatics and Stability](../naval-architecture/01-HYDROSTATICS-AND-STABILITY.md)
 - [Norway’s two constitutional decisions in 1814](../political-history/NORWAYS-TWO-CONSTITUTIONAL-DECISIONS-IN-1814.md) · What happened to Norway’s May constitution when the country entered union with Sweden?
+
+## Gothenburg and the China trade
+
+- [A return for investors in the wrecked Götheborg](../economic-history/A-RETURN-FOR-INVESTORS-IN-THE-WRECKED-GOTHEBORG.md) · How could a ship lost within sight of a Swedish fortress still produce a return for its backers?

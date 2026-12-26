@@ -14,3 +14,7 @@ For a destination near Port aux Basques the comparison goes the other way. Befor
 
 - [Newfoundland Outports and Seasonal Settlement](../historical-geography/165-NEWFOUNDLAND-OUTPORT-SEASONS.md)
 - [A river arrow that turns at Saint John](A-RIVER-ARROW-THAT-TURNS-AT-SAINT-JOHN.md) · Why can the current at Reversing Falls point inland on a map of a river draining to the sea?
+
+## North American landscapes from canyon to reef
+
+- [A freshwater fjord on Newfoundland’s coast](A-FRESHWATER-FJORD-ON-NEWFOUNDLANDS-COAST.md) · How can a landscape of fjords beside the ocean include waters cut off from the sea?

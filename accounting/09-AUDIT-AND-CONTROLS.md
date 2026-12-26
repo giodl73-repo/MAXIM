@@ -293,3 +293,7 @@ Earnings management that stays technically within GAAP still misleads — it's t
 to fraud (cookie-jar reserves, channel stuffing). It distorts the signal investors rely on,
 and the NI-vs-CFO divergence usually exposes it eventually. Substance over form is the IFRS
 principle precisely because formal compliance can mask economic reality.
+
+## Following a transaction through the books
+
+- [The receipts that make a cash box balance](THE-RECEIPTS-THAT-MAKE-A-CASH-BOX-BALANCE.md) · How can a petty cash fund of seventy-five dollars balance with only fifty dollars in the box?

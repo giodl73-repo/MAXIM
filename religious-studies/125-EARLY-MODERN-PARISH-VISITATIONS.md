@@ -11,3 +11,7 @@ Visitation records are shaped by jurisdiction and by the ability of officials to
 ## See also
 
 - [Christianity](09-CHRISTIANITY.md)
+
+## England’s monasteries under Henry VIII
+
+- [The roof of Hailes Abbey in 119 bars](../economic-history/THE-ROOF-OF-HAILES-ABBEY-IN-119-BARS.md) · Which parts of Hailes Abbey were worth keeping when the religious community left?

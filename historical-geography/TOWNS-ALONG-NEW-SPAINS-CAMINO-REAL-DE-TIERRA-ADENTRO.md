@@ -13,3 +13,7 @@ UNESCO’s designation covers a selection of surviving sites along a substantial
 ## See also
 
 - [Spanish America](208-SPANISH-AMERICA.md)
+
+## The making of colonial Mexican towns
+
+- [Four starting points for Guanajuato](FOUR-STARTING-POINTS-FOR-GUANAJUATO.md) · Why did a silver town in New Spain grow along a winding valley instead of a regular grid?

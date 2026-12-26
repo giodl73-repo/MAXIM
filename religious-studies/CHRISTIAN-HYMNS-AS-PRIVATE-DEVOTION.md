@@ -10,3 +10,7 @@ The collection groups hymns according to concerns such as praying, rejoicing, an
 
 - [Christianity](09-CHRISTIANITY.md)
 - [Christian Hymnals and Congregational Song](35-CHRISTIAN-HYMNALS-CONGREGATIONAL-SONG.md)
+
+## Households and civic life in the Dutch Republic
+
+- [A family song in a Mennonite merchant’s house](../social-history/A-FAMILY-SONG-IN-A-MENNONITE-MERCHANTS-HOUSE.md) · What does the smallest child’s flute contribute to the history of a Dutch household in 1671?

@@ -11,3 +11,7 @@ When consulting another dictionary or edition, use its own introductory rules. A
 ## See also
 
 - [Regional labels in the Diccionario de americanismos](REGIONAL-LABELS-IN-THE-DICCIONARIO-DE-AMERICANISMOS.md)
+
+## A Spanish conversation about a trip
+
+- [From many stops to too many stops](FROM-MANY-STOPS-TO-TOO-MANY-STOPS.md) · Which part of a Spanish timetable complaint carries the judgment?

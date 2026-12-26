@@ -331,3 +331,11 @@ opposite of IMC; it's the Frankenstein the principle exists to prevent.
 ## How a print advertisement works
 
 - [Houdini caught in the middle of a promise](HOUDINI-CAUGHT-IN-THE-MIDDLE-OF-A-PROMISE.md) · Why would a film poster show an escape artist still wearing his chains?
+
+## Reforming federal institutions
+
+- [The difference between a bottle’s contents and its promise in 1911](../historical-geography/THE-DIFFERENCE-BETWEEN-A-BOTTLES-CONTENTS-AND-ITS-PROMISE-IN-1911.md) · Why did Congress return to medicine labels six years after the Food and Drugs Act?
+
+## The travels of a trade card
+
+- [A salesman supplies the shop window](A-SALESMAN-SUPPLIES-THE-SHOP-WINDOW.md) · Why might a grocer ask a supplier for a stack of advertising cards before placing an order?

@@ -425,3 +425,7 @@ Leaders typically intervene when problems become visible (mid-project or late). 
 ## Entering the world of work
 
 - [A work sample with a clear individual contribution](A-WORK-SAMPLE-WITH-A-CLEAR-INDIVIDUAL-CONTRIBUTION.md) · How can a reader tell which part of a team project an applicant actually completed?
+
+## Behind the hotel desk
+
+- [Two records of the same hotel room](TWO-RECORDS-OF-THE-SAME-HOTEL-ROOM.md) · What can a hotel learn when its front desk marks a room vacant and housekeeping reports luggage inside?

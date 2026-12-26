@@ -18,3 +18,7 @@ To show that a household drew on winter stores, look for a stock count or a reco
 ## A place at the table
 
 - [A Korean dinner table that carried the meal](A-KOREAN-DINNER-TABLE-THAT-CARRIED-THE-MEAL.md) · What work did a small soban do between the kitchen and a room in a Joseon house?
+
+## How kitchens worked
+
+- [A kitchen work surface inside a cabinet](A-KITCHEN-WORK-SURFACE-INSIDE-A-CABINET.md) · How did a Hoosier-style kitchen cabinet bring several parts of baking within reach?

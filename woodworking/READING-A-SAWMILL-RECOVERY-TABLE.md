@@ -14,3 +14,11 @@ An adjacent column reports **board feet per cubic foot**. Adding those numbers t
 
 - [Wood Selection: Species, Grain, Figure, Defects, Moisture Content](01-WOOD-SELECTION.md)
 - [Checking at the ends of drying lumber](CHECKING-AT-THE-ENDS-OF-DRYING-LUMBER.md) · Why can a board split at its ends while its middle stays sound?
+
+## What a hardwood grade can tell a buyer
+
+- [A dozen surface feet and 144 cutting units](A-DOZEN-SURFACE-FEET-AND-144-CUTTING-UNITS.md) · Why does the area of a board seem to multiply by twelve on a grading worksheet?
+
+## Work and memory in the southern Appalachians
+
+- [The family whose cabin stands at Mabry Mill](../historical-geography/THE-FAMILY-WHOSE-CABIN-STANDS-AT-MABRY-MILL.md) · Did the Virginia millers live in the two-story oak cabin beside their sawmill?

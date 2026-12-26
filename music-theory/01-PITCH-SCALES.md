@@ -342,3 +342,7 @@ Context determines which is meant.
 | How pitch materials become chord function | [Harmony & Chords](04-HARMONY-CHORDS.md) |
 | Voice-leading consequences of intervals | [Voice Leading & Counterpoint](05-VOICE-LEADING-COUNTERPOINT.md) |
 | Jazz/20th-century extensions of scales and pitch sets | [20th Century & Jazz](09-20TH-CENTURY-JAZZ.md) |
+
+## The paths of strings
+
+- [The eighth pedal on an early Model 23 harp](THE-EIGHTH-PEDAL-ON-AN-EARLY-MODEL-23-HARP.md) · Why would a harp have a pedal whose purpose is to change volume?

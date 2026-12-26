@@ -11,3 +11,7 @@ The preface anticipates reception before the memoir begins. Chapter 71 makes rec
 ## See also
 
 - [Reading The Posthumous Memoirs of Brás Cubas](76-READING-POSTHUMOUS-MEMOIRS-BRAS-CUBAS.md)
+
+## Fígaro’s essays on Spanish manners
+
+- [The unwritten article at the end of Vuelva usted mañana](THE-UNWRITTEN-ARTICLE-AT-THE-END-OF-VUELVA-USTED-MANANA.md) · Who has been putting off the work of exposing delay?

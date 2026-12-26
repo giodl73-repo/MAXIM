@@ -36,3 +36,7 @@ A shopper pays 12 units for 600 grams of a product, and a shopper in the next pe
 The manual describes observing paid prices through purchases or interviews with buyers. A survey design should specify how those observations are obtained and how sellers are replaced when they leave the sample. Otherwise changes in collection practices can appear as price movements. [@r3ImfCpiSampling] [@r3ImfCpiCollection]
 
 See also [how inflation indices are built](10-HOW-INFLATION-INDICES-ARE-BUILT.md).
+
+## Classical arguments about value and rent
+
+- [Does the rent bill set the price of grain](../economics/DOES-THE-RENT-BILL-SET-THE-PRICE-OF-GRAIN.md) · Why does Ricardo reverse a tempting explanation of an expensive harvest?

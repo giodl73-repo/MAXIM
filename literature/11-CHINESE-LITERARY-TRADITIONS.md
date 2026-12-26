@@ -52,3 +52,7 @@ Put the reunion in “My Old Home” beside an early exchange in *The Story of t
 | Life narrative in contemporary fiction | Yu Hua, *To Live* |
 
 See also [Reading Dream of the Red Chamber Through Family Space](93-READING-RED-CHAMBER-FAMILY-SPACE.md).
+
+## Time and distance in Po Chü-i’s poems
+
+- [A knock at the end of a dream in The Letter](A-KNOCK-AT-THE-END-OF-A-DREAM-IN-THE-LETTER.md) · How can an arrival at the door contradict a friend’s explanation for his silence?

@@ -12,3 +12,11 @@ Try writing two captions for a column of monthly totals. One describes how much 
 
 - [Travel Rations on Achaemenid Roads](../historical-geography/TRAVEL-RATIONS-ON-ACHAEMENID-ROADS.md)
 - [Ardashir’s victory in two Iranian rock carvings](../political-history/ARDASHIRS-VICTORY-IN-TWO-IRANIAN-ROCK-CARVINGS.md) · How did a dynastic victory become a claim to divine favor in early Sasanian Iran?
+
+## Women in the French Revolution
+
+- [A bargain over the needle and the square](A-BARGAIN-OVER-THE-NEEDLE-AND-THE-SQUARE.md) · Which jobs did women ask the king to reserve for them in January 1789?
+
+## Kingship in Achaemenid Iran
+
+- [Who brought the cedar to Darius’s palace at Susa](../economic-history/WHO-BROUGHT-THE-CEDAR-TO-DARIUSS-PALACE-AT-SUSA.md) · Where did a shipment of cedar change hands on its way to the Persian royal building site?

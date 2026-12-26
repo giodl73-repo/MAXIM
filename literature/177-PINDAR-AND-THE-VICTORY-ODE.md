@@ -15,3 +15,7 @@ Near the end, the speaker turns back to Hieron and imagines a future occasion fo
 ## Reading Greek verse
 
 - [Who speaks at the end of Pindar’s first Olympian?](WHO-SPEAKS-AT-THE-END-OF-PINDARS-FIRST-OLYMPIAN.md)
+
+## Comparisons that change a Greek lyric
+
+- [The porch of a victory song](THE-PORCH-OF-A-VICTORY-SONG.md) · How does Pindar build the entrance to a poem before he names its subject?

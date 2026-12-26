@@ -461,3 +461,11 @@ LESSONS DEMONSTRATED:
 **Jomini's influence was larger than Clausewitz's in the 19th century.** Clausewitz died in 1831 before *On War* was published; Jomini survived until 1869 and actively promoted his ideas. American officers in the Civil War (Halleck, Sherman) had read Jomini. The emphasis on lines of supply, interior/exterior lines, and key terrain in 19th-century doctrine is Jominian. Clausewitz became dominant in the 20th century, particularly after WWII analysis showed that Jominian geometry was insufficient to explain why armies won or lost.
 
 **Napoleon's strategic genius was inseparable from his political position.** He was both head of state and commanding general — the levels of war resided in one man. This eliminated the civil-military communication friction that plagued enemies (Russian Tsar, Austrian Emperor, Prussian King) who had to negotiate with their generals. When Napoleon's operational judgment declined (1812-15), there was no institutional check — the same structural advantage became a vulnerability.
+
+## Reading The Red True Story Book
+
+- [Finding Marbot behind the name of a horse](../historiography/FINDING-MARBOT-BEHIND-THE-NAME-OF-A-HORSE.md) · How many separate adventures does the collection draw from General Marbot’s autobiography?
+
+## Supplying a Civil War army
+
+- [A wagon counted twice at Harpers Ferry](A-WAGON-COUNTED-TWICE-AT-HARPERS-FERRY.md) · How many vehicles would a count of a thousand daily wagon movements imply?

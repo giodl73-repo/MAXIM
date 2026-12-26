@@ -9,3 +9,7 @@ The steam tramway toward Tararu addressed a different transport problem. It conn
 ## See also
 
 - [From Otago to the West Coast in New Zealand’s gold rushes](FROM-OTAGO-TO-THE-WEST-COAST-IN-NEW-ZEALANDS-GOLD-RUSHES.md)
+
+## Public action in New Zealand
+
+- [The pie that outlasted a meal break at Blackball](THE-PIE-THAT-OUTLASTED-A-MEAL-BREAK-AT-BLACKBALL.md) · How did a dispute over fifteen minutes at a coal mine put New Zealand’s arbitration system to the test?

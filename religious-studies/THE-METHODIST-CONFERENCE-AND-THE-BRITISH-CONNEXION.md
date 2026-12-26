@@ -13,3 +13,7 @@ A representative selected by a District Synod exercises judgment at the Conferen
 ## See also
 
 - [Methodist Circuits and Itinerant Preaching](METHODIST-CIRCUITS-AND-ITINERANT-PREACHING.md)
+
+## Comparing Lutheran and Reformed confessions
+
+- [The marks of a church in two confessions](THE-MARKS-OF-A-CHURCH-IN-TWO-CONFESSIONS.md) · What question about unity does each confession answer?

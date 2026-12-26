@@ -9,3 +9,7 @@ An observation such as peeling paint becomes easier to track when the record ide
 ## See also
 
 - [Architecture as Discipline — Overview](00-OVERVIEW.md)
+
+## Reading measured building drawings
+
+- [Two sills measured from different patches of ground](TWO-SILLS-MEASURED-FROM-DIFFERENT-PATCHES-OF-GROUND.md) · How can windows with different recorded heights line up across a building?

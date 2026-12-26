@@ -11,3 +11,11 @@ Losing a vote on an ordinary bill can create a political problem without decidin
 ## See also
 
 - [Minority governments confidence supply](13-MINORITY-GOVERNMENTS-CONFIDENCE-SUPPLY.md)
+
+## Political change in the British Caribbean
+
+- [Barbados’s first election without a property test](../historical-geography/BARBADOSS-FIRST-ELECTION-WITHOUT-A-PROPERTY-TEST.md) · How did the politics of distress in 1937 lead into a different electorate in 1951?
+
+## Portugal’s parliamentary elections
+
+- [A Socialist cabinet without a majority in Portugal](../political-history/A-SOCIALIST-CABINET-WITHOUT-A-MAJORITY-IN-PORTUGAL.md) · Why did the April 1976 parliamentary election leave the shape of Portugal’s government unsettled?

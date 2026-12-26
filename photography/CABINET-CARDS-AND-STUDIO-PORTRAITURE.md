@@ -15,3 +15,7 @@ A studio imprint can help place a portrait in a town or in the period when the s
 ## Reading a photographic print
 
 - [Sojourner Truth’s words beneath two portraits](SOJOURNER-TRUTHS-WORDS-BENEATH-TWO-PORTRAITS.md) · What remains the same when Sojourner Truth changes from a seated figure to a closely framed face on a portrait card?
+
+## Recognizing early photographs
+
+- [A glossy portrait on a visiting card](A-GLOSSY-PORTRAIT-ON-A-VISITING-CARD.md) · What can a shiny brown photograph tell us about an albumen print and what should the mount tell us?

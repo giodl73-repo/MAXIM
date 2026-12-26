@@ -38,3 +38,7 @@ See also [Nāgasena’s Chariot and Personal Identity](NAGASENA-AND-THE-CHARIOT.
 ## Persistence through repair
 
 - [Two claimants to the name of Theseus’s ship](TWO-CLAIMANTS-TO-THE-NAME-OF-THESEUSS-SHIP.md) · What changes when someone saves every plank removed during repairs?
+
+## Arguments from the early Greek philosophers
+
+- [What stays the same in Heraclitus’ river](WHAT-STAYS-THE-SAME-IN-HERACLITUS-RIVER.md) · Which noun does the promise of sameness qualify?

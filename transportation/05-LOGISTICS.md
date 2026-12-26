@@ -581,3 +581,11 @@ JIT remains valuable where demand is predictable and supplier reliability is hig
 
 **The bullwhip effect is not about physical goods**
 The bullwhip is an information problem. The solution is better information sharing — real-time POS data to suppliers, vendor-managed inventory, shared demand forecasts. The physical goods flows are a consequence of the information flows. Fix the information problem and the inventory oscillation dampens. Same principle as reducing control loop latency in any feedback system.
+
+## Moving armies in the First World War
+
+- [Ninety days of American supplies in France](../military-history/NINETY-DAYS-OF-AMERICAN-SUPPLIES-IN-FRANCE.md) · Why did American entry into the First World War mean building vast storage yards overseas?
+
+## What a warehouse label identifies
+
+- [A pallet that returns after the goods are gone](../manufacturing/A-PALLET-THAT-RETURNS-AFTER-THE-GOODS-ARE-GONE.md) · Why might a warehouse keep different identifiers for a reusable pallet and its load?

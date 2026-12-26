@@ -17,3 +17,7 @@ File the cards by subject. Give each reference both a year and a number. The pai
 - [78 — Medieval Latin in Charters](../world-languages/78-MEDIEVAL-LATIN-CHARTERS.md)
 - [The town inside Edward I’s walls at Conwy](../historical-geography/THE-TOWN-INSIDE-EDWARD-IS-WALLS-AT-CONWY.md) · What did the new defenses in north Wales have to protect beyond the castle?
 - [Which version of the Swiss historical dictionary?](../historiography/WHICH-VERSION-OF-THE-SWISS-HISTORICAL-DICTIONARY.md) · Why might a link to the right historical dictionary entry take a reader to a different text?
+
+## England in the Anglo-Saxon Chronicle
+
+- [London’s separate payment to Cnut’s army](../economic-history/LONDONS-SEPARATE-PAYMENT-TO-CNUTS-ARMY.md) · How much tribute does the Anglo-Saxon Chronicle actually report for England in 1018?

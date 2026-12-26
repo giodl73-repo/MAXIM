@@ -513,3 +513,7 @@ There is no single right answer. LNG has the infrastructure advantage; methanol 
 - [Low water and a Rhine freight bill](LOW-WATER-AND-A-RHINE-FREIGHT-BILL.md) · How can the same freight order require more vessels when a river falls?
 - [A commuter ferry after a bridge opens](A-COMMUTER-FERRY-AFTER-A-BRIDGE-OPENS.md) · Why might a ferry keep its passengers even after the road reaches the opposite bank?
 - [Winter stores before the Soo Locks close](WINTER-STORES-BEFORE-THE-SOO-LOCKS-CLOSE.md) · How did a seasonal closure change the timing of deliveries to Great Lakes ports?
+
+## Scotland and the Union of 1707
+
+- [The foreign ships that became British in 1707](../economic-history/THE-FOREIGN-SHIPS-THAT-BECAME-BRITISH-IN-1707.md) · How could a ship built abroad qualify as British when Scotland and England united?

@@ -59,3 +59,7 @@ See also [Icons in Eastern Christian Prayer](91-ICONS-EASTERN-CHRISTIAN-PRAYER.m
 ## Records from eastern Europe
 
 - [The capital that built Saint Sophia in Kyiv](../historical-geography/THE-CAPITAL-THAT-BUILT-SAINT-SOPHIA-IN-KYIV.md) · Which parts of Kyiv’s cathedral precinct belonged to the capital of Yaroslav the Wise?
+
+## Power at the Byzantine court
+
+- [The week Irene waited for a crown](../political-history/THE-WEEK-IRENE-WAITED-FOR-A-CROWN.md) · Why did a delay between two coronations alarm one family in Constantinople?

@@ -551,3 +551,7 @@ K-Pg AVIAN SURVIVAL:
 
 - [Mammal diversification before the end of the Cretaceous](MAMMAL-DIVERSIFICATION-BEFORE-THE-END-OF-THE-CRETACEOUS.md)
 - [Estimating fossil body mass from limb bones](ESTIMATING-FOSSIL-BODY-MASS-FROM-LIMB-BONES.md)
+
+## Reconstructing fossil vertebrates
+
+- [The rear half of Tiktaalik](THE-REAR-HALF-OF-TIKTAALIK.md) · What could the hips of a fossil fish reveal that its famous wrist bones could not?

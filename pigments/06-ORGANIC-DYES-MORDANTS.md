@@ -367,3 +367,11 @@ Buddhist saffron robes: never genuine saffron (too expensive)
 **"Alum" is not a single compound:** Potash alum (K₂SO₄·Al₂(SO₄)₃·24H₂O) is the common textile mordant. Chrome alum (K₂SO₄·Cr₂(SO₄)₃·24H₂O) is different. Ammonium alum is yet another. Context (textile vs other) usually implies potash alum.
 
 **Fugitive colors in a museum look fine now:** The perceived color state of historical works IS the faded state. We have limited knowledge of original colors in most works without technical analysis. Constable's sketches are significantly paler than originally painted. What you see as "muted, subtle tonality" may be the degraded version of a more vivid original.
+
+## Markets on the ancient Indian coast
+
+- [Where the cargo left the ship in the Indus delta](../economic-history/WHERE-THE-CARGO-LEFT-THE-SHIP-IN-THE-INDUS-DELTA.md) · Why would a trader carrying glass to the Indus have business in two towns?
+
+## Ocean crossings in the early modern world
+
+- [The red dye linking Brazil to Rouen](../historical-geography/THE-RED-DYE-LINKING-BRAZIL-TO-ROUEN.md) · How did trees on the Brazilian coast draw French merchants into competition with Portugal?

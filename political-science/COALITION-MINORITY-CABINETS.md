@@ -13,3 +13,11 @@ Imagine a 100-seat chamber where two parties with 32 and 14 seats form a ministr
 ## Who forms a government
 
 - [A government replaced in a single vote](A-GOVERNMENT-REPLACED-IN-A-SINGLE-VOTE.md) · Why does a constructive vote of no confidence require agreement on a successor?
+
+## Portugal’s parliamentary elections
+
+- [Two national elections ten months apart in Portugal](../political-history/TWO-NATIONAL-ELECTIONS-TEN-MONTHS-APART-IN-PORTUGAL.md) · Why was the October 1980 Portuguese election due on schedule so soon after another parliamentary poll?
+
+## Comparing constitutional arguments in The Federalist
+
+- [A cure for faction that would destroy liberty](A-CURE-FOR-FACTION-THAT-WOULD-DESTROY-LIBERTY.md) · Which remedies does Federalist 10 discard before comparing forms of government?

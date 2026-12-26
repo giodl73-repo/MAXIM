@@ -13,3 +13,11 @@ Costa established the city's broad organization, including the road hierarchy an
 ## See also
 
 - [Contemporary architecture](09-CONTEMPORARY.md)
+
+## Reading a city plan
+
+- [Two axes across Canberra’s lake](../urban-planning/TWO-AXES-ACROSS-CANBERRAS-LAKE.md) · How can a lake organize the placement of a capital city’s buildings as well as divide its land?
+
+## Brazilian regions and national power
+
+- [The highway map behind Brasília’s new address](../historical-geography/THE-HIGHWAY-MAP-BEHIND-BRASILIAS-NEW-ADDRESS.md) · Why look at vehicle production when explaining Brazil’s move to an inland capital?

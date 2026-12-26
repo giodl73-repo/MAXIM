@@ -15,3 +15,7 @@ Explain the historical importance of the encounter described in the voyage in yo
 - [Witness in Portuguese Colonial Travel Literature](../literature/135-PORTUGUESE-TRAVEL-LITERATURE-WITNESS.md)
 - [The oral history association as a subject of oral history](THE-ORAL-HISTORY-ASSOCIATION-AS-A-SUBJECT-OF-ORAL-HISTORY.md) · Which group inside an oral history association would preserve interviews about its own past?
 - [The two addresses on a passenger manifest](../social-history/THE-TWO-ADDRESSES-ON-A-PASSENGER-MANIFEST.md) · Whose address should I trace when a passenger names contacts on both sides of the Atlantic?
+
+## Reading a history periodical
+
+- [The crowded page at the start of the American Historical Review](THE-CROWDED-PAGE-AT-THE-START-OF-THE-AMERICAN-HISTORICAL-REVIEW.md) · Which of two sets of eighteenth-century papers appears on page 90 of the journal’s first issue?

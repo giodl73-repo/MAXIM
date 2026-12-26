@@ -13,3 +13,7 @@ Britain faced a different immediate choice in September 1931. After sustained go
 - [Central European population transfers](158-CENTRAL-EUROPE-POPULATION-TRANSFERS.md)
 
 See also [Postwar European integration](POSTWAR-EUROPEAN-INTEGRATION.md).
+
+## A changing front in the Spanish Civil War
+
+- [The besieged cadets of Toledo](THE-BESIEGED-CADETS-OF-TOLEDO.md) · Why could an uprising fail in Madrid while a fortress nearby remained in rebel hands?

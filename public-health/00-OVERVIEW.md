@@ -251,3 +251,7 @@ See also [Maternal health systems](MATERNAL-HEALTH-SYSTEMS.md).
 See also [Indoor air quality and public health](INDOOR-AIR-QUALITY-AND-PUBLIC-HEALTH.md).
 
 See also [Health communication](HEALTH-COMMUNICATION.md).
+
+## Birth and infant mortality records
+
+- [The expanding map behind a national birth count](THE-EXPANDING-MAP-BEHIND-A-NATIONAL-BIRTH-COUNT.md) · How much of the United States did the birth registration area cover in 1915?

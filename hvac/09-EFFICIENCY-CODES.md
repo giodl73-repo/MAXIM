@@ -371,3 +371,7 @@ some states (California, Massachusetts) have adopted stricter state requirements
 indoor/outdoor equipment pairs (AHRI-certified system ratings). Mixing a competitor's
 indoor coil with your outdoor unit may not achieve the published system SEER2. Always
 verify the indoor/outdoor combination exists in AHRI's directory for the rated efficiency.
+
+## Household utility labels and bills
+
+- [The two airflow numbers on a ceiling fan rating](THE-TWO-AIRFLOW-NUMBERS-ON-A-CEILING-FAN-RATING.md) · Why does an efficiency rating in cubic feet per minute per watt differ from maximum airflow?

@@ -34,3 +34,7 @@ The balance between fishing and other forms of work changed over time. Looking a
 ## Crossings in North America
 
 - [Two landfalls on the island of Newfoundland](../geography/TWO-LANDFALLS-ON-THE-ISLAND-OF-NEWFOUNDLAND.md) · How much farther by sea does a ferry from Nova Scotia travel to reach the eastern side of Newfoundland?
+
+## Early Atlantic settlements in Canada
+
+- [The ovens and drying stages at Red Bay](THE-OVENS-AND-DRYING-STAGES-AT-RED-BAY.md) · How could a sixteenth-century Labrador harbour support two export trades each spring?

@@ -254,3 +254,7 @@ woodworking/
 **Hand tool work is not inherently slower than power tools for small batches.** Setup time for power tools (fence adjustment, blade changes, test cuts, jig construction) means that for a single piece or a few pieces, hand tools are often faster. Power tools win on batch production of identical parts.
 
 See also [Woodcarving](WOODCARVING.md).
+
+## Reading an interior finish
+
+- [Flower baskets applied to a wooden mantel](../coatings/FLOWER-BASKETS-APPLIED-TO-A-WOODEN-MANTEL.md) · How can a single mantelpiece combine sharp relief ornament with very simple carved woodwork?

@@ -20,3 +20,7 @@ In the fourteenth century, rebellions undermined Yuan control. Zhu Yuanzhang fou
 
 - [The Mongol Empire](11-MONGOL-EMPIRE.md)
 - [The Northern and Southern Song dynasties](THE-NORTHERN-AND-SOUTHERN-SONG-DYNASTIES.md)
+
+## Across Eurasia and North Africa in the later Middle Ages
+
+- [Who chose to travel in the Mongol world?](WHO-CHOSE-TO-TRAVEL-IN-THE-MONGOL-WORLD.md) · Why would a map of Eurasian exchange conceal a basic difference between merchants and skilled captives?

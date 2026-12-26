@@ -15,3 +15,7 @@ An instruction for members describes what organizers expected. An enrollment reg
 See also [Catholic Confraternities in Colonial Mexico](CATHOLIC-CONFRATERNITIES-IN-COLONIAL-MEXICO.md).
 
 See also [The Rosary Brotherhood of Ouro Preto](THE-ROSARY-BROTHERHOOD-OF-OURO-PRETO.md).
+
+## Catholic teaching in Lumen Gentium
+
+- [Why Mary enters a document on the church](WHY-MARY-ENTERS-A-DOCUMENT-ON-THE-CHURCH.md) · How does the final chapter of Lumen Gentium connect a biblical figure with the community it describes?

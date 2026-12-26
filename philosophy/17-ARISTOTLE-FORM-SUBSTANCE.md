@@ -59,3 +59,7 @@ See also [Ancient Greek philosophy](../philosophers-thinkers/01-ANCIENT-GREEK.md
 - [Potentiality and actuality in Aristotle](POTENTIALITY-AND-ACTUALITY-IN-ARISTOTLE.md)
 - [The explanatory middle term in Aristotle’s demonstrations](THE-EXPLANATORY-MIDDLE-TERM-IN-ARISTOTLES-DEMONSTRATIONS.md)
 - [Alexander of Aphrodisias as an Aristotle commentator](ALEXANDER-OF-APHRODISIAS-AS-AN-ARISTOTLE-COMMENTATOR.md)
+
+## Kinds of being in Aristotle’s Categories
+
+- [Why horse tells more than animal](WHY-HORSE-TELLS-MORE-THAN-ANIMAL.md) · Why does one correct answer to what a creature is count as closer to substance?

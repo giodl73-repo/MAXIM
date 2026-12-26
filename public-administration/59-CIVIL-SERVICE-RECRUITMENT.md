@@ -41,3 +41,11 @@ Governments can recruit for a career stream or fill a particular post. Central p
 
 - [Experience in two different occupations](../organizational-behavior/EXPERIENCE-IN-TWO-DIFFERENT-OCCUPATIONS.md) · What evidence connects organizing a community event to a job coordinating deliveries?
 - [Reading the verbs in a job description](../organizational-behavior/READING-THE-VERBS-IN-A-JOB-DESCRIPTION.md) · How does supporting a project differ from owning its final decision in a sample vacancy?
+
+## The first civil service commission’s paperwork
+
+- [The appointment that still had a trial period](THE-APPOINTMENT-THAT-STILL-HAD-A-TRIAL-PERIOD.md) · What document could overturn an apparent success in a civil service register?
+
+## Decisions of Republican Rome on bronze and stone
+
+- [Three December starts for the Roman treasury staff](../political-history/THREE-DECEMBER-STARTS-FOR-THE-ROMAN-TREASURY-STAFF.md) · Why did the consuls have to appoint six people before the treasury needed the last pair?

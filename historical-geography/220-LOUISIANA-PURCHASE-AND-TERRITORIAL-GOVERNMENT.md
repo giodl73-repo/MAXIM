@@ -36,3 +36,11 @@ Indigenous nations had political authority, territory, and diplomatic relationsh
 ## Power and participation in United States history
 
 - [Two population counts in the Northwest Ordinance](TWO-POPULATION-COUNTS-IN-THE-NORTHWEST-ORDINANCE.md) · Why could a territory elect representatives well before it could seek admission as a state?
+
+## Offices of the Northwest Territory
+
+- [Land required to hold territorial office](../public-administration/LAND-REQUIRED-TO-HOLD-TERRITORIAL-OFFICE.md) · What did an appointment leave to prove about the new governor’s qualifications?
+
+## Congress and the expansion of slavery
+
+- [The exception inside the Missouri line](THE-EXCEPTION-INSIDE-THE-MISSOURI-LINE.md) · Why did crossing 36 degrees 30 minutes fail to guarantee freedom under the Missouri Compromise?

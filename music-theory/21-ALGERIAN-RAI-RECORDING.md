@@ -11,3 +11,7 @@ Recording also leaves uneven evidence. A later reissue can make some performance
 ## See also
 
 - [music theory](00-OVERVIEW.md)
+
+## Visitors in colonial Algeria
+
+- [Asking directions in Spanish in colonial Oran](../historical-geography/ASKING-DIRECTIONS-IN-SPANISH-IN-COLONIAL-ORAN.md) · Why could a pedestrian encounter Spanish long after Spain gave up Oran?

@@ -32,3 +32,7 @@ See also [Philosophy](00-OVERVIEW.md).
 ## What makes an analogy work
 
 - [The broken link in a chain of analogies](../logic/THE-BROKEN-LINK-IN-A-CHAIN-OF-ANALOGIES.md) · If A resembles B and B resembles C, what could still make A a poor guide to C?
+
+## Bertrand Russell on the reach of knowledge
+
+- [Does Socrates need a general law to be mortal](DOES-SOCRATES-NEED-A-GENERAL-LAW-TO-BE-MORTAL.md) · Why might an inference directly about one person have stronger support than its universal premise?

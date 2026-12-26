@@ -52,3 +52,7 @@ Start with the old river course and overlay the reservoir’s extent. Identify f
 ## Local records of the south central United States
 
 - [The Tennessee roads that Norris Dam interrupted](THE-TENNESSEE-ROADS-THAT-NORRIS-DAM-INTERRUPTED.md) · What can photographs of missing bridges tell us about the building of Norris Reservoir?
+
+## Settlements and livelihoods in the Rocky Mountain West
+
+- [A Wyoming canal and the gardens at Heart Mountain](A-WYOMING-CANAL-AND-THE-GARDENS-AT-HEART-MOUNTAIN.md) · Who worked on canals supplying the wartime vegetable fields at Heart Mountain?

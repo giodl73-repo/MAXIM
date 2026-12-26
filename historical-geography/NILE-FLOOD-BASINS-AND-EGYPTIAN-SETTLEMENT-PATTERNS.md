@@ -17,3 +17,7 @@ Around Hierakonpolis, the desert terrace rises near the edge of the floodplain. 
 ## Egypt and the Nile corridor
 
 - [The Aswan dams and Nubian relocation](THE-ASWAN-DAMS-AND-NUBIAN-RELOCATION.md) · How did two generations of resettlement change the ties between river villages?
+
+## Meketre’s household at Thebes
+
+- [The nets already packed on a Nile hunting boat](../social-history/THE-NETS-ALREADY-PACKED-ON-A-NILE-HUNTING-BOAT.md) · Which part of a marsh expedition was over before Meketre’s fishermen raised their harpoons?

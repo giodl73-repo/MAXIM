@@ -15,3 +15,7 @@ Island and shipping records can show how much guano entered trade. A contract ca
 ## Related articles
 
 - [Shipping guano from Peru’s Chincha Islands](SHIPPING-GUANO-FROM-PERUS-CHINCHA-ISLANDS.md)
+
+## Contested claims in Peruvian history
+
+- [The railway rights Peru offered its bondholders](THE-RAILWAY-RIGHTS-PERU-OFFERED-ITS-BONDHOLDERS.md) · How could trains still running through Peru form part of a settlement of debts held abroad?

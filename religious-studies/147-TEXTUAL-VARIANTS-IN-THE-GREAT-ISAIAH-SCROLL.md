@@ -11,3 +11,7 @@ The ancient Greek translation also mentions light, though its wording has someon
 ## See also
 
 - [Historical Settings in the Book of Isaiah](146-HISTORICAL-SETTINGS-IN-ISAIAH.md)
+
+## Testing a historical inference
+
+- [Eighteen manuscripts against two](../historiography/EIGHTEEN-MANUSCRIPTS-AGAINST-TWO.md) · When would eighteen agreeing copies carry less weight than two with a different reading?

@@ -379,3 +379,11 @@ Social status:
 ## Settlements and power in the ancient Levant
 
 - [Where the wine records of Samaria were written](../economic-history/WHERE-THE-WINE-RECORDS-OF-SAMARIA-WERE-WRITTEN.md) · How could the same two hands record consignments from many villages in ancient Israel?
+
+## Livelihoods in Hammurabi’s Babylonian laws
+
+- [The corner a Babylonian gardener left unplanted](../economic-history/THE-CORNER-A-BABYLONIAN-GARDENER-LEFT-UNPLANTED.md) · Whose share of a new garden included the unfinished ground in Hammurabi’s collection of cases?
+
+## Inside the Assyrian royal court
+
+- [Where the palace carvers stopped writing at Kalhu](../historical-geography/WHERE-THE-PALACE-CARVERS-STOPPED-WRITING-AT-KALHU.md) · Could a king’s inscription be complete as decoration while ending halfway through a sentence?

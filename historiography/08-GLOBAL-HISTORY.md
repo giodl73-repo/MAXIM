@@ -321,3 +321,7 @@ BIG HISTORY
 ## Reading a historical encyclopedia
 
 - [A question about wartime labor at three scales](A-QUESTION-ABOUT-WARTIME-LABOR-AT-THREE-SCALES.md) · Which parts of a historical encyclopedia would let you test a claim about workers in several countries?
+
+## The questions Polybius asks of history
+
+- [A traveller who has seen every famous city](A-TRAVELLER-WHO-HAS-SEEN-EVERY-FAMOUS-CITY.md) · What does Polybius think would still be missing from a perfect collection of local histories?

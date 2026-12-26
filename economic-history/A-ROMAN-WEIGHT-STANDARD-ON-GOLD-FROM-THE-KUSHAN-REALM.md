@@ -14,3 +14,7 @@ Write three labels for the case, one naming the issuing ruler, another identifyi
 
 - [Begram Storerooms and Kushan Exchange](../historical-geography/BEGRAM-STOREROOMS-AND-KUSHAN-EXCHANGE.md)
 - [An archer on two generations of Gupta gold coins](../political-history/AN-ARCHER-ON-TWO-GENERATIONS-OF-GUPTA-GOLD-COINS.md) · Could a bow and a diameter of nineteen millimeters identify the Gupta ruler on a coin?
+
+## Markets on the ancient Indian coast
+
+- [Old drachmas in the market at Barygaza](OLD-DRACHMAS-IN-THE-MARKET-AT-BARYGAZA.md) · What did Greek lettering on money in western India tell an ancient visitor about the market?

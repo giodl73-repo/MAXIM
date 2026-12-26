@@ -7,3 +7,7 @@ The distinction between *kāwanatanga* and *tino rangatiratanga* matters when re
 ## See also
 
 - [The history of the waitangi tribunal](THE-HISTORY-OF-THE-WAITANGI-TRIBUNAL.md)
+
+## Authority in Aotearoa New Zealand
+
+- [The four attacks on the flagstaff above Kororāreka](THE-FOUR-ATTACKS-ON-THE-FLAGSTAFF-ABOVE-KORORAREKA.md) · Whose actions disappear when one image of Hōne Heke stands for the entire Flagstaff War?

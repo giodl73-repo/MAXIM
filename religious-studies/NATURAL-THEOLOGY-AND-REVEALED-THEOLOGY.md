@@ -13,3 +13,11 @@ A thinker may argue from the existence of dependent beings toward a first cause.
 ## Different accounts of the divine
 
 - [Thomas Paine reads creation as a book](THOMAS-PAINE-READS-CREATION-AS-A-BOOK.md) · What evidence for a creator did Paine think people could share across languages?
+
+## Accounts of creation and time
+
+- [The maker and the model of the world](THE-MAKER-AND-THE-MODEL-OF-THE-WORLD.md) · Why does Timaeus ask which pattern a craftsman consulted?
+
+## God in the Westminster Confession
+
+- [The source of order in a contingent event](THE-SOURCE-OF-ORDER-IN-A-CONTINGENT-EVENT.md) · Why can the Westminster account call an event contingent if it affirms an unchanging decree?

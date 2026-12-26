@@ -14,3 +14,7 @@ The editors describe the survey as drawing on the regional studies. Agreement am
 
 - [Global and World History: Connected Histories, Provincializing Europe](08-GLOBAL-HISTORY.md)
 - [A missing source in the Handbook of Texas](A-MISSING-SOURCE-IN-THE-HANDBOOK-OF-TEXAS.md) · Where can a reader find sources that a historical handbook leaves out of an individual town entry?
+
+## The War of 1812 in the Canadas
+
+- [The delay after Laura Secord’s warning](../historical-geography/THE-DELAY-AFTER-LAURA-SECORDS-WARNING.md) · Who did the fighting at Beaver Dams after a civilian carried news of an American attack?

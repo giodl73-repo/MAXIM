@@ -470,3 +470,7 @@ A converging lens of focal length f performs a 2D FT:
 **Fabry-Perot: transmission vs. reflection**: At resonance, transmission is HIGH (energy stored in cavity leaks through). Between resonances, reflection is high. This is not obvious intuitively -- it comes from the coherent addition of all round-trip reflections.
 
 **Holography requires coherence**: The object and reference beams must be mutually coherent. OPD between all object paths and reference path must be < l_c. For an extended object, this can require l_c of meters -- hence laser illumination is mandatory (not just "bright" light).
+
+## Tracing light through familiar scenes
+
+- [The dark patch on a soap bubble](THE-DARK-PATCH-ON-A-SOAP-BUBBLE.md) · Why can an almost vanishing layer of soap film reflect less light than a slightly thicker one?

@@ -12,3 +12,7 @@ Six weeks later the meaning of the sound changed again. On August 31 a bell at S
 
 - [The Italian Renaissance and its states](THE-ITALIAN-RENAISSANCE-AND-ITS-STATES.md)
 - [The Venetian grain office in a year of shortage](THE-VENETIAN-GRAIN-OFFICE-IN-A-YEAR-OF-SHORTAGE.md) · How did officials weigh the needs of the lagoon city against supplies from the mainland?
+
+## Florence in Villani’s chronicle
+
+- [The public kiss and the burned registers of Florence](THE-PUBLIC-KISS-AND-THE-BURNED-REGISTERS-OF-FLORENCE.md) · What had to change before a Florentine exile could safely return after a peace ceremony?

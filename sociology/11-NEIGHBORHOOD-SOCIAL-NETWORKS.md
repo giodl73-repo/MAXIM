@@ -14,3 +14,7 @@ Neighborhood studies also examine shared expectations about whether residents wi
 
 See also [Civic participation](CIVIC-PARTICIPATION.md).
 - [Boundaries in social network research](BOUNDARIES-IN-SOCIAL-NETWORK-RESEARCH.md)
+
+## United States census comparisons
+
+- [County growth and the North Dakota denominator](../demography/COUNTY-GROWTH-AND-THE-NORTH-DAKOTA-DENOMINATOR.md) · Does the fastest-growing county necessarily add the most residents?

@@ -21,3 +21,7 @@ Start at an identified production site, then trace how transport could connect i
 ## Date continuity as well as change
 
 A site can preserve later structures at the location of an earlier institution. Use dated remains and records to distinguish the beginnings of the activity from the phase that survives visibly. Evidence of trade continuing under the Yuan can clarify what outlasted the Southern Song while remaining evidence for a different date. [@r35Quanzhou]
+
+## Street life in Song China
+
+- [An inn with a second market at its door](../social-history/AN-INN-WITH-A-SECOND-MARKET-AT-ITS-DOOR.md) · What might a visitor to a Song city buy without entering the largest building in the street?

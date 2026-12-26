@@ -52,3 +52,7 @@ A town symbol fixes one location for a particular time. Villages could contain p
 ## Communities of the South Atlantic states
 
 - [The town Powhatan offered John Smith](THE-TOWN-POWHATAN-OFFERED-JOHN-SMITH.md) · What would moving the English settlement to Capahosic have meant for Powhatan’s authority?
+
+## Six Nations diplomacy
+
+- [Who steers in the Two Row Wampum account?](WHO-STEERS-IN-THE-TWO-ROW-WAMPUM-ACCOUNT.md) · Why does an early exchange over kinship terms matter to the Onondaga account of diplomacy with the Dutch?

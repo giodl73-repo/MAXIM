@@ -14,3 +14,7 @@ A person wakes, recalls the previous day, and resumes a task. The experiences di
 ## Hume on the origin of ideas
 
 - [The missing blue in Hume’s row of colours](THE-MISSING-BLUE-IN-HUMES-ROW-OF-COLOURS.md) · Is noticing a gap between shades enough to imagine the colour that belongs there?
+
+## Bertrand Russell on the reach of knowledge
+
+- [The chicken’s record of punctual meals](THE-CHICKENS-RECORD-OF-PUNCTUAL-MEALS.md) · Why can a long record of successful predictions leave Russell’s chicken in danger?

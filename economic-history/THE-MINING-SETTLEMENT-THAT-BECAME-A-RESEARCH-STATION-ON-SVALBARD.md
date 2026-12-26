@@ -14,3 +14,7 @@ The distinction explains the apparent puzzle in the photograph. Providing a star
 
 - [Scientific Expeditions — Humboldt, Darwin, Wallace, Challenger](../explorers/06-SCIENTIFIC-EXPEDITIONS.md)
 - [Where the Discovery expedition spent the winter](../social-history/WHERE-THE-DISCOVERY-EXPEDITION-SPENT-THE-WINTER.md) · Why would a party build a large Antarctic hut and sleep aboard ship?
+
+## Trade and displacement in Alaska and Washington
+
+- [The road that survived the Nabesna gold mine](../historical-geography/THE-ROAD-THAT-SURVIVED-THE-NABESNA-GOLD-MINE.md) · Why does a gravel road into an Alaska national park end near a former mining camp?

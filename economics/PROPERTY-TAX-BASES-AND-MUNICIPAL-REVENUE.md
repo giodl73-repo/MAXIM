@@ -7,3 +7,7 @@ In an illustrative jurisdiction with a uniform rate and a taxable base of 100 mi
 ## What a tax can measure
 
 - [The window that stopped admitting light](THE-WINDOW-THAT-STOPPED-ADMITTING-LIGHT.md) · Can a bricked-up window tell us how a household responded to a tax?
+
+## Smith on public revenue and public works
+
+- [The tax collector with an uncertain calendar](THE-TAX-COLLECTOR-WITH-AN-UNCERTAIN-CALENDAR.md) · Why might uncertainty about a payment matter independently of its size?

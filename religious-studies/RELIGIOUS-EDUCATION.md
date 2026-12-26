@@ -20,3 +20,11 @@ The Roman Catholic Order of Christian Initiation of Adults includes a catechumen
 - [Grandparents and the transmission of churchgoing](GRANDPARENTS-AND-THE-TRANSMISSION-OF-CHURCHGOING.md) · What does a three-generation survey show about family influence on church attendance?
 - [An Armenian primer joins literacy and Christian instruction](AN-ARMENIAN-PRIMER-JOINS-LITERACY-AND-CHRISTIAN-INSTRUCTION.md) · How did an Armenian primer connect learning to read with Christian teaching?
 - [An assignment can teach about religion through evidence](AN-ASSIGNMENT-CAN-TEACH-ABOUT-RELIGION-THROUGH-EVIDENCE.md) · How does assignment wording change when students study religious practice academically?
+
+## Augustine on preaching
+
+- [An eloquent sermon built on a weak reading](AN-ELOQUENT-SERMON-BUILT-ON-A-WEAK-READING.md) · What can a preacher do when verbal facility outruns understanding?
+
+## Civil authority and religious affiliation
+
+- [Worship and schooling in the Northwest Ordinance](../political-science/WORSHIP-AND-SCHOOLING-IN-THE-NORTHWEST-ORDINANCE.md) · How did a territorial charter protect worship while giving religion a public role?

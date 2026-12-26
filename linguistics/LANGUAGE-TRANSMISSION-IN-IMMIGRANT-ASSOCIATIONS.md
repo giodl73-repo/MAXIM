@@ -13,3 +13,11 @@ Such programmes depend on people who can teach, time families can commit and pla
 ## See also
 
 - [Language Shift](LANGUAGE-SHIFT.md)
+
+## Local and national work in early Scouting
+
+- [How a badge order traveled without a council](../sociology/HOW-A-BADGE-ORDER-TRAVELED-WITHOUT-A-COUNCIL.md) · Does a letter sent straight from a troop to headquarters show someone skipped procedure?
+
+## Work in northeastern industrial towns
+
+- [The reach of a Barre anarchist newspaper](../historical-geography/THE-REACH-OF-A-BARRE-ANARCHIST-NEWSPAPER.md) · How much of Barre’s granite workforce can an Italian anarchist newspaper speak for?

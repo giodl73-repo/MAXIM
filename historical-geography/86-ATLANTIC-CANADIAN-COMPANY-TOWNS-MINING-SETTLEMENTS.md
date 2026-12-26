@@ -49,3 +49,15 @@ For Buchans, mark the mine, workers’ quarters, and hospital on a dated town pl
 ## Communities of the Plains and Mountain West
 
 - [Why miners’ families spent a winter in tents at Ludlow](WHY-MINERS-FAMILIES-SPENT-A-WINTER-IN-TENTS-AT-LUDLOW.md) · How did a Colorado coal strike turn into a struggle over where children could live?
+
+## Work and wages in imperial Germany
+
+- [The political price of a house in Krupp’s address to workers](../social-history/THE-POLITICAL-PRICE-OF-A-HOUSE-IN-KRUPPS-ADDRESS-TO-WORKERS.md) · Why did Alfred Krupp bring up housing and schools while warning employees about Social Democracy?
+
+## Reading the remains of a mine
+
+- [Two wheels above a colliery after coal winding ended](../infrastructure-systems/TWO-WHEELS-ABOVE-A-COLLIERY-AFTER-COAL-WINDING-ENDED.md) · Why did Grange colliery remain useful after its workings joined a neighboring mine?
+
+## Industrial settlements in England and Wales
+
+- [The small farms inside Cornwall’s mining landscape](THE-SMALL-FARMS-INSIDE-CORNWALLS-MINING-LANDSCAPE.md) · Why would a history of deep metal mining in southwest England include smallholdings and ports?

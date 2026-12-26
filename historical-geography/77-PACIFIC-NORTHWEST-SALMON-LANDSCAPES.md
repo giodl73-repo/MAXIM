@@ -60,3 +60,7 @@ In 1957 the reservoir behind The Dalles Dam submerged Celilo Falls. The loss cha
 ## The changing American West
 
 - [A second chapter for Washington’s Elwha River](A-SECOND-CHAPTER-FOR-WASHINGTONS-ELWHA-RIVER.md) · Why was the Lower Elwha Klallam Tribe still changing the river a decade after dam removal?
+
+## Tlingit and Haida encounters
+
+- [The trading canoes that stopped short of Sitka](THE-TRADING-CANOES-THAT-STOPPED-SHORT-OF-SITKA.md) · How did a Tlingit withdrawal in 1804 divert trade from Russian merchants?

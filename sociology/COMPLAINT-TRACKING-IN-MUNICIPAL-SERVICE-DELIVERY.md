@@ -7,3 +7,7 @@ To interpret a status, follow the request number rather than only the date the c
 ## Access to city services
 
 - [Where a New York service request drops off the map](WHERE-A-NEW-YORK-SERVICE-REQUEST-DROPS-OFF-THE-MAP.md) · Why might an intersection appear in a borough total and disappear from a community board report?
+
+## Experiments at Hull-House
+
+- [Twelve women on an evening alley survey](TWELVE-WOMEN-ON-AN-EVENING-ALLEY-SURVEY.md) · What did the thousand reports from Hull-House actually count?

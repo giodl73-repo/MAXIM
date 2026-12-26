@@ -14,3 +14,7 @@ UNESCO's International Standard Classification of Education classifies programme
 
 - [Higher Education: Structure and Crises](06-HIGHER-EDUCATION.md)
 - [Education systems and pathways](34-EDUCATION-SYSTEMS-AND-PATHWAYS.md)
+
+## Tests of university learning in Newman
+
+- [What a cultivated manner could prove to Newman](WHAT-A-CULTIVATED-MANNER-COULD-PROVE-TO-NEWMAN.md) · How far did Newman expect a liberal education to shape a person’s conduct?

@@ -11,3 +11,7 @@ The outer margin can be especially important because the newest increment may st
 ## See also
 
 - [Zoology](00-OVERVIEW.md)
+
+## Accounting for the catch
+
+- [Following a year of fish through a decade of records](../ecology/FOLLOWING-A-YEAR-OF-FISH-THROUGH-A-DECADE-OF-RECORDS.md) · Why does a fisheries analyst move diagonally across a table of catch by age and year?

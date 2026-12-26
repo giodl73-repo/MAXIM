@@ -557,3 +557,7 @@ Map projections are a concrete application of topics from differential geometry 
 ## Following the clues on a map
 
 - [A crater that appears twice on a lunar map](A-CRATER-THAT-APPEARS-TWICE-ON-A-LUNAR-MAP.md) · How can a reader tell whether two crater symbols near the edge of a lunar map represent one feature?
+
+## Reading maps of other worlds
+
+- [Choosing the right panel on a map of Mars](CHOOSING-THE-RIGHT-PANEL-ON-A-MAP-OF-MARS.md) · Which of three map panels should contain a volcano sitting exactly on the Martian equator?

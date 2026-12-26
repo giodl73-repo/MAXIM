@@ -40,3 +40,7 @@ The twentieth-century Euphrates Scheme placed the Tabqa Dam upstream of Raqqa an
 
 - [Punjab Canal Colonies](71-PUNJAB-CANAL-COLONIES.md) traces another case where irrigation and settlement were planned together.
 - [Sri Lanka’s Dry-Zone Tank Landscapes](70-SRI-LANKA-DRY-ZONE-TANK-LANDSCAPES.md) follows the relationship between settlements and stored water.
+
+## Water and settlement across Asia
+
+- [An artificial river through Shushtar](../geography/AN-ARTIFICIAL-RIVER-THROUGH-SHUSHTAR.md) · How could one additional watercourse change both the supply of a town and the use of a dry plain?

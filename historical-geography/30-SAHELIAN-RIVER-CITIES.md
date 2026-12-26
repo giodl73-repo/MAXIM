@@ -58,3 +58,11 @@ See also [The medieval Sahel](THE-MEDIEVAL-SAHEL.md).
 ## Related reading
 
 - [Djenné-Djeno and early urban growth in the Inland Niger Delta](DJENNE-DJENO-AND-EARLY-URBAN-GROWTH-IN-THE-INLAND-NIGER-DELTA.md)
+
+## Rulers and writers of the western Sahel
+
+- [Pricing a house in gold at Massinah](../economic-history/PRICING-A-HOUSE-IN-GOLD-AT-MASSINAH.md) · Does a contract using gold throughout its accounts prove that every buyer handed over metal?
+
+## African settlements in their landscapes
+
+- [Reading Saint-Louis from quay to quay](../geography/READING-SAINT-LOUIS-FROM-QUAY-TO-QUAY.md) · How can a traveler find the center of the Senegalese island town without using the bridge as a starting point?

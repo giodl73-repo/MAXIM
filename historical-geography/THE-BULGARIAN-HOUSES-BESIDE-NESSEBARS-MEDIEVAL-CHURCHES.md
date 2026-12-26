@@ -14,3 +14,7 @@ A useful caption can give the medieval buildings their own dates and credit the 
 
 - [91 — The Danube Delta’s Fishing Villages and Border Changes](91-DANUBE-DELTA-FISHING-VILLAGES-BORDER-CHANGES.md)
 - [The shift of power from Sparta to Mystras](../political-history/THE-SHIFT-OF-POWER-FROM-SPARTA-TO-MYSTRAS.md) · How did a Frankish fortress become the center of Byzantine power in southern Greece?
+
+## Neighbours in the Ottoman Balkans
+
+- [A neighbour’s complaint in Sofia in 1618](../social-history/A-NEIGHBOURS-COMPLAINT-IN-SOFIA-IN-1618.md) · Whose version of a marriage dispute reached the written record of an Ottoman court in Sofia?

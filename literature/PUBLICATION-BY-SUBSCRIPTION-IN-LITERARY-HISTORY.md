@@ -13,3 +13,7 @@ A named subscriber may have wanted to read the work, support the author or signa
 ## See also
 
 - [Canon and Institutions](09-CANON-INSTITUTIONS.md)
+
+## Schiller writes to August Wilhelm Schlegel
+
+- [An apology for silence in the almanac correspondence](AN-APOLOGY-FOR-SILENCE-IN-THE-ALMANAC-CORRESPONDENCE.md) · Whose delay is Schiller explaining when he finally writes in September?

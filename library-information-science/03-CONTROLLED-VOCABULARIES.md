@@ -311,3 +311,7 @@ type system here versus a learned geometry there.
 ## Reading a historical encyclopedia
 
 - [Two vocabularies inside the Densho Encyclopedia](../historiography/TWO-VOCABULARIES-INSIDE-THE-DENSHO-ENCYCLOPEDIA.md) · Why does a historical encyclopedia retain an official term in a heading while questioning it in the article?
+
+## Inside The American Cyclopædia
+
+- [Aachen gets one line in an American encyclopedia](AACHEN-GETS-ONE-LINE-IN-AN-AMERICAN-ENCYCLOPEDIA.md) · What kind of information can survive in an entry with no description of the place?

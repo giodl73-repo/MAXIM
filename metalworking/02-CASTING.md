@@ -341,3 +341,7 @@ In non-structural applications (decorative, low-stress), some porosity is accept
 ## Steel products from the mill
 
 - [A slab for sheet and a billet for bars](A-SLAB-FOR-SHEET-AND-A-BILLET-FOR-BARS.md) · Why does a steel mill cast different shapes for orders of the same grade?
+
+## Reading a bronze cast
+
+- [Two colors on a radiograph of a bronze leg](../art-history/TWO-COLORS-ON-A-RADIOGRAPH-OF-A-BRONZE-LEG.md) · Why would an exterior repair leave no corresponding patch inside a hollow sculpture?

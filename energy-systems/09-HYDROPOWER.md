@@ -739,3 +739,7 @@ failure (China) killed an estimated 85,000-240,000 people. Oroville Dam spillway
 (2017, California) forced 188,000 evacuations. Dam safety requires ongoing monitoring,
 updated hydrological analysis (climate change increases design floods), and political will
 to invest in maintenance of aging infrastructure. The US has ~90,000 dams; average age >50 years.
+
+## Work in northeastern industrial towns
+
+- [The oxen at Paterson’s Great Falls](../historical-geography/THE-OXEN-AT-PATERSONS-GREAT-FALLS.md) · Why would entrepreneurs choose a waterfall for their first cotton mill and then set oxen to work?

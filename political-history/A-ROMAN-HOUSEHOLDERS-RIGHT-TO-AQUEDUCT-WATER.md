@@ -14,3 +14,7 @@ On a sketch of the house and channel, add a tank between them. The official can 
 
 - [Roman Municipal Settlement in North Africa](../historical-geography/139-ROMAN-NORTH-AFRICAN-TIMGAD.md)
 - [A food bill on a column beside Pompeii’s amphitheater](../economic-history/A-FOOD-BILL-ON-A-COLUMN-BESIDE-POMPEIIS-AMPHITHEATER.md) · How much of a Pompeian shopping list can we add up confidently?
+
+## Roman cities and routes in Hispania
+
+- [The stretch of Segovia’s water supply that visitors can see](../historical-geography/THE-STRETCH-OF-SEGOVIAS-WATER-SUPPLY-THAT-VISITORS-CAN-SEE.md) · What does the famous figure of 813 meters actually measure in Roman Segovia?

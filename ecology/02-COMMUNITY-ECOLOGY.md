@@ -243,3 +243,7 @@ See also [Ecosystem engineers](ECOSYSTEM-ENGINEERS.md).
 
 - [Transects and quadrats](TRANSECTS-AND-QUADRATS.md)
 - [Nurse plants in drylands](NURSE-PLANTS-IN-DRYLANDS.md)
+
+## Communities in transition
+
+- [A bird that can leave its partner behind](A-BIRD-THAT-CAN-LEAVE-ITS-PARTNER-BEHIND.md) · Why might a decline in whitebark pine cones change seed dispersal even more than the crop count suggests?

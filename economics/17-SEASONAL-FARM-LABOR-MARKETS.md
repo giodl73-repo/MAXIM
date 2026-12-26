@@ -39,3 +39,7 @@ Suppose farms need 80 people during one week and 160 the next. The demand peak i
 - [Worker Classification and Platform Labor](18-WORKER-CLASSIFICATION-PLATFORM-LABOR.md)
 
 See also [Hiring Halls and Irregular Labor Demand](HIRING-HALLS-AND-IRREGULAR-LABOR-DEMAND.md).
+
+## Compensating differences in Adam Smith
+
+- [A mason’s day rate in a year of frost](A-MASONS-DAY-RATE-IN-A-YEAR-OF-FROST.md) · Why compare annual receipts before declaring a craft unusually well paid?

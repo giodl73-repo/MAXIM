@@ -34,3 +34,7 @@ Studies of the settlement discuss local materials, climate, and household use to
 ## Rooms and routes through a house
 
 - [A family’s vertical slice of a Fujian tulou](A-FAMILYS-VERTICAL-SLICE-OF-A-FUJIAN-TULOU.md) · How could dozens of households share one courtyard without each household occupying a separate floor?
+
+## Houses and their plans
+
+- [The two routes through Larkin House](THE-TWO-ROUTES-THROUGH-LARKIN-HOUSE.md) · Why would a visitor in a Monterey adobe step outdoors to get to another room upstairs?

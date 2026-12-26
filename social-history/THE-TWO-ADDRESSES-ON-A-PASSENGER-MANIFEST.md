@@ -15,3 +15,7 @@ Use the uncle’s address to look for a directory listing and the mother’s to 
 - [A witness in the margin of a family tree](A-WITNESS-IN-THE-MARGIN-OF-A-FAMILY-TREE.md)
 - [A mother with five children and two at home](A-MOTHER-WITH-FIVE-CHILDREN-AND-TWO-AT-HOME.md) · How can I reconcile the child totals on a 1910 census return with the names listed in the household?
 - [Where the marine highway reaches Juneau](../geography/WHERE-THE-MARINE-HIGHWAY-REACHES-JUNEAU.md) · Why can a ferry route end at Juneau while a journey into town still has thirteen miles to go?
+
+## Around the world with Nellie Bly
+
+- [The twenty-second berth on the way to Brindisi](../explorers/THE-TWENTY-SECOND-BERTH-ON-THE-WAY-TO-BRINDISI.md) · Why would a sleeping car built for twenty-two carry at most twenty-one passengers?

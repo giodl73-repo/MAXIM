@@ -458,3 +458,11 @@ DUAL LICENSING:
 ## Everyday objects in private law
 
 - [A promise made for someone else’s benefit](A-PROMISE-MADE-FOR-SOMEONE-ELSES-BENEFIT.md) · Why did an absent third person’s role matter to the outcome of a contract dispute?
+
+## Village demands in Swabia in 1525
+
+- [When an extra day of work became a grievance](../economic-history/WHEN-AN-EXTRA-DAY-OF-WORK-BECAME-A-GRIEVANCE.md) · Under what circumstances would Swabian peasants in 1525 agree to additional work for a lord?
+
+## The goods in the 1893 sale statute
+
+- [A fire on either side of the bargain](A-FIRE-ON-EITHER-SIDE-OF-THE-BARGAIN.md) · How could moving the fire by a day change the account of a sale?

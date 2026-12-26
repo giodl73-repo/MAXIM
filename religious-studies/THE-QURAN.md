@@ -15,3 +15,11 @@ Arabic recitation is central to the Qur’an's life as scripture. A translation 
 - [Islam](10-ISLAM.md)
 - [Qur’anic commentary and teaching](51-QURANIC-COMMENTARY-TEACHING.md)
 - [Quranic reading traditions](QURANIC-READING-TRADITIONS.md)
+
+## Designing manuscript pages
+
+- [Lines of script and lines of leaves](../art-history/LINES-OF-SCRIPT-AND-LINES-OF-LEAVES.md) · How can a reader distinguish calligraphy from interlaced ornament on a decorated Qur’an leaf?
+
+## Ethical images in short surahs
+
+- [The neighbor missing from a display of devotion](THE-NEIGHBOR-MISSING-FROM-A-DISPLAY-OF-DEVOTION.md) · How do the two halves of surah 107 illuminate one another?

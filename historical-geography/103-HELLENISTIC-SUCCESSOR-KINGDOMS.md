@@ -15,3 +15,19 @@ Objects show some of the ways rulers addressed subjects and competitors. Coins b
 ## Related reading
 
 - [Aï Khanoum and its Bactrian hinterland](AI-KHANOUM-AND-ITS-BACTRIAN-HINTERLAND.md)
+
+## Alexandria in Strabo’s day
+
+- [Dinner at Alexandria’s royal Museum](../social-history/DINNER-AT-ALEXANDRIAS-ROYAL-MUSEUM.md) · What changed for the scholars of Alexandria when Egypt came under Roman rule?
+
+## Anatolian cities and the people they drew
+
+- [The public buildings Rome inherited at Pergamon](THE-PUBLIC-BUILDINGS-ROME-INHERITED-AT-PERGAMON.md) · Did a change of rulers require a new setting for public life at Pergamon?
+
+## The questions Polybius asks of history
+
+- [The decision before Alexander crossed into Asia](../historiography/THE-DECISION-BEFORE-ALEXANDER-CROSSED-INTO-ASIA.md) · Why does Polybius place the beginning of a war at the end of a sequence?
+
+## Athens and the people who supplied it
+
+- [The grain supplies in the record of Phaidros of Sphettos](THE-GRAIN-SUPPLIES-IN-THE-RECORD-OF-PHAIDROS-OF-SPHETTOS.md) · Why would Athenians praise the same commander for a journey to a king and for keeping their countryside peaceful?

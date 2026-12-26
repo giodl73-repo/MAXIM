@@ -12,3 +12,7 @@ A single spelling slip does not reveal every speaker’s pronunciation or date t
 
 - [Attic Greek and the Koine](ATTIC-GREEK-AND-THE-KOINE.md)
 - [Two ways to complete a verb in the history of Greek](TWO-WAYS-TO-COMPLETE-A-VERB-IN-THE-HISTORY-OF-GREEK.md) · How can one sentence show both the infinitive and a construction that took over many of its jobs?
+
+## Reading the marks in Attic Greek
+
+- [The sound of gamma before another gamma](THE-SOUND-OF-GAMMA-BEFORE-ANOTHER-GAMMA.md) · Why does φθόγγος resist a letter-by-letter reading with two hard g sounds?

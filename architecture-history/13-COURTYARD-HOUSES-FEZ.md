@@ -28,3 +28,7 @@ See also the [architectural history overview](00-OVERVIEW.md).
 
 - [The courtyard of the Doge’s Palace](THE-COURTYARD-OF-THE-DOGES-PALACE.md)
 - [Low-rise public housing at Cressingham Gardens](LOW-RISE-PUBLIC-HOUSING-AT-CRESSINGHAM-GARDENS.md)
+
+## Decorating a room
+
+- [Shelves at two levels in a Damascus reception room](../furniture/SHELVES-AT-TWO-LEVELS-IN-A-DAMASCUS-RECEPTION-ROOM.md) · Why might a guest see prized ceramics on one shelf while a coffee tray came from another?

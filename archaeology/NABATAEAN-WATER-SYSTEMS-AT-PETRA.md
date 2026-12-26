@@ -17,3 +17,7 @@ A cistern documents storage at a particular place. A surviving connection or a c
 ## Settlements and power in the ancient Levant
 
 - [The last three cubits in Jerusalem’s Siloam tunnel](../epigraphy/THE-LAST-THREE-CUBITS-IN-JERUSALEMS-SILOAM-TUNNEL.md) · What did the tunnel crews in Jerusalem know about each other before they broke through?
+
+## Cities of the Indus civilization
+
+- [The heaps of sand beside the drains at Mohenjo-daro](../social-history/THE-HEAPS-OF-SAND-BESIDE-THE-DRAINS-AT-MOHENJO-DARO.md) · What traces of the work of keeping an Indus city clean survived beside its drains?

@@ -609,3 +609,7 @@ See also [Urban Tree Pits and Streetscape Design](URBAN-TREE-PITS-AND-STREETSCAP
 - [Housing estates and public open space](HOUSING-ESTATES-AND-PUBLIC-OPEN-SPACE.md)
 - [Parks and school shared-use agreements](PARKS-AND-SCHOOL-SHARED-USE-AGREEMENTS.md)
 - [The public realm in station-area plans](THE-PUBLIC-REALM-IN-STATION-AREA-PLANS.md)
+
+## Sites of colonial settlement on the southern Atlantic coast
+
+- [Charles Town moved before its civic square took shape](../historical-geography/CHARLES-TOWN-MOVED-BEFORE-ITS-CIVIC-SQUARE-TOOK-SHAPE.md) · Which side of the Ashley River belongs on a map of Charles Town in 1670?

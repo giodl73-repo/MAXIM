@@ -37,3 +37,7 @@ Suppose two groups learn word pairs to the same criterion, and the group that sl
 
 - [Attention and Memory](02-ATTENTION-MEMORY.md)
 - [Autobiographical Memory Across the Lifespan](12-AUTOBIOGRAPHICAL-MEMORY-LIFESPAN.md)
+
+## Reports from the edge of sleep
+
+- [Gliding down stairs without touching them](../psychology/GLIDING-DOWN-STAIRS-WITHOUT-TOUCHING-THEM.md) · Which features disappear when a dream diary calls every unsupported movement flying?

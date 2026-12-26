@@ -477,3 +477,11 @@ ENVIRONMENTAL ISSUES:
 **China's position in REE**: China does not own all REE deposits — Australia, USA (Mountain Pass), India, and others have significant resources. China dominates because it invested heavily in separation/processing infrastructure over decades. Separation of individual REE is technically challenging (adjacent lanthanides are chemically very similar) and requires long plant optimization. This is the actual bottleneck, not raw mining.
 
 **Byproduct metals**: Indium, germanium, gallium, cadmium, and tellurium are almost entirely produced as byproducts of zinc, aluminum, or copper smelting. Their supply is constrained not by ore grades but by production of the primary metal. You can't just "open an indium mine" — you need a Zn or Cu mine that has the right trace element concentrations.
+
+## Reading the remains of a mine
+
+- [Three loads at a Michigan shaft house](../infrastructure-systems/THREE-LOADS-AT-A-MICHIGAN-SHAFT-HOUSE.md) · Why did a copper mine need several kinds of conveyance in the same shaft?
+
+## Reading the old iron furnaces
+
+- [The second cargo of rock at Saugus](../metalworking/THE-SECOND-CARGO-OF-ROCK-AT-SAUGUS.md) · Why ship stone upriver to an ironworks already supplied with local ore?

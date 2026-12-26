@@ -15,3 +15,7 @@ Keep the fellowship category as one field. Use another for occupation, supported
 - [Local historical societies](../sociology/LOCAL-HISTORICAL-SOCIETIES.md)
 - [Two editors on a Hakluyt Society volume](TWO-EDITORS-ON-A-HAKLUYT-SOCIETY-VOLUME.md) · Who decides how a newly proposed edition of a voyage account will take shape?
 - [A biographical nomination for a community organiser](A-BIOGRAPHICAL-NOMINATION-FOR-A-COMMUNITY-ORGANISER.md) · What case can a local historian make for including a relatively little-known person in a national biography?
+
+## The Royal Historical Society archives
+
+- [Three beginnings for the Royal Historical Society](THREE-BEGINNINGS-FOR-THE-ROYAL-HISTORICAL-SOCIETY.md) · Did the historians meeting on the Strand in 1868 already have a royal charter?

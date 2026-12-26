@@ -11,3 +11,7 @@ The location of an imperial court poses a different problem. Guinea's World Heri
 ## See also
 
 - [Historical geography](00-OVERVIEW.md)
+
+## Rulers and writers of the western Sahel
+
+- [Mansa Musa’s terms for a royal greeting](../political-history/MANSA-MUSAS-TERMS-FOR-A-ROYAL-GREETING.md) · How could Mali’s ruler observe court ceremony in Cairo without acknowledging a political superior?

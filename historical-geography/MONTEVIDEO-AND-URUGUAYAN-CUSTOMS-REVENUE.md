@@ -21,3 +21,7 @@ A longer study of Uruguayan fiscal geography finds a persistent concentration of
 ## Public places and records in South America
 
 - [From meat extract to frozen cargo at Fray Bentos](../economic-history/FROM-MEAT-EXTRACT-TO-FROZEN-CARGO-AT-FRAY-BENTOS.md) · How did the products shipped from an industrial settlement on the Uruguay River change?
+
+## Authority along the Río de la Plata
+
+- [The presidency that survived Uruguay’s plan for a council](THE-PRESIDENCY-THAT-SURVIVED-URUGUAYS-PLAN-FOR-A-COUNCIL.md) · Who would have dealt with a school question and a foreign ministry appointment under Uruguay’s constitutional compromise?

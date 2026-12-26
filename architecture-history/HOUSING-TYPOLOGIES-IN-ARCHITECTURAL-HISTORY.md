@@ -23,3 +23,7 @@ A type can recur under different ownership arrangements or building regulations.
 ## Rooms and routes through a house
 
 - [A view into the vanished hall at Old Soar](A-VIEW-INTO-THE-VANISHED-HALL-AT-OLD-SOAR.md) · What can a blocked window tell us about the relationship between a private chamber and a medieval hall?
+
+## Ancient architectural forms
+
+- [Morning callers and the Roman atrium](MORNING-CALLERS-AND-THE-ROMAN-ATRIUM.md) · Why does the presence of two open spaces complicate the reading of an elite Roman house plan?

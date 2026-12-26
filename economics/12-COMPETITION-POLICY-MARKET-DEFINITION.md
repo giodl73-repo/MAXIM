@@ -38,3 +38,7 @@ The candidate market can depend on product and geographic evidence together. Aft
 See also [microeconomics](01-MICROECONOMICS.md).
 
 [Natural monopoly and entry regulation](13-NATURAL-MONOPOLY-ENTRY-REGULATION.md) explains how network costs affect entry at different layers of an industry.
+
+## Reforming federal institutions
+
+- [The shorter freight journey that cost more in 1887](../historical-geography/THE-SHORTER-FREIGHT-JOURNEY-THAT-COST-MORE-IN-1887.md) · How did Congress try to protect shippers on sections of railway with little competition?

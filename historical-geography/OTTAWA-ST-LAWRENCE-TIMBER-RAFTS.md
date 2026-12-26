@@ -15,3 +15,7 @@ By the end of the nineteenth century, demand for square timber and supplies of l
 ## Canadian routes and the communities they served
 
 - [The people who built a detour to Kingston](THE-PEOPLE-WHO-BUILT-A-DETOUR-TO-KINGSTON.md) · Why did British planners hire workers to build a second route to a town already on the St Lawrence?
+
+## Routes out of slavery around Chesapeake Bay
+
+- [Harriet Tubman’s working landscape at Stewart’s Canal](HARRIET-TUBMANS-WORKING-LANDSCAPE-AT-STEWARTS-CANAL.md) · How could cutting timber on Maryland’s Eastern Shore teach someone about routes beyond the marsh?

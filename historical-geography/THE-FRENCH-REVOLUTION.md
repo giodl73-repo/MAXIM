@@ -17,3 +17,11 @@ In Saint-Domingue, enslaved people rose against plantation slavery in 1791. With
 ## See also
 
 - [Political history overview](../political-history/00-OVERVIEW.md)
+
+## Displays of power at Versailles
+
+- [Who would govern for five-year-old Louis XV](../political-history/WHO-WOULD-GOVERN-FOR-FIVE-YEAR-OLD-LOUIS-XV.md) · How did the French regency change in the first days of September 1715?
+
+## People and the weight of the past
+
+- [Roman costumes during a French revolution](../historiography/ROMAN-COSTUMES-DURING-A-FRENCH-REVOLUTION.md) · Why does Marx expect people attempting something new to reach for very old political names?

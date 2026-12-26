@@ -14,3 +14,7 @@ An altar can bring together figures from a lineage's scriptures and deities conn
 
 - [Daoist religious traditions](DAOIST-RELIGIOUS-TRADITIONS.md)
 - [Daoist ordination and ritual lineages](67-DAOIST-ORDINATION-RITUAL-LINEAGES.md)
+
+## Carving jade
+
+- [A peach harvest on a jade mountain](../art-history/A-PEACH-HARVEST-ON-A-JADE-MOUNTAIN.md) · How does a carver link a distant pavilion with the figures below it in a Daoist landscape?

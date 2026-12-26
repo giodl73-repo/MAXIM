@@ -15,3 +15,7 @@ An Armagh result could therefore offer an image where the Belfast result lacks o
 - [A boundary change in a family search](A-BOUNDARY-CHANGE-IN-A-FAMILY-SEARCH.md)
 - [Two surnames under one Soundex code](TWO-SURNAMES-UNDER-ONE-SOUNDEX-CODE.md) · Why would the same census index card drawer hold both Banks and Banes?
 - [Three dates on a toy brick patent](../engineers-inventors/THREE-DATES-ON-A-TOY-BRICK-PATENT.md) · Which date belongs beside the filing of the United States application for a toy building brick?
+
+## Following a family through US census records
+
+- [The mortgage beside a family farm](THE-MORTGAGE-BESIDE-A-FAMILY-FARM.md) · Which marks in a 1920 household record suggest another way to trace a farm through county records?

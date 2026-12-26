@@ -22,3 +22,7 @@ The 1891 map names the Congo Free State, ruled by Leopold II. Its administration
 ## Local authority and colonial settlement in Algeria
 
 - [Land titles under Algeria’s Warnier law of 1873](LAND-TITLES-UNDER-ALGERIAS-WARNIER-LAW-OF-1873.md)
+
+## Moroccan authority and foreign agreements
+
+- [A changing reserve for Morocco’s new bank](../economic-history/A-CHANGING-RESERVE-FOR-MOROCCOS-NEW-BANK.md) · Why would the State Bank of Morocco have needed more cash behind the same note issue in its first year than in its third?

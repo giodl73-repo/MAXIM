@@ -36,3 +36,7 @@ Begin with the piano and rhythm section, then count groups of twelve bars as the
 
 - [Twentieth-Century Jazz](09-20TH-CENTURY-JAZZ.md)
 - [Rhythm and Meter](03-RHYTHM-METER.md)
+
+## The work behind an orchestral performance
+
+- [An early trumpet and a loud flute section](AN-EARLY-TRUMPET-AND-A-LOUD-FLUTE-SECTION.md) · What can the conductor of a large ensemble see that players following individual parts might miss?

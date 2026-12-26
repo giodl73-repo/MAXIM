@@ -42,3 +42,7 @@ See also [customary law in state courts](18-CUSTOMARY-LAW-STATE-COURTS.md) for i
 ## Further reading in MAXIM
 
 - [Haudenosaunee Towns and Confederacy Geographies](../historical-geography/82-HAUDENOSAUNEE-TOWNS-CONFEDERACY.md)
+
+## Six Nations diplomacy
+
+- [Thirteen figures at the Canandaigua council](../historical-geography/THIRTEEN-FIGURES-AT-THE-CANANDAIGUA-COUNCIL.md) · What did the George Washington Belt convey about peace that the treaty’s land clauses could leave obscure?

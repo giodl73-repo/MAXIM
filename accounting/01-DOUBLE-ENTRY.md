@@ -374,3 +374,11 @@ Because gross + the contra carries information you'd lose by netting. `Equipment
 `Accumulated Depreciation 2,000` tells you the asset's original cost *and* how much life is
 used up; a single `8,000` net figure hides both. Contra-accounts are the soft-delete /
 tombstone pattern: keep the original, record the offset separately.
+
+## Following a transaction through the books
+
+- [A balanced ledger with the wrong customer balance](A-BALANCED-LEDGER-WITH-THE-WRONG-CUSTOMER-BALANCE.md) · How could a payment go to the wrong customer account without changing the receivables total?
+
+## The records of Italian merchants
+
+- [Schoolboys and ledgers in early Renaissance Florence](../economic-history/SCHOOLBOYS-AND-LEDGERS-IN-EARLY-RENAISSANCE-FLORENCE.md) · Can two figures near eighty percent establish a century of steady literacy in Florence?

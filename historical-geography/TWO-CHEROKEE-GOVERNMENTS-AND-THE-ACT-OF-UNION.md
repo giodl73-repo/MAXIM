@@ -14,3 +14,7 @@ The contrast shows how the delegates handled continuity. They could join politic
 
 - [Cherokee Syllabary Newspaper Printing](../world-languages/CHEROKEE-SYLLABARY-NEWSPAPER-PRINTING.md)
 - [Finding Congo Square under another name](FINDING-CONGO-SQUARE-UNDER-ANOTHER-NAME.md) · How can an 1819 account of a Sunday gathering in New Orleans be matched to a map that labels the square differently?
+
+## Cherokee removal and its records
+
+- [The escort on John Bell’s road to Memphis](THE-ESCORT-ON-JOHN-BELLS-ROAD-TO-MEMPHIS.md) · Why is a military escort a poor guide to a Cherokee party’s position on the removal treaty?

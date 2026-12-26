@@ -12,3 +12,11 @@ The Church of England describes religious communities that include laypeople and
 
 - [Christianity](09-CHRISTIANITY.md)
 - [Christian Monastic Rules in Comparative Reading](33-CHRISTIAN-MONASTIC-RULES-COMPARISON.md)
+
+## Catholic teaching in Lumen Gentium
+
+- [Who is called to holiness in a council document](WHO-IS-CALLED-TO-HOLINESS-IN-A-COUNCIL-DOCUMENT.md) · What does a universal invitation leave room to distinguish among ways of life?
+
+## Rites in the Didache and Justin Martyr
+
+- [Who fasts before a baptism](WHO-FASTS-BEFORE-A-BAPTISM.md) · How far beyond the candidate do early accounts extend participation in preparation?

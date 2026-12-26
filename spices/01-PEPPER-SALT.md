@@ -317,3 +317,11 @@ WHAT'S CERTAIN:
 **Piperine ≠ capsaicin mechanism:** Both cause "heat" sensation but bind different receptor sites and have different structural classes. Capsaicin = vanilloid alkaloid binding TRPV1 transmembrane domain. Piperine = piperidine alkaloid with a more complex binding pattern.
 
 **Kosher salt is not blessed:** The name comes from the kashering process (drawing blood from meat for kosher dietary laws). The salt itself is chemically identical to other NaCl products — just coarser ground for better blood absorption. Rabbinical blessing not involved.
+
+## Markets on the ancient Indian coast
+
+- [The village where pepper ships took on cargo](../historical-geography/THE-VILLAGE-WHERE-PEPPER-SHIPS-TOOK-ON-CARGO.md) · Why did ships leave the market at Nelcynda before loading for the voyage home?
+
+## On the road to Dandi
+
+- [Counting salt for a village and its bullocks](../political-history/COUNTING-SALT-FOR-A-VILLAGE-AND-ITS-BULLOCKS.md) · How well do the quantities in Gandhi’s speech at Aslali support his estimate of a village’s tax burden?

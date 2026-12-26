@@ -13,3 +13,7 @@ Blank pages are part of the album’s surviving form. Their presence alone does 
 ## See also
 
 - [Family Photo Albums and Chronology](FAMILY-PHOTO-ALBUMS-AND-CHRONOLOGY.md)
+
+## Researching oral accounts of slavery
+
+- [Two photographs beside one interview with Mollie Williams](../historiography/TWO-PHOTOGRAPHS-BESIDE-ONE-INTERVIEW-WITH-MOLLIE-WILLIAMS.md) · Does a second portrait of the same speaker establish a second interview?

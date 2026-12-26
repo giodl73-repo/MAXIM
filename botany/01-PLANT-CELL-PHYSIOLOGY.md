@@ -317,3 +317,7 @@ Plants coordinate growth via chemical signals. The full set comprises nine major
 ## Related plant structure and development
 
 - [How callose gates plasmodesmata](HOW-CALLOSE-GATES-PLASMODESMATA.md)
+
+## Five ways to recognize a monocot
+
+- [The source of warmth inside a skunk cabbage hood](THE-SOURCE-OF-WARMTH-INSIDE-A-SKUNK-CABBAGE-HOOD.md) · Which part of a skunk cabbage can warm an early spring flowering chamber surrounded by snow?

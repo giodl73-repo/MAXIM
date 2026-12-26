@@ -14,3 +14,7 @@ The change brings the person who negotiated the quality to the point of inspecti
 
 - [Old Babylonian Kingdoms and City Networks](../historical-geography/138-OLD-BABYLONIAN-CITY-NETWORKS.md)
 - [The governors who kept the Assyrian post moving](../historical-geography/THE-GOVERNORS-WHO-KEPT-THE-ASSYRIAN-POST-MOVING.md) · What could slow a royal message on a road already in service?
+
+## Livelihoods in Hammurabi’s Babylonian laws
+
+- [The second receipt a Babylonian trading agent needed](THE-SECOND-RECEIPT-A-BABYLONIAN-TRADING-AGENT-NEEDED.md) · Why would a record of goods entrusted to a traveler fail to settle his account on returning home?

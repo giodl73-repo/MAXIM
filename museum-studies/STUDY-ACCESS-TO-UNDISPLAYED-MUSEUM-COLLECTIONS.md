@@ -13,3 +13,7 @@ A gallery can show the front of a print in relation to others on the wall. A stu
 ## Art collections and their histories
 
 - [Comparing objects in the Met’s American Wing study collection](COMPARING-OBJECTS-IN-THE-METS-AMERICAN-WING-STUDY-COLLECTION.md)
+
+## How American learned institutions worked
+
+- [Two kinds of mineral in the Smithsonian charter](TWO-KINDS-OF-MINERAL-IN-THE-SMITHSONIAN-CHARTER.md) · Why would two mineral specimens in the same institution be kept apart?

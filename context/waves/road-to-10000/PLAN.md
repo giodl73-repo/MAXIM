@@ -1,8 +1,8 @@
 # MAXIM from 7,500 to 10,000
 
-**Wave 1 delivered 500 guides.** [Read the new collection](../road-to-8000/PLAN.md) or [check the 8,000-guide results](../road-to-8000/COVERAGE-AT-8000.md). Use the [20% history and geography plan](DIVISION-PROPOSAL.md) and [remaining 100-division budget](../road-to-8000/DIVISIONS.tsv) for the next four waves.
+**All five waves are complete.** [Browse 96 new reading paths](READING-PATHS.md), [check coverage at 10,000](COVERAGE-AT-10000.md) or [compare all five waves by division](DIVISIONS.tsv). The [first 500 guides](../road-to-8000/PLAN.md) have their own reading paths and [8,000-guide results](../road-to-8000/COVERAGE-AT-8000.md).
 
-The rest of this page preserves the initial proposal. Its 700 history additions, 080 pilot and section targets were superseded by the working allocation, the [081 pilot review](BATCH-01-PILOT-REVIEW.md) and the [wave results](../road-to-8000/COVERAGE-AT-8000.md).
+The rest of this page preserves the initial proposal. The [revised allocation](DIVISION-PROPOSAL.md) and [081 pilot review](BATCH-01-PILOT-REVIEW.md) superseded the original class mix and pilot. Waves 2–5 use the [Markdown source workflow](../../../README.md). Their delivery checks cover the source files, citations and catalog.
 
 Use five waves of 500 guides, delivered in batches of 100. The baseline is the [verified 7,500 ledger](../road-to-7500/COVERAGE-AT-7500.md) at commit `00676dcd1`. Aim for 99 occupied Dewey divisions and approximately 600 sections with five individually assessed guides. At baseline, 97 divisions are occupied and 458 sections meet the assessed threshold.
 

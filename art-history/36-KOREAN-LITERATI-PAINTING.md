@@ -27,3 +27,7 @@ See also the [art history overview](00-OVERVIEW.md).
 ## Related works and painting traditions
 
 - [Korean court documentary painting](KOREAN-COURT-DOCUMENTARY-PAINTING.md)
+
+## King Jeongjo’s journey to Hwaseong
+
+- [Korea’s civil service examination on a birthday screen](../social-history/KOREAS-CIVIL-SERVICE-EXAMINATION-ON-A-BIRTHDAY-SCREEN.md) · What kind of royal birthday celebration also made room for an examination and military exercises?

@@ -12,3 +12,7 @@ The Spanish Civil War fractured this literary world. Death, exile, and political
 
 - [Literature](00-OVERVIEW.md)
 - [Spanish Golden Age corrales](110-SPANISH-GOLDEN-AGE-CORRALES.md)
+
+## A changing front in the Spanish Civil War
+
+- [The fighting inside Republican Barcelona in May 1937](../political-history/THE-FIGHTING-INSIDE-REPUBLICAN-BARCELONA-IN-MAY-1937.md) · Which political divisions disappear when a map gives Barcelona a single Republican colour?

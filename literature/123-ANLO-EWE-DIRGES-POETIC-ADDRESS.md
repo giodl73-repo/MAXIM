@@ -25,3 +25,7 @@ Kofi Awoonor’s literary use of the dirge offers a specific case for comparing 
 ## Related language reference articles
 
 - [The poet’s loneliness in Ewe oral tradition](THE-POETS-LONELINESS-IN-EWE-ORAL-TRADITION.md)
+
+## Time and distance in Po Chü-i’s poems
+
+- [An unanswered question for Yüan Chēn](AN-UNANSWERED-QUESTION-FOR-YUAN-CHEN.md) · Why does Po Chü-i ask a dead friend for news about people they both knew?

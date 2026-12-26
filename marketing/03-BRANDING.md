@@ -318,3 +318,7 @@ brand's value.
 ## How a print advertisement works
 
 - [A sewing machine repeated around the world](A-SEWING-MACHINE-REPEATED-AROUND-THE-WORLD.md) · How does a sheet of small scenes make a single brand seem familiar almost everywhere?
+
+## The travels of a trade card
+
+- [The second offer on the back of a soap card](THE-SECOND-OFFER-ON-THE-BACK-OF-A-SOAP-CARD.md) · How could a collector hide the reason for choosing one soap over another?

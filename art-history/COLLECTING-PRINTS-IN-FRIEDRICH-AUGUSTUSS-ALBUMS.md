@@ -13,3 +13,11 @@ Sheets carrying the prints can come from a different period than the impressions
 ## See also
 
 - [Printmaking](60-PRINTMAKING.md)
+
+## Collecting the Penny Black
+
+- [The two upper corners of an official Penny Black](THE-TWO-UPPER-CORNERS-OF-AN-OFFICIAL-PENNY-BLACK.md) · How can a collector distinguish a stamp intended for official mail from one actually issued for it?
+
+## The travels of a trade card
+
+- [Counting advertisements on a scrapbook page](../marketing/COUNTING-ADVERTISEMENTS-ON-A-SCRAPBOOK-PAGE.md) · Should every little flower pasted beside a brand name count as another trade card?

@@ -14,3 +14,7 @@ On a section of the house, mark the stove and table beside one another. Now trac
 
 - [The shared gallery of a courtyard tenement](THE-SHARED-GALLERY-OF-A-COURTYARD-TENEMENT.md)
 - [A hatch in the living room at Fallingwater](A-HATCH-IN-THE-LIVING-ROOM-AT-FALLINGWATER.md) · How does a path into Bear Run change the relationship between a living room and a stream?
+
+## How kitchens worked
+
+- [A tunnel from the kitchen to the milk crocks](../culinary-history/A-TUNNEL-FROM-THE-KITCHEN-TO-THE-MILK-CROCKS.md) · Why did a ranch kitchen in Kansas have a passage leading underground?

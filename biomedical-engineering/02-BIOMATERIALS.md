@@ -533,3 +533,7 @@ foreign body response (scaffold outlasts need).
 | Whether a stent needs balloon expansion | CoCrMo or 316L stainless steel | High radial strength trades against flexibility and deliverability. |
 | Whether soft-tissue implants need elastic bioinert material | Silicone | Bioinert does not mean immune-invisible; encapsulation and rupture remain concerns. |
 | Whether bone graft substitute needs osteoconduction | Beta-TCP or hydroxyapatite | Resorption and new bone formation must be balanced for the defect. |
+
+## Objects in the history of surgery and eye care
+
+- [A lens implant beside a prosthetic eye](../clinical-medicine/A-LENS-IMPLANT-BESIDE-A-PROSTHETIC-EYE.md) · Which part of the eye does an intraocular lens replace after cataract surgery?

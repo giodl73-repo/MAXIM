@@ -32,3 +32,7 @@ A site plan gives spatial relationships among buildings. A date from a construct
 ## Communities of the Plains and Mountain West
 
 - [A shared date for the Pueblo Revolt](A-SHARED-DATE-FOR-THE-PUEBLO-REVOLT.md) · Why did coordinating an uprising in New Mexico in 1680 require agreement across communities?
+
+## Settlements and livelihoods in the Rocky Mountain West
+
+- [The villages above the cliffs at Mesa Verde](THE-VILLAGES-ABOVE-THE-CLIFFS-AT-MESA-VERDE.md) · Where would a map of Ancestral Pueblo homes put the greatest concentration of households at Mesa Verde?

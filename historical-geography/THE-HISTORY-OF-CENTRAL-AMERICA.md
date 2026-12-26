@@ -22,3 +22,7 @@ Panama followed a different political course through union with Colombia before 
 ## Caribbean histories of freedom and displacement
 
 - [From Saint Vincent to the coast of Belize](FROM-SAINT-VINCENT-TO-THE-COAST-OF-BELIZE.md) · Why does the history of Garifuna settlement in Belize pass through Honduras?
+
+## Changing governments in Central America
+
+- [The Costa Rican barracks set aside for a museum](THE-COSTA-RICAN-BARRACKS-SET-ASIDE-FOR-A-MUSEUM.md) · What can a property transfer tell us about the abolition of Costa Rica’s standing army?

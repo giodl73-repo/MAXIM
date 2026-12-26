@@ -436,3 +436,7 @@ Good formation requires turbulence in forming — a balance with drainage speed.
 wire side has finer fibers and fillers (washed through toward wire); the top
 side is coarser. Coated papers hide this. Uncoated printing papers may show
 two-sidedness in ink absorption. Twin-wire formers largely eliminate this.
+
+## From rag sorting to the wet sheet
+
+- [A pile of paper pressed twice](A-PILE-OF-PAPER-PRESSED-TWICE.md) · What disappeared from a stack of wet paper between its first and second pressing?

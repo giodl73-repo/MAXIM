@@ -12,3 +12,11 @@ If a caption described the second scene as an earlier stage of the fight because
 
 - [83 — Reading the Shahnameh in Illustrated Editions](../literature/83-SHAHNAMEH-ILLUSTRATED-EDITIONS.md)
 - [The bridge a reader of Genji might recognize](THE-BRIDGE-A-READER-OF-GENJI-MIGHT-RECOGNIZE.md) · What identifies a celebrated river in a screen painting without a named traveler?
+
+## Conserving paintings
+
+- [The gap left after a panel was repaired](THE-GAP-LEFT-AFTER-A-PANEL-WAS-REPAIRED.md) · Why did a Renaissance painting need work on the image after its wooden panel was sound again?
+
+## Reading mosaic floors
+
+- [The photograph behind a reassembled mosaic](THE-PHOTOGRAPH-BEHIND-A-REASSEMBLED-MOSAIC.md) · How could a dealer’s photograph help locate a man holding a cornucopia beside Ktisis?

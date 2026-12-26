@@ -21,3 +21,7 @@ See also [Voluntary associations](VOLUNTARY-ASSOCIATIONS.md).
 - [Municipal matching funds for cultural events](MUNICIPAL-MATCHING-FUNDS-FOR-CULTURAL-EVENTS.md)
 - [Commissioning the Vietnam Veterans Memorial](COMMISSIONING-THE-VIETNAM-VETERANS-MEMORIAL.md)
 - [Community benefits agreements](COMMUNITY-BENEFITS-AGREEMENTS.md)
+
+## Civil authority and religious affiliation
+
+- [Who could worship and who could vote in early Pennsylvania](../political-science/WHO-COULD-WORSHIP-AND-WHO-COULD-VOTE-IN-EARLY-PENNSYLVANIA.md) · Did the promise of protection for worship also establish eligibility to elect representatives?

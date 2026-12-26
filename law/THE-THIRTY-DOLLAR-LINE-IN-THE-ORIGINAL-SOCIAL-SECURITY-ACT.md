@@ -14,3 +14,11 @@ Repeat the same example for three months. Seventy-five dollars now enter the fed
 
 - [Public pensions](../economics/PUBLIC-PENSIONS.md)
 - [What Sunderland could do under the Public Health Act](WHAT-SUNDERLAND-COULD-DO-UNDER-THE-PUBLIC-HEALTH-ACT.md) · How far can a historian follow a proposed drain using the statute alone?
+
+## Reading a dependent child case in 1935
+
+- [Three children behind a single monthly payment](../sociology/THREE-CHILDREN-BEHIND-A-SINGLE-MONTHLY-PAYMENT.md) · What amount entered the federal calculation for three children in the same home?
+
+## The administration of old-age assistance in 1935
+
+- [Seventy in one year and sixty-five in another](../sociology/SEVENTY-IN-ONE-YEAR-AND-SIXTY-FIVE-IN-ANOTHER.md) · How could a change of calendar year alter the federal assessment of a state age rule?

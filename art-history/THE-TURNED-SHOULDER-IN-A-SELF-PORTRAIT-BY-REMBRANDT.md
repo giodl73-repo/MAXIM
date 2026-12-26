@@ -12,3 +12,7 @@ The National Gallery reports a useful surprise from the X-ray. Rembrandt origina
 
 - [Portraiture](56-PORTRAITURE.md)
 - [Two friends in a Renaissance double portrait](TWO-FRIENDS-IN-A-RENAISSANCE-DOUBLE-PORTRAIT.md) · What can a shared book suggest about the relationship between two sitters that a costume cannot?
+
+## The sitter and the portrait
+
+- [A portrait delivered by its own sitter](A-PORTRAIT-DELIVERED-BY-ITS-OWN-SITTER.md) · What gets left out of a story about the lifelike appearance of Velázquez’s Juan de Pareja?

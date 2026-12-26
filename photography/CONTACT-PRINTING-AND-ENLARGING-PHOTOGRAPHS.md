@@ -13,3 +13,7 @@ A small contact print and a larger print can share the same negative but differ 
 ## See also
 
 - [Darkroom](03-DARKROOM.md)
+
+## How early cameras worked
+
+- [Six exposures in a cardboard Brownie](SIX-EXPOSURES-IN-A-CARDBOARD-BROWNIE.md) · How could an inexpensive box camera produce prints the same size as its negatives?

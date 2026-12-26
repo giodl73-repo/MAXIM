@@ -13,3 +13,7 @@ A licensing decision can establish an authorized service area and language. The 
 ## See also
 
 - [Québécois French and Language Planning](65-QUEBECOIS-FRENCH-LANGUAGE-PLANNING.md)
+
+## Canadian arms and flags
+
+- [The dogwood on the Franco-Columbian flag](../social-history/THE-DOGWOOD-ON-THE-FRANCO-COLUMBIAN-FLAG.md) · What can a flag register tell us about a flower growing from another emblem?

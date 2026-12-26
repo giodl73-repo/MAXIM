@@ -14,3 +14,7 @@ Performance information can connect spending and service outcomes to decisions m
 
 - [Public Oversight of Drinking-Water Services](PUBLIC-OVERSIGHT-OF-DRINKING-WATER-SERVICES.md)
 - [Environmental Health](06-ENVIRONMENTAL-HEALTH.md)
+
+## Household utility labels and bills
+
+- [A water bill measured in hundreds of cubic feet](../plumbing/A-WATER-BILL-MEASURED-IN-HUNDREDS-OF-CUBIC-FEET.md) · How much water is one CCF, and why might a lower reading barely change the bill?

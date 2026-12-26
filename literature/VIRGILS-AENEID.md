@@ -14,3 +14,11 @@ At the end, the defeated Turnus appeals to Aeneas. Aeneas pauses, then sees the 
 
 - [The Aeneid’s underworld](152-AENEID-UNDERWORLD.md)
 - [Ennius and the beginnings of Roman historical epic](ENNIUS-AND-THE-BEGINNINGS-OF-ROMAN-HISTORICAL-EPIC.md)
+
+## Ports and inland towns of ancient North Africa
+
+- [The second foundation of Carthage](../historical-geography/THE-SECOND-FOUNDATION-OF-CARTHAGE.md) · How could Carthage become a provincial capital after Roman armies had destroyed it?
+
+## Letters and requests at Vindolanda
+
+- [A line of Virgil on a discarded tablet in Roman Britain](../historical-geography/A-LINE-OF-VIRGIL-ON-A-DISCARDED-TABLET-IN-ROMAN-BRITAIN.md) · Can a few lines of handwriting at Vindolanda identify a child learning to write in the commander’s house?

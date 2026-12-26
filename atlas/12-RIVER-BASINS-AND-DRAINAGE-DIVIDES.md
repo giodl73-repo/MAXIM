@@ -38,3 +38,7 @@ Some basins drain to an inland lake or low area with no surface outlet to the se
 ## Crossings in North America
 
 - [A river arrow that turns at Saint John](../geography/A-RIVER-ARROW-THAT-TURNS-AT-SAINT-JOHN.md) · Why can the current at Reversing Falls point inland on a map of a river draining to the sea?
+
+## North American landscapes from canyon to reef
+
+- [Where the South Nahanni cuts across the mountains](../geography/WHERE-THE-SOUTH-NAHANNI-CUTS-ACROSS-THE-MOUNTAINS.md) · Why does a river in the Northwest Territories cross ranges that look like natural drainage divides?

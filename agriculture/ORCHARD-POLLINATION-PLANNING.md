@@ -21,3 +21,11 @@ Where pollinizer trees are placed affects whether insects moving among blossoms 
 ## Insects as sources of materials and pollination
 
 - [Bumblebee visits to greenhouse tomatoes](BUMBLEBEE-VISITS-TO-GREENHOUSE-TOMATOES.md)
+
+## Work and memory in the southern Appalachians
+
+- [The apples that stayed at Flat Top Manor](../historical-geography/THE-APPLES-THAT-STAYED-AT-FLAT-TOP-MANOR.md) · What explains the difference between apples grown for the Cone family and those grown to sell?
+
+## Reading a fruit harvest
+
+- [Three blueberry bushes with the same spread](THREE-BLUEBERRY-BUSHES-WITH-THE-SAME-SPREAD.md) · Does choosing a shorter blueberry variety leave more room across a row?

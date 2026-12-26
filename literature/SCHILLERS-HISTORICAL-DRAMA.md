@@ -17,3 +17,7 @@ The action then moves through advisers and the handling of the death warrant. Th
 ## Reversals in European storytelling
 
 - [The second arrow in Wilhelm Tell](THE-SECOND-ARROW-IN-WILHELM-TELL.md) · Why does Schiller let Gessler see Tell put an arrow in his belt, then divert the crowd’s attention from the shot at the apple?
+
+## Schiller writes to August Wilhelm Schlegel
+
+- [Two invitations from Schiller on one sheet](TWO-INVITATIONS-FROM-SCHILLER-ON-ONE-SHEET.md) · How does praise for a piece on Dante turn into an editorial deadline?

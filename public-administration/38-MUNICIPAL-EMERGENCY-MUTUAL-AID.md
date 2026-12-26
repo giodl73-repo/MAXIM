@@ -11,3 +11,7 @@ Written agreements can address reimbursement, recordkeeping and demobilization. 
 ## See also
 
 - [public administration](00-OVERVIEW.md)
+
+## Supplying a Civil War army
+
+- [Two service areas around Fort Scott](../military-history/TWO-SERVICE-AREAS-AROUND-FORT-SCOTT.md) · How did Fort Scott’s local depot supply troops who fought much farther away?

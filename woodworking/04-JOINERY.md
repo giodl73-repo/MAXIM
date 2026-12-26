@@ -400,3 +400,7 @@ Glue only              Maximum        None          Long grain to long
 **Glue is strongest in long-grain-to-long-grain joints.** This surprises many beginners. A properly made edge glue joint (two pieces glued along their long grain faces) is often stronger than the wood itself — the wood will fail in the wood, not at the glue line. End grain absorbs glue like a sponge and creates a weak joint because the glue penetrates rather than bridging the surfaces. Use joints (mortise and tenon, dovetails) to provide long-grain glue surfaces for end-grain connections.
 
 **Mortise and tenon proportions are not arbitrary.** The 1/3-thickness rule for tenon thickness is the result of empirical testing: thinner tenons break under load; thicker tenons weaken the mortised piece by removing too much material. The 2/3 length rule ensures adequate glue surface without the tenon bottoming out (which would prevent the shoulders from seating).
+
+## A farm building at work
+
+- [Wagon doors at the end of a Dutch barn](../agriculture/WAGON-DOORS-AT-THE-END-OF-A-DUTCH-BARN.md) · How do the entrances to a Dutch barn reveal the work that happened inside?

@@ -53,3 +53,7 @@ See also [the historical geography overview](00-OVERVIEW.md).
 - Read destination histories to understand the conditions for settlement and return.
 
 See also [Acadian Routes from the Chesapeake](ACADIAN-ROUTES-FROM-THE-CHESAPEAKE.md).
+
+## Early Atlantic settlements in Canada
+
+- [The buildings carried to Port-Royal](THE-BUILDINGS-CARRIED-TO-PORT-ROYAL.md) · Why did a French expedition move its buildings across the Bay of Fundy after the winter of 1604–05?

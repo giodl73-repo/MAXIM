@@ -373,3 +373,7 @@ THE IMPOSSIBILITY THESIS — STRONGEST FORM
 **Jakobson's examples are usually gender**: His canonical example of what translation must do — "I hired a worker" in Russian requires choosing a gender — is useful precisely because it shows that grammatical constraints (not conceptual impossibility) drive most translation difficulties. The Russian translator doesn't face a conceptual impossibility; they face an information-addition requirement.
 
 **The equivalence debate connects to the formal semantics the learner knows**: Compositional semantics, model-theoretic semantics, formal pragmatics — all ask versions of the equivalence question. Two sentences are synonymous iff they have the same truth conditions in all possible worlds. Translation equivalence is a pragmatic notion that exceeds truth-conditional equivalence. This is a precise connection to the MIT TCS/logic background.
+
+## Using a digital history encyclopedia
+
+- [Three language editions of one Babylonian law entry](../historiography/THREE-LANGUAGE-EDITIONS-OF-ONE-BABYLONIAN-LAW-ENTRY.md) · Do three encyclopedia pages agreeing on the number of laws provide independent confirmation?

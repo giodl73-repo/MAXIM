@@ -312,3 +312,7 @@ The heat-affected zone around a weld sees temperatures that convert tempered mar
 
 **Grade numbers are not standardized globally**
 "4140 steel" is an AISI/SAE grade. EN (European), JIS (Japanese), and DIN (German) use completely different designations for equivalent compositions. Always verify by chemical analysis (% C, Cr, Mo), not by grade number alone.
+
+## Reading the old iron furnaces
+
+- [Two clocks at an iron furnace](TWO-CLOCKS-AT-AN-IRON-FURNACE.md) · How can a furnace take deliveries every half hour and release metal just twice a day?

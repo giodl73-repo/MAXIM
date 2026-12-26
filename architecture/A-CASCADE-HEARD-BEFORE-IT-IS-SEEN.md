@@ -14,3 +14,7 @@ On the deck that evening the water takes a different role again. It can hold the
 
 - [Water in the Generalife Courtyards](WATER-IN-GENERALIFE-COURTYARDS.md)
 - [A lake that looks like a river at Wimpole](A-LAKE-THAT-LOOKS-LIKE-A-RIVER-AT-WIMPOLE.md) · How can planting and a curved watercourse make a garden seem to continue beyond its actual boundaries?
+
+## Water in designed landscapes
+
+- [A waterfall with the sound of steady rain](A-WATERFALL-WITH-THE-SOUND-OF-STEADY-RAIN.md) · What makes a small terrace waterfall sound different from a rushing cascade nearby?

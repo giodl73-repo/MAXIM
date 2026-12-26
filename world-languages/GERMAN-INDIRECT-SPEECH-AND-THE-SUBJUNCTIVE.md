@@ -14,3 +14,7 @@ Some *Konjunktiv I* forms look identical to indicative forms. A writer who wants
 
 - [German language reference](05-GERMAN.md)
 - [German subordinate clause word order](GERMAN-SUBORDINATE-CLAUSE-WORD-ORDER.md)
+
+## Short German clauses at a station
+
+- [A German when for one missed connection](A-GERMAN-WHEN-FOR-ONE-MISSED-CONNECTION.md) · Why does als fit the day the train broke down?

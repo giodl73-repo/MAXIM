@@ -393,3 +393,11 @@ He chose it because it was the spacing of existing colliery tramways in his regi
 
 **"Brunel's broad gauge was wrong."**
 Technically, his broad gauge trains performed better. Commercially, network incompatibility was fatal. He was right about performance, wrong about the network effects of non-standardization. The lesson applies to any technology standard: being better does not guarantee winning if the ecosystem locks in an alternative.
+
+## Reading an industrial site
+
+- [The shafts that stayed when the belts arrived](THE-SHAFTS-THAT-STAYED-WHEN-THE-BELTS-ARRIVED.md) · Which part of an early factory’s power system changed when leather belts came into wider use?
+
+## Industrial settlements in England and Wales
+
+- [The seventy years behind the Iron Bridge](../economic-history/THE-SEVENTY-YEARS-BEHIND-THE-IRON-BRIDGE.md) · Which Abraham Darby belongs beside the furnace and which beside the bridge over the Severn?

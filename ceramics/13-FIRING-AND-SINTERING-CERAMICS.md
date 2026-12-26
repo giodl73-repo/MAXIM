@@ -34,3 +34,7 @@ Sintering can reduce porosity without melting and recasting the whole part. Some
 ## Industrial ceramic production
 
 - [Two cutting steps on a ceramic tile line](TWO-CUTTING-STEPS-ON-A-CERAMIC-TILE-LINE.md) · Why would a factory cut a tile to shape before firing and square its edges again afterward?
+
+## Evidence from the pottery works
+
+- [Thirty-four dishes in a single kiln failure](THIRTY-FOUR-DISHES-IN-A-SINGLE-KILN-FAILURE.md) · What can a fused stack from Delft tell us that a perfect plate cannot?

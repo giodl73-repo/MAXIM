@@ -11,3 +11,11 @@ The shared floral scroll connects the two sides visually. Its position also help
 ## See also
 
 - [Mughal Album Painting and the Imperial Workshop](13-MUGHAL-ALBUM-PAINTING.md)
+
+## Drawing from observation
+
+- [Nineteen flowers on a practice sheet](NINETEEN-FLOWERS-ON-A-PRACTICE-SHEET.md) · What can an artist learn by separating individual flowers from a finished bouquet?
+
+## Coins and portrait medals
+
+- [A calendar in gold under Jahangir](A-CALENDAR-IN-GOLD-UNDER-JAHANGIR.md) · Why do scales on a Mughal gold coin tell a cataloger about the time of issue?

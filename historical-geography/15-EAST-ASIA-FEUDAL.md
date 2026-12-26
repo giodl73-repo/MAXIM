@@ -493,3 +493,7 @@ See also [The Philippine Archipelago Before Spanish Rule](22-PHILIPPINE-ARCHIPEL
 See also [The Tokugawa shogunate](THE-TOKUGAWA-SHOGUNATE.md).
 
 See also [The Meiji era](THE-MEIJI-ERA.md).
+
+## King Jeongjo’s journey to Hwaseong
+
+- [A royal crossing assembled from thirty-six boats](../social-history/A-ROYAL-CROSSING-ASSEMBLED-FROM-THIRTY-SIX-BOATS.md) · How far had the Korean royal family spread out by the time the procession crossed the Han River?

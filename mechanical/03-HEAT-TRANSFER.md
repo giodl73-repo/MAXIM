@@ -447,3 +447,7 @@ Water density ~830× air density → massive improvement in volumetric heat capa
 | Boiling / CHF | Nukiyama curve | Know critical heat flux regime |
 
 See also [Boundary Conditions in Diffusion Models](06-BOUNDARY-CONDITIONS-DIFFUSION.md).
+
+## How kitchens worked
+
+- [The revolving top of an early iron stove](../culinary-history/THE-REVOLVING-TOP-OF-AN-EARLY-IRON-STOVE.md) · What familiar control over a fireplace did Henry Stanley try to restore in a cookstove?

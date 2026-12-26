@@ -12,3 +12,7 @@ Child begins from personal acquaintance. Then she describes her work on the manu
 
 - [The American slave narrative as a genre](THE-AMERICAN-SLAVE-NARRATIVE-AS-A-GENRE.md)
 - [Two dates for a scene in Mary Chesnut’s Civil War diary](TWO-DATES-FOR-A-SCENE-IN-MARY-CHESNUTS-CIVIL-WAR-DIARY.md) · Can the date of the bombardment tell us when Chesnut wrote the sentences that describe it?
+
+## Who knows what on the stage of Plautus
+
+- [Sosia rehearses a victory he ran away from](SOSIA-REHEARSES-A-VICTORY-HE-RAN-AWAY-FROM.md) · Why give spectators the messenger’s confession before his battle speech?

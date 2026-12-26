@@ -16,3 +16,7 @@ Rattray gives a reason to ask anyway. Two speakers familiar with the same saying
 ## Finding a quotation across languages
 
 - [The wrong ending for a drop of water](../library-information-science/THE-WRONG-ENDING-FOR-A-DROP-OF-WATER.md) · Where should a quotation search stop before a neighboring entry changes the attribution?
+
+## Fables in two English tellings
+
+- [The pauses between a crow’s pebbles](THE-PAUSES-BETWEEN-A-CROWS-PEBBLES.md) · Where does a storyteller make the listener wait for the water to rise?

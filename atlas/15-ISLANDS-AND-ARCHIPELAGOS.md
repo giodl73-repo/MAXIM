@@ -11,3 +11,7 @@ The **Malay Archipelago** is a broad regional grouping of islands between mainla
 ## See also
 
 - [Continents and ocean basins](10-CONTINENTS-AND-OCEAN-BASINS.md)
+
+## European settlements at the water’s edge
+
+- [The useful low islands around Vega](../geography/THE-USEFUL-LOW-ISLANDS-AROUND-VEGA.md) · Why does an archipelago with peaks approaching eight hundred meters depend on islands barely above the water?

@@ -15,3 +15,7 @@ Motya’s lagoon position helps explain why a settlement could develop there. Th
 ## Related reading
 
 - [Phoenician Gadir and the Bay of Cádiz](PHOENICIAN-GADIR-AND-THE-BAY-OF-CADIZ.md)
+
+## Ports and inland towns of ancient North Africa
+
+- [The Roman merchant allowed to sell in Carthage](../economic-history/THE-ROMAN-MERCHANT-ALLOWED-TO-SELL-IN-CARTHAGE.md) · Could a Roman trader at Carthage carry his goods to the next African port under the same treaty?

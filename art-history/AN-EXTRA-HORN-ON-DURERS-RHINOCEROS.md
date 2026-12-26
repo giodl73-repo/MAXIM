@@ -15,3 +15,7 @@ The print gives those folds crisp outlines and a familiar material analogy. That
 - [12 — Woodblock Printmaking](12-WOODBLOCK-PRINTMAKING.md)
 - [Two slants of rain on Hiroshige’s bridge](TWO-SLANTS-OF-RAIN-ON-HIROSHIGES-BRIDGE.md) · Why do the streaks in Hiroshige’s sudden shower cross one another?
 - [A join on the horizon at Sète](../photography/A-JOIN-ON-THE-HORIZON-AT-SETE.md) · Where can a viewer find the meeting point of two negatives in Gustave Le Gray’s Mediterranean seascape?
+
+## Reading relief prints
+
+- [The risk in a fine black woodcut line](THE-RISK-IN-A-FINE-BLACK-WOODCUT-LINE.md) · Why did a fine dark line present a different problem to a block cutter than to a draftsman?

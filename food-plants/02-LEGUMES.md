@@ -347,3 +347,7 @@ CULINARY FORMS:
 ## Related plant diversity
 
 - [Flower diversity in the legume family](../botany/FLOWER-DIVERSITY-IN-THE-LEGUME-FAMILY.md)
+
+## Fieldwork before the modern combine
+
+- [The number on an early soybean harvester](../agriculture/THE-NUMBER-ON-AN-EARLY-SOYBEAN-HARVESTER.md) · What did the 60 in the All-Crop 60 tell a Michigan grower about the machine?

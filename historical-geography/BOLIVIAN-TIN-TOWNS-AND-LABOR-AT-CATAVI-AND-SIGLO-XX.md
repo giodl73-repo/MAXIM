@@ -13,3 +13,7 @@ The settlements depended on an industry exposed to international demand and pric
 ## See also
 
 - [Historical Geography & the Feudal World — Overview](00-OVERVIEW.md)
+
+## Land, livelihoods and authority in Bolivia
+
+- [The tax declaration behind Bolivia’s agrarian compensation](THE-TAX-DECLARATION-BEHIND-BOLIVIAS-AGRARIAN-COMPENSATION.md) · Why might a Bolivian landlord want to retrieve an old valuation after the land reform of 1953?

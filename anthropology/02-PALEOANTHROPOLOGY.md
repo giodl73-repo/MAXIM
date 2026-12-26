@@ -692,3 +692,7 @@ the full African MSA record. The "revolution" is partly a visibility artifact â€
 European Pleistocene caves are extraordinarily well-preserved and densely
 researched. Sub-Saharan African sites are rarer, more acidic soils destroy
 organics, and fewer archaeologists work there.
+
+## Interpreting Stone Age excavations
+
+- [The two teeth beside an Oldowan toolkit](../archaeology/THE-TWO-TEETH-BESIDE-AN-OLDOWAN-TOOLKIT.md) Â· How close does a fossil tooth come to identifying the maker of an ancient tool?

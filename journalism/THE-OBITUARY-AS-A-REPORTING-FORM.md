@@ -9,3 +9,11 @@ Suppose the subject worked in a local theater for decades. Program archives coul
 ## See also
 
 - [Reporting and Writing: Inverted Pyramid, Narrative, Data Journalism](03-REPORTING-WRITING.md)
+
+## Reading a national biography collection
+
+- [The cause an obituary leaves in the background](../historiography/THE-CAUSE-AN-OBITUARY-LEAVES-IN-THE-BACKGROUND.md) · Why might an Irish biographical dictionary give more space to a campaign than the subject’s obituary did?
+
+## Evidence in newspaper notices
+
+- [One death reported in three forms](ONE-DEATH-REPORTED-IN-THREE-FORMS.md) · Which facts can an obituary add to a brief family notice, and what needs independent reporting?

@@ -14,3 +14,7 @@ Read on two lines farther. The restored gods are asked to speak well of Cyrus an
 
 - [Cities and states in ancient Mesopotamia](../historical-geography/185-CITIES-AND-STATES-IN-ANCIENT-MESOPOTAMIA.md)
 - [The women who supervised work around Persepolis](../social-history/THE-WOMEN-WHO-SUPERVISED-WORK-AROUND-PERSEPOLIS.md) · How can a ration tablet distinguish a supervisor from other workers?
+
+## Kingship in Achaemenid Iran
+
+- [The two Nebuchadnezzars in a Persian victory list](THE-TWO-NEBUCHADNEZZARS-IN-A-PERSIAN-VICTORY-LIST.md) · How many challengers to Persian authority lie behind one Babylonian royal name?

@@ -15,3 +15,7 @@ If two dates appear beside an entry, read the label on the second. The dictionar
 - [Bibliographic editions](../library-information-science/BIBLIOGRAPHIC-EDITIONS.md)
 - [A question about wartime labor at three scales](A-QUESTION-ABOUT-WARTIME-LABOR-AT-THREE-SCALES.md) · Which parts of a historical encyclopedia would let you test a claim about workers in several countries?
 - [London’s liberties in two versions of Magna Carta](../political-history/LONDONS-LIBERTIES-IN-TWO-VERSIONS-OF-MAGNA-CARTA.md) · Why would two historians send a reader to different clauses of Magna Carta for the privileges of London?
+
+## Inside Larned’s historical encyclopaedia
+
+- [The second alphabet in a six-volume reference history](THE-SECOND-ALPHABET-IN-A-SIX-VOLUME-REFERENCE-HISTORY.md) · Why would a reader looking up Australian federation need the sixth volume before looking under A?

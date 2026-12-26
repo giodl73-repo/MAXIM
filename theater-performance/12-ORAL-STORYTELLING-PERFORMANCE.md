@@ -51,3 +51,7 @@ See also [performance studies](09-PERFORMANCE-STUDIES.md).
 - Identify the teller, occasion, and scope of the surviving record.
 - Compare words, voice, and gesture at one turning point.
 - Name the transcription or translation when comparing versions.
+
+## Street life in Song China
+
+- [A printed scroll beside a Song storyteller](../social-history/A-PRINTED-SCROLL-BESIDE-A-SONG-STORYTELLER.md) · Could a printed text have a public of listeners in a Chinese city?

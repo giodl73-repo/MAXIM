@@ -14,3 +14,7 @@ The relatively mild conditions of this part of Greenland help explain why the lo
 
 - [Polar regions](../atlas/17-POLAR-REGIONS.md)
 - [The mining settlement that became a research station on Svalbard](../economic-history/THE-MINING-SETTLEMENT-THAT-BECAME-A-RESEARCH-STATION-ON-SVALBARD.md) · When did the work of Ny-Ålesund shift from coal to scientific research?
+
+## Relocation and building in the polar regions
+
+- [The winter journey to a town that had yet to be built](THE-WINTER-JOURNEY-TO-A-TOWN-THAT-HAD-YET-TO-BE-BUILT.md) · What awaited Inughuit families when they reached Qaanaaq after their forced relocation in 1953?

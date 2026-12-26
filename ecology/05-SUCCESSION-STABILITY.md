@@ -310,3 +310,7 @@ Cycles occur at MULTIPLE SCALES simultaneously:
 ## See also
 
 - [ʻŌhiʻa on Hawaiian lava flows](OHIA-ON-HAWAIIAN-LAVA-FLOWS.md)
+
+## Communities in transition
+
+- [The patch that still looked bare from orbit](THE-PATCH-THAT-STILL-LOOKED-BARE-FROM-ORBIT.md) · What returned to Mount St. Helens before a satellite could see it?

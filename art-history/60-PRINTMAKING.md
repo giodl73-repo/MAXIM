@@ -18,3 +18,7 @@ A printed black line can consequently come from the top of a block, the recess o
 
 - [Collecting prints in Friedrich Augustus’s albums](COLLECTING-PRINTS-IN-FRIEDRICH-AUGUSTUSS-ALBUMS.md)
 - [Currier and Ives’s American Fireman print series](CURRIER-AND-IVESS-AMERICAN-FIREMAN-PRINT-SERIES.md)
+
+## The lithographic stone
+
+- [The blank parts of a lithographic stone](THE-BLANK-PARTS-OF-A-LITHOGRAPHIC-STONE.md) · What keeps the background clear when a roller passes right across a flat lithographic stone?

@@ -14,3 +14,7 @@ The small connecting line helps explain who could organise together. The circula
 
 - [From Michigan Central Station to a job in Detroit](FROM-MICHIGAN-CENTRAL-STATION-TO-A-JOB-IN-DETROIT.md)
 - [A quarter turn between two Ohio earthworks](A-QUARTER-TURN-BETWEEN-TWO-OHIO-EARTHWORKS.md) · What does a comparison of Newark and High Bank reveal about planning in the Hopewell period?
+
+## Houses and their plans
+
+- [Variation along a Pullman row](../architecture-history/VARIATION-ALONG-A-PULLMAN-ROW.md) · How did the designers of a company town make rows of rented houses look less uniform?

@@ -37,3 +37,11 @@ The Eusébio de Queirós law of 1850 strengthened suppression of the Atlantic tr
 ## Canadian routes and the communities they served
 
 - [A congregation at the Amherstburg crossing](A-CONGREGATION-AT-THE-AMHERSTBURG-CROSSING.md) · What does the Baptist church at Amherstburg tell us about life after crossing the Detroit River?
+
+## Enslavement and the scope of emancipation
+
+- [The change of scale from proclamation to amendment](../social-history/THE-CHANGE-OF-SCALE-FROM-PROCLAMATION-TO-AMENDMENT.md) · How did the Thirteenth Amendment change the geographic terms of abolition?
+
+## Reading reports of protest and violence
+
+- [Who heard first about the uprising in Barbados?](../historiography/WHO-HEARD-FIRST-ABOUT-THE-UPRISING-IN-BARBADOS.md) · Can a class treat the governor’s letter about the 1816 rebellion as eyewitness evidence of its outbreak?

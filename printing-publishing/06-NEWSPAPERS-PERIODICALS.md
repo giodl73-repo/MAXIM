@@ -434,3 +434,7 @@ PHASE 4: DIGITAL ADVERTISING COLLAPSE (2000s-2010s)
 ## Recurring features in a monthly
 
 - [How to recognize a return visit to The Strand’s portrait gallery](HOW-TO-RECOGNIZE-A-RETURN-VISIT-TO-THE-STRANDS-PORTRAIT-GALLERY.md) · What makes Tennyson in January and Toole in June installments of the same feature?
+
+## Following a British newspaper through its records
+
+- [The Thursday issue lost in the Great Fire](../journalism/THE-THURSDAY-ISSUE-LOST-IN-THE-GREAT-FIRE.md) · How can an absent issue document damage to a newspaper’s plant?

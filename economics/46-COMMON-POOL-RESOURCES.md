@@ -11,3 +11,7 @@ Elinor Ostrom's work on farmer-managed irrigation in Nepal examined how people w
 ## See also
 
 - [Microeconomics — Markets, Equilibrium, Welfare](01-MICROECONOMICS.md)
+
+## Village demands in Swabia in 1525
+
+- [The papers behind a Swabian fishing right](../social-history/THE-PAPERS-BEHIND-A-SWABIAN-FISHING-RIGHT.md) · What did the rebels of 1525 want someone claiming exclusive control of water to produce?

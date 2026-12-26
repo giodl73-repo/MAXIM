@@ -18,3 +18,7 @@ An unfinished edge or an area of damage can expose the ground below the paint. S
 
 - [Oil painting on copper panels](OIL-PAINTING-ON-COPPER-PANELS.md)
 - [Glazes and scumbles in oil painting](GLAZES-AND-SCUMBLES-IN-OIL-PAINTING.md)
+
+## Conserving paintings
+
+- [The wooden grid that restricted an altarpiece](THE-WOODEN-GRID-THAT-RESTRICTED-AN-ALTARPIECE.md) · How could a wooden support installed to protect a panel contribute to its later distortion?

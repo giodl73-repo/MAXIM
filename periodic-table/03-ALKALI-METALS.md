@@ -400,3 +400,7 @@ Small Li⁺ has very high charge density → strong hydration, forms strong cova
 diagonal relationship with Mg²⁺. Li compounds are often less soluble than Na/K analogs
 because lattice energies are high (small cation). This is the **diagonal relationship** in
 the periodic table: Li resembles Mg more than it resembles Cs.
+
+## How mineral deposits accumulate
+
+- [What a salt crust leaves out of a lithium map](../geology/WHAT-A-SALT-CRUST-LEAVES-OUT-OF-A-LITHIUM-MAP.md) · Why can two dry basins with salt flats have very different prospects for lithium brines?

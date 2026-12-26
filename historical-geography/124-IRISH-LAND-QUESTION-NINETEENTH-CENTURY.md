@@ -34,3 +34,7 @@ See also [Irish Land Purchase in the Mahon Estate Records](IRISH-ESTATE-PURCHASE
 ## Records of Scotland and Ireland
 
 - [Repeated stays in Irish workhouses during the Great Famine](../social-history/REPEATED-STAYS-IN-IRISH-WORKHOUSES-DURING-THE-GREAT-FAMINE.md) · How many people do a hundred workhouse admissions represent?
+
+## Village demands in Swabia in 1525
+
+- [Inspecting the rent on a Swabian farm](../economic-history/INSPECTING-THE-RENT-ON-A-SWABIAN-FARM.md) · Why did the peasants demand a local inspection for some dues and outright abolition for another?

@@ -14,3 +14,7 @@ This account describes one small group. It leaves open how each child understood
 
 - [Religious education](RELIGIOUS-EDUCATION.md)
 - [Grandparents and the transmission of churchgoing](GRANDPARENTS-AND-THE-TRANSMISSION-OF-CHURCHGOING.md) · What does a three-generation survey show about family influence on church attendance?
+
+## Objects as witnesses in biblical narratives
+
+- [Gideon’s jars and the sound of a larger force](GIDEONS-JARS-AND-THE-SOUND-OF-A-LARGER-FORCE.md) · How does the account in Judges separate the size of an army from the signs of its presence?

@@ -393,3 +393,15 @@ Bohemian glass (early period) is potash-lime glass, not lead crystal. English le
 | Origin of English lead crystal | George Ravenscroft, 1676 (London, Glass Sellers Company) |
 | Core-formed glass removal method | Scrape out sand+dung+clay core after cooling |
 | Most valuable ancient glass objects | Roman cage cups (diatreta), Portland Vase; Islamic mosque lamps |
+
+## Sites of colonial settlement on the southern Atlantic coast
+
+- [Two attempts to make glass at Jamestown](../historical-geography/TWO-ATTEMPTS-TO-MAKE-GLASS-AT-JAMESTOWN.md) · Did the Italian workmen hired for Jamestown’s second glasshouse make the samples sent to England?
+
+## Drawing with glass
+
+- [Color beneath the relief in Roman cameo glass](COLOR-BENEATH-THE-RELIEF-IN-ROMAN-CAMEO-GLASS.md) · Why does a material made to resemble carved stone give an artist more control over the image?
+
+## How a glass bottle took shape
+
+- [A seam across the wrinkles of a glass date](A-SEAM-ACROSS-THE-WRINKLES-OF-A-GLASS-DATE.md) · Which line on a Roman fruit bottle reveals where the parts of the mold met?

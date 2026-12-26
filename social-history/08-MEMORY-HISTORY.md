@@ -377,3 +377,7 @@ Public history has its own methodological concerns about audience, representatio
 accessibility, and the politics of historical knowledge. It is not simply academic
 history made simpler. Public historians work in archives, make methodological choices,
 and engage critically with sources, like academic historians.
+
+## People and the weight of the past
+
+- [The missing causes in a celebration of victory](../historiography/THE-MISSING-CAUSES-IN-A-CELEBRATION-OF-VICTORY.md) · When might a community remember a victory accurately and still draw a dangerous lesson from it?

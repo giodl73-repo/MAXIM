@@ -13,3 +13,7 @@ The scope description explains what the collection contains. The administrative 
 ## See also
 
 - [Archival Authority Records for Creators](ARCHIVAL-CREATOR-AUTHORITY-RECORDS.md)
+
+## Professional judgment in libraries and archives
+
+- [The missing objection in a commissioned history](../ethics/THE-MISSING-OBJECTION-IN-A-COMMISSIONED-HISTORY.md) · What does a historian owe readers when the sponsor’s own files undermine the anniversary story?

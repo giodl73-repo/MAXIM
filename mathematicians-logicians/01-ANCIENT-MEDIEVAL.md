@@ -416,3 +416,7 @@ mathematics centuries earlier (Pingala's work on Sanskrit prosody, ~200 BCE;
 Virahanka, ~700 CE; Hemachandra, ~1150 CE). Fibonacci introduced it to Europe
 as a side exercise in a commercial arithmetic textbook. The sequence is associated
 with him because Europeans named it after him.
+
+## Constructions with a straightedge and compass
+
+- [Three lengths that almost make a triangle](../mathematics/THREE-LENGTHS-THAT-ALMOST-MAKE-A-TRIANGLE.md) · What goes wrong with a triangle whose longest side equals the other two put together?

@@ -17,3 +17,7 @@ Suppose there are 10,000 eligible voters and 4,000 valid votes, with no other ba
 ## The changing American West
 
 - [Oregon’s two votes on race in 1857](../historical-geography/OREGONS-TWO-VOTES-ON-RACE-IN-1857.md) · How could Oregon enter the Union as a free state while excluding Black residents in its constitution?
+
+## The founding of the Italian Republic
+
+- [Two decisions at the Italian polls in June 1946](../political-history/TWO-DECISIONS-AT-THE-ITALIAN-POLLS-IN-JUNE-1946.md) · How could a majority choose a republic while the largest party secured barely a third of the vote?

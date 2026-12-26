@@ -352,3 +352,7 @@ Statistical multiplexing. In split queues, one server can idle while the other's
 ### "Jackson networks have Poisson internal flows, right?"
 
 A subtle trap. The internal arrival streams (departures from one queue feeding another) are generally **not** Poisson. Yet Jackson's theorem proves the **steady-state marginal** at each node behaves *exactly as if* it were an independent M/M/c queue with the solved arrival rate $\lambda_i$ — the product form holds even though the streams aren't truly Poisson. This is what makes the theorem surprising and useful: analyze each node in isolation despite the dependence.
+
+## Behind the hotel desk
+
+- [Waiting for a room already assigned](../organizational-behavior/WAITING-FOR-A-ROOM-ALREADY-ASSIGNED.md) · What remains to happen between assigning a room and checking a hotel guest in?

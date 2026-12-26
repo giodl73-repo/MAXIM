@@ -11,3 +11,7 @@ A museum object reveals materials, cut and marks of use. A written protocol reve
 ## See also
 
 - [fashion](00-OVERVIEW.md)
+
+## Wearing what a portrait leaves out
+
+- [Where the extra length of a kimono goes](WHERE-THE-EXTRA-LENGTH-OF-A-KIMONO-GOES.md) · How much can a flat garment tell us about the height of its wearer?

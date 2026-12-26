@@ -11,3 +11,11 @@ A waterway map can make streams appear disconnected at a divide. Adding portage 
 ## See also
 
 - [historical geography](00-OVERVIEW.md)
+
+## Working lives around the Great Lakes
+
+- [The loads waiting at Grand Portage](THE-LOADS-WAITING-AT-GRAND-PORTAGE.md) · What work awaited a Montreal canoe crew after a journey of twelve hundred miles to Lake Superior?
+
+## Land and community in Idaho and Oregon
+
+- [An inherited fishing place in the Celilo settlement](AN-INHERITED-FISHING-PLACE-IN-THE-CELILO-SETTLEMENT.md) · What did four tribes keep when a federal settlement covered the loss of fishing sites?

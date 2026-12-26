@@ -14,3 +14,7 @@ Those are leads. To cite a particular map for the move you would still need to s
 
 - [Identifying Settlements with Historical Gazetteers](13-GAZETTEER-SETTLEMENT-IDENTIFICATION.md)
 - [The parenthesis in an encyclopedia transcription](THE-PARENTHESIS-IN-AN-ENCYCLOPEDIA-TRANSCRIPTION.md) · What qualification disappears when a proclamation is reduced to a one-sentence reference note?
+
+## Inside Larned’s historical encyclopaedia
+
+- [The empty space under a microscope heading](THE-EMPTY-SPACE-UNDER-A-MICROSCOPE-HEADING.md) · Why would a historical dictionary put its account of the microscope several thousand lines before the entry for it?

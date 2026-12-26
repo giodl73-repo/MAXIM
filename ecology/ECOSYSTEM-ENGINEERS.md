@@ -14,3 +14,7 @@ A study can compare conditions with and without the engineered structure, then m
 
 - [Community ecology](02-COMMUNITY-ECOLOGY.md)
 - [Animal burrows and soil engineering](ANIMAL-BURROWS-AND-SOIL-ENGINEERING.md)
+
+## Communities in transition
+
+- [A meadow where the beavers used to live](A-MEADOW-WHERE-THE-BEAVERS-USED-TO-LIVE.md) · How can the building of a dam eventually contribute to a valley with both ponds and meadows?

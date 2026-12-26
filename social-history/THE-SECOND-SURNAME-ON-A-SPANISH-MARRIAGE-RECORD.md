@@ -16,3 +16,7 @@ A home parish, a parent’s name or a place of residence can help test the match
 ## Following families through administrative records
 
 - [Two surnames under one Soundex code](TWO-SURNAMES-UNDER-ONE-SOUNDEX-CODE.md) · Why would the same census index card drawer hold both Banks and Banes?
+
+## Following a family through Scottish registers
+
+- [A Scottish death index that reverses two surnames](A-SCOTTISH-DEATH-INDEX-THAT-REVERSES-TWO-SURNAMES.md) · Why does searching for Brown with a second surname Smith also return women born Brown?

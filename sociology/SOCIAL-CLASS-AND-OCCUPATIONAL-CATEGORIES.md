@@ -13,3 +13,7 @@ Two respondents can report a similar trade while one owns a business employing o
 ## Social origins in workforce surveys
 
 - [Whose occupation belongs in the box?](WHOSE-OCCUPATION-BELONGS-IN-THE-BOX.md) · Why might two nurses report quite different occupational backgrounds?
+
+## American women in an 1893 collection
+
+- [The teachers hidden behind two editorial careers](../historiography/THE-TEACHERS-HIDDEN-BEHIND-TWO-EDITORIAL-CAREERS.md) · Why would a list of women teachers assembled from biographical headings miss Mary Seymour and Hulda Loud?

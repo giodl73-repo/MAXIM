@@ -7,3 +7,11 @@ The reverse side describes grain from cultivators’ households reaching riverba
 ## Work and power along the Nile
 
 - [A day away from the royal tomb works at Thebes](../social-history/A-DAY-AWAY-FROM-THE-ROYAL-TOMB-WORKS-AT-THEBES.md) · Which part of a Ramesside absence register explains why Pennub missed work?
+
+## The working accounts of the Third Dynasty of Ur
+
+- [The barley that reached a boat in a Sumerian account](../economic-history/THE-BARLEY-THAT-REACHED-A-BOAT-IN-A-SUMERIAN-ACCOUNT.md) · Does the smaller of two barley entries show a loss of grain on the way to the waterfront?
+
+## The royal city at Amarna
+
+- [The desert of broken bread molds at Amarna](../economic-history/THE-DESERT-OF-BROKEN-BREAD-MOLDS-AT-AMARNA.md) · Who was likely to eat the bread baked beside the Great Aten Temple?

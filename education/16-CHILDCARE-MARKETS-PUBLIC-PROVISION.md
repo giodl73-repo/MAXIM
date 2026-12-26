@@ -45,3 +45,7 @@ A published number of licensed places is a starting point. Families need places 
 - [Time-Use Diaries and Unpaid Work](../statistics-applied/15-TIME-USE-DIARIES-UNPAID-WORK.md) examines how care supplied by households is measured.
 
 See also [Childcare Subsidy Payments and Provider Participation](18-SUBSIDY-PAYMENTS-CHILDCARE-PROVIDERS.md).
+
+## Work and settlement in California
+
+- [Two clocks for Richmond’s shipyard families](../historical-geography/TWO-CLOCKS-FOR-RICHMONDS-SHIPYARD-FAMILIES.md) · Why did one California community schedule several school sessions a day while extending care into the night for others?

@@ -421,3 +421,7 @@ The Cold War cost the Global South proportionally far more than the superpowers,
 **Who "won" the Cold War**: Reagan conservatives claim credit; structural historians say the USSR was already falling; Gorbachev-centered historians credit his choices. The debate reflects underlying political commitments as much as historical evidence.
 
 **The "long peace" paradox**: Scholars note that there was no direct US-Soviet military conflict, which they attribute to nuclear deterrence (Gaddis). But this ignores the millions who died in proxy wars — "long peace" for the great powers only.
+
+## From Bandung to Belgrade
+
+- [Twenty-nine governments at Bandung and twenty-five at Belgrade](../historical-geography/TWENTY-NINE-GOVERNMENTS-AT-BANDUNG-AND-TWENTY-FIVE-AT-BELGRADE.md) · Did four countries leave a movement between the meetings of 1955 and 1961?

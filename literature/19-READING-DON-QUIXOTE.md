@@ -51,3 +51,7 @@ See also [the novel](04-THE-NOVEL.md).
 - Attribute every description in a disputed scene.
 - Separate what happens from the story a character tells about it.
 - Identify the break in narration and the claimed source that lets it resume.
+
+## Seeing through Sancho’s eyes
+
+- [The joke Sancho can risk about a barber’s basin](THE-JOKE-SANCHO-CAN-RISK-ABOUT-A-BARBERS-BASIN.md) · How can Sancho tell his master exactly what he sees without openly contradicting him?

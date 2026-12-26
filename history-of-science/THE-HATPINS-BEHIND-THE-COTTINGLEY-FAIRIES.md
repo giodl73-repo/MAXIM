@@ -14,3 +14,7 @@ Label three stages on a timeline. The drawings belong before the shutter opens, 
 
 - [Folklore and Myth: Propp Morphology, Tale Types, Urban Legend, Rumor](../oral-tradition/05-FOLKLORE.md)
 - [A short appearance in The Haunted Lane](A-SHORT-APPEARANCE-IN-THE-HAUNTED-LANE.md) · How could a single exposure produce a transparent visitor?
+
+## Dream interpretation in Herodotus
+
+- [A tooth claims the soil of Marathon](../mythology/A-TOOTH-CLAIMS-THE-SOIL-OF-MARATHON.md) · How can a dream of return shrink to the loss of one tooth?

@@ -12,3 +12,11 @@ Now imagine finding only the underwater remains. They would support a claim abou
 
 - [Piraeus and the harbor approaches to classical Athens](PIRAEUS-AND-THE-HARBOR-APPROACHES-TO-CLASSICAL-ATHENS.md)
 - [Where the wine records of Samaria were written](../economic-history/WHERE-THE-WINE-RECORDS-OF-SAMARIA-WERE-WRITTEN.md) · How could the same two hands record consignments from many villages in ancient Israel?
+
+## Alexandria in Strabo’s day
+
+- [The last turn toward the Pharos at Alexandria](THE-LAST-TURN-TOWARD-THE-PHAROS-AT-ALEXANDRIA.md) · Why was a tall tower especially useful at the entrance to Alexandria’s Great Harbor?
+
+## Jerusalem in the war of 70 CE
+
+- [Herod’s memorials on the Jerusalem skyline](../political-history/HERODS-MEMORIALS-ON-THE-JERUSALEM-SKYLINE.md) · Whose names did Herod choose for three defensive towers in Jerusalem?

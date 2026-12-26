@@ -21,3 +21,7 @@ Underline the last change in what the central figure perceives or imagines. In �
 ## Compare what remains open
 
 A final scene can settle whether a planned action happens while leaving its meaning disputed. In the three stories, compare who understands the change and how far the narration extends beyond things happening in view. Keeping the endings in collection order makes this a comparison of arrangements as well as of individual scenes. [@r35Dubliners]
+
+## Ireland in the 1910s
+
+- [The sixty miles of tram lines in Joyce’s Dublin](../social-history/THE-SIXTY-MILES-OF-TRAM-LINES-IN-JOYCES-DUBLIN.md) · What did a fleet of 330 trams mean for the scale of Dublin’s streets in 1911?

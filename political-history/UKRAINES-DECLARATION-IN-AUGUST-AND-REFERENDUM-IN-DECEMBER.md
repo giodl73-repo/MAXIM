@@ -15,3 +15,7 @@ A caption can therefore say that participating voters in both places endorsed in
 - [Central Asian Independence after the Soviet Union](../historical-geography/270-CENTRAL-ASIAN-INDEPENDENCE-AFTER-THE-SOVIET-UNION.md)
 - [The capital that built Saint Sophia in Kyiv](../historical-geography/THE-CAPITAL-THAT-BUILT-SAINT-SOPHIA-IN-KYIV.md) · Which parts of Kyiv’s cathedral precinct belonged to the capital of Yaroslav the Wise?
 - [Chile’s No campaign and the election that followed](CHILES-NO-CAMPAIGN-AND-THE-ELECTION-THAT-FOLLOWED.md) · Which Chilean vote rejected a further term for Pinochet and which elected Aylwin?
+
+## Learning and statehood in Ukraine
+
+- [A Kyiv academy with members across a border](../social-history/A-KYIV-ACADEMY-WITH-MEMBERS-ACROSS-A-BORDER.md) · Who could belong to the Ukrainian Academy of Sciences when it opened in 1918?

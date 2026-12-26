@@ -545,3 +545,7 @@ Williams identifies nominalizations as the primary cause of murky professional p
 ## How a sentence changes direction
 
 - [The work done by words in reverse](../literature/THE-WORK-DONE-BY-WORDS-IN-REVERSE.md) · How can I tell whether an antimetabole changes the argument or merely makes it sound finished?
+
+## Reading the shape of a plot with Aristotle
+
+- [Giving a changeable character a pattern](../literature/GIVING-A-CHANGEABLE-CHARACTER-A-PATTERN.md) · How can a writer make a character’s wavering intelligible?

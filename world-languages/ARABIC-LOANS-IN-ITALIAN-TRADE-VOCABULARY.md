@@ -11,3 +11,7 @@ A port document is evidence for the language of a specific trade setting. Closel
 ## See also
 
 - [Standard Italian](STANDARD-ITALIAN.md)
+
+## The records of Italian merchants
+
+- [The traveller’s share of a Genoese voyage](../economic-history/THE-TRAVELLERS-SHARE-OF-A-GENOESE-VOYAGE.md) · Why might a merchant who put up a third of the cost of a voyage receive half its profit?

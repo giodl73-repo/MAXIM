@@ -15,3 +15,11 @@ Following the same individuals requires records capable of linking their appeara
 ## Related articles
 
 - [School enrollment forecasts and local capacity](../education/SCHOOL-ENROLLMENT-FORECASTS-AND-LOCAL-CAPACITY.md)
+
+## Assigning census residents to a place
+
+- [Two students who sleep on the same campus](../demography/TWO-STUDENTS-WHO-SLEEP-ON-THE-SAME-CAMPUS.md) · Why could an international census recommendation count one student back home and another at school?
+
+## Political choices in the Greater Antilles
+
+- [The volunteers and the school registers of revolutionary Cuba](../historical-geography/THE-VOLUNTEERS-AND-THE-SCHOOL-REGISTERS-OF-REVOLUTIONARY-CUBA.md) · Why can’t the number taught in Cuba’s 1961 literacy campaign be added to the rise in primary enrolment?

@@ -14,3 +14,7 @@ Draft two subject lines for the same recording. One should tell an archivist why
 
 - [Oral History as Method: Interview Technique, Archive, Reliability](../oral-tradition/08-ORAL-HISTORY.md)
 - [A historical association reports to the Smithsonian](A-HISTORICAL-ASSOCIATION-REPORTS-TO-THE-SMITHSONIAN.md) · How did letters from a Mexican general find their way into an American learned society’s annual report?
+
+## Reading historic places in the upper Mississippi region
+
+- [A son’s sketch of the Hoover blacksmith shop](../historical-geography/A-SONS-SKETCH-OF-THE-HOOVER-BLACKSMITH-SHOP.md) · How close is the blacksmith shop beside Herbert Hoover’s birthplace to the one his father ran?

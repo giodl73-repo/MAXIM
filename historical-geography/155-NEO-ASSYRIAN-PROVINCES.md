@@ -38,3 +38,15 @@ A campaign could change whether territory was administered through a governor or
 ## Settlements and power in the ancient Levant
 
 - [The households leaving Lachish in Sennacherib’s reliefs](../social-history/THE-HOUSEHOLDS-LEAVING-LACHISH-IN-SENNACHERIBS-RELIEFS.md) · How far can a historian follow the people shown leaving Lachish after the siege of 701 BCE?
+
+## Ancient architectural forms
+
+- [Behind the reliefs at Nimrud](../architecture-history/BEHIND-THE-RELIEFS-AT-NIMRUD.md) · Why would a palace remembered for stone carving appear as a brick building in section?
+
+## Inside the Assyrian royal court
+
+- [The province that outlasted Sargon’s capital](THE-PROVINCE-THAT-OUTLASTED-SARGONS-CAPITAL.md) · What did Nineveh keep and what did it lose when Sargon II built Dur-Sharruken?
+
+## Cities on the ancient tells
+
+- [Why Assyria made Megiddo a provincial capital](WHY-ASSYRIA-MADE-MEGIDDO-A-PROVINCIAL-CAPITAL.md) · Which advantages of Megiddo survived the fall of the northern kingdom of Israel?

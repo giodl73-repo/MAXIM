@@ -40,3 +40,7 @@ Children who already communicate well may be more able to sustain joint play. An
 
 - [Development of Joint Attention](16-DEVELOPMENT-OF-JOINT-ATTENTION.md) explains how people establish a shared focus.
 - [Cognitive Development](06-DEVELOPMENT.md) introduces wider questions about developmental change.
+
+## Models of interaction in early social psychology
+
+- [A play group with its own rules](../sociology/A-PLAY-GROUP-WITH-ITS-OWN-RULES.md) · Why did Cooley place childhood play beside family life?

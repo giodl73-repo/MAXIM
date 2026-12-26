@@ -14,3 +14,11 @@ For a display about the beginnings of higher education in Siberia, put an early 
 
 - [Higher Education: Structure and Crises](../education/06-HIGHER-EDUCATION.md)
 - [The prison clothing that left Siberia with George Kennan](THE-PRISON-CLOTHING-THAT-LEFT-SIBERIA-WITH-GEORGE-KENNAN.md) · How did garments belonging to Siberian exiles become evidence in a public lecture?
+
+## Learning and statehood in Ukraine
+
+- [A university built on women’s courses in Katerynoslav](A-UNIVERSITY-BUILT-ON-WOMENS-COURSES-IN-KATERYNOSLAV.md) · What could Ukraine’s new authorities establish in Katerynoslav in 1918 that local leaders had already tried to secure?
+
+## Public institutions in twentieth-century Argentina
+
+- [The election that brought Córdoba students into the hall](../historical-geography/THE-ELECTION-THAT-BROUGHT-CORDOBA-STUDENTS-INTO-THE-HALL.md) · Why did students interrupt the choice of a university rector after their reform allies had just won other elections?

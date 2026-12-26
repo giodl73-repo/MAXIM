@@ -11,3 +11,7 @@ The convention also provides for other channels, some subject to objection by th
 ## See also
 
 - [Civil Default Judgments and Reopening](CIVIL-DEFAULT-JUDGMENTS-AND-REOPENING.md)
+
+## Four questions for a federal civil court
+
+- [A trust notice in the newspaper](A-TRUST-NOTICE-IN-THE-NEWSPAPER.md) · Why did the same published notice work differently for two groups of beneficiaries?

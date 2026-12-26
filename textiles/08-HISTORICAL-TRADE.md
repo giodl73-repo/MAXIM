@@ -471,3 +471,15 @@ TEXTILES DROVE WORLD HISTORY
 ## Pattern across a complete textile
 
 - [A bedcover that could hang on a wall](A-BEDCOVER-THAT-COULD-HANG-ON-A-WALL.md) · How much can the name palampore tell us about where a decorated Indian cotton was displayed?
+
+## Printing a length of cotton
+
+- [A paper pattern for a cotton furnishing](A-PAPER-PATTERN-FOR-A-COTTON-FURNISHING.md) · What could a London textile printer show a customer without cutting a piece of cloth?
+
+## Power and settlement in the Caucasus
+
+- [Silkworms above the rebuilt streets of Sheki](../historical-geography/SILKWORMS-ABOVE-THE-REBUILT-STREETS-OF-SHEKI.md) · What did silk production have to do with the shape of houses after the flood of 1772?
+
+## Changing institutions in Arizona, Nevada and Utah
+
+- [The mail route behind Hubbell Trading Post](../historical-geography/THE-MAIL-ROUTE-BEHIND-HUBBELL-TRADING-POST.md) · How could a customer see Navajo work for sale without visiting the post in Arizona?

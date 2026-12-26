@@ -15,3 +15,7 @@ The council’s record also describes its reception of earlier texts, including 
 ## Related Christian theology
 
 - [The language of suffering in Cyril of Alexandria](THE-LANGUAGE-OF-SUFFERING-IN-CYRIL-OF-ALEXANDRIA.md)
+
+## Christological language in confessions
+
+- [The mediator’s offices and natures](THE-MEDIATORS-OFFICES-AND-NATURES.md) · Why does the confession place three descriptions of work beside two descriptions of nature?

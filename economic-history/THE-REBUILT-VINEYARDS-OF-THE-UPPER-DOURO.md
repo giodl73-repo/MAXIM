@@ -14,3 +14,7 @@ Label the photographs with a likely generation of construction. Repairs can repl
 
 - [The rice terraces of the Philippine Cordilleras](../agriculture/25-RICE-TERRACES-OF-THE-PHILIPPINE-CORDILLERAS.md)
 - [The old waterfront in Lisbon’s rebuilt square](../historical-geography/THE-OLD-WATERFRONT-IN-LISBONS-REBUILT-SQUARE.md) · What did the planners of Lisbon preserve in the Praça do Comércio after 1755?
+
+## European settlements at the water’s edge
+
+- [The short coast and long fields of the Cinque Terre](../geography/THE-SHORT-COAST-AND-LONG-FIELDS-OF-THE-CINQUE-TERRE.md) · How did farmers fit extensive vineyards between the Ligurian mountains and the sea?

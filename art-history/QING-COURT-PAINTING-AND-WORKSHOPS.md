@@ -9,3 +9,11 @@ Trace a repeated figure, such as a horse, through a portion of the design. Notic
 ## See also
 
 - [Non-Western Art Traditions](10-NON-WESTERN.md)
+
+## Symbols in painting
+
+- [White caps on birds in a birthday scroll](WHITE-CAPS-ON-BIRDS-IN-A-BIRTHDAY-SCROLL.md) · Why could a painting of birds among plum blossoms and bamboo suit a celebration of long life?
+
+## Wishes in Chinese decorative arts
+
+- [Five bats around a single character](FIVE-BATS-AROUND-A-SINGLE-CHARACTER.md) · What connects the pattern on a ceremonial robe with a gift carried by three boys in a tapestry?

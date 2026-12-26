@@ -380,3 +380,11 @@ GAMMA BUG IN 3D RENDERING (very common):
 **Metamerism isn't failure:** Metamers are unavoidable in any 3-channel recording/display system. The goal isn't to eliminate metamerism but to engineer for the right illuminant (matching metamers under the expected viewing conditions).
 
 **Color constancy isn't perfect:** The brain's illuminant estimate can be wrong. Colored lights in theaters, unusual LED spectra, or scenes with only one hue can fool constancy. Photographers know to set white balance; the brain does it automatically but imperfectly.
+
+## Looking across different kinds of art
+
+- [Two kinds of smoothness in a gallery](../art-history/TWO-KINDS-OF-SMOOTHNESS-IN-A-GALLERY.md) · What does smooth mean when applied to both a painted robe and a writing desk?
+
+## Making a view from photographs
+
+- [Two small prints inside a stereoscope](../photography/TWO-SMALL-PRINTS-INSIDE-A-STEREOSCOPE.md) · Why would a publisher mount two almost identical views side by side on one card?

@@ -17,3 +17,7 @@ Churches using Julian and Gregorian Easter tables can produce different results 
 ## Sacred times and places
 
 - [A saint’s day moved to Monday](A-SAINTS-DAY-MOVED-TO-MONDAY.md) · How can a clash between observances change a local Christian calendar?
+
+## Accounts of creation and time
+
+- [Light before the lamps in Genesis](LIGHT-BEFORE-THE-LAMPS-IN-GENESIS.md) · Which tasks do the heavenly lights receive after day and night already have names?

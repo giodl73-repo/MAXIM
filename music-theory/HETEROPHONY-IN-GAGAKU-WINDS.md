@@ -13,3 +13,7 @@ The *shō* mouth organ can supply harmonic support. Its part does a different jo
 ## See also
 
 - [Musical texture](30-MUSICAL-TEXTURE.md)
+
+## How wind instruments work
+
+- [Hidden metal in a bamboo mouth organ](HIDDEN-METAL-IN-A-BAMBOO-MOUTH-ORGAN.md) · Which parts vibrate inside the bowl of a sheng?

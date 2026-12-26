@@ -42,3 +42,7 @@ The label describes the relationship between the source and the question. A firs
 ## The shape of an event collection
 
 - [Counting witnesses under a single event heading](../historiography/COUNTING-WITNESSES-UNDER-A-SINGLE-EVENT-HEADING.md) · What does the number of names below an event title tell us about the number of witnesses?
+
+## Comparing general encyclopedias
+
+- [Two degrees of doubt about the word almanac](TWO-DEGREES-OF-DOUBT-ABOUT-THE-WORD-ALMANAC.md) · What disappears when two encyclopedias are condensed into a single confident etymology?

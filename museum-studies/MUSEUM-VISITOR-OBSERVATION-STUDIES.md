@@ -9,3 +9,7 @@ In an illustrative study of 40 visitors who passed each display, 4 stopped at on
 ## See also
 
 - [Accessible exhibition design](ACCESSIBLE-EXHIBITION-DESIGN.md)
+
+## Industrial exhibitions in Meiji Japan
+
+- [Cherry blossoms and a crowded exhibition at Ueno](../economic-history/CHERRY-BLOSSOMS-AND-A-CROWDED-EXHIBITION-AT-UENO.md) · What could rising attendance at Japan’s 1881 industrial exhibition tell officials about interest in industry?

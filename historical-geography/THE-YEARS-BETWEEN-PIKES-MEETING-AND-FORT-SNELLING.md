@@ -14,3 +14,7 @@ A single date for the founding of the post would fold three quite different even
 
 - [Grand Portage and Great Lakes Fur Trade Posts](148-GRAND-PORTAGE-FUR-TRADE-POST.md)
 - [The few miles of railway behind the Pullman boycott](THE-FEW-MILES-OF-RAILWAY-BEHIND-THE-PULLMAN-BOYCOTT.md) · How did Chicago factory workers qualify for a railway union that could interrupt traffic across the United States?
+
+## Villages and crossings on the Great Plains
+
+- [Three Hidatsa villages before the move upriver](THREE-HIDATSA-VILLAGES-BEFORE-THE-MOVE-UPRIVER.md) · Did the Hidatsa first bring their villages together because of the smallpox epidemic of 1837?

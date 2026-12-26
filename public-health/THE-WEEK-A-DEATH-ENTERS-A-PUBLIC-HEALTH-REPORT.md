@@ -13,3 +13,7 @@ Can that arithmetic recover the final number for any particular county? The stud
 - [Disease Surveillance](02-DISEASE-SURVEILLANCE.md)
 - [Changing the weights in a mortality comparison](CHANGING-THE-WEIGHTS-IN-A-MORTALITY-COMPARISON.md) · Can two age-adjusted death rates switch places when the underlying records stay fixed?
 - [One incident appears under two offences](../criminology/ONE-INCIDENT-APPEARS-UNDER-TWO-OFFENCES.md) · How can a change of reporting system add an offence to the statistics without adding another incident?
+
+## Reading mortality files
+
+- [Why the 1972 mortality file needs a sampling note](WHY-THE-1972-MORTALITY-FILE-NEEDS-A-SAMPLING-NOTE.md) · Did US statisticians collect multiple-cause details from every death certificate each year?

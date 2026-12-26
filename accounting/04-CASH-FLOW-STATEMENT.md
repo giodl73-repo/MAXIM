@@ -312,3 +312,7 @@ reported CFO comparability (file 09).
 No — FCF is not defined by GAAP or IFRS; it's a derived analyst figure (CFO − capex, with
 variants). Read the definition any source uses; firms compute "adjusted FCF" with their own
 add-backs, which can be self-serving.
+
+## Following a transaction through the books
+
+- [The deposit missing from the bank statement](THE-DEPOSIT-MISSING-FROM-THE-BANK-STATEMENT.md) · Why does a night deposit appear on the bank side of a reconciliation even though the company recorded it first?

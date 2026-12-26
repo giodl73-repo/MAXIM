@@ -13,3 +13,7 @@ Following the war, La Paz became the seat of executive and legislative instituti
 ## See also
 
 - [Historical Geography & the Feudal World — Overview](00-OVERVIEW.md)
+
+## South American landscapes from above
+
+- [An airport and a mountain wall at La Paz](../geography/AN-AIRPORT-AND-A-MOUNTAIN-WALL-AT-LA-PAZ.md) · Where does the high plateau end in a radar view of La Paz with north pointing into a corner?

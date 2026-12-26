@@ -11,3 +11,7 @@ Negotiators later consulted Mitchell maps while drawing up the 1783 peace settle
 ## See also
 
 - [Cartography](../cartography/00-OVERVIEW.md)
+
+## Lakota country and the United States
+
+- [The road Red Cloud wanted closed](../historical-geography/THE-ROAD-RED-CLOUD-WANTED-CLOSED.md) · Why did the 1868 Fort Laramie treaty treat two sets of military roads so differently?

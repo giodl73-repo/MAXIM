@@ -14,3 +14,7 @@ Peirce’s writing ties inquiry to the possibility of correcting beliefs over ti
 
 - [William James and pragmatic belief](22-WILLIAM-JAMES-PRAGMATIC-BELIEF.md)
 - [John Dewey and pragmatist inquiry](DEWEY-AND-PRAGMATIST-INQUIRY.md)
+
+## Pragmatism in William James’s lectures
+
+- [Going around the squirrel](GOING-AROUND-THE-SQUIRREL.md) · When can both sides of a philosophical argument be right about the same walk?

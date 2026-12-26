@@ -53,3 +53,11 @@ See also [orchestration](08-ORCHESTRATION.md).
 - Separate what can be heard from claims that require production or transfer records.
 
 See also [Kroncong and Urban Recording](24-KRONCONG-AND-URBAN-RECORDING.md).
+
+## Recording oral history in Aotearoa New Zealand
+
+- [The sound check and the first minute of history](../historiography/THE-SOUND-CHECK-AND-THE-FIRST-MINUTE-OF-HISTORY.md) · Which parts of an oral history recording need to travel with every take?
+
+## The paths of strings
+
+- [The horn on a recording violin](THE-HORN-ON-A-RECORDING-VIOLIN.md) · Why did a violin intended for an early recording studio need a large funnel?

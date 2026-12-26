@@ -17,3 +17,7 @@ A management body can have responsibilities for particular shrines, staff, and r
 ## Related practices and observances
 
 - [Sikh initiation and the Khalsa](SIKH-INITIATION-AND-THE-KHALSA.md)
+
+## Canada’s changing entry rules
+
+- [The ticket required at Vancouver in 1914](../historical-geography/THE-TICKET-REQUIRED-AT-VANCOUVER-IN-1914.md) · How could a rule about buying a ticket keep passengers from India out of Canada?

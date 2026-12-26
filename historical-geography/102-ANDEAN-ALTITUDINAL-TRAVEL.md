@@ -13,3 +13,7 @@ The Qhapaq Ñan crossed coastlands, valleys and high mountains at an imperial sc
 - [historical geography](00-OVERVIEW.md)
 
 See also [Ridge Towns and Colombian Coffee Farms](RIDGE-TOWNS-AND-COLOMBIAN-COFFEE-FARMS.md).
+
+## South American landscapes from above
+
+- [The green side of the Bolivian Andes](../geography/THE-GREEN-SIDE-OF-THE-BOLIVIAN-ANDES.md) · Why would a traveller heading southwest across a Bolivian ridge see a change from forest to dry country?

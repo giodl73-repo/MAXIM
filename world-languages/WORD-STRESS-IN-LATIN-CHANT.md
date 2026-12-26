@@ -11,3 +11,7 @@ An edition's markings tell a reader how that edition presents the Latin. A recor
 ## See also
 
 - [Church Latin Pronunciation Traditions](88-CHURCH-LATIN-PRONUNCIATION.md)
+
+## Reading the marks in Attic Greek
+
+- [Counting the syllables in ὑγίεια](COUNTING-THE-SYLLABLES-IN.md) · How can five vowel letters form four syllables?

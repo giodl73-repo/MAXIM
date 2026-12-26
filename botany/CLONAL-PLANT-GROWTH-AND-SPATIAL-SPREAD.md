@@ -16,3 +16,7 @@ A map of individual shoots can show the pattern of growth above ground. Evidence
 
 - [Resource sharing among connected clonal shoots](RESOURCE-SHARING-AMONG-CONNECTED-CLONAL-SHOOTS.md)
 - [Turions as overwintering buds in aquatic plants](TURIONS-AS-OVERWINTERING-BUDS-IN-AQUATIC-PLANTS.md)
+
+## Five ways to recognize a monocot
+
+- [A flowering plant the size of a speck of meal](A-FLOWERING-PLANT-THE-SIZE-OF-A-SPECK-OF-MEAL.md) · What distinguishes a floating watermeal plant from a tiny duckweed when neither is in bloom?

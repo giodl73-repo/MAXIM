@@ -13,3 +13,7 @@ Under Paul Volcker, the Federal Reserve shifted to tighter monetary policy and m
 ## See also
 
 - [Postwar globalization](08-POSTWAR-GLOBALIZATION.md)
+
+## Banking institutions in nineteenth-century argument
+
+- [Why Bagehot joined a high rate to generous advances](../economics/WHY-BAGEHOT-JOINED-A-HIGH-RATE-TO-GENEROUS-ADVANCES.md) · What different fears were the two parts of Bagehot’s historical prescription meant to address?

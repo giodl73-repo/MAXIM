@@ -448,3 +448,7 @@ COERCIVE DIPLOMACY — THEORY AND APPLICATION
 ## Diplomatic negotiations
 
 - [The price Russia would not pay at Portsmouth](THE-PRICE-RUSSIA-WOULD-NOT-PAY-AT-PORTSMOUTH.md) · Why did a proposal to buy back territory leave the dispute over an indemnity unresolved?
+
+## A changing front in the Spanish Civil War
+
+- [Recognition before the fall of Madrid](../political-history/RECOGNITION-BEFORE-THE-FALL-OF-MADRID.md) · Which events separated foreign recognition of Franco’s government from the end of the Spanish Civil War?

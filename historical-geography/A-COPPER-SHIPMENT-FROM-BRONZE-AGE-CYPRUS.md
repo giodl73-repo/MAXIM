@@ -12,3 +12,7 @@ On Cyprus, evidence of copper smelting comes from Enkomi and other centers, incl
 
 - [118 — Eastern Mediterranean Islands and Shipping Regions](118-EASTERN-MEDITERRANEAN-ISLAND-SHIPPING.md)
 - [The archives of Hattusa](THE-ARCHIVES-OF-HATTUSA.md) · How do tablets from different rooms of the capital reveal the work of Hittite government?
+
+## Anatolian cities and the people they drew
+
+- [The shore that kept moving away from Ephesus](THE-SHORE-THAT-KEPT-MOVING-AWAY-FROM-EPHESUS.md) · Why do ruins that belonged to a busy Aegean port stand so far from the sea?

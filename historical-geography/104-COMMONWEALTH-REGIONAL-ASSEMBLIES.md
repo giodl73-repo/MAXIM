@@ -11,3 +11,11 @@ The sejmiks were institutions of the nobility. Their regional reach and ability 
 ## See also
 
 - [Historical geography](00-OVERVIEW.md)
+
+## Poland’s Constitution of May 1791
+
+- [The peasant agreement that followed a Polish estate](../social-history/THE-PEASANT-AGREEMENT-THAT-FOLLOWED-A-POLISH-ESTATE.md) · What happened to a village agreement when the land changed hands under Poland’s Constitution of 1791?
+
+## Building the Baltic republics
+
+- [Seven legislators for urgent business in Lithuania](../political-history/SEVEN-LEGISLATORS-FOR-URGENT-BUSINESS-IN-LITHUANIA.md) · Who could pass urgent legislation when Lithuania’s Constituent Seimas adjourned in 1920?

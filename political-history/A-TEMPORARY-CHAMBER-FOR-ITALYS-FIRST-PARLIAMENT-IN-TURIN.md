@@ -14,3 +14,7 @@ A visitor looking for the room of the first sitting can now rule out the grand p
 
 - [The capture of Rome and Italian unification](../historical-geography/THE-CAPTURE-OF-ROME-AND-ITALIAN-UNIFICATION.md)
 - [The social buildings around the Olivetti factory in Ivrea](../social-history/THE-SOCIAL-BUILDINGS-AROUND-THE-OLIVETTI-FACTORY-IN-IVREA.md) · How far did Olivetti’s plans for an industrial city extend into life beyond work?
+
+## The founding of the Italian Republic
+
+- [Two presidents in Rome in three days](TWO-PRESIDENTS-IN-ROME-IN-THREE-DAYS.md) · Why do Giuseppe Saragat and Enrico De Nicola both appear as leaders chosen by the same assembly in June 1946?

@@ -504,3 +504,15 @@ SWISS PIKE SQUARE vs CAVALRY:
 ## Records of England and Wales
 
 - [The town inside Edward I’s walls at Conwy](../historical-geography/THE-TOWN-INSIDE-EDWARD-IS-WALLS-AT-CONWY.md) · What did the new defenses in north Wales have to protect beyond the castle?
+
+## Joan of Arc’s journeys in the trial record
+
+- [The standard Joan carried at Orléans](THE-STANDARD-JOAN-CARRIED-AT-ORLEANS.md) · How did a question about a banner turn into testimony about Joan’s conduct in an attack?
+
+## England in the Anglo-Saxon Chronicle
+
+- [The army Harold sent home before the invasion of 1066](THE-ARMY-HAROLD-SENT-HOME-BEFORE-THE-INVASION-OF-1066.md) · Why did England’s summer watch on the coast end while an invasion was still possible?
+
+## Ireland in the Annals of Ulster
+
+- [The victory at Tara that supposedly ended foreign power](../political-history/THE-VICTORY-AT-TARA-THAT-SUPPOSEDLY-ENDED-FOREIGN-POWER.md) · How well does an Irish annalist’s sweeping verdict on the battle of 980 survive a later entry?

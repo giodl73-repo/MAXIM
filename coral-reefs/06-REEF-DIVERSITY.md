@@ -348,3 +348,7 @@ Current state:
 **The diversity gradient data is heavily biased by sampling.** Well-studied regions (GBR, Caribbean) have far more documented species than poorly-studied regions (East Africa, Timor Sea). The apparent gradient partly reflects sampling effort. True diversity in understudied areas is certainly higher than current records indicate.
 
 **Mesophotic reefs are a major knowledge gap.** Below 30 m, reef surveys become logistically difficult (SCUBA limits) and expensive (technical diving, ROVs). Species counts in mesophotic zones are certainly underestimates. There may be 20–30% more reef-associated species below conventional survey depth.
+
+## North American landscapes from canyon to reef
+
+- [Seven protected areas along the Belize reef](../geography/SEVEN-PROTECTED-AREAS-ALONG-THE-BELIZE-REEF.md) · Would tracing the boundary of the World Heritage property give a traveler the outline of the entire Belize reef?

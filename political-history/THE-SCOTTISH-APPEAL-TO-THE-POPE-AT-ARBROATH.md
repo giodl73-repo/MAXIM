@@ -14,3 +14,11 @@ Those eight years matter. They put the seals at a moment when the Scots were sti
 
 - [Legislative consent in Scottish devolution](../political-science/LEGISLATIVE-CONSENT-IN-SCOTTISH-DEVOLUTION.md)
 - [Shearing sheep in St Kilda’s last summer](../social-history/SHEARING-SHEEP-IN-ST-KILDAS-LAST-SUMMER.md) · Why did the islanders have trouble reaching their flocks before the 1930 evacuation?
+
+## Scotland and the Union of 1707
+
+- [The Scottish records that stayed behind in 1707](THE-SCOTTISH-RECORDS-THAT-STAYED-BEHIND-IN-1707.md) · Did the creation of one Great Seal move Scotland’s old state papers to London?
+
+## Ireland in the Annals of Ulster
+
+- [Twelve nights for King Brian after Clontarf](../social-history/TWELVE-NIGHTS-FOR-KING-BRIAN-AFTER-CLONTARF.md) · Who took charge of honoring the dead king after the fighting near Dublin in 1014?

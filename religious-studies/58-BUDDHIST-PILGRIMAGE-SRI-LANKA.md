@@ -44,3 +44,7 @@ Anuradhapura is both an archaeological site and a setting for recurring devotion
 ## See also
 
 - [Buddhist relic deposits and stupas](BUDDHIST-RELIC-DEPOSITS-AND-STUPAS.md)
+
+## Government under Ashoka
+
+- [The share of the harvest still due at Lumbini](../economic-history/THE-SHARE-OF-THE-HARVEST-STILL-DUE-AT-LUMBINI.md) · What did a royal visit to the Buddha’s birthplace change for the village of Lumbini?

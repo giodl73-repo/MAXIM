@@ -14,3 +14,7 @@ A pair of fours at one connection and a pair of threes at the next would strengt
 
 - [Saw marks in historic building timber](../woodworking/SAW-MARKS-IN-HISTORIC-BUILDING-TIMBER.md)
 - [The projecting ends at a log cabin corner](THE-PROJECTING-ENDS-AT-A-LOG-CABIN-CORNER.md) · Can the length of a projecting log end identify the joint that holds two walls together?
+
+## Working timber into a building
+
+- [The six-sided pattern at the foot of a tower](THE-SIX-SIDED-PATTERN-AT-THE-FOOT-OF-A-TOWER.md) · Why would a roof plan need more than one outline for the visible ends of wooden shingles?

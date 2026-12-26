@@ -327,3 +327,7 @@ The HRE's eastern expansion (Ostsiedlung — colonization of Slavic lands) creat
 ## Central European life and government
 
 - [The Prague defenestration in its Bohemian setting](THE-PRAGUE-DEFENESTRATION-IN-ITS-BOHEMIAN-SETTING.md) · What brought an argument over religious guarantees into a room in Prague Castle in 1618?
+
+## Making peace at Westphalia
+
+- [An eighth electorate in the peace of 1648](../political-history/AN-EIGHTH-ELECTORATE-IN-THE-PEACE-OF-1648.md) · How could Bavaria retain an electoral dignity while the Palatine line gained a place among the electors?

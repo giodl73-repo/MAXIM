@@ -13,3 +13,7 @@ Try captioning a photograph that frames an old gateway in front of a newer gover
 - [55 — The Maghreb's Coastal Medinas and Hinterlands](55-MAGHREB-COASTAL-MEDINAS.md)
 - [The second city of the Marinid rulers at Fez](THE-SECOND-CITY-OF-THE-MARINID-RULERS-AT-FEZ.md) · Which side of medieval Fez would a visitor approach to reach the new royal headquarters?
 - [A yellow building in a neighborhood history lesson](../historiography/A-YELLOW-BUILDING-IN-A-NEIGHBORHOOD-HISTORY-LESSON.md) · Which question about a yellow rectangle can a fire insurance map answer on its own?
+
+## Moroccan authority and foreign agreements
+
+- [A Moroccan import levy with a seat for the engineer](../economic-history/A-MOROCCAN-IMPORT-LEVY-WITH-A-SEAT-FOR-THE-ENGINEER.md) · How could a duty collected at a Moroccan port give diplomats a role in selecting public works?

@@ -12,3 +12,7 @@ Earlier records complicate the picture further. Annalena Müller describes four 
 
 - [Christian religious orders and lay associates](CHRISTIAN-RELIGIOUS-ORDERS-AND-LAY-ASSOCIATES.md)
 - [The guesthouse in a Benedictine abbey](THE-GUESTHOUSE-IN-A-BENEDICTINE-ABBEY.md) · How could an order welcome travelers while protecting the rhythm of the cloister?
+
+## Life under the Rule of Benedict
+
+- [A younger monk with the senior place](A-YOUNGER-MONK-WITH-THE-SENIOR-PLACE.md) · How can an hour of arrival change the order in a Benedictine community?

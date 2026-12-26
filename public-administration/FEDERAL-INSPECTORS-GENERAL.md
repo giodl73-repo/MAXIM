@@ -13,3 +13,7 @@ An audit recommendation gives agency management an issue it can act on. A report
 ## See also
 
 - [35 — Performance Auditing in Public Agencies](35-PERFORMANCE-AUDITING-PUBLIC-AGENCIES.md)
+
+## The first civil service commission’s paperwork
+
+- [A supervisor’s collection for a political fund](A-SUPERVISORS-COLLECTION-FOR-A-POLITICAL-FUND.md) · What kinds of pressure did Congress distinguish in the civil service rules of 1883?

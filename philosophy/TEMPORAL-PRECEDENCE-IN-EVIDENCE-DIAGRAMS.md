@@ -11,3 +11,7 @@ In a diagram, label a timing link separately from a link that carries evidential
 ## See also
 
 - [Logic](01-LOGIC.md)
+
+## Mill’s methods of induction
+
+- [The moon in an experiment that cannot remove it](../logic/THE-MOON-IN-AN-EXPERIMENT-THAT-CANNOT-REMOVE-IT.md) · How can variation help when the suspected cause is always present?

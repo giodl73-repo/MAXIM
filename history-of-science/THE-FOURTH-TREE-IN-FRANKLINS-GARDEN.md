@@ -14,3 +14,7 @@ The commission could question the proposed link while taking the boy’s experie
 
 - [Experimental Design — RCTs, Power Analysis, Factorial, Blocking](../statistics-applied/01-EXPERIMENTAL-DESIGN.md)
 - [Five hits without seeing a single Zener card](FIVE-HITS-WITHOUT-SEEING-A-SINGLE-ZENER-CARD.md) · How many correct calls could a person guarantee by always guessing a star?
+
+## Dream interpretation in Herodotus
+
+- [The boar with no iron tusks](../mythology/THE-BOAR-WITH-NO-IRON-TUSKS.md) · Which danger does the dream of Croesus leave unnamed?

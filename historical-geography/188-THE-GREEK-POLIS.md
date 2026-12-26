@@ -42,3 +42,7 @@ People in different poleis spoke varieties of Greek and shared religious practic
 
 - [Spartan households and the labor of helots](SPARTAN-HOUSEHOLDS-AND-THE-LABOR-OF-HELOTS.md) · What do ancient reports of food contributions tell us about dependence in Laconia?
 - [Thebes after the battle of Leuctra](THEBES-AFTER-THE-BATTLE-OF-LEUCTRA.md) · How did the shift in power after Leuctra reach from Boeotia to a new capital in Messenia?
+
+## The working year of the Athenian city
+
+- [The two letters an Athenian juror had to follow](../political-history/THE-TWO-LETTERS-AN-ATHENIAN-JUROR-HAD-TO-FOLLOW.md) · Why did the letter on a juror’s wooden ticket fail to identify the courtroom?

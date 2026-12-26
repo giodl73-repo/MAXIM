@@ -15,3 +15,7 @@ This exercise gives the three operations in the Library’s photograph guide a p
 - [The Migrant Mother photographs and publication selection](../photography/16-MIGRANT-MOTHER-PHOTOGRAPHS-AND-PUBLICATION-SELECTION.md)
 - [Two prints of the Boston Massacre in a source lesson](TWO-PRINTS-OF-THE-BOSTON-MASSACRE-IN-A-SOURCE-LESSON.md) · When do similar pictures give a history class only one line of evidence?
 - [The Siberia a tea company showed to railway travelers](../historical-geography/THE-SIBERIA-A-TEA-COMPANY-SHOWED-TO-RAILWAY-TRAVELERS.md) · What kind of journey did the Tsine-Louine postcards offer along the Trans-Siberian Railway?
+
+## Teaching historical judgment
+
+- [The truck outside Avalon television studios](THE-TRUCK-OUTSIDE-AVALON-TELEVISION-STUDIOS.md) · What can a class infer about a protest from a band photograph before reading a rejection letter?

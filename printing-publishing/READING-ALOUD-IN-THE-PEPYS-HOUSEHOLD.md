@@ -14,3 +14,7 @@ A library inventory could tell us which titles remained in the house. The two ev
 
 - [Book Trade History: Guilds, Copyright Origins (Statute of Anne 1710), Paperback Revolution](08-BOOK-TRADE-HISTORY.md)
 - [The public life of a circulating-library novel](THE-PUBLIC-LIFE-OF-A-CIRCULATING-LIBRARY-NOVEL.md) · Can a loan record tell us who wrote in the margin of a shared novel?
+
+## The Great Fire of London
+
+- [The morning London’s fire seemed farther away](../social-history/THE-MORNING-LONDONS-FIRE-SEEMED-FARTHER-AWAY.md) · Why did Samuel Pepys go back to bed after a warning at three in the morning?

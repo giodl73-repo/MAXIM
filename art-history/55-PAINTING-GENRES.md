@@ -36,3 +36,7 @@ European art academies ranked genres, placing history painting high because it w
 ## Signs and stories in paintings
 
 - [A market stall that stands for air](A-MARKET-STALL-THAT-STANDS-FOR-AIR.md) · Why does a poultry seller belong beside three other painted markets and kitchens?
+
+## Land and water in paintings
+
+- [The shadow beneath Whistlejacket’s hooves](THE-SHADOW-BENEATH-WHISTLEJACKETS-HOOVES.md) · Does an empty background mean a life-size painting of a racehorse was left unfinished?

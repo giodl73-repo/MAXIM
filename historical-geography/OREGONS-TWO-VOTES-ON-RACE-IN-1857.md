@@ -14,3 +14,7 @@ On a timeline, give the two exclusion measures separate rows. The expulsion belo
 
 - [Referendums and turnout requirements](../political-science/REFERENDUMS-AND-TURNOUT-REQUIREMENTS.md)
 - [Two railroad grades at Promontory Summit](TWO-RAILROAD-GRADES-AT-PROMONTORY-SUMMIT.md) · Why did workers prepare parallel routes for railroads meant to meet in Utah?
+
+## When the same name covers different ground
+
+- [The future boundary in Washington’s first population figure](THE-FUTURE-BOUNDARY-IN-WASHINGTONS-FIRST-POPULATION-FIGURE.md) · Why would a map of the area counted as Washington in 1850 need a boundary drawn in 1859?

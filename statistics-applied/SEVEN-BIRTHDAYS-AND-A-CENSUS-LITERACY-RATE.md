@@ -15,3 +15,7 @@ Write the difference as 8.2 percentage points. The rates alone cannot tell you h
 - [14 — Adult Literacy Programs and Community Provision](../education/14-ADULT-LITERACY-COMMUNITY-PROVISION.md)
 - [Tokyo after the morning journey](TOKYO-AFTER-THE-MORNING-JOURNEY.md) · Why does Japan’s census give Tokyo a daytime population ratio of 119.2?
 - [A mother with five children and two at home](../social-history/A-MOTHER-WITH-FIVE-CHILDREN-AND-TWO-AT-HOME.md) · How can I reconcile the child totals on a 1910 census return with the names listed in the household?
+
+## The 2021 census in England and Wales
+
+- [An older share in Wales and a larger count in England](../demography/AN-OLDER-SHARE-IN-WALES-AND-A-LARGER-COUNT-IN-ENGLAND.md) · Why does the ranking of England and Wales reverse when we count people aged 65 and over instead of comparing shares?

@@ -382,3 +382,11 @@ not about who inspects the welds.
 | Verify the design predictions | Sea trials + inclining experiment ([01]/[02]/[03]) |
 | Review the welds' structural role | guide [04] Ship Structures |
 | Review weld metallurgy & defects | `materials/`, `manufacturing/` |
+
+## Gothenburg and the China trade
+
+- [What remained beneath Gothenburg’s salvaged wreck](../historical-geography/WHAT-REMAINED-BENEATH-GOTHENBURGS-SALVAGED-WRECK.md) · How much of an eighteenth-century Swedish merchant ship could divers recover after repeated salvage?
+
+## Ireland in the 1910s
+
+- [The Irish industries moving in opposite directions in 1916](../economic-history/THE-IRISH-INDUSTRIES-MOVING-IN-OPPOSITE-DIRECTIONS-IN-1916.md) · Why did wartime demand favor Irish shipyards while putting pressure on breweries?

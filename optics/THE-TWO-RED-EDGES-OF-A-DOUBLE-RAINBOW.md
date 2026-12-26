@@ -15,3 +15,7 @@ Return to the drawing. Keep red on the outside of the inner bow. Put red on the 
 - [Geometric Optics](01-GEOMETRIC-OPTICS.md)
 - [Two copies of a mark beneath clear calcite](../mineralogy/TWO-COPIES-OF-A-MARK-BENEATH-CLEAR-CALCITE.md) · What does a doubled image tell a mineralogist about a crystal that looks perfectly transparent?
 - [The height of a post from two shadows](../mathematics/THE-HEIGHT-OF-A-POST-FROM-TWO-SHADOWS.md) · When does a short stick make a useful scale model for a tall post?
+
+## Tracing light through familiar scenes
+
+- [A ring, two bright spots and a shaft of light](A-RING-TWO-BRIGHT-SPOTS-AND-A-SHAFT-OF-LIGHT.md) · Which shapes in a winter sky photograph come from bending light and which from reflecting it?

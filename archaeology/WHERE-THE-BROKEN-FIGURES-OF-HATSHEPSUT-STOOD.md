@@ -13,3 +13,7 @@ The Metropolitan Museum dates the violent removal of the images to about twenty 
 - [Ancient Egypt’s kingdoms and intermediate periods](../historical-geography/184-ANCIENT-EGYPTS-KINGDOMS-AND-INTERMEDIATE-PERIODS.md)
 - [What the priests of Memphis won in the Rosetta decree](../economic-history/WHAT-THE-PRIESTS-OF-MEMPHIS-WON-IN-THE-ROSETTA-DECREE.md) · Which concessions under Ptolemy V altered a continuing levy and which cleared an old debt?
 - [The statue of Gordon that left Khartoum](../political-history/THE-STATUE-OF-GORDON-THAT-LEFT-KHARTOUM.md) · What can a photograph of a monument tell us about political change in Sudan?
+
+## Meketre’s household at Thebes
+
+- [A copper pond in a garden at Thebes](../social-history/A-COPPER-POND-IN-A-GARDEN-AT-THEBES.md) · Which parts of Meketre’s model garden could actually work on a small scale?

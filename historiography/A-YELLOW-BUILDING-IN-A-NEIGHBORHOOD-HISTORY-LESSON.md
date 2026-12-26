@@ -16,3 +16,7 @@ If the teams match an address, they can propose a connection between a directory
 - [A newspaper search with a known answer](A-NEWSPAPER-SEARCH-WITH-A-KNOWN-ANSWER.md) · What can a missed word on a page you have already found tell you about a newspaper search?
 - [Two projects for a capital at Rabat](../historical-geography/TWO-PROJECTS-FOR-A-CAPITAL-AT-RABAT.md) · Which parts of Rabat can a historian attribute to the transfer of Morocco’s capital in 1912?
 - [Where the marine highway reaches Juneau](../geography/WHERE-THE-MARINE-HIGHWAY-REACHES-JUNEAU.md) · Why can a ferry route end at Juneau while a journey into town still has thirteen miles to go?
+
+## Reading reports of protest and violence
+
+- [A crowded lodging house two years after the riots](A-CROWDED-LODGING-HOUSE-TWO-YEARS-AFTER-THE-RIOTS.md) · What can Cardiff’s 1921 lodging records contribute to a history lesson about 1919?

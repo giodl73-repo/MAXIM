@@ -16,3 +16,7 @@ A published total labelled *family migration* may combine several of these categ
 
 - [Migration](04-MIGRATION.md)
 - [International migration and temporary mobility](22-INTERNATIONAL-MIGRATION-AND-TEMPORARY-MOBILITY.md)
+
+## Public decisions in the mid-Atlantic states
+
+- [A job offer at the Ellis Island inspection desk](../historical-geography/A-JOB-OFFER-AT-THE-ELLIS-ISLAND-INSPECTION-DESK.md) · Why could an immigrant who had a job waiting in New York face trouble at Ellis Island?

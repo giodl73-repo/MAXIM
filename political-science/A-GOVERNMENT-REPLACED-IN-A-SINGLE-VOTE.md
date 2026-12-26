@@ -14,3 +14,7 @@ In 1982 the Christian Democratic and Christian Social Union parties and the Free
 
 - [Coalition minority cabinets](COALITION-MINORITY-CABINETS.md)
 - [What a port’s rejection figures leave out](../demography/WHAT-A-PORTS-REJECTION-FIGURES-LEAVE-OUT.md) · How can a historian separate a drop in departures from a rise in refused entry when a quota changes?
+
+## Comparing constitutional arguments in The Federalist
+
+- [One constitution with several answers to the federal question](ONE-CONSTITUTION-WITH-SEVERAL-ANSWERS-TO-THE-FEDERAL-QUESTION.md) · Why does Federalist 39 inspect ratification and representation separately?

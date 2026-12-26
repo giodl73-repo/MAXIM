@@ -16,3 +16,7 @@ Historians call the choice of divisions in time *periodization*. A useful bounda
 - [How many votes would have kept the 1824 election out of the House?](HOW-MANY-VOTES-WOULD-HAVE-KEPT-THE-1824-ELECTION-OUT-OF-THE-HOUSE.md) · Which change to the electoral count in 1824 would have removed the need for a House decision?
 - [The occupant of the Midas Mound at Gordion](../archaeology/THE-OCCUPANT-OF-THE-MIDAS-MOUND-AT-GORDION.md) · Which assumption connects the age of the tomb timbers at Gordion with the identity of the person buried there?
 - [Two railroad grades at Promontory Summit](../historical-geography/TWO-RAILROAD-GRADES-AT-PROMONTORY-SUMMIT.md) · Why did workers prepare parallel routes for railroads meant to meet in Utah?
+
+## The illustrations in a world history
+
+- [Two trains on one page of an illustrated history](TWO-TRAINS-ON-ONE-PAGE-OF-AN-ILLUSTRATED-HISTORY.md) · Why does a search for a passenger train in 1833 lead to a page with two railway illustrations?

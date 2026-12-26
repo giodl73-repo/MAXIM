@@ -349,3 +349,7 @@ For rabbits, rodents, and horses, teeth grow continuously and must wear evenly. 
 or malocclusion is a primary cause of "my pet stopped eating." A human-medicine mindset
 (teeth are static, fixed-size structures) misses one of the most common exotic and equine
 presentations. Physiology of digestion continues in `02-ANIMAL-PHYSIOLOGY.md`.
+
+## Reading livestock breed records
+
+- [A pig with a solid hoof](../agriculture/A-PIG-WITH-A-SOLID-HOOF.md) · Why can a mulefooted pig and a registered Mulefoot hog mean different things?

@@ -14,3 +14,7 @@ In *Texaco*, Marie-Sophie Laborieux's account makes a neighborhood's history ava
 
 - [28 — Caribbean Literary Traditions](28-CARIBBEAN-LITERARY-TRADITIONS.md)
 - [Caribbean literature in English](222-CARIBBEAN-LITERATURE-IN-ENGLISH.md)
+
+## Political choices in the Greater Antilles
+
+- [Two ways to distribute Haiti’s estates](../historical-geography/TWO-WAYS-TO-DISTRIBUTE-HAITIS-ESTATES.md) · How did the northern kingdom and the southern republic differ over land after Haitian independence?

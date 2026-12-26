@@ -14,3 +14,7 @@ Albanian has borrowed words from several neighbouring languages across its histo
 
 - [Branches of Indo-European](BRANCHES-OF-INDO-EUROPEAN.md)
 - [Areal Linguistics](../linguistics/55-AREAL-LINGUISTICS.md)
+
+## Neighbours in the Ottoman Balkans
+
+- [A slow letter on the quicker route from Elbasan](../social-history/A-SLOW-LETTER-ON-THE-QUICKER-ROUTE-FROM-ELBASAN.md) · Why might a traveller in Ottoman Albania hesitate to send a letter to England by the coast?

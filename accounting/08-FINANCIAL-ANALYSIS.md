@@ -322,3 +322,7 @@ peer comparison across firms using different methods is apples-to-oranges until 
 Usually it signals efficiency, but extreme turnover can mean understocking and lost sales
 (stockouts), and a sudden jump can come from a write-down (lower inventory denominator), not
 better sales. Pair it with margins and the days-inventory trend before concluding.
+
+## Behind the hotel desk
+
+- [Room revenue spread over the empty rooms](../organizational-behavior/ROOM-REVENUE-SPREAD-OVER-THE-EMPTY-ROOMS.md) · Why is revenue per available room usually lower than the average rate guests paid?

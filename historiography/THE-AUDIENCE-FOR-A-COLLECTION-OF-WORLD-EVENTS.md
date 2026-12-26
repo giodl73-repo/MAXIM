@@ -14,3 +14,7 @@ The sample tells us where the editors concentrated attention. To measure space, 
 
 - [Historiography — Landscape and Taxonomy](00-OVERVIEW.md)
 - [Counting witnesses under a single event heading](COUNTING-WITNESSES-UNDER-A-SINGLE-EVENT-HEADING.md) · What does the number of names below an event title tell us about the number of witnesses?
+
+## The adventures in The True Story Book
+
+- [The prince Lang let children follow only so far](THE-PRINCE-LANG-LET-CHILDREN-FOLLOW-ONLY-SO-FAR.md) · Where does Andrew Lang draw the line between a prince’s adventures and the rest of his life?

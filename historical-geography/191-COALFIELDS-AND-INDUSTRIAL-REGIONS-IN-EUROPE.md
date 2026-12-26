@@ -15,3 +15,11 @@ The two sites preserve different parts of their regional economies. Grand-Hornu 
 ## See also
 
 - [The Industrial Revolution — Economic History](../economic-history/04-INDUSTRIAL-REVOLUTION.md)
+
+## Reading the remains of a mine
+
+- [The uneven roofline of a winding house](../infrastructure-systems/THE-UNEVEN-ROOFLINE-OF-A-WINDING-HOUSE.md) · Why did one end of Pleasley Colliery’s winding house grow taller and wider?
+
+## Industrial settlements in England and Wales
+
+- [The workers’ houses at the foot of a Blaenavon chimney](THE-WORKERS-HOUSES-AT-THE-FOOT-OF-A-BLAENAVON-CHIMNEY.md) · How close did early ironworkers in south Wales live to the machinery of production?

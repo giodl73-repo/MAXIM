@@ -57,3 +57,11 @@ See also [Caretaker Governments](16-CARETAKER-GOVERNMENTS.md).
 ## Venezuela after independence
 
 - [The Venezuelan transition of 1958](../historical-geography/THE-VENEZUELAN-TRANSITION-OF-1958.md) · What did parties agree to share after the dictatorship fell, and which voices remained outside the pact?
+
+## Changing governments in Central America
+
+- [Fourteen parties behind a single challenger in Nicaragua](../historical-geography/FOURTEEN-PARTIES-BEHIND-A-SINGLE-CHALLENGER-IN-NICARAGUA.md) · What held Violeta Chamorro’s electoral coalition together through the vote of February 1990?
+
+## Portugal’s parliamentary elections
+
+- [An outgoing Portuguese cabinet waits for a treaty vote](../political-history/AN-OUTGOING-PORTUGUESE-CABINET-WAITS-FOR-A-TREATY-VOTE.md) · What parliamentary business kept Portugal’s outgoing government in office in July 1985?

@@ -14,3 +14,7 @@ Purchased feed and fertilizer bring nutrients in. Products sold off the farm car
 
 - [Farming systems](20-FARMING-SYSTEMS.md)
 - [Crop Rotations and Nutrient Accounting](18-CROP-ROTATIONS-AND-NUTRIENT-ACCOUNTING.md)
+
+## A farm building at work
+
+- [The continuous route inside a round barn](THE-CONTINUOUS-ROUTE-INSIDE-A-ROUND-BARN.md) · What kind of labor did advocates of circular farm buildings expect to save?

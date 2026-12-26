@@ -14,3 +14,11 @@ Archives can be rich in material from one period and sparse in another. A biogra
 
 - [Literary Manuscript Finding Aids](../library-information-science/LITERARY-MANUSCRIPT-FINDING-AIDS.md)
 - [Autobiography](AUTOBIOGRAPHY.md)
+
+## Letters home from Samuel Clemens
+
+- [An opera glass in front of the Andes](AN-OPERA-GLASS-IN-FRONT-OF-THE-ANDES.md) · How does a letter teach its absent reader to look at a painting?
+
+## Reading the shape of a plot with Aristotle
+
+- [One life with several possible plots](ONE-LIFE-WITH-SEVERAL-POSSIBLE-PLOTS.md) · Why would a dramatist leave out a remarkable episode from the hero’s life?

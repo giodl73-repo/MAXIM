@@ -14,3 +14,7 @@ Dionysus's choice comes to depend on the city's needs as well as bookish competi
 
 - [Greek tragedy](GREEK-TRAGEDY.md)
 - [121 — Attic Comedy and Civic Address](121-ATTIC-COMEDY-CIVIC-ADDRESS.md)
+
+## Who knows what on the stage of Plautus
+
+- [Mercury takes a vote on the genre of Amphitryon](MERCURY-TAKES-A-VOTE-ON-THE-GENRE-OF-AMPHITRYON.md) · How can a god promise to turn tragedy into comedy without changing a line?

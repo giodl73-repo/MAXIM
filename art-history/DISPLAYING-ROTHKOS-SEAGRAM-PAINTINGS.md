@@ -13,3 +13,7 @@ The paintings can be shown together without restoring the original restaurant se
 ## See also
 
 - [Art History — Overview: Art as Evidence of Mind and Society](00-OVERVIEW.md)
+
+## A collector’s room as a viewing device
+
+- [The Rothko Room after a change of address](../museum-studies/THE-ROTHKO-ROOM-AFTER-A-CHANGE-OF-ADDRESS.md) · What did the Phillips Collection preserve when four paintings moved to a newly built gallery?

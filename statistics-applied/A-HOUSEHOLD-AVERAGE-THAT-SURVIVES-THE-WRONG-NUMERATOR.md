@@ -14,3 +14,7 @@ The difference in the two population figures is 368,300 people. Including them i
 
 - [12 — Household Formation and Demographic Measurement](12-HOUSEHOLD-FORMATION-MEASUREMENT.md)
 - [Seven birthdays and a census literacy rate](SEVEN-BIRTHDAYS-AND-A-CENSUS-LITERACY-RATE.md) · Why can a child’s seventh birthday change a literacy rate without changing the number of readers?
+
+## Assigning census residents to a place
+
+- [A child who spends equal time at two addresses](../demography/A-CHILD-WHO-SPENDS-EQUAL-TIME-AT-TWO-ADDRESSES.md) · What breaks a tie between households in the UN census recommendations?

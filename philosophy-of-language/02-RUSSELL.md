@@ -310,3 +310,7 @@ Russell's later metaphysical program, outlined in lectures 1918, influenced by (
 **Theory of types ≠ modern type theory directly**: Russell's ramified type theory is the ancestor, but modern type theory (Martin-Löf, System F, Curry-Howard) developed from Church's simple type theory (1940) and is a very different thing from Russell's stratification. The spirit survives; the details do not.
 
 **Logical atomism ≠ logical positivism**: Russell's atoms are metaphysical (features of reality). The Vienna Circle's logical positivism focused on verification conditions for sentences. Related but distinct projects.
+
+## Bertrand Russell on the reach of knowledge
+
+- [Three people think about Bismarck](../philosophy/THREE-PEOPLE-THINK-ABOUT-BISMARCK.md) · What can two speakers share when Bismarck himself has a different route to the subject?

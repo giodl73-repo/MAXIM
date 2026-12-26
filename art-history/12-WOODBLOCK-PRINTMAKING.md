@@ -71,3 +71,7 @@ See also [Japanese Woodblock Edition States](37-JAPANESE-WOODBLOCK-EDITION-STATE
 ## Details that identify a work
 
 - [An extra horn on Dürer’s rhinoceros](AN-EXTRA-HORN-ON-DURERS-RHINOCEROS.md) · How does a highly detailed woodcut reveal the limits of an artist’s information?
+
+## Reading relief prints
+
+- [Two green blocks and four brown ones](TWO-GREEN-BLOCKS-AND-FOUR-BROWN-ONES.md) · How much work does the outline do in a chiaroscuro woodcut?

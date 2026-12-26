@@ -37,3 +37,11 @@ An account of the 1848 service describes passengers transferring from rail to ro
 - [Valparaíso and the Pacific Port Network](89-VALPARAISO-PACIFIC-PORT-NETWORK.md)
 - [Historic Rail Corridors](44-HISTORIC-RAIL-CORRIDORS.md)
 - [Icelandic Fishing Stations and Harbor Towns](94-ICELANDIC-FISHING-STATIONS-HARBOR-TOWNS.md)
+
+## Travel and work along southern inland routes
+
+- [The inn above George Colbert’s ferry](THE-INN-ABOVE-GEORGE-COLBERTS-FERRY.md) · What did a Chickasaw ferry operator on the Natchez Trace offer travelers who had already crossed the Tennessee River?
+
+## Ireland in the Annals of Ulster
+
+- [The word that kept a fleet on Lough Neagh through winter](THE-WORD-THAT-KEPT-A-FLEET-ON-LOUGH-NEAGH-THROUGH-WINTER.md) · How can an entry only a few words long change the chronology of Viking settlement in Ireland?

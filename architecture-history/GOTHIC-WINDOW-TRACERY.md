@@ -17,3 +17,7 @@ At Reims Cathedral, begun in 1211, early thirteenth-century choir windows use th
 ## Reading medieval buildings
 
 - [Light in the ambulatory at Saint-Denis](LIGHT-IN-THE-AMBULATORY-AT-SAINT-DENIS.md) · How did the arrangement of the radiating chapels alter the view from one shrine toward another?
+
+## Architectural fragments
+
+- [Light through a marble window screen](LIGHT-THROUGH-A-MARBLE-WINDOW-SCREEN.md) · How can a carved window produce two scales of pattern at once?

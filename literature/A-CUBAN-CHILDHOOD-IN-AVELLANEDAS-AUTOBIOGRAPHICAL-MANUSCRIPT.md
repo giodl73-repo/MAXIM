@@ -12,3 +12,7 @@ Our own place in this exchange is awkward. The editor’s prologue quotes her pr
 
 - [Autobiography](AUTOBIOGRAPHY.md)
 - [News from a convent in a letter by Teresa of Ávila](NEWS-FROM-A-CONVENT-IN-A-LETTER-BY-TERESA-OF-AVILA.md) · How does a practical request for help reveal the writer’s judgment of her correspondent?
+
+## Political choices in the Greater Antilles
+
+- [Freedom at La Demajagua and the limits of Cuba’s 1868 revolt](../historical-geography/FREEDOM-AT-LA-DEMAJAGUA-AND-THE-LIMITS-OF-CUBAS-1868-REVOLT.md) · Why did insurgents challenge Carlos Manuel de Céspedes over slavery after he freed people on his own plantation?

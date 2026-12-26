@@ -12,3 +12,7 @@ Between the two towns rose the divide between the Adriatic and Black Sea watersh
 
 - [The Habsburg Military Frontier](140-HABSBURG-MILITARY-FRONTIER.md)
 - [A family’s documents in the Greek–Turkish population exchange](A-FAMILYS-DOCUMENTS-IN-THE-GREEKTURKISH-POPULATION-EXCHANGE.md) · How did a compulsory move change the evidence needed to claim property left behind?
+
+## Neighbours in the Ottoman Balkans
+
+- [A tax demand on a road in Ottoman Bosnia](../social-history/A-TAX-DEMAND-ON-A-ROAD-IN-OTTOMAN-BOSNIA.md) · Why did a charter for three Bosnian monasteries mention roads and villages as well as monastic buildings?

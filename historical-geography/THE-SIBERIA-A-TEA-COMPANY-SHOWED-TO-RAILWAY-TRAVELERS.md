@@ -16,3 +16,7 @@ A useful caption can keep both histories in view. The postcard records a late im
 - [The disputed railway east of Lake Baikal in 1919](../military-history/THE-DISPUTED-RAILWAY-EAST-OF-LAKE-BAIKAL-IN-1919.md) · Why did guarding trains in Siberia bring American troops into conflict with Cossack forces?
 - [The thumb in a classroom photograph](../historiography/THE-THUMB-IN-A-CLASSROOM-PHOTOGRAPH.md) · How can students tell a second exposure from a second version of the same photograph?
 - [The prison clothing that left Siberia with George Kennan](../social-history/THE-PRISON-CLOTHING-THAT-LEFT-SIBERIA-WITH-GEORGE-KENNAN.md) · How did garments belonging to Siberian exiles become evidence in a public lecture?
+
+## Siberia in the telegraph years
+
+- [Atlantic news on a Siberian beach](ATLANTIC-NEWS-ON-A-SIBERIAN-BEACH.md) · How did a party building an international telegraph learn that its route might already be obsolete?

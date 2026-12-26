@@ -454,3 +454,7 @@ THE SECOND GREEN REVOLUTION DEBATE:
 **"High-input" isn't inherent to high yield** — Modern precision agriculture (variable rate N, precision irrigation) aims to achieve Green Revolution yields with dramatically reduced inputs per unit output. The high-input model was necessary given 1960s technology; it's not a permanent requirement for productive farming.
 
 **Yield plateau ≠ yield ceiling** — Yield growth slowing doesn't mean maximum yield is being reached. It often means: soil degradation reducing productivity, climate stress reducing what inputs can achieve, and the easiest yield gaps being closed first. Breeding and agronomy continue to push potential yields upward even as average farm yields plateau.
+
+## What leaves a grain mill
+
+- [A flour yield that changes with the test mill](../culinary-history/A-FLOUR-YIELD-THAT-CHANGES-WITH-THE-TEST-MILL.md) · Why might a small research mill report less flour than a commercial mill from comparable wheat?

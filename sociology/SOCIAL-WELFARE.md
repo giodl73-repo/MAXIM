@@ -15,3 +15,7 @@ Eligibility on paper tells only part of the story. To compare programs, it helps
 See also [Social insurance](../economics/SOCIAL-INSURANCE.md).
 
 See also [Means-tested benefits](MEANS-TESTED-BENEFITS.md).
+
+## Reading a dependent child case in 1935
+
+- [A basket of groceries in a child welfare ledger](A-BASKET-OF-GROCERIES-IN-A-CHILD-WELFARE-LEDGER.md) · Which forms of help did the 1935 aid category capture?

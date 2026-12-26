@@ -15,3 +15,7 @@ For a display label, Swain cast the first documented ballot by a woman in Wyomin
 - [Women's Rights: Wollstonecraft, Stanton, Anthony, Pankhurst](../social-reformers/02-WOMENS-RIGHTS.md)
 - [Two kinds of stone at Little Bighorn](TWO-KINDS-OF-STONE-AT-LITTLE-BIGHORN.md) · Why do markers of identical shape appear in different colours on the Montana battlefield?
 - [A citizenship act and two refused registrations](A-CITIZENSHIP-ACT-AND-TWO-REFUSED-REGISTRATIONS.md) · Why were Navajo veterans still seeking registration as voters in 1946 after the Indian Citizenship Act of 1924?
+
+## Public institutions in twentieth-century Argentina
+
+- [The register between Argentine women’s voting rights and the ballot](THE-REGISTER-BETWEEN-ARGENTINE-WOMENS-VOTING-RIGHTS-AND-THE-BALLOT.md) · Why did a law passed in 1947 need a timetable for printing names before women voted nationally in 1951?

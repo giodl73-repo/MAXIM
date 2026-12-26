@@ -12,3 +12,11 @@ What if the letter came from a merchant? Floor also identifies foot messengers, 
 
 - [Safavid Iran and Provincial Power](160-SAFAVID-PROVINCIAL-POWER.md)
 - [The tobacco protest in Qajar Iran](THE-TOBACCO-PROTEST-IN-QAJAR-IRAN.md) · Why did shopkeepers and households join opposition to a commercial concession?
+
+## Reading the remains of a mine
+
+- [The horses at the bottom of a coal pit](../infrastructure-systems/THE-HORSES-AT-THE-BOTTOM-OF-A-COAL-PIT.md) · Why could a mine using small ponies also have work for a full-sized horse underground?
+
+## Connections in Qajar Iran
+
+- [The monthly mail to Kerman](THE-MONTHLY-MAIL-TO-KERMAN.md) · Why might a Tehran merchant miss the post to Kerman even with a fortnightly timetable in hand?

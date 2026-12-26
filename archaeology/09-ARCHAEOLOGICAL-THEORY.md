@@ -383,3 +383,7 @@ THEORY → METHOD → INTERPRETATION CHAIN:
 **NAGPRA applies only to federally funded institutions**: The law applies to federally funded museums and federal agencies. Private collections are not covered (a significant loophole). Non-US institutions are entirely outside NAGPRA (hence the Elgin Marbles debate is a different legal framework — no binding international equivalent of NAGPRA).
 
 **The "Pompeiian premise" criticism**: Processualists sometimes wrote as if the archaeological record was a direct snapshot of behavior (like Pompeii — but even Pompeii is not simple). Post-processualists emphasized that the record is filtered through: taphonomy, burial practice, selection of what to keep, later disturbance. What you find ≠ what was there; what was there ≠ what people did.
+
+## Interpreting Stone Age excavations
+
+- [The handaxes missing from an elephant butchery site](THE-HANDAXES-MISSING-FROM-AN-ELEPHANT-BUTCHERY-SITE.md) · Why did researchers infer that many handaxes reached a site where they found very few?

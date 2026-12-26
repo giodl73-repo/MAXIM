@@ -340,3 +340,7 @@ RAWHIDE (untanned):
 **"Full veg-tan" vs. "retan with veg" are very different products.** A chrome-retanned-with-veg leather is NOT the same as a full veg-tan leather. It may look similar and even tool slightly, but the fundamental properties differ. For serious tooling work, use genuine pit-tanned or drum-tanned full veg-tan from a dedicated tannery (Hermann Oak, Wickett & Craig, SB Foot in the US; various Italian tanneries).
 
 **Leather from different tanneries is not interchangeable, even at the same grade.** Two "8 oz natural veg-tan" leathers from different tanneries can have dramatically different firmness, temper, response to tooling, and dye absorption. Experienced leatherworkers have strong opinions about which tanneries produce the best stock for specific applications.
+
+## What happened to the hide
+
+- [The dyed leather still awaiting a finish](THE-DYED-LEATHER-STILL-AWAITING-A-FINISH.md) · Why might a tannery list a fully colored batch among its unfinished materials?

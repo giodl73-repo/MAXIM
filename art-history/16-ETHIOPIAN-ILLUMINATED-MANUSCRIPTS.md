@@ -55,3 +55,7 @@ See also [The Ascension in an Ethiopian Gospel Book](THE-ASCENSION-IN-AN-ETHIOPI
 ## See also
 
 - [Pigments in manuscript illumination](PIGMENTS-IN-MANUSCRIPT-ILLUMINATION.md)
+
+## Designing manuscript pages
+
+- [The letter that serves as a throne](THE-LETTER-THAT-SERVES-AS-A-THRONE.md) · How can a reader find three different kinds of image on the opening page of a choir book?

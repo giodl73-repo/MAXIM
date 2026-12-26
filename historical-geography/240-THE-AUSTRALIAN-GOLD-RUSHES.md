@@ -18,3 +18,7 @@ New South Wales and Victoria charged miners for licences. A fixed monthly sum ap
 ## Related articles
 
 - [From Otago to the West Coast in New Zealand’s gold rushes](FROM-OTAGO-TO-THE-WEST-COAST-IN-NEW-ZEALANDS-GOLD-RUSHES.md)
+
+## Work and settlement in California
+
+- [The summer Mexican miners left Columbia](THE-SUMMER-MEXICAN-MINERS-LEFT-COLUMBIA.md) · How did a state tax alter the population of a California mining camp within months of its naming?

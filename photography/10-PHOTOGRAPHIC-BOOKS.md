@@ -72,3 +72,7 @@ See also [Street Photography and the Public Realm](11-STREET-PHOTOGRAPHY-PUBLIC-
 ## Reading a photographic print
 
 - [A seaweed silhouette with a handwritten name](A-SEAWEED-SILHOUETTE-WITH-A-HANDWRITTEN-NAME.md) · How does a page from Anna Atkins’s photographic book hold a specimen and a name together?
+
+## City photographs in context
+
+- [The long wait between a subway photograph and a book](THE-LONG-WAIT-BETWEEN-A-SUBWAY-PHOTOGRAPH-AND-A-BOOK.md) · Which date belongs on an image from Walker Evans’s subway series when it appears in a study of postwar publishing?

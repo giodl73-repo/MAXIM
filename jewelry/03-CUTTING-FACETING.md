@@ -396,3 +396,7 @@ GIA grades lab-grown diamonds exactly as natural diamonds. A lab-grown GIA Excel
 | Best for inclusions visible stone | Avoid emerald cut; use brilliant cut |
 | Opal/star ruby/chatoyant gem | Cabochon required |
 | Colored stone — best color | Optimize for orientation, not brilliance formula |
+
+## Carving jade
+
+- [A gourd translated from metal into jade](../art-history/A-GOURD-TRANSLATED-FROM-METAL-INTO-JADE.md) · How can a single stone bowl carry evidence of two traditions of carving?

@@ -12,3 +12,7 @@ On a stormy journey Caesar finds shelter with space for just one man. He gives t
 
 - [Roman literary biography and Suetonius](ROMAN-LITERARY-BIOGRAPHY-AND-SUETONIUS.md)
 - [The household tour in Xenophon’s Oeconomicus](THE-HOUSEHOLD-TOUR-IN-XENOPHONS-OECONOMICUS.md) · How does a conversation about arranging rooms become an argument about knowledge and authority?
+
+## Coins and portrait medals
+
+- [The date on the Ides of March denarius](../art-history/THE-DATE-ON-THE-IDES-OF-MARCH-DENARIUS.md) · Why does a coin that names the day of Caesar’s death carry a later date in the catalog?

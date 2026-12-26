@@ -333,3 +333,7 @@ Weaving yarns are specified in: yards per pound, meters per 100g, Nm count.
 **You cannot long-draw from combed top** -- Long draw requires a woolen preparation where fibers are not parallel. If you try to long draw from combed top, the twist simply can't self-regulate through parallel fibers, and you get irregular thick-thin yarn or breakage. Use top for short draw.
 
 **S-twist and Z-twist matter for weaving** -- Warp threads with too much residual bias can cause fabric to skew off-square. Traditional practice: alternate S and Z twist singles in the warp to cancel the torque. This is why Navajo weavers historically spun some yarns in each direction.
+
+## On the road to Dandi
+
+- [A shop full of cloth and three zeroes at Bareja](../political-history/A-SHOP-FULL-OF-CLOTH-AND-THREE-ZEROES-AT-BAREJA.md) · What evidence led Gandhi to challenge a village with its own khadi shop during the Salt March?

@@ -22,3 +22,7 @@ MARC 21, a format for exchanging bibliographic records, places the edition state
 ## Reading a historical encyclopedia
 
 - [Which version of the Swiss historical dictionary?](../historiography/WHICH-VERSION-OF-THE-SWISS-HISTORICAL-DICTIONARY.md) · Why might a link to the right historical dictionary entry take a reader to a different text?
+
+## Charles Darwin in the Freeman bibliography
+
+- [The missing preposition in Darwin’s title](THE-MISSING-PREPOSITION-IN-DARWINS-TITLE.md) · How much evidence does the first word of an Origin title supply for identifying an edition?

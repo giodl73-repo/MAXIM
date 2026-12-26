@@ -14,3 +14,7 @@ The American commissioner dissented, questioning even the possibility of locatin
 
 - [Sources of international law](SOURCES-OF-INTERNATIONAL-LAW.md)
 - [The authentic languages of a treaty](THE-AUTHENTIC-LANGUAGES-OF-A-TREATY.md) · How did interpreters handle two authoritative versions that pointed to different readings of a clause?
+
+## A treaty from conference to archive
+
+- [The day a drainage dispute crossed a treaty date](THE-DAY-A-DRAINAGE-DISPUTE-CROSSED-A-TREATY-DATE.md) · Does the date of the first complaint settle whether the agreement reaches the dispute?

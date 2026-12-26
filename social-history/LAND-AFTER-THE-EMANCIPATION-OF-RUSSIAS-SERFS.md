@@ -14,3 +14,11 @@ A family history that dates acquisition to 1861 therefore needs a further docume
 
 - [Russian realism](../writers-poets/RUSSIAN-REALISM.md)
 - [How the Baltic Way reached three capitals](../political-history/HOW-THE-BALTIC-WAY-REACHED-THREE-CAPITALS.md) · How did the organizers of the Baltic Way coordinate a demonstration across three republics?
+
+## Building the Baltic republics
+
+- [Land before peace in independent Estonia](../political-history/LAND-BEFORE-PEACE-IN-INDEPENDENT-ESTONIA.md) · Did Estonian deputies wait for an end to the independence war before redistributing estates?
+
+## Everyday rules after the Russian Revolution
+
+- [Two orchards under Russia’s revolutionary land settlement](TWO-ORCHARDS-UNDER-RUSSIAS-REVOLUTIONARY-LAND-SETTLEMENT.md) · Why might a family continue using its orchard after the abolition of private landownership?

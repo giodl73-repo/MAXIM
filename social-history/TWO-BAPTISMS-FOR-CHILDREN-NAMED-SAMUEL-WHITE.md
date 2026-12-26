@@ -13,3 +13,7 @@ The author found a gap in the Salem family’s local records that could accommod
 - [92 — Parish Registers and Pastoral Administration](../religious-studies/92-PARISH-REGISTERS.md)
 - [A boundary change in a family search](A-BOUNDARY-CHANGE-IN-A-FAMILY-SEARCH.md) · How can a household appear in two counties without anyone moving?
 - [Two people in an Old English possessive](../world-languages/TWO-PEOPLE-IN-AN-OLD-ENGLISH-POSSESSIVE.md) · How does uncerne in the last lines of Wulf and Eadwacer specify a pair while leaving the speaker’s claim open?
+
+## Following a family through Scottish registers
+
+- [The Scottish birth that reached two districts](THE-SCOTTISH-BIRTH-THAT-REACHED-TWO-DISTRICTS.md) · Why can the same child have two indexed birth entries with different registration places?

@@ -779,3 +779,7 @@ No. Chaos (positive Lyapunov exponent) means long-term predictability is limited
 
 **"The Kirkwood gaps are empty because asteroids were never there"**
 Wrong direction. Resonances actively remove material over geological time. The asteroid belt initially had a more uniform population; Jupiter's resonances swept out the gap locations over ~100 Myr timescales by pumping eccentricities to Mars/Earth-crossing orbits, leading to eventual ejection or collision.
+
+## Reading the face of the Moon
+
+- [A glimpse around the lunar horizon](A-GLIMPSE-AROUND-THE-LUNAR-HORIZON.md) · How can the Moon turn once per orbit and still show us a shifting strip along each edge?

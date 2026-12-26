@@ -34,3 +34,7 @@ Lübeck also belonged to the Hanseatic trading network. League membership concer
 ## Who could exercise a right in central Europe?
 
 - [Seven electors inside the gates of Frankfurt](../political-history/SEVEN-ELECTORS-INSIDE-THE-GATES-OF-FRANKFURT.md) · What could four electors decide in Frankfurt under the Golden Bull of 1356?
+
+## Making peace at Westphalia
+
+- [The wartime bond a debtor had to give back](../economic-history/THE-WARTIME-BOND-A-DEBTOR-HAD-TO-GIVE-BACK.md) · Why did the peace of Westphalia cancel some documents and require the return of others?

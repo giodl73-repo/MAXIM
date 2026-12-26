@@ -337,3 +337,7 @@ The Metamorphoses (8 CE) is a 15-book continuous narrative poem retelling Greek 
 **Sappho was a lesbian** — "Lesbian" (from Lesbos) is derived from her name; that's why the island gives the word. Her poems express intense desire for women. Her personal life, relationships, and social role (possibly the leader of a female chorus or education circle) are genuinely unknown beyond the poems.
 
 **Ovid's Metamorphoses is just a myth compendium** — It's a structurally sophisticated literary work with a continuous thematic argument: everything changes, nothing stays the same, the universe is in constant transformation. The form (each story transforms into the next) enacts the content. It's not a reference book — it's an argument about mutability.
+
+## Reading the shape of a plot with Aristotle
+
+- [A single hour told twice in an epic](../literature/A-SINGLE-HOUR-TOLD-TWICE-IN-AN-EPIC.md) · What advantage does Aristotle give a narrator over a stage crowded with action?

@@ -196,3 +196,7 @@ See also [Strain-Gauge Placement in Structural Load Tests](05-STRAIN-GAGE-PLACEM
 See also [Fatigue Cracks and Inspection Intervals](06-FATIGUE-CRACK-INSPECTION.md).
 
 See also [Load Paths and Structural Redundancy](LOAD-PATHS-AND-STRUCTURAL-REDUNDANCY.md).
+
+## Reading a bridge in profile
+
+- [Where Tower Bridge changes bridge type](WHERE-TOWER-BRIDGE-CHANGES-BRIDGE-TYPE.md) · Why can a single London crossing appear in diagrams of both suspension and bascule bridges?

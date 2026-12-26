@@ -81,3 +81,7 @@ See also [Public asset registers](64-PUBLIC-ASSET-REGISTERS.md).
 ## Related administrative procedures and measures
 
 - [Municipal budget amendments during the fiscal year](MUNICIPAL-BUDGET-AMENDMENTS-DURING-THE-FISCAL-YEAR.md)
+
+## Smith on public revenue and public works
+
+- [A tax due when the rent arrives](../economics/A-TAX-DUE-WHEN-THE-RENT-ARRIVES.md) · What makes one payment date more convenient than another in Smith’s account?

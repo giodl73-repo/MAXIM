@@ -12,3 +12,11 @@ Go back to the bells. Chesnut shifts into the present tense to count the hour, t
 
 - [89 — Letters and Diaries as Published Literature](89-LETTERS-DIARIES-PUBLISHED-LITERATURE.md)
 - [The ledger of habits in Franklin’s Autobiography](THE-LEDGER-OF-HABITS-IN-FRANKLINS-AUTOBIOGRAPHY.md) · What does a tidy table let the narrator admit about the disorder of an ordinary week?
+
+## Letters home from Samuel Clemens
+
+- [Two accidents on the same leg in Maui](TWO-ACCIDENTS-ON-THE-SAME-LEG-IN-MAUI.md) · How does a letter about an evening stumble acquire a second beginning?
+
+## Historical inquiries in Papers Past
+
+- [Four diary pages without a continuous diary](../historiography/FOUR-DIARY-PAGES-WITHOUT-A-CONTINUOUS-DIARY.md) · How can a researcher locate the neighbors of a fragment in Sir Donald McLean’s papers?

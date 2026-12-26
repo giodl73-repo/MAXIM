@@ -14,3 +14,7 @@ Compare *so che arriva*, “I know that she is coming,” and *dubito che arrivi
 
 - [Standard Italian](STANDARD-ITALIAN.md)
 - [Subject omission in Italian](SUBJECT-OMISSION-IN-ITALIAN.md)
+
+## Small changes in an Italian noun phrase
+
+- [One house for us and several for them](ONE-HOUSE-FOR-US-AND-SEVERAL-FOR-THEM.md) · Which Italian word changes when the owners stay the same and the houses multiply?

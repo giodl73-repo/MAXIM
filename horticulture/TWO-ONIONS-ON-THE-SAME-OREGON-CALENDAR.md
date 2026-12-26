@@ -14,3 +14,7 @@ Before transferring the dates to another garden, look up the curve for its latit
 
 - [Controlled Environment Agriculture: Greenhouses and Vertical Farms](08-CONTROLLED-ENVIRONMENT.md)
 - [A winter cover for the rhubarb patch](A-WINTER-COVER-FOR-THE-RHUBARB-PATCH.md) · How many established rhubarb plants would let a gardener force one crown each year and rest it for three?
+
+## Clues from a vegetable bed
+
+- [Fourteen hours for a storage onion](FOURTEEN-HOURS-FOR-A-STORAGE-ONION.md) · Why does a seed catalog call an onion a long-day variety?

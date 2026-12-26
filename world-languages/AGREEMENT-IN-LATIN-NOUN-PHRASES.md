@@ -18,3 +18,7 @@ Identify the possible case and number of the noun, then check whether the modifi
 ## Reading grammatical clues
 
 - [A Roman date with no verb](A-ROMAN-DATE-WITH-NO-VERB.md) · How can two personal names and the word for consuls give the time of a Latin sentence?
+
+## Inside a Latin vocabulary entry
+
+- [Where the g in rēgis came from](WHERE-THE-G-IN-REGIS-CAME-FROM.md) · Why does a Latin noun entry supply a second form beside the word for king?

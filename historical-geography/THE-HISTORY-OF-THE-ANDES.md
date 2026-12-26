@@ -11,3 +11,7 @@ Spanish conquest in the sixteenth century changed political control, religion, a
 ## See also
 
 - [Historical geography](00-OVERVIEW.md)
+
+## Alliances across South American borders
+
+- [The three states inside the Peru–Bolivian Confederation](THE-THREE-STATES-INSIDE-THE-PERUBOLIVIAN-CONFEDERATION.md) · How did a union named for two countries give its protector three constituent states to govern?

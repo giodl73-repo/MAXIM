@@ -40,3 +40,7 @@ Suppose one neighbor delivers meals, a daughter schedules visits from another ci
 ## See also
 
 - [Urban household water sharing](URBAN-HOUSEHOLD-WATER-SHARING.md)
+
+## Experiments at Hull-House
+
+- [A boarding club proposed during a shoe strike](A-BOARDING-CLUB-PROPOSED-DURING-A-SHOE-STRIKE.md) · Why did a conversation about wages end in a search for apartments?

@@ -14,3 +14,11 @@ Elsewhere on the island the name of the Dimitile massif preserves the memory of 
 
 - [39 — Madagascar and Western Indian Ocean Networks](39-MADAGASCAR-INDIAN-OCEAN.md)
 - [The clove trade in the Comoros](THE-CLOVE-TRADE-IN-THE-COMOROS.md) · How much of the price of exported cloves reached a grower on Anjouan in 2015?
+
+## Routes out of slavery around Chesapeake Bay
+
+- [The request for refuge at Fort Monroe’s gate](THE-REQUEST-FOR-REFUGE-AT-FORT-MONROES-GATE.md) · How did three men at a Virginia fort turn a military posting into an argument about slavery?
+
+## Freedom and labor in the Mascarene Islands
+
+- [The mountain that sheltered settlements in Mauritius](THE-MOUNTAIN-THAT-SHELTERED-SETTLEMENTS-IN-MAURITIUS.md) · What distinguishes Le Morne as a place of settlement as well as an escape route?

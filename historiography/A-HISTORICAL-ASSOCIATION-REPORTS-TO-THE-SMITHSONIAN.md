@@ -14,3 +14,11 @@ Sketch the chain from the manuscripts commission to Congress. Put a fork at the 
 
 - [Regional Learned Society Transactions in New Zealand](../library-information-science/23-REGIONAL-LEARNED-SOCIETY-TRANSACTIONS.md)
 - [A vote at an international assembly of historians](A-VOTE-AT-AN-INTERNATIONAL-ASSEMBLY-OF-HISTORIANS.md) · How many votes can twelve people cast if three of them accompany delegates as substitutes?
+
+## Reading a history periodical
+
+- [What fills the middle of a historical review](WHAT-FILLS-THE-MIDDLE-OF-A-HISTORICAL-REVIEW.md) · Where do a text-mining essay and a classroom exercise meet in the American Historical Review?
+
+## Local and national work in early Scouting
+
+- [A field meet and the commissioner’s report](../sociology/A-FIELD-MEET-AND-THE-COMMISSIONERS-REPORT.md) · How did an officer at a local gathering connect with the national association?

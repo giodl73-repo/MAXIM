@@ -13,3 +13,7 @@ The letter also distinguishes two responsibilities. Episcopal conferences prepar
 ## See also
 
 - [Ritual Language and Sincerity](110-RITUAL-LANGUAGE-SINCERITY.md)
+
+## Augustine on preaching
+
+- [A word the congregation can understand](A-WORD-THE-CONGREGATION-CAN-UNDERSTAND.md) · What should a preacher do when precise language fails to reach the audience?

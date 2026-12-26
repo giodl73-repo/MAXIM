@@ -343,3 +343,7 @@ unit does not cost you the per-unit fixed allocation; it costs you `v`.
 Under **absorption costing** it can — fixed overhead capitalized into unsold inventory stays
 off the income statement until sold, so overproducing inflates current profit. This is a real
 earnings-management lever (file 09); variable costing removes it.
+
+## Following a transaction through the books
+
+- [Two freight bills on opposite sides of a sale](TWO-FREIGHT-BILLS-ON-OPPOSITE-SIDES-OF-A-SALE.md) · Why can a merchant include one shipping charge in inventory and record another as a delivery expense?

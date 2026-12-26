@@ -555,3 +555,11 @@ EASE = garment measurement MINUS body measurement
 ## From cutting room to finished garment
 
 - [The space between pattern pieces on a cutting plan](THE-SPACE-BETWEEN-PATTERN-PIECES-ON-A-CUTTING-PLAN.md) · How much cloth can a closer arrangement of the same garment pieces save across a stack of fabric?
+
+## A coat between fittings
+
+- [The extra cloth along a tailored seam](THE-EXTRA-CLOTH-ALONG-A-TAILORED-SEAM.md) · Why might a cutter deliberately leave good wool outside a chalked pattern?
+
+## A closer look at home sewing
+
+- [Which way the threads run in a skirt panel](WHICH-WAY-THE-THREADS-RUN-IN-A-SKIRT-PANEL.md) · Why can a rectangular skirt panel change when turned sideways on woven cloth?

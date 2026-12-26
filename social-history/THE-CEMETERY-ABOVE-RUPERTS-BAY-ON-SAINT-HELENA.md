@@ -15,3 +15,7 @@ The two figures together reveal how much a history ending with interception at s
 - [Atlantic port cities and forced migration](../historical-geography/ATLANTIC-PORT-CITIES-AND-FORCED-MIGRATION.md)
 - [The naval settlement that became Georgetown on Ascension](../political-history/THE-NAVAL-SETTLEMENT-THAT-BECAME-GEORGETOWN-ON-ASCENSION.md) · Why did Ascension Island have a permanent settlement before its main town acquired its name?
 - [The vote to return to Tristan da Cunha](THE-VOTE-TO-RETURN-TO-TRISTAN-DA-CUNHA.md) · What had to happen between the evacuation of Tristan da Cunha and the islanders’ return?
+
+## South Atlantic island settlements
+
+- [The houses that held Napoleon’s household on Saint Helena](../historical-geography/THE-HOUSES-THAT-HELD-NAPOLEONS-HOUSEHOLD-ON-SAINT-HELENA.md) · Why does a picture of Longwood House alone leave out much of the story of Napoleon’s exile?

@@ -385,3 +385,7 @@ This topology supports multiple losses of flight. [@harshman2008ratites]
 **Passeriformes phylogeny is still being resolved**: Internal ordinal topology within Neoaves was one of the most difficult problems in vertebrate phylogenetics. Different datasets (Jarvis 2014 vs Prum 2015) produced different topologies. The Neoaves radiation was rapid (10-15 My after K-Pg) → poor lineage sorting signal.
 
 **Species counting is dynamic**: ~10,600 species is the consensus of one major checklist (Clements/eBird or IOC). Species concepts differ: some checklists recognize 11,000+ using more splitting criteria. New species are regularly added via range expansions, remote surveys, and splitting formerly "polytypic" species by vocalization.
+
+## Birds that look alike at a distance
+
+- [The woodpecker measured in bill lengths](THE-WOODPECKER-MEASURED-IN-BILL-LENGTHS.md) · Which features separate a Downy Woodpecker from a Hairy Woodpecker when a photograph has no scale?

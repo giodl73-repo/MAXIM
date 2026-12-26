@@ -9,3 +9,7 @@ If respondents point out that a proposed deadline conflicts with an existing rep
 ## See also
 
 - [Public Consultation in Regulatory Rulemaking](41-RULEMAKING-CONSULTATION.md)
+
+## The first civil service commission’s paperwork
+
+- [A vacancy with no qualified competitors](A-VACANCY-WITH-NO-QUALIFIED-COMPETITORS.md) · Would the absence of a competitive ranking always signal a breach of the Pendleton rules?

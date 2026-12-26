@@ -18,3 +18,7 @@ In *Coffee contains caffeine*, bare *coffee* names the substance generally. In *
 ## Small changes in meaning and form
 
 - [What a few seats can promise](WHAT-A-FEW-SEATS-CAN-PROMISE.md) · How does adding a before few change the message about tickets still available?
+
+## English choices in short exchanges
+
+- [A queue so long and such a long queue](A-QUEUE-SO-LONG-AND-SUCH-A-LONG-QUEUE.md) · Where does the article go when an English speaker intensifies a whole description?

@@ -15,3 +15,11 @@ Now try the same test on a report that an army moved. Here Thucydides describes 
 - [Ancient and Medieval Historians](01-ANCIENT-MEDIEVAL.md)
 - [What a historian can say about 1618](WHAT-A-HISTORIAN-CAN-SAY-ABOUT-1618.md) · How can a historian know something about a day that even a perfect observer of that day could not have known?
 - [Household ties in Ashoka’s account of the Kalinga conquest](../political-history/HOUSEHOLD-TIES-IN-ASHOKAS-ACCOUNT-OF-THE-KALINGA-CONQUEST.md) · How far beyond the battlefield does Ashoka’s account of suffering in Kalinga extend?
+
+## Costs of the Peloponnesian War
+
+- [The second galley sent to Mytilene](../political-history/THE-SECOND-GALLEY-SENT-TO-MYTILENE.md) · How could a second Athenian order prevent a massacre if the first ship reached port ahead of it?
+
+## The questions Polybius asks of history
+
+- [The tears at Mantinea and the task of a historian](THE-TEARS-AT-MANTINEA-AND-THE-TASK-OF-A-HISTORIAN.md) · What would Polybius ask a writer to supply before inviting pity for the people of a captured city?

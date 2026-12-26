@@ -434,3 +434,7 @@ Jiggering and jollying are the specific industrial rotating-mold processes for p
 | Whether long architectural profiles are needed | Extrusion | Cross-section consistency is strong, but drying and firing warp long sections. |
 | Whether small figurines need detail and repetition | Multi-part slip casting | Mold complexity and seam cleanup scale with detail. |
 | Whether a one-off complex form is needed | Hand building or ceramic 3D printing | 3D printing still has body, support, drying, and firing constraints. |
+
+## Evidence from the pottery works
+
+- [Liquid clay in two factory records](LIQUID-CLAY-IN-TWO-FACTORY-RECORDS.md) · Does a factory’s purchase of slip establish that its jugs were cast in molds?

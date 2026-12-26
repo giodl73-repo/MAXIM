@@ -13,3 +13,7 @@ Some language groups have extensive lexical and grammatical descriptions. Others
 ## See also
 
 - [Papuan Languages](PAPUAN-LANGUAGES.md)
+
+## Speakers and possessions in Māori
+
+- [Which two people are coming with us](WHICH-TWO-PEOPLE-ARE-COMING-WITH-US.md) · How can two Māori pronouns for we both name exactly two people?

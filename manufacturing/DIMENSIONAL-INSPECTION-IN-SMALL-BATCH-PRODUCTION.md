@@ -13,3 +13,7 @@ In a small batch, recording the measured value, part identifier, instrument, and
 - [Manufacturing](00-OVERVIEW.md)
 
 See also [Cutting Tool Wear and Surface Finish](CUTTING-TOOL-WEAR-AND-SURFACE-FINISH.md).
+
+## What crossed between design systems
+
+- [Three centers for a single manufactured part](THREE-CENTERS-FOR-A-SINGLE-MANUFACTURED-PART.md) · Why might a transferred design have several centroid values before any comparison with the original?

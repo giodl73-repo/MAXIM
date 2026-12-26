@@ -1,6 +1,6 @@
 # Division plan for a 20% history and geography share
 
-**First checkpoint reached.** The [8,000-guide report](../road-to-8000/COVERAGE-AT-8000.md) records the first 500 additions. The [division ledger at 8,000](../road-to-8000/DIVISIONS.tsv) subtracts actual delivery from each five-wave allocation. History and geography stands at 1,054. The remaining 980 would take it to 2,034 at 10,000.
+**Delivered at 10,000.** History and geography grew from 834 to 2,034 guides, reaching 20.34%. The [final report](COVERAGE-AT-10000.md) and [division ledger](DIVISIONS.tsv) record the results. The [8,000-guide report](../road-to-8000/COVERAGE-AT-8000.md) covers the first checkpoint.
 
 The working plan allocates 1,200 additions to history and geography and 1,300 to the other nine Dewey classes. The [first wave commissioning brief](WAVE-01.md) turns the first 500 slots into a delivery plan. The [division ledger](DIVISION-BUDGET.tsv) contains the measured baseline, individually assessed depth and proposed additions for all 100 divisions. Whitefish Bay's published holdings support class-level comparisons. The division allocations use MAXIM's own counts and editorial priorities.
 
@@ -36,7 +36,7 @@ Wave 1 delivered 160 of the 220 history guides in North America (50), Europe (50
 
 ## Commissioning purposes after Wave 1
 
-The first wave opened 40 sections, ten above the provisional target. To keep 130 five-guide openings across all five waves, the following working schedule moves ten openings from Wave 2 to Wave 1 and returns 50 places to depth in Wave 2. The subject budgets above are unchanged. The first row is actual delivery. Later rows remain proposals.
+The first wave opened 40 sections, ten above the provisional target. The revised schedule returned 50 places to depth in Wave 2 and kept 130 five-guide openings overall. All five waves met the revised schedule below and the subject budgets above.
 
 | Milestone | Openings | Breadth guides | Depth guides | Route guides |
 | --- | ---: | ---: | ---: | ---: |

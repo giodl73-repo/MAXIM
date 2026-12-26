@@ -14,3 +14,7 @@ The catalog dates this example to 1890–1920 and credits the London maker Blatc
 
 - [Prosthetic and Orthotic Services](23-PROSTHETIC-AND-ORTHOTIC-SERVICES.md)
 - [Four hammers for one prosthetic arm](FOUR-HAMMERS-FOR-ONE-PROSTHETIC-ARM.md) · What does a set of exchangeable hammers tell us about the wearer of a prosthetic arm?
+
+## Landmarks on a skeleton
+
+- [Three arches in a single foot](../human-biology/THREE-ARCHES-IN-A-SINGLE-FOOT.md) · Which arch disappears from view in a side profile of the foot?

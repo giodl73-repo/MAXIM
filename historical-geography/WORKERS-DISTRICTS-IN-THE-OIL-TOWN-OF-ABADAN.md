@@ -12,3 +12,7 @@ Now compare houses. In a later geographical account Xavier de Planhol gives typi
 
 - [Nkana and mining-town growth on Zambia's Copperbelt](NKANA-AND-MINING-TOWN-GROWTH-ON-ZAMBIAS-COPPERBELT.md)
 - [The royal marketplace of Safavid Isfahan](THE-ROYAL-MARKETPLACE-OF-SAFAVID-ISFAHAN.md) · How did a new square bring court ceremonial and commercial life into the same view?
+
+## Connections in Qajar Iran
+
+- [Who counted as a Persian telephone subscriber in 1914?](../economic-history/WHO-COUNTED-AS-A-PERSIAN-TELEPHONE-SUBSCRIBER-IN-1914.md) · Would the telephone lines of an oil company or a Caspian fishery appear in the commercial subscriber count?

@@ -13,3 +13,11 @@ Gold adds another kind of effect. Applied as leaf or paint made with finely divi
 ## See also
 
 - [16 — Ethiopian Illuminated Manuscripts as Visual Art](16-ETHIOPIAN-ILLUMINATED-MANUSCRIPTS.md)
+
+## Methods for examining works of art
+
+- [An element in search of a pigment](../museum-studies/AN-ELEMENT-IN-SEARCH-OF-A-PIGMENT.md) · Why does a report of lead in an artwork leave the color of the original pigment open?
+
+## Designing manuscript pages
+
+- [A queen’s prayer book without gold](A-QUEENS-PRAYER-BOOK-WITHOUT-GOLD.md) · How did Jean Pucelle give small figures a sense of substance on the pages of Jeanne d’Évreux’s book?

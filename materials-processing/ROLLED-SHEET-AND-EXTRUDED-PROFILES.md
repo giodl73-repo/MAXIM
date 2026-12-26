@@ -13,3 +13,8 @@ Consider a strip 100 mm wide, 4 mm thick and 1,000 mm long. It contains 400,000 
 ## See also
 
 - [Deformation](04-DEFORMATION.md)
+
+## Aluminum at the mill
+
+- [A coil of sheet with no ingot number](../metalworking/A-COIL-OF-SHEET-WITH-NO-INGOT-NUMBER.md) · How can a mill trace a coil of aluminum back to casting when no separate slab appears in the record?
+- [The hole a profile die cannot explain](../metalworking/THE-HOLE-A-PROFILE-DIE-CANNOT-EXPLAIN.md) · Which parts of an aluminum window rail could come from one continuous extrusion?

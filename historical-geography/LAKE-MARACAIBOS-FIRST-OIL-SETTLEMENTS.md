@@ -12,3 +12,7 @@ Exploratory drilling at La Rosa began in 1913. A camp with long houses, offices,
 
 - [Nkana and mining-town growth on Zambia's Copperbelt](NKANA-AND-MINING-TOWN-GROWTH-ON-ZAMBIAS-COPPERBELT.md)
 - [The Venezuelan transition of 1958](THE-VENEZUELAN-TRANSITION-OF-1958.md) · What did parties agree to share after the dictatorship fell, and which voices remained outside the pact?
+
+## Markets and state authority in Venezuela
+
+- [The managers who stayed on after Venezuela took over iron ore](THE-MANAGERS-WHO-STAYED-ON-AFTER-VENEZUELA-TOOK-OVER-IRON-ORE.md) · How could foreign firms lose their Venezuelan mining concessions and still have a job at the mines?

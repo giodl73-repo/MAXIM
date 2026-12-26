@@ -11,3 +11,7 @@ When comparing a speech by Jim with Huck’s narration, also track the purpose o
 ## See also
 
 - [---](04-THE-NOVEL.md)
+
+## Letters home from Samuel Clemens
+
+- [The compositor who has time for the theatre](THE-COMPOSITOR-WHO-HAS-TIME-FOR-THE-THEATRE.md) · Why does a Philadelphia work schedule sound so different by the end of Clemens’s paragraph?

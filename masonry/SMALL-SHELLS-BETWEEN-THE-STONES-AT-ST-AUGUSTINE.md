@@ -14,3 +14,7 @@ Shell also supplied the raw material for the lime in the mortar. The builders co
 
 - [Stonework: Ashlar, Rubble, Dry-Stone, and Quarrying](04-STONEWORK.md)
 - [Behind the glaze on a terra-cotta facade](BEHIND-THE-GLAZE-ON-A-TERRA-COTTA-FACADE.md) · How did a hollow block become part of a projecting ornament on a tall building?
+
+## The material behind a familiar surface
+
+- [Two jobs for oyster shells at Kingsley Plantation](../construction-materials/TWO-JOBS-FOR-OYSTER-SHELLS-AT-KINGSLEY-PLANTATION.md) · Why would some blocks of tabby show whole shells while others show almost none?

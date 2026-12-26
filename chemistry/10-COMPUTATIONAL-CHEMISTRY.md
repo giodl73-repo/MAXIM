@@ -337,3 +337,7 @@ coordinates and energies — so the number is reproducible, not a screenshot.
 - **Berendsen thermostat/barostat give wrong fluctuations.** Great for gentle
   equilibration, invalid for sampling a true ensemble — switch to Nosé-Hoover /
   Parrinello-Rahman for production.
+
+## Which molecular drawings are different?
+
+- [The chair hidden in a six-sided ring](THE-CHAIR-HIDDEN-IN-A-SIX-SIDED-RING.md) · Why would a model of cyclohexane buckle out of the plane of a neat hexagon?

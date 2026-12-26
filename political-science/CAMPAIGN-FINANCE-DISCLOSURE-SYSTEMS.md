@@ -9,3 +9,11 @@ A researcher following a reported payment can check which committee reported it,
 ## See also
 
 - [Political parties](POLITICAL-PARTIES.md)
+
+## Voting in colonial and federal Canada
+
+- [An election warning on a Montréal factory wall](../historical-geography/AN-ELECTION-WARNING-ON-A-MONTREAL-FACTORY-WALL.md) · How could an employer influence an election without handing a candidate money?
+
+## Citizenship in constitutional amendments
+
+- [A tax receipt and a ballot for federal office](A-TAX-RECEIPT-AND-A-BALLOT-FOR-FEDERAL-OFFICE.md) · Which elections does the Twenty-fourth Amendment actually list?

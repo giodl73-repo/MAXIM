@@ -417,3 +417,11 @@ STEP 2: WEB BONDING
 ## From yarn to finished cloth
 
 - [A coating that leaves the woven cloth](A-COATING-THAT-LEAVES-THE-WOVEN-CLOTH.md) · Why would a mill pay to coat yarn and then wash the coating away?
+
+## A coat between fittings
+
+- [The hidden layer that can pucker a collar](THE-HIDDEN-LAYER-THAT-CAN-PUCKER-A-COLLAR.md) · Why would a tailor prepare canvas for shrinking before it disappears inside a collar?
+
+## Furnishing a room for daily life
+
+- [Velvet on a chair and velour at a window](../furniture/VELVET-ON-A-CHAIR-AND-VELOUR-AT-A-WINDOW.md) · Did two fabric names in a historical furnishing order necessarily mean different cloth?

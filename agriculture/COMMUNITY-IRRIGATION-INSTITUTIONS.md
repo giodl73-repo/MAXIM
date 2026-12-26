@@ -22,3 +22,11 @@ A rotation identifies the order in which irrigators receive water. Gate operatio
 ## The changing American West
 
 - [Two eras of farming beside the Salt River](../historical-geography/TWO-ERAS-OF-FARMING-BESIDE-THE-SALT-RIVER.md) · Does a canal following an ancient route put the founding of Phoenix centuries earlier?
+
+## The working accounts of the Third Dynasty of Ur
+
+- [The thornbush cutters in an irrigation account from Umma](../economic-history/THE-THORNBUSH-CUTTERS-IN-AN-IRRIGATION-ACCOUNT-FROM-UMMA.md) · How can a damaged total on a four-centimeter tablet be recovered from a work rate?
+
+## Water and settlement across Asia
+
+- [The view upstream from a Balinese rice terrace](../geography/THE-VIEW-UPSTREAM-FROM-A-BALINESE-RICE-TERRACE.md) · Why is a single hillside too small an area for understanding Bali’s irrigated landscape?

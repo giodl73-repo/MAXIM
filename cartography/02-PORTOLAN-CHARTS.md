@@ -357,3 +357,7 @@ The portolan tradition left its mark: compass rose aesthetics persist in nautica
 | Bearing Genoa to Marseille | Yes — direct visual lookup | Requires calculation |
 | Build a world map | No — limited to surveyed coast | Yes — systematic framework |
 | Training new pilots | Yes — operationally accurate | Irrelevant to their task |
+
+## Using a digital history encyclopedia
+
+- [Two encyclopedia pictures from sheet six of the Catalan Atlas](../historiography/TWO-ENCYCLOPEDIA-PICTURES-FROM-SHEET-SIX-OF-THE-CATALAN-ATLAS.md) · How can different image credits conceal a common medieval source?

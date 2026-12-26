@@ -310,3 +310,7 @@ When specifying stone for a project, the key parameters are:
 ## Reading a masonry wall
 
 - [Small shells between the stones at St. Augustine](SMALL-SHELLS-BETWEEN-THE-STONES-AT-ST-AUGUSTINE.md) · What jobs did shell perform in the masonry of the covered-way wall at Castillo de San Marcos?
+
+## Reading a wall in layers
+
+- [Two styles of stonework at Aztec West](TWO-STYLES-OF-STONEWORK-AT-AZTEC-WEST.md) · Why does a change in the size and arrangement of stones matter at stop seven of the Aztec West trail?

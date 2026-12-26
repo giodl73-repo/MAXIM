@@ -14,3 +14,7 @@ Keep a separate line for labor in a household account. Subtracting the value of 
 
 - [Grand Portage and Great Lakes Fur Trade Posts](../historical-geography/148-GRAND-PORTAGE-FUR-TRADE-POST.md)
 - [The decade before the first classes at Tomsk University](../social-history/THE-DECADE-BEFORE-THE-FIRST-CLASSES-AT-TOMSK-UNIVERSITY.md) · Why did Siberia’s first university mark its founding ten years before students attended lectures?
+
+## Siberia in the telegraph years
+
+- [The fifteen-ruble sable of Kamchatka](THE-FIFTEEN-RUBLE-SABLE-OF-KAMCHATKA.md) · What did a Kamchatka hunter actually receive for an average sable skin in 1867?

@@ -13,3 +13,7 @@ The US National Archives reproduces observations made by Alfred Parker, an Ameri
 ## See also
 
 - [Formation of the Republic of the Marshall Islands](232-FORMATION-OF-THE-REPUBLIC-OF-THE-MARSHALL-ISLANDS.md)
+
+## Local histories of Micronesia
+
+- [The first two shipments for the Jaluit post office](THE-FIRST-TWO-SHIPMENTS-FOR-THE-JALUIT-POST-OFFICE.md) · Why does the German inventory for Jaluit list twenty-pfennig stamps twice in 1888?

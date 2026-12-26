@@ -18,3 +18,8 @@ José de San Martín's campaigns from the Río de la Plata through Chile enabled
 See also [Argentine Independence](282-ARGENTINE-INDEPENDENCE.md).
 
 See also [Government Juntas in Spanish America](290-GOVERNMENT-JUNTAS-IN-SPANISH-AMERICA.md).
+
+## Constituting independent Mexico
+
+- [The insurgent constitution printed after Mexican independence](THE-INSURGENT-CONSTITUTION-PRINTED-AFTER-MEXICAN-INDEPENDENCE.md) · Why does an 1821 imprint belong to the history of a government proposed in 1814?
+- [A royalist commander’s new allies at Iguala](A-ROYALIST-COMMANDERS-NEW-ALLIES-AT-IGUALA.md) · How did a return to constitutional government in Spain make Mexican independence attractive to some conservatives?

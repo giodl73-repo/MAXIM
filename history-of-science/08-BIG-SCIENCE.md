@@ -670,3 +670,7 @@ Merton's Matthew Effect in science: "For unto every one that hath shall be given
 **GPS accuracy requires relativistic corrections but GPS was not developed to test relativity.** GPS was developed for military navigation. The relativistic corrections were an engineering requirement, not the purpose. Einstein's equations are embedded in every GPS chip without most users knowing.
 
 **Compartmentalization was not about keeping secrets from enemies.** The Manhattan Project compartmentalization was primarily internal: most workers didn't know they were building a bomb. The idea was to prevent leaks via people who didn't know what to leak. It also prevented cross-site scientific exchange — a cost to efficiency that Oppenheimer fought within Los Alamos.
+
+## How scientists worked together
+
+- [The scientific year that lasted eighteen months](THE-SCIENTIFIC-YEAR-THAT-LASTED-EIGHTEEN-MONTHS.md) · Why did scientists from many fields agree to make observations during the same stretch of 1957 and 1958?

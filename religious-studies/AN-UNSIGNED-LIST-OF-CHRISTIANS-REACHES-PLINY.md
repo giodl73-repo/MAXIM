@@ -14,3 +14,7 @@ Imagine two neighbors who attended the same gathering. Someone willing to give a
 
 - [Pliny's Letters as a Curated Collection](../literature/176-PLINYS-LETTERS-AS-A-CURATED-COLLECTION.md)
 - [Why ten villages belong beside a cathedral in Nagasaki’s Christian history](WHY-TEN-VILLAGES-BELONG-BESIDE-A-CATHEDRAL-IN-NAGASAKIS-CHRISTIAN-HISTORY.md) · What part of the story disappears if a visitor looks only for churches?
+
+## Letters from early Christian communities
+
+- [Two congregations in the opening of First Clement](TWO-CONGREGATIONS-IN-THE-OPENING-OF-FIRST-CLEMENT.md) · Who is authorized to speak by the first line of a letter associated with one name?

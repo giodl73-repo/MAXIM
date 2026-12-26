@@ -14,3 +14,7 @@ A drainage divide can be mapped from the direction of runoff. A port region is m
 
 - [Urban corridors](183-URBAN-CORRIDORS.md)
 - [Transboundary basins](../atlas/13-TRANSBOUNDARY-BASINS.md)
+
+## Making peace at Westphalia
+
+- [Free navigation and the surviving tolls on the Rhine](../economic-history/FREE-NAVIGATION-AND-THE-SURVIVING-TOLLS-ON-THE-RHINE.md) · What could a merchant still be asked to pay on the Rhine after the peace of 1648?

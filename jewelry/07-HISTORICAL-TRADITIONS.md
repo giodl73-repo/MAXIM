@@ -446,3 +446,7 @@ Art Deco was followed by Retro (1940s) → Mid-Century Modern → multiple reviv
 | Acrostic gem spelling | Victorian sentimental |
 | Pectoral + scarab + faience | Ancient Egyptian |
 | Calibré sapphire in rectangular frame | Art Deco |
+
+## Details in gold jewelry
+
+- [Two hoops for a marriage band](TWO-HOOPS-FOR-A-MARRIAGE-BAND.md) · How does the construction of a gimmel ring echo the words inscribed on it?

@@ -17,3 +17,7 @@ The hotel gives the terminus a facade with entrances, windows, and projecting fo
 ## Related buildings and building traditions
 
 - [Adaptive reuse of railway stations](ADAPTIVE-REUSE-OF-RAILWAY-STATIONS.md)
+
+## People and records on British railways
+
+- [The number on a station clock](../historical-geography/THE-NUMBER-ON-A-STATION-CLOCK.md) · Why can a clock register give the right station yet fail to settle where a clock began?

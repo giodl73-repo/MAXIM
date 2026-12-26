@@ -13,3 +13,7 @@ The kelvin was once defined through the triple point of water. Since 2019 its SI
 - [Dimensional Analysis and Nondimensional Groups](11-DIMENSIONLESS-GROUPS.md)
 
 See also [Heat, temperature and thermal equilibrium](HEAT-TEMPERATURE-AND-THERMAL-EQUILIBRIUM.md).
+
+## Reading SI notation on a label
+
+- [A space that distinguishes two degrees](../history-of-science/A-SPACE-THAT-DISTINGUISHES-TWO-DEGREES.md) · Why does a thermometer label read 20 °C while a protractor reads 20°?

@@ -9,3 +9,7 @@ An association may require candidates to have a credential and be nominated by c
 ## See also
 
 - [Stratification and Inequality](02-STRATIFICATION-INEQUALITY.md)
+
+## The social meanings of consumption in Veblen
+
+- [The silver spoon after the price tag comes off](THE-SILVER-SPOON-AFTER-THE-PRICE-TAG-COMES-OFF.md) · Which part of an object’s appeal might change when its cost becomes known?

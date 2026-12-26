@@ -34,3 +34,7 @@ Binding, missing leaves and changes in page order can affect how a copy now pres
 ## Movable parts in manuscript description
 
 - [What turns on a manuscript page?](WHAT-TURNS-ON-A-MANUSCRIPT-PAGE.md) · How should a catalogue describe a wheel whose purpose is uncertain?
+
+## Inside a hand binding
+
+- [The small band under a leather headcap](../printing-publishing/THE-SMALL-BAND-UNDER-A-LEATHER-HEADCAP.md) · What would make a striped band at the top of a book contribute to its strength?

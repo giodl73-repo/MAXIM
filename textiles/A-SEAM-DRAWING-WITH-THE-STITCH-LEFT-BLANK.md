@@ -14,3 +14,11 @@ The paper model fits both orders. It shows where the strip belongs and which lay
 
 - [Textiles — Overview: Fiber to Finished Garment](00-OVERVIEW.md)
 - [A pocket on the factory trim list](A-POCKET-ON-THE-FACTORY-TRIM-LIST.md) · What is a working pocket doing on the same supply list as decorative ribbon?
+
+## A coat between fittings
+
+- [The disappearing white rows on a coat front](THE-DISAPPEARING-WHITE-ROWS-ON-A-COAT-FRONT.md) · Why remove the stitches that kept the chest canvas perfectly aligned during a fitting?
+
+## A closer look at home sewing
+
+- [The seam line beneath a zipper](THE-SEAM-LINE-BENEATH-A-ZIPPER.md) · How can a closed skirt zipper look deliberately off center?

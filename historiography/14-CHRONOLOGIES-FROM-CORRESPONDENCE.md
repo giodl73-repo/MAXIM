@@ -34,3 +34,11 @@ Calendars, conventions and later annotations can complicate a date written on th
 ## The shape of an event collection
 
 - [An event that only makes the chronology](AN-EVENT-THAT-ONLY-MAKES-THE-CHRONOLOGY.md) · How do you find an event a collection records without giving it a chapter?
+
+## Joan of Arc’s journeys in the trial record
+
+- [The disputed recipient of a surrender at Orléans](../political-history/THE-DISPUTED-RECIPIENT-OF-A-SURRENDER-AT-ORLEANS.md) · Why did Joan object to a change of just a few words in the letters sent to the English?
+
+## The royal city at Amarna
+
+- [Old letters in Akhenaten’s new capital](../historical-geography/OLD-LETTERS-IN-AKHENATENS-NEW-CAPITAL.md) · Why did Akhenaten’s new capital contain diplomatic letters addressed to an earlier king?

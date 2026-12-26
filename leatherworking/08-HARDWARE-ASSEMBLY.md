@@ -357,3 +357,7 @@ FOR PROTOTYPING:
 **Magnetic clasps weaken leather over time.** The prong-fold installation method applies stress to a small area of leather at each prong. Without a backing reinforcement piece (another layer of leather or stiffener behind the clasp), the stress concentration at the prongs tears through the leather. This is one of the most common failure points in bags with magnetic closures. The fix is simple: always back magnetic clasps with a second layer of leather.
 
 **Assembly sequence errors are often irreversible.** Unlike woodworking where you can sometimes disassemble a glued joint, riveted leather is typically permanent. Chicago screws can be removed, but rivets cannot. Planning the assembly sequence carefully — particularly knowing which hardware requires access from both sides — prevents the frustrating experience of finishing most of a bag and then realizing you can't install the turn lock.
+
+## From flat leather to a finished shoe
+
+- [A closed upper with no sole](A-CLOSED-UPPER-WITH-NO-SOLE.md) · Why can a shoe factory mark an upper as closed while its bottom is open?

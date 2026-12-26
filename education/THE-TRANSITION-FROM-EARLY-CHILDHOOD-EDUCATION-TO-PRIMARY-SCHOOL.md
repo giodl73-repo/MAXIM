@@ -13,3 +13,7 @@ Families can explain what their children are used to, ask about the new setting,
 ## See also
 
 - [Early childhood education](40-EARLY-CHILDHOOD-EDUCATION.md)
+
+## Learning with Montessori’s materials
+
+- [What happens before the first button](WHAT-HAPPENS-BEFORE-THE-FIRST-BUTTON.md) · Why would a teacher bring two edges of cloth together so slowly?

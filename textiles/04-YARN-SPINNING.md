@@ -374,3 +374,11 @@ OPEN-END / ROTOR SPINNING (1963, development from ~1960s):
 ## Color at the textile mill
 
 - [A heather gray yarn and a gray stripe](A-HEATHER-GRAY-YARN-AND-A-GRAY-STRIPE.md) · At what point in cloth production does the mill have to choose the colors for a heather and a stripe?
+
+## Following fiber through a mill
+
+- [Six cotton strands entering a drawing frame](SIX-COTTON-STRANDS-ENTERING-A-DRAWING-FRAME.md) · How can combining several lengths of cotton help a mill produce an even yarn?
+
+## Industrial settlements in England and Wales
+
+- [The cotton towns that followed the Derwent](../historical-geography/THE-COTTON-TOWNS-THAT-FOLLOWED-THE-DERWENT.md) · Why did factory owners in rural Derbyshire need to build housing as well as mills?

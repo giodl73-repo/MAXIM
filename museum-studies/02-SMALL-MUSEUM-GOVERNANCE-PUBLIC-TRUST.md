@@ -61,3 +61,7 @@ See also [Community Museums and Local History](09-COMMUNITY-MUSEUMS-AND-LOCAL-HI
 ## How historical societies work
 
 - [A vote at an international assembly of historians](../historiography/A-VOTE-AT-AN-INTERNATIONAL-ASSEMBLY-OF-HISTORIANS.md) · How many votes can twelve people cast if three of them accompany delegates as substitutes?
+
+## How American learned institutions worked
+
+- [Which president chaired the Smithsonian?](../library-information-science/WHICH-PRESIDENT-CHAIRED-THE-SMITHSONIAN.md) · When the original Smithsonian legislation mentions a presiding officer, which gathering is in session?

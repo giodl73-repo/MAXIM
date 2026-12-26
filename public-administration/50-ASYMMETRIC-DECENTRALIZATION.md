@@ -14,3 +14,7 @@ Some territories have a special political or linguistic status. Others are given
 
 - [Federalism](../political-science/18-FEDERALISM.md)
 - [Municipal Councils and Executives](49-MUNICIPAL-COUNCILS-AND-EXECUTIVES.md)
+
+## Comparing constitutional arguments in The Federalist
+
+- [Two divisions of power in Federalist 51](../political-science/TWO-DIVISIONS-OF-POWER-IN-FEDERALIST-51.md) · What extra protection is claimed for a compound republic?

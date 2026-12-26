@@ -14,3 +14,7 @@ Would the same adjustment work for Alzheimer disease? Its reported ratio is 1.58
 
 - [11 — Cause-of-Death Certification as a Statistical System](../demography/11-CAUSE-OF-DEATH-CERTIFICATION.md)
 - [The week a death enters a public health report](THE-WEEK-A-DEATH-ENTERS-A-PUBLIC-HEALTH-REPORT.md) · Why might two releases show different totals for the same week of deaths?
+
+## Reading mortality files
+
+- [Two boxes for a multiple-cause mortality query](TWO-BOXES-FOR-A-MULTIPLE-CAUSE-MORTALITY-QUERY.md) · Why does moving the same condition codes between two boxes change a CDC WONDER mortality count?

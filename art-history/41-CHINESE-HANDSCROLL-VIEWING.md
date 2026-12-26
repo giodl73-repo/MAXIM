@@ -34,3 +34,7 @@ Inscriptions, seals and colophons can extend the sequence or record later encoun
 ## Color across the canvas
 
 - [Two blue-green mountain ranges in Chinese painting](TWO-BLUE-GREEN-MOUNTAIN-RANGES-IN-CHINESE-PAINTING.md) · When does blue-green suggest a magical place, and when does it demonstrate how to paint a mountain?
+
+## Street life in Song China
+
+- [A boat in trouble at the Rainbow Bridge](../social-history/A-BOAT-IN-TROUBLE-AT-THE-RAINBOW-BRIDGE.md) · Why would an ordinary crossing in a Song city need to be visible from the water after dark?

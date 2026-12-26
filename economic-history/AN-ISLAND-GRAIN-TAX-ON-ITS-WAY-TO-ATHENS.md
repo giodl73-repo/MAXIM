@@ -14,3 +14,7 @@ The sea loss belongs on the contractor’s side of the account. A delay after we
 
 - [Ancient and Medieval Trade — Economic History](01-ANCIENT-MEDIEVAL-TRADE.md)
 - [The oversized figures in the account for Athena’s statue](THE-OVERSIZED-FIGURES-IN-THE-ACCOUNT-FOR-ATHENAS-STATUE.md) · How much of the Athenian allocation for Pheidias’ statue can the weight of its gold explain?
+
+## The working year of the Athenian city
+
+- [The tablets an Athenian clerk kept out of reach](THE-TABLETS-AN-ATHENIAN-CLERK-KEPT-OUT-OF-REACH.md) · Why did the Council need more than one list for the same taxpayer?

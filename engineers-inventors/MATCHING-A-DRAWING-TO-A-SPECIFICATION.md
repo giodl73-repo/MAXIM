@@ -18,3 +18,7 @@ Cover figure 6 and the delivery-end view still shows where the cutter belongs. R
 ## Reading a patent record
 
 - [A teacup in broken lines](A-TEACUP-IN-BROKEN-LINES.md) · Why does a design patent drawing show parts of a cup the applicant leaves out of the claim?
+
+## Inside a patent collection
+
+- [The single claim printed in a weekly patent notice](THE-SINGLE-CLAIM-PRINTED-IN-A-WEEKLY-PATENT-NOTICE.md) · Does one claim in an Official Gazette entry tell you how many claims a patent contains?

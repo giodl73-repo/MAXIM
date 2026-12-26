@@ -18,3 +18,7 @@ August Sander's *Young Farmers* (1914) presents three men together outdoors, wit
 ## Photographs as records
 
 - [The family caption in Gordon Parks’s portrait of Ella Watson](THE-FAMILY-CAPTION-IN-GORDON-PARKSS-PORTRAIT-OF-ELLA-WATSON.md)
+
+## Recognizing early photographs
+
+- [A negative that looks positive in its case](A-NEGATIVE-THAT-LOOKS-POSITIVE-IN-ITS-CASE.md) · What does a dark backing contribute to an ambrotype portrait?

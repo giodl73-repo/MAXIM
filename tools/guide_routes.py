@@ -6,7 +6,7 @@ import re
 from urllib.parse import unquote, urlsplit
 
 
-DELIVERY_WAVES = (5000, 5500, 6000, 6500, 7000, 7500, 8000)
+DELIVERY_WAVES = (5000, 5500, 6000, 6500, 7000, 7500, 8000, 10000)
 
 
 @cache

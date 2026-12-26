@@ -14,3 +14,7 @@ The printed sermon preserves that change of address. It lets us follow the appea
 
 - [Pastoral visiting in Christian communities](PASTORAL-VISITING-IN-CHRISTIAN-COMMUNITIES.md)
 - [A seaport chaplain among visiting crews](A-SEAPORT-CHAPLAIN-AMONG-VISITING-CREWS.md) · What changed about pastoral work when the people a minister served sailed away within days?
+
+## Augustine on preaching
+
+- [An orator’s tools in an opponent’s hands](AN-ORATORS-TOOLS-IN-AN-OPPONENTS-HANDS.md) · Why would a teacher of Scripture bother to learn rhetoric?

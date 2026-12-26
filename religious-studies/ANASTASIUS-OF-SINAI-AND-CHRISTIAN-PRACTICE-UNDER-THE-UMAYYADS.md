@@ -13,3 +13,7 @@ Questions and tales show what a writer considered worth explaining and what he h
 ## See also
 
 - [34 — Early Christian Catechesis and Initiation](34-EARLY-CHRISTIAN-CATECHESIS-INITIATION.md)
+
+## Letters from early Christian communities
+
+- [A letter asks Corinth to reread an older letter](A-LETTER-ASKS-CORINTH-TO-REREAD-AN-OLDER-LETTER.md) · What earlier dispute is invoked to make a later quarrel look worse?

@@ -20,3 +20,7 @@ Ghana initially remained a Commonwealth realm and became a republic in 1960. The
 
 - [The Central African Federation](147-CENTRAL-AFRICAN-FEDERATION.md)
 - [European imperialism in Africa](EUROPEAN-IMPERIALISM-IN-AFRICA.md)
+
+## African unity at Cairo in 1964
+
+- [Four African delegations and a United Nations deadline](../political-history/FOUR-AFRICAN-DELEGATIONS-AND-A-UNITED-NATIONS-DEADLINE.md) · How did African leaders try to turn a campaign for representation into action outside the continent?

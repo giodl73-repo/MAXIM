@@ -15,3 +15,7 @@ The commercial streets changed in other ways. After the fire, the legislature re
 ## See also
 
 - [Atlantic Canadian company towns and mining settlements](86-ATLANTIC-CANADIAN-COMPANY-TOWNS-MINING-SETTLEMENTS.md)
+
+## The Great Fire of London
+
+- [The order that reached London’s exhausted mayor](../political-history/THE-ORDER-THAT-REACHED-LONDONS-EXHAUSTED-MAYOR.md) · What did the king’s instructions leave unresolved on the first day of the Great Fire?

@@ -13,3 +13,7 @@ A mission can distinguish a problem it observed at particular locations from a b
 ## See also
 
 - [Electoral Management Bodies](53-ELECTORAL-MANAGEMENT-BODIES.md)
+
+## Political participation in Colombia
+
+- [A Colombian vote without a presidential candidate in 1957](../historical-geography/A-COLOMBIAN-VOTE-WITHOUT-A-PRESIDENTIAL-CANDIDATE-IN-1957.md) · Why did women first exercise their national voting rights in a plebiscite after the ruler who recognized them had left office?

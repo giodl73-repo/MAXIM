@@ -14,3 +14,7 @@ A further clause can occupy the field after the right bracket, as in *Sie hat ge
 
 - [German language reference](05-GERMAN.md)
 - [German subordinate clause word order](GERMAN-SUBORDINATE-CLAUSE-WORD-ORDER.md)
+
+## Short German clauses at a station
+
+- [Der Zug, den wir nehmen](DER-ZUG-DEN-WIR-NEHMEN.md) · Why does the same train invite both der and den in one German sentence?

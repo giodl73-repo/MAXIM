@@ -17,3 +17,7 @@ The Metropolitan Museum of Art catalogs Francisco de Goya’s *Because she was s
 ## Details that identify a work
 
 - [A title page that became plate 43](A-TITLE-PAGE-THAT-BECAME-PLATE-43.md) · How does moving one print into the middle of a series change the way a reader meets it?
+
+## The lithographic stone
+
+- [The blue beneath a gray river print](THE-BLUE-BENEATH-A-GRAY-RIVER-PRINT.md) · Which part of the color in Whistler’s Thames lithograph came from the sheet itself?

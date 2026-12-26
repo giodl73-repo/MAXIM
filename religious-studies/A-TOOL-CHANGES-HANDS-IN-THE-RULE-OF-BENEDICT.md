@@ -14,3 +14,7 @@ Try entering the mattock twice on a sheet, once under items assigned and once un
 
 - [The guesthouse in a Benedictine abbey](THE-GUESTHOUSE-IN-A-BENEDICTINE-ABBEY.md)
 - [What a parish finance council can decide](WHAT-A-PARISH-FINANCE-COUNCIL-CAN-DECIDE.md) · Does a favourable vote in the minutes identify who can act for the parish?
+
+## Life under the Rule of Benedict
+
+- [The monastery workshop sets a price](THE-MONASTERY-WORKSHOP-SETS-A-PRICE.md) · Why does Benedict ask craftspeople to consider what outsiders charge?

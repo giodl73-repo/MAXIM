@@ -14,3 +14,7 @@ The narrator helps pay for the journey home. The story leaves the longed-for reu
 
 - [Bengali Literary Traditions](BENGALI-LITERARY-TRADITIONS.md)
 - [The missing third tale in the Arabian Nights](THE-MISSING-THIRD-TALE-IN-THE-ARABIAN-NIGHTS.md) · How can a storyteller save a merchant with a tale the reader never hears?
+
+## Childhood games in Tagore’s The Crescent Moon
+
+- [A child’s shadow on a page of the Ramayana](A-CHILDS-SHADOW-ON-A-PAGE-OF-THE-RAMAYANA.md) · Why would a child in hiding choose the very spot a mother is looking at?

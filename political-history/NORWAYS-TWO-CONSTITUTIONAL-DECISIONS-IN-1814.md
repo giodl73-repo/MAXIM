@@ -14,3 +14,7 @@ A map showing one monarch over the two countries needs an additional symbol for 
 
 - [The Napoleonic Wars and European coalitions](../historical-geography/THE-NAPOLEONIC-WARS-AND-EUROPEAN-COALITIONS.md)
 - [A family memorial and a royal claim at Jelling](A-FAMILY-MEMORIAL-AND-A-ROYAL-CLAIM-AT-JELLING.md) · How did Harald Bluetooth attach a claim about Denmark to the memory of his parents?
+
+## Relocation and building in the polar regions
+
+- [The two ships below the flag ceremony at Longyearbyen](../historical-geography/THE-TWO-SHIPS-BELOW-THE-FLAG-CEREMONY-AT-LONGYEARBYEN.md) · What could a photograph taken on August 14, 1925, tell us about Norway’s assumption of sovereignty over Svalbard?

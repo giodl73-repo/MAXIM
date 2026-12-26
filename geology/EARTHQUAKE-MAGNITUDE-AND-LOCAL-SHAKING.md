@@ -17,3 +17,7 @@ A ShakeMap combines measurements and other observations with modeled estimates. 
 ## Places and people in Iberian history
 
 - [The old waterfront in Lisbon’s rebuilt square](../historical-geography/THE-OLD-WATERFRONT-IN-LISBONS-REBUILT-SQUARE.md) · What did the planners of Lisbon preserve in the Praça do Comércio after 1755?
+
+## Work and settlement in California
+
+- [A proposed move for Chinatown after the San Francisco earthquake](../historical-geography/A-PROPOSED-MOVE-FOR-CHINATOWN-AFTER-THE-SAN-FRANCISCO-EARTHQUAKE.md) · Why did the location of a refugee camp matter to the future of Chinatown in 1906?

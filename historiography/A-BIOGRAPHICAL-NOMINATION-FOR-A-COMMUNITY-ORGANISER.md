@@ -15,3 +15,7 @@ Check eligibility separately. The dictionary accepts suggestions for future cons
 - [Women’s Biographical Directories and Archival Gaps](12-BIOGRAPHICAL-DIRECTORIES-ARCHIVAL-GAPS.md)
 - [When two biographies describe one family tie](WHEN-TWO-BIOGRAPHIES-DESCRIBE-ONE-FAMILY-TIE.md) · How can I count siblings in a collective biography without counting their relationship twice?
 - [Who appears on a society’s roll of historians?](WHO-APPEARS-ON-A-SOCIETYS-ROLL-OF-HISTORIANS.md) · What could a list of Associate Fellows tell us about where historical work takes place?
+
+## Reading a national biography collection
+
+- [The missing people in two supplementary volumes](THE-MISSING-PEOPLE-IN-TWO-SUPPLEMENTARY-VOLUMES.md) · Why would someone who died before a dictionary’s original cutoff first appear years after the first edition?

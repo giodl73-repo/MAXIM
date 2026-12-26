@@ -478,3 +478,7 @@ CBT and education programs reduce recidivism -- they reduce future crime victims
 ## Following a release cohort
 
 - [Three years and nine years after release](THREE-YEARS-AND-NINE-YEARS-AFTER-RELEASE.md) · Can a cumulative arrest percentage rise while the annual percentage falls?
+
+## The changing regime at Eastern State
+
+- [A shoemaker’s bench inside a cell](A-SHOEMAKERS-BENCH-INSIDE-A-CELL.md) · Who taught a trade in a prison organized around isolation?

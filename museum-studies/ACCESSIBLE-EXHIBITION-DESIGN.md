@@ -16,3 +16,7 @@ Information can also be conveyed through text, audio, tactile materials, or capt
 ## Related reading
 
 - [Museum visitor observation studies](MUSEUM-VISITOR-OBSERVATION-STUDIES.md)
+
+## Industrial exhibitions in Meiji Japan
+
+- [A sideways look at fish in Kyoto in 1895](../economic-history/A-SIDEWAYS-LOOK-AT-FISH-IN-KYOTO-IN-1895.md) · How did an anniversary exhibition give the former Japanese capital a chance to attract visitors?

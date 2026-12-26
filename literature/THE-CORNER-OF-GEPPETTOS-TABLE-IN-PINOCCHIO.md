@@ -14,3 +14,7 @@ Try telling the scene with the skins swept away after the first speech. Geppetto
 
 - [A cook and a crane in the Decameron](A-COOK-AND-A-CRANE-IN-THE-DECAMERON.md)
 - [The scrap of paper that restarts Don Quixote](THE-SCRAP-OF-PAPER-THAT-RESTARTS-DON-QUIXOTE.md) · Why does a remark about salting pigs help the narrator recover a suspended sword fight?
+
+## A lesson outside the theater in Pinocchio
+
+- [The sign Pinocchio needs a stranger to read](THE-SIGN-PINOCCHIO-NEEDS-A-STRANGER-TO-READ.md) · How quickly does Pinocchio find a use for the lesson he has just postponed?

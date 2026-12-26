@@ -55,3 +55,7 @@ See also [survey sampling](06-SURVEY-SAMPLING.md).
 ## Further reading in MAXIM
 
 - [Price Collection in Informal Markets](14-PRICE-COLLECTION-INFORMAL-MARKETS.md)
+
+## Work and wages in imperial Germany
+
+- [Two German pay packets fifteen years apart](../economic-history/TWO-GERMAN-PAY-PACKETS-FIFTEEN-YEARS-APART.md) · How could workers earning almost identical numbers of marks in 1875 and 1890 have different purchasing power?

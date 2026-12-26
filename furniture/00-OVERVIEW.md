@@ -313,3 +313,11 @@ The best furniture designers are systems thinkers: hold material constraints, bo
 ## Identifying furniture in collections
 
 - [Furnishing the Powel House period room](FURNISHING-THE-POWEL-HOUSE-PERIOD-ROOM.md)
+
+## Furnishing a room for daily life
+
+- [Where a dining table went between meals](WHERE-A-DINING-TABLE-WENT-BETWEEN-MEALS.md) · How did a gate-leg table make room for more than one activity?
+
+## Inside a bentwood chair
+
+- [A row of holes or a groove around a cane seat](A-ROW-OF-HOLES-OR-A-GROOVE-AROUND-A-CANE-SEAT.md) · How can the edge of a chair seat reveal where its weaving took place?

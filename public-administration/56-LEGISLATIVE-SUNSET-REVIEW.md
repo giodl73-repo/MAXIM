@@ -15,3 +15,11 @@ When reading a provision, identify which parts of an instrument expire, who can 
 - [Rulemaking Consultation](41-RULEMAKING-CONSULTATION.md)
 
 See also [Emergency powers in constitutional government](58-CONSTITUTIONAL-EMERGENCY-POWERS.md).
+
+## Counting in the US Constitution
+
+- [From December Monday to January noon](../law/FROM-DECEMBER-MONDAY-TO-JANUARY-NOON.md) · How did the Twentieth Amendment change the starting point for a congressional calendar?
+
+## Evidence and decisions in legislatures
+
+- [A returned bill leaves two records of disagreement](../political-science/A-RETURNED-BILL-LEAVES-TWO-RECORDS-OF-DISAGREEMENT.md) · Which documents reveal why a president objected and how legislators answered?

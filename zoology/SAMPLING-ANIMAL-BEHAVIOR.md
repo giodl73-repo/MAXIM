@@ -11,3 +11,7 @@ Now suppose an observer scans three animals at the start of each minute, with al
 ## See also
 
 - [Ethology](04-ETHOLOGY.md)
+
+## Reading livestock breed records
+
+- [The upright silhouette of a Runner duck](../agriculture/THE-UPRIGHT-SILHOUETTE-OF-A-RUNNER-DUCK.md) · What makes a flock of Runner ducks recognizable from a distance even when their plumage varies?

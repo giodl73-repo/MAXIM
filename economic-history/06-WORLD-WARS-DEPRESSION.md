@@ -631,3 +631,7 @@ WARTIME ECONOMIC CONTROLS:
 | A New Deal effectiveness claim | Separate relief, financial reform, public works, monetary regime change, fiscal scale, and unemployment outcomes. | Recovery and full employment are different thresholds. |
 | Gold-standard recovery evidence | Compare exit timing, devaluation, monetary expansion, trade effects, and political credibility. | Countries that left gold earlier generally recovered earlier, but causality runs through policy channels. |
 | A WWII fiscal-stimulus analogy | Check spending scale, rationing, price controls, labor mobilization, idle capacity, and peacetime applicability. | Total-war mobilization is not a clean template for ordinary recession policy. |
+
+## Moving armies in the First World War
+
+- [How a crowded railway kept ships waiting in British ports](HOW-A-CROWDED-RAILWAY-KEPT-SHIPS-WAITING-IN-BRITISH-PORTS.md) · Why could a shortage of wagons on land delay a merchant ship in the First World War?

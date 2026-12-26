@@ -13,3 +13,7 @@ A review can remain unresolved because evidence is missing, even when a person m
 ## See also
 
 - [27 — Public Program Take-Up and Administrative Burden](27-PROGRAM-TAKE-UP-ADMINISTRATIVE-BURDEN.md)
+
+## Reading a dependent child case in 1935
+
+- [A residence test for a child three months old](../sociology/A-RESIDENCE-TEST-FOR-A-CHILD-THREE-MONTHS-OLD.md) · How did a rule framed in years handle an infant born in the state?

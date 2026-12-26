@@ -12,3 +12,7 @@ Date the evidence before attributing a street to any particular group. The town 
 
 - [106 — Medieval Iberia and Shifting Frontier Zones](106-MEDIEVAL-IBERIAN-FRONTIERS.md)
 - [The Portuguese walls of El Jadida after 1769](THE-PORTUGUESE-WALLS-OF-EL-JADIDA-AFTER-1769.md) · Why does a Portuguese fort still mark the center of a Moroccan trading town?
+
+## Moroccan authority and foreign agreements
+
+- [The police instructors assigned to Morocco’s ports](../political-history/THE-POLICE-INSTRUCTORS-ASSIGNED-TO-MOROCCOS-PORTS.md) · Who would command a Moroccan police unit trained by Spanish officers under the Algeciras agreement?

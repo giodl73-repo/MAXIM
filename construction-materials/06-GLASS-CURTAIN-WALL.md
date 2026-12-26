@@ -633,3 +633,7 @@ only the glass area, typically 1–2 m from the edge. Whole-window U_w includes 
 frame, edge zone (spacer bar thermal bridge), and glass area weighted by area fraction.
 For small windows, U_w can be 30–50% higher than U_cog. Passivhaus certificates
 specify U_w (whole window), not U_cog.
+
+## The material behind a familiar surface
+
+- [The Carrara that came in glass sheets](THE-CARRARA-THAT-CAME-IN-GLASS-SHEETS.md) · Why might a record of Carrara wall panels in an early skyscraper lead to a glass manufacturer?

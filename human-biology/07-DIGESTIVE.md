@@ -423,3 +423,7 @@ H. pylori: gram-negative curved rod, urease (splits urea → NH₃, raises local
 
 **Incretin effect: why oral glucose > IV glucose in insulin response**
 Same blood glucose rise → oral route causes 2× more insulin response. GLP-1 + GIP from gut → "incretin effect" → potentiate β-cell insulin secretion. Basis for GLP-1 agonists (semaglutide, liraglutide) and DPP-4 inhibitors (sitagliptin).
+
+## Reading a joint or a passage
+
+- [A salivary gland beside the ear](A-SALIVARY-GLAND-BESIDE-THE-EAR.md) · How does a gland near the ear deliver saliva beside an upper tooth?

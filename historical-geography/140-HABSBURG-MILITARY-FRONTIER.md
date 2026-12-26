@@ -34,3 +34,7 @@ A map of the frontier helps locate districts and crossings. Administrative and m
 ## Changing states in southeastern Europe
 
 - [The railway that reached Sarajevo under Habsburg rule](THE-RAILWAY-THAT-REACHED-SARAJEVO-UNDER-HABSBURG-RULE.md) · Why did a new connection alter the city’s commercial ties after 1878?
+
+## Making peace at Westphalia
+
+- [The two cannon in a fortress changing hands](../military-history/THE-TWO-CANNON-IN-A-FORTRESS-CHANGING-HANDS.md) · Which guns could a departing garrison remove under the peace of Westphalia?

@@ -19,3 +19,7 @@ The society’s rule connects members’ religious commitments with regular meet
 - [From a seamen’s reading room to a library at sea](FROM-A-SEAMENS-READING-ROOM-TO-A-LIBRARY-AT-SEA.md) · How could donations keep a seamen’s society’s books in use after a ship left port?
 - [A women’s missionary auxiliary and its local treasury](A-WOMENS-MISSIONARY-AUXILIARY-AND-ITS-LOCAL-TREASURY.md) · How could a small voluntary group influence which projects a larger society supported?
 - [The first meeting rooms of the YMCA](THE-FIRST-MEETING-ROOMS-OF-THE-YMCA.md) · How did a Christian association adapt its program to young clerks living away from home?
+
+## Civil authority and religious affiliation
+
+- [A compulsory contribution to one’s own congregation](../political-science/A-COMPULSORY-CONTRIBUTION-TO-ONES-OWN-CONGREGATION.md) · Why did Virginia’s religious freedom statute question compelled support even within a shared faith?

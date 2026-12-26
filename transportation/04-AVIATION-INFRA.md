@@ -544,3 +544,11 @@ A slot is the right to operate a specific movement at a specific time. Schedule 
 
 **TCAS RA is not optional**
 When TCAS issues a Resolution Advisory, FAA/ICAO regulations require the pilot to follow it immediately, even if it contradicts ATC instructions. The Uberlingen accident killed 71 people because a crew followed ATC instead. There is a single exception: the pilot has visual separation and the RA would create conflict with another visually identified aircraft.
+
+## Displays of power at Versailles
+
+- [Two cannon shots for a balloon at Versailles](../social-history/TWO-CANNON-SHOTS-FOR-A-BALLOON-AT-VERSAILLES.md) · Which part of the Montgolfier demonstration took longer than the flight itself?
+
+## Swiss routes and communications
+
+- [The pilots behind Switzerland’s first regular airmail](../social-history/THE-PILOTS-BEHIND-SWITZERLANDS-FIRST-REGULAR-AIRMAIL.md) · Why did a Swiss newspaper defend flying mail in 1919 despite weak demand?

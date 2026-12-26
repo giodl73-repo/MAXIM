@@ -56,3 +56,7 @@ See also [The U.S. School Attendance Boundary Survey](28-US-SCHOOL-ATTENDANCE-BO
 
 - [School attendance boundary changes](SCHOOL-ATTENDANCE-BOUNDARY-CHANGES.md)
 - [Student transfers and school records](STUDENT-TRANSFERS-AND-SCHOOL-RECORDS.md)
+
+## New England towns and their residents
+
+- [Five schools on Sarah Roberts’s walk in Boston](../historical-geography/FIVE-SCHOOLS-ON-SARAH-ROBERTSS-WALK-IN-BOSTON.md) · How did the route to a classroom become evidence in a challenge to segregated public education?

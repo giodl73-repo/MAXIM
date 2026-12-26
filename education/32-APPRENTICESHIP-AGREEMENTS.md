@@ -13,3 +13,7 @@ The recommendation also calls for terms covering payment, working hours and brea
 ## See also
 
 - [11 — Apprenticeship Systems and Qualifications](11-APPRENTICESHIP-SYSTEMS-QUALIFICATIONS.md)
+
+## School work in Booker T. Washington’s memoir
+
+- [Pine needles in the school mattresses](PINE-NEEDLES-IN-THE-SCHOOL-MATTRESSES.md) · When did furnishing a dormitory become an organized course of work?

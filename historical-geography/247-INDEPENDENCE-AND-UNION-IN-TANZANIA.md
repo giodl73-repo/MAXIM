@@ -13,3 +13,7 @@ The Articles of Union provided a single government for specified matters such as
 ## See also
 
 - [Decolonization in Africa](242-DECOLONIZATION-IN-AFRICA.md)
+
+## Political claims in eastern and central Africa
+
+- [The farmers behind an urban loan in Tanzania](../economic-history/THE-FARMERS-BEHIND-AN-URBAN-LOAN-IN-TANZANIA.md) · Why did the Arusha Declaration connect the cost of a town hospital to agricultural exports?

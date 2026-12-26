@@ -16,3 +16,7 @@ Bridge guidance distinguishes redundancy arising from multiple load paths from r
 
 - [Load paths in masonry buildings](LOAD-PATHS-IN-MASONRY-BUILDINGS.md)
 - [Structural redundancy in roof systems](STRUCTURAL-REDUNDANCY-IN-ROOF-SYSTEMS.md)
+
+## Reading a bridge in profile
+
+- [The floor beneath a canal crossing](THE-FLOOR-BENEATH-A-CANAL-CROSSING.md) · How did an iron suspension system support a wooden waterway over the Delaware River?

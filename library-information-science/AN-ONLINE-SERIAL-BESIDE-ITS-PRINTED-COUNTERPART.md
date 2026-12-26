@@ -14,3 +14,7 @@ An unsuccessful search of the series tells us something precise about the search
 
 - [16 — National Bibliographies](16-NATIONAL-BIBLIOGRAPHIES.md)
 - [Tracing an Australian title through a change of service](TRACING-AN-AUSTRALIAN-TITLE-THROUGH-A-CHANGE-OF-SERVICE.md) · Where does the printed Australian National Bibliography leave off and later catalog coverage begin?
+
+## Departments of American magazines
+
+- [A November issue under a later copyright year](../printing-publishing/A-NOVEMBER-ISSUE-UNDER-A-LATER-COPYRIGHT-YEAR.md) · Why does the first number of volume LIV of Popular Science Monthly carry two years?

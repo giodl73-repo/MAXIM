@@ -44,3 +44,11 @@ The imperial panels flank the apse, with Justinian on one side and Theodora on t
 A visitor may register a group of figures or a patch of gold before distinguishing faces, inscriptions, or the objects figures carry. Viewing distance, angle, and light all matter. To assess an interpretation that depends on a detail, locate the detail on an interior view first, then use a close photograph to identify it. The contrasting views help distinguish what the program depicts from what a particular observer could see. [@r3RavennaSight, San Vitale discussion]
 
 See also [Byzantine and medieval art](02-BYZANTINE-MEDIEVAL.md).
+
+## The illustrations in a world history
+
+- [Two appearances of Alexander in a world history](../historiography/TWO-APPEARANCES-OF-ALEXANDER-IN-A-WORLD-HISTORY.md) · What extra information does a battle picture give the reader who has just seen a bust of Alexander?
+
+## Reading mosaic floors
+
+- [Egyptian dress within a Roman mosaic border](EGYPTIAN-DRESS-WITHIN-A-ROMAN-MOSAIC-BORDER.md) · What would be lost by cropping a Roman villa mosaic to its central panel?

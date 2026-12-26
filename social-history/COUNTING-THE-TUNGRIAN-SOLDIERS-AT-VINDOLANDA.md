@@ -15,3 +15,7 @@ Which subtraction belongs in the estimate of beds? A man recovering at the fort 
 - [Vindolanda and supply on Roman Britain's frontier](../historical-geography/VINDOLANDA-AND-SUPPLY-ON-ROMAN-BRITAINS-FRONTIER.md)
 - [The last coins buried at Hoxne](../archaeology/THE-LAST-COINS-BURIED-AT-HOXNE.md) · How closely can two late Roman coins date the burial of the Hoxne treasure?
 - [Counting witnesses under a single event heading](../historiography/COUNTING-WITNESSES-UNDER-A-SINGLE-EVENT-HEADING.md) · What does the number of names below an event title tell us about the number of witnesses?
+
+## Letters and requests at Vindolanda
+
+- [A soldier’s request to spend leave at Corbridge](../military-history/A-SOLDIERS-REQUEST-TO-SPEND-LEAVE-AT-CORBRIDGE.md) · Does a name on a Vindolanda leave request put the applicant on the road to Corbridge?

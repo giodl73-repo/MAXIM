@@ -14,3 +14,7 @@ A paradigm shows which forms can be predicted and which require additional infor
 
 - [Morphology](02-MORPHOLOGY.md)
 - [Syncretism in Inflection](SYNCRETISM-IN-INFLECTION.md)
+
+## Changing one piece of a sentence
+
+- [A bare verb that still chooses its company](A-BARE-VERB-THAT-STILL-CHOOSES-ITS-COMPANY.md) · Why does sing fit some sentences and leave others unfinished?

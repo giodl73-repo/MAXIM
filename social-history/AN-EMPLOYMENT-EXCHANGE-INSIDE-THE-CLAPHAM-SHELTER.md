@@ -12,3 +12,7 @@ Sketch a possible journey from the shelter to an interview in Swindon. Mark the 
 
 - [Postwar Caribbean migration to Britain](../demography/20-POSTWAR-CARIBBEAN-MIGRATION-TO-BRITAIN.md)
 - [The changing value of Patcham in Domesday Book](../economic-history/THE-CHANGING-VALUE-OF-PATCHAM-IN-DOMESDAY-BOOK.md) · Did the Sussex estate recover its former value after the Norman Conquest?
+
+## The Great Fire of London
+
+- [The penny loaf that cost twopence in Moorfields](THE-PENNY-LOAF-THAT-COST-TWOPENCE-IN-MOORFIELDS.md) · What can one purchase tell us about life outside the burning city in September 1666?

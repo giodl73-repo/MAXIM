@@ -16,3 +16,7 @@ Imagine moving the gap several paces east while leaving that path where it is. T
 - [Trees framing a historic façade](TREES-FRAMING-A-HISTORIC-FACADE.md) · What happens to a designed view when replacement trees grow to different heights?
 - [The reading room above the stacks](THE-READING-ROOM-ABOVE-THE-STACKS.md) · How did a library’s vertical plan influence the journey from a request slip to a reader’s desk?
 - [An ordinary road in a Dutch landscape](../art-history/AN-ORDINARY-ROAD-IN-A-DUTCH-LANDSCAPE.md) · How does the bend of a sandy track lead the eye into a scene with no central monument?
+
+## Structures along a garden walk
+
+- [The fence below a view of open fields](THE-FENCE-BELOW-A-VIEW-OF-OPEN-FIELDS.md) · How could a garden designer exclude cattle without drawing a fence across the view?

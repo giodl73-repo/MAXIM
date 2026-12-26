@@ -16,3 +16,7 @@ Different *Arabidopsis* populations can show different seasonal patterns. Specif
 
 - [Persistent soil seed banks](PERSISTENT-SOIL-SEED-BANKS.md)
 - [How cereal seedlings draw on endosperm reserves](HOW-CEREAL-SEEDLINGS-DRAW-ON-ENDOSPERM-RESERVES.md)
+
+## Clues from a vegetable bed
+
+- [Spinach stalks beside a bed of leafy chard](../horticulture/SPINACH-STALKS-BESIDE-A-BED-OF-LEAFY-CHARD.md) · Why might spinach send up flowering stems in a cool June while Swiss chard continues producing leaves?

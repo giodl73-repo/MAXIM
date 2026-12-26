@@ -15,3 +15,7 @@ The U.S. National Transit Database distinguishes guideways from facilities such 
 ## Travel diaries
 
 - [A journey that changes its main mode on the way home](A-JOURNEY-THAT-CHANGES-ITS-MAIN-MODE-ON-THE-WAY-HOME.md) · What breaks a tie between a bus and a train in a travel survey?
+
+## Reading a bridge in profile
+
+- [The Duluth crossing that changed direction](../structural/THE-DULUTH-CROSSING-THAT-CHANGED-DIRECTION.md) · What moved horizontally at Duluth before the bridge started lifting vertically?

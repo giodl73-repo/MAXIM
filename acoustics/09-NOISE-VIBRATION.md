@@ -359,3 +359,7 @@ PRACTICAL STATUS (2025):
   are active research. Commercial products emerging for HVAC duct
   silencers and automotive NVH panels.
 ```
+
+## What sets the sound in motion
+
+- [A window and a pier as places for a harp](../music-theory/A-WINDOW-AND-A-PIER-AS-PLACES-FOR-A-HARP.md) · What do an instrument beside an open window and a towering outdoor harp need from their surroundings?

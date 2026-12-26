@@ -12,3 +12,7 @@ The Chalkidian oath requires the speaker to refrain from revolt, report rebels a
 
 - [A voice in the Athenian assembly](../historical-geography/A-VOICE-IN-THE-ATHENIAN-ASSEMBLY.md)
 - [Where an Athenian merchant could challenge a silver coin](../economic-history/WHERE-AN-ATHENIAN-MERCHANT-COULD-CHALLENGE-A-SILVER-COIN.md) · Who had authority to settle a dispute over silver at the port of Piraeus?
+
+## Greek communities during the Persian invasions
+
+- [The place of Plataea on the line at Marathon](../historical-geography/THE-PLACE-OF-PLATAEA-ON-THE-LINE-AT-MARATHON.md) · Why did soldiers from a small Boeotian town hold one end of the Athenian line?

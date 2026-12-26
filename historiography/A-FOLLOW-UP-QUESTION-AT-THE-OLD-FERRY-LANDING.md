@@ -16,3 +16,7 @@ Write down which explanation came from the interview and which you supplied your
 - [The thumb in a classroom photograph](THE-THUMB-IN-A-CLASSROOM-PHOTOGRAPH.md) · How can students tell a second exposure from a second version of the same photograph?
 - [The Siberia a tea company showed to railway travelers](../historical-geography/THE-SIBERIA-A-TEA-COMPANY-SHOWED-TO-RAILWAY-TRAVELERS.md) · What kind of journey did the Tsine-Louine postcards offer along the Trans-Siberian Railway?
 - [The vote to return to Tristan da Cunha](../social-history/THE-VOTE-TO-RETURN-TO-TRISTAN-DA-CUNHA.md) · What had to happen between the evacuation of Tristan da Cunha and the islanders’ return?
+
+## Researching oral accounts of slavery
+
+- [Listening twice to Fountain Hughes](LISTENING-TWICE-TO-FOUNTAIN-HUGHES.md) · What can a second hearing of Fountain Hughes’s interview add to a classroom reading of its transcript?

@@ -14,3 +14,7 @@ Look at a blackberry for a check. It too has drupelets, yet the core comes away 
 
 - [Fleshy Fruit Dispersal Syndromes](10-FLESHY-FRUIT-DISPERSAL-SYNDROMES.md)
 - [Four white bracts around a dogwood’s many flowers](FOUR-WHITE-BRACTS-AROUND-A-DOGWOODS-MANY-FLOWERS.md) · How many flowers might a photograph of one white dogwood bloom actually show?
+
+## Reading a fruit harvest
+
+- [The age of a fruiting raspberry cane](../agriculture/THE-AGE-OF-A-FRUITING-RASPBERRY-CANE.md) · How can a perennial raspberry planting contain stems that die after their second summer?

@@ -14,3 +14,7 @@ A building history might begin with the Children’s House. A history of care co
 
 - [Community organization](COMMUNITY-ORGANIZATION.md)
 - [A pantry that arrives by truck](../public-administration/A-PANTRY-THAT-ARRIVES-BY-TRUCK.md) · Which families can a school reach if it trades a storeroom for a delivery window?
+
+## Experiments at Hull-House
+
+- [A dance floor above the refreshments](A-DANCE-FLOOR-ABOVE-THE-REFRESHMENTS.md) · What did a busy evening tell Jane Addams about the value of a coffeehouse?

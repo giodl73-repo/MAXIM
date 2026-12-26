@@ -13,3 +13,7 @@ Reflexivity means examining how those relationships and assumptions influence th
 ## See also
 
 - [Research Methods](09-RESEARCH-METHODS.md)
+
+## Reading Jacob Riis as a field observer
+
+- [The observer walking behind a police sergeant](THE-OBSERVER-WALKING-BEHIND-A-POLICE-SERGEANT.md) · How does the escort change a reporter’s access to a neighborhood?

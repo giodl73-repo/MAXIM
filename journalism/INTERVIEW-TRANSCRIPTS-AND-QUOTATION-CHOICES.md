@@ -9,3 +9,7 @@ Suppose a planner says a proposed bus route could begin next year if funding is 
 ## See also
 
 - [Reporting and Writing: Inverted Pyramid, Narrative, Data Journalism](03-REPORTING-WRITING.md)
+
+## Researching oral accounts of slavery
+
+- [When a written interview has no sound recording](../historiography/WHEN-A-WRITTEN-INTERVIEW-HAS-NO-SOUND-RECORDING.md) · Why can a researcher find an interview about slavery on paper yet hear no corresponding disc?

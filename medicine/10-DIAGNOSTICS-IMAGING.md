@@ -601,3 +601,7 @@ IMAGING APPROPRIATENESS:
 ## Reading an anatomical drawing
 
 - [A section a little to one side](../human-biology/A-SECTION-A-LITTLE-TO-ONE-SIDE.md) · Does a vertical section through just one eye count as a sagittal section?
+
+## What an eye test measures
+
+- [The two distances behind a line of letters](../clinical-medicine/THE-TWO-DISTANCES-BEHIND-A-LINE-OF-LETTERS.md) · What does the top number in a Snellen fraction record about an eye test?

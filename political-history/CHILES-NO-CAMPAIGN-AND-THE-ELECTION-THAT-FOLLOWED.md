@@ -15,3 +15,7 @@ Could the difference between those percentages tell us how many former No voters
 - [Political parties](../political-science/POLITICAL-PARTIES.md)
 - [Two ballots on the Good Friday Agreement](TWO-BALLOTS-ON-THE-GOOD-FRIDAY-AGREEMENT.md) · Why did voters on either side of the Irish border see different questions in May 1998?
 - [A temporary seat in an elected Senate](../law/A-TEMPORARY-SEAT-IN-AN-ELECTED-SENATE.md) · How can a voter’s right to choose a senator coexist with a temporary appointment?
+
+## Institutions and public choices in Chile
+
+- [The fold in Chile’s official ballot of 1958](../historical-geography/THE-FOLD-IN-CHILES-OFFICIAL-BALLOT-OF-1958.md) · How did a strip of gum and a sheet of opaque paper become part of an electoral reform?

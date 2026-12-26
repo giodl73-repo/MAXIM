@@ -34,3 +34,7 @@ See also [national bibliographies](../library-information-science/16-NATIONAL-BI
 ## Reading a life in a national dictionary
 
 - [Which decade gets a life?](../historiography/WHICH-DECADE-GETS-A-LIFE.md) · How can a person who died in 1935 belong with biographies covering the nineteenth century?
+
+## Reading a national biography collection
+
+- [Why a Londoner appears in the Dictionary of Irish Biography](../historiography/WHY-A-LONDONER-APPEARS-IN-THE-DICTIONARY-OF-IRISH-BIOGRAPHY.md) · How did Anthony Trollope qualify for an Irish reference work when Belfast university service proved insufficient for another writer?

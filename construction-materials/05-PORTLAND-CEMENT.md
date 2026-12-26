@@ -566,3 +566,7 @@ change without load (drying shrinkage, autogenous shrinkage). Creep is additiona
 strain under sustained load. Both cause long-term deflection in RC beams. The total
 long-term deflection multiplier is (1 + creep coefficient × load-dependent factor) for
 creep, applied separately from shrinkage calculations.
+
+## The material behind a familiar surface
+
+- [A decorative face on an ordinary concrete core](A-DECORATIVE-FACE-ON-AN-ORDINARY-CONCRETE-CORE.md) · Why could the inside of an old cast stone block look so different from its outside?

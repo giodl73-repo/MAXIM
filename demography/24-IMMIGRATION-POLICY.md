@@ -41,3 +41,7 @@ A policy can set selection criteria, documentary requirements, limits, and condi
 ## The changing American West
 
 - [How the walls at Angel Island survived demolition](../historical-geography/HOW-THE-WALLS-AT-ANGEL-ISLAND-SURVIVED-DEMOLITION.md) · What turned a deteriorating California detention barracks into a place where visitors could read immigrant testimony?
+
+## Following relatives through Canadian records
+
+- [The returning Canadian absent from a passenger index](../social-history/THE-RETURNING-CANADIAN-ABSENT-FROM-A-PASSENGER-INDEX.md) · Why might an aunt who crossed the Atlantic twice appear only on the list for her first arrival?

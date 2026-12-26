@@ -7,3 +7,7 @@ The province still needed a capital of its own. In 1881 Governor Dardo Rocha and
 ## Public places and records in South America
 
 - [The first Saturday of the Mothers of Plaza de Mayo](../social-history/THE-FIRST-SATURDAY-OF-THE-MOTHERS-OF-PLAZA-DE-MAYO.md) · Why did the mothers walk in pairs around the square in Buenos Aires?
+
+## Public institutions in twentieth-century Argentina
+
+- [The national territories missing from Argentina’s 1912 electorate](THE-NATIONAL-TERRITORIES-MISSING-FROM-ARGENTINAS-1912-ELECTORATE.md) · Could two Argentine men of the same age have different political rights because they lived on opposite sides of a provincial boundary?

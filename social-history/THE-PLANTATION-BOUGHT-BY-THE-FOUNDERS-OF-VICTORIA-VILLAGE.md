@@ -14,3 +14,7 @@ In 2015 Guyana designated November 7 as its National Day of Villages. [@r80b5g08
 
 - [Emancipation and apprenticeship in the British Caribbean](../historical-geography/EMANCIPATION-AND-APPRENTICESHIP-IN-THE-BRITISH-CARIBBEAN.md)
 - [The ship commemorated in Georgetown’s Indian Arrival Monument](THE-SHIP-COMMEMORATED-IN-GEORGETOWNS-INDIAN-ARRIVAL-MONUMENT.md) · Why does one bronze ship represent decades of migration to British Guiana?
+
+## Colonial power in the Guianas
+
+- [How the Georgetown dock strike reached Ruimveldt](../historical-geography/HOW-THE-GEORGETOWN-DOCK-STRIKE-REACHED-RUIMVELDT.md) · Why did an account of a waterfront wage dispute turn to a crowd at a plantation in December 1905?

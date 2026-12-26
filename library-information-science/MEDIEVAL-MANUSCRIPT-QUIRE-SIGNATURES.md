@@ -11,3 +11,7 @@ A catchword provides a different clue. It anticipates words on the next leaf or 
 ## See also
 
 - [Bibliographical Fingerprints in Early Printed Books](17-BIBLIOGRAPHICAL-FINGERPRINTS.md)
+
+## Inside a hand binding
+
+- [The first cover a bookseller could take off](../printing-publishing/THE-FIRST-COVER-A-BOOKSELLER-COULD-TAKE-OFF.md) · How could a bound volume acquire new boards while keeping its original sewing?

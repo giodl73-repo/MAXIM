@@ -14,3 +14,7 @@ Pull the entries for both spellings and copy the given names, locations and ages
 
 - [The second surname on a Spanish marriage record](THE-SECOND-SURNAME-ON-A-SPANISH-MARRIAGE-RECORD.md)
 - [The two addresses on a passenger manifest](THE-TWO-ADDRESSES-ON-A-PASSENGER-MANIFEST.md) · Whose address should I trace when a passenger names contacts on both sides of the Atlantic?
+
+## Following a family through US census records
+
+- [A change from Pa to Na in a family record](A-CHANGE-FROM-PA-TO-NA-IN-A-FAMILY-RECORD.md) · Does the abbreviation Pa beside an immigrant ancestor mean that the family passed through Pennsylvania?

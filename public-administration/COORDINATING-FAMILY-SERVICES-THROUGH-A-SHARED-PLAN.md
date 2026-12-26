@@ -13,3 +13,7 @@ The lead practitioner can maintain contact with the family while the organizatio
 ## See also
 
 - [00 — Public Administration: From Budget to Service and Audit](00-OVERVIEW.md)
+
+## Reading a dependent child case in 1935
+
+- [The aunt’s household in an assistance file](../sociology/THE-AUNTS-HOUSEHOLD-IN-AN-ASSISTANCE-FILE.md) · Why would an early aid case include the name of the relative who kept the home?

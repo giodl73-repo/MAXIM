@@ -20,3 +20,11 @@ Both stories use a small number of scenes to build pressure. Poe lets a first-pe
 ## Related German literature
 
 - [Kleist's novellas and unstable testimony](KLEISTS-NOVELLAS-AND-UNSTABLE-TESTIMONY.md)
+
+## Reading the shape of a plot with Aristotle
+
+- [The animal too large for a single glance](THE-ANIMAL-TOO-LARGE-FOR-A-SINGLE-GLANCE.md) · Why does Aristotle give an imaginary creature a length of a thousand miles?
+
+## Listening to Poe’s narrator
+
+- [The listener Montresor assumes he knows](THE-LISTENER-MONTRESOR-ASSUMES-HE-KNOWS.md) · What does Poe’s opening address ask a reader to accept before hearing the evidence?

@@ -37,3 +37,11 @@ The 1957 constitution made the cabinet responsible for the direction of governme
 ## Local records of African history
 
 - [The cotton trade during the Gold Coast cocoa boycott](../economic-history/THE-COTTON-TRADE-DURING-THE-GOLD-COAST-COCOA-BOYCOTT.md) · Why did a dispute over cocoa sales worry British exporters of cotton cloth in 1938?
+
+## West African leadership in public memory
+
+- [A colonial council’s staff beside Nkrumah](A-COLONIAL-COUNCILS-STAFF-BESIDE-NKRUMAH.md) · What can a staff in an Independence Day photograph establish about the officials beside Ghana’s new leadership?
+
+## African unity at Cairo in 1964
+
+- [Ghana’s proposal for a government of Africa](../political-history/GHANAS-PROPOSAL-FOR-A-GOVERNMENT-OF-AFRICA.md) · How far did African leaders go toward continental government at Cairo in July 1964?

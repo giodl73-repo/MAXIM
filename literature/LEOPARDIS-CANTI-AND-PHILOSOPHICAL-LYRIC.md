@@ -14,3 +14,7 @@ In the night song, a wandering shepherd asks the moon about the meaning and patt
 
 - [Dante's Divine Comedy as a whole](DANTES-DIVINE-COMEDY-AS-A-WHOLE.md)
 - [Leopardi’s Dialogues and Philosophical Voice](LEOPARDIS-DIALOGUES-AND-PHILOSOPHICAL-VOICE.md)
+
+## Leopardi’s essays on judgment and pleasure
+
+- [The books at the feet of Leopardi’s poet](THE-BOOKS-AT-THE-FEET-OF-LEOPARDIS-POET.md) · What makes a helmet such a useful prop in an argument about literary glory?

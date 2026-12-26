@@ -275,3 +275,7 @@ TYPICAL PRESSURE RANGES:
 **Anticyclone ≠ always nice weather** — Anticyclones produce fair weather in summer. In winter, a strong anticyclone over the continent can bring extreme cold, fog, ice storms, and terrible air quality (temperature inversion traps pollutants). California's "Ridiculously Resilient Ridge" (a blocking anticyclone) brought extreme drought 2012–2017.
 
 **Hurricane eye pressure** — The extremely low pressure (870–900 mb in intense storms) is measured at the eye *center*. The gradient from ~1010 mb ambient to 870 mb over ~50 km = enormous pressure gradient → fierce winds. This gradient collapses rapidly after landfall.
+
+## The first day in Normandy
+
+- [The storm still blowing when Eisenhower chose June 6](../military-history/THE-STORM-STILL-BLOWING-WHEN-EISENHOWER-CHOSE-JUNE-6.md) · Why was the weather at Allied headquarters such a poor guide to the decision to invade Normandy?

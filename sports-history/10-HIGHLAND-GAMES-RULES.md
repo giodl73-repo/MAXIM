@@ -11,3 +11,7 @@ Other heavy events use distance or height and define how the implement is handle
 ## See also
 
 - [sports history](00-OVERVIEW.md)
+
+## Clues on the scoreboard
+
+- [The limit of six in mixed doubles curling](THE-LIMIT-OF-SIX-IN-MIXED-DOUBLES-CURLING.md) · How can a team that delivers five stones score six points in a single end?

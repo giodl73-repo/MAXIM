@@ -18,3 +18,11 @@ In 1896 Ethiopian forces defeated an Italian invasion at Adwa. The ensuing settl
 ## Related reading
 
 - [Hirmata and the market routes of highland Ethiopia](HIRMATA-AND-THE-MARKET-ROUTES-OF-HIGHLAND-ETHIOPIA.md)
+
+## Authority and urban life in the Horn of Africa
+
+- [Taytu’s name on a hotel in Addis Ababa](TAYTUS-NAME-ON-A-HOTEL-IN-ADDIS-ABABA.md) · What does a hotel reveal about the public work of an Ethiopian empress?
+
+## African unity at Cairo in 1964
+
+- [Ethiopia’s staff and the first OAU budget gap](../political-history/ETHIOPIAS-STAFF-AND-THE-FIRST-OAU-BUDGET-GAP.md) · Who would keep the Organization of African Unity running while its new secretary prepared a budget?

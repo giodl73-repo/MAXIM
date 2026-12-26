@@ -14,3 +14,7 @@ Imagine two supporters leaving the room and two more opponents arriving, keeping
 
 - [The American Revolution](THE-AMERICAN-REVOLUTION.md)
 - [Two population counts in the Northwest Ordinance](TWO-POPULATION-COUNTS-IN-THE-NORTHWEST-ORDINANCE.md) · Why could a territory elect representatives well before it could seek admission as a state?
+
+## Comparing constitutional arguments in The Federalist
+
+- [An equal state vote defended as a bargain](../political-science/AN-EQUAL-STATE-VOTE-DEFENDED-AS-A-BARGAIN.md) · Why does Federalist 62 invoke compromise before praising the Senate’s design?

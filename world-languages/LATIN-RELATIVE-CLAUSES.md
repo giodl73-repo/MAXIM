@@ -14,3 +14,7 @@ Find the relative pronoun, locate the verb in its clause, and ask what role the 
 
 - [Latin language reference](14-LATIN-CONSTRUCTED.md)
 - [Agreement in Latin noun phrases](AGREEMENT-IN-LATIN-NOUN-PHRASES.md)
+
+## Questions in Latin dialogue
+
+- [An or between staying and leaving](AN-OR-BETWEEN-STAYING-AND-LEAVING.md) · How can a Latin question ask for a choice instead of confirmation?

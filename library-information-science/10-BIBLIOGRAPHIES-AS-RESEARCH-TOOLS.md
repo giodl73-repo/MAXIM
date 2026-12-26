@@ -67,3 +67,7 @@ See also [Citation indexes](CITATION-INDEXES.md).
 ## Reading The Harvard Classics
 
 - [Following Franklin from a volume to a manuscript](FOLLOWING-FRANKLIN-FROM-A-VOLUME-TO-A-MANUSCRIPT.md) · How far back can the first volume of The Harvard Classics take a citation to Franklin’s autobiography?
+
+## Charles Darwin in the Freeman bibliography
+
+- [Nineteen numbers of the Beagle zoology](NINETEEN-NUMBERS-OF-THE-BEAGLE-ZOOLOGY.md) · How can a bibliography of Darwin include nineteen numbers of a work he edited in five parts?

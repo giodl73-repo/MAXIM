@@ -17,3 +17,15 @@ The letter gives evidence of a purchase, a request for funds, and several goods 
 ## Lives in Roman Britain
 
 - [Counting the Tungrian soldiers at Vindolanda](../social-history/COUNTING-THE-TUNGRIAN-SOLDIERS-AT-VINDOLANDA.md) · Why does a report listing 752 soldiers leave only 265 fit for duty at their base?
+
+## Letters and requests at Vindolanda
+
+- [A recommendation passed through the prefect at Vindolanda](A-RECOMMENDATION-PASSED-THROUGH-THE-PREFECT-AT-VINDOLANDA.md) · Who could put an applicant in touch with the officer at Luguvalium?
+
+## Republican Rome through the eyes of Polybius
+
+- [What came out of a Roman soldier’s pay](../economic-history/WHAT-CAME-OUT-OF-A-ROMAN-SOLDIERS-PAY.md) · If Roman and allied infantry drew equal grain rations, who paid for them?
+
+## Jerusalem in the war of 70 CE
+
+- [A Roman payday in sight of Jerusalem](../military-history/A-ROMAN-PAYDAY-IN-SIGHT-OF-JERUSALEM.md) · Why does Josephus interrupt his siege narrative to describe soldiers collecting their pay?

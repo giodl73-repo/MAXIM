@@ -12,3 +12,7 @@ Aspect also interacts with the meaning of the verb and its other constituents. �
 
 - [Morphology](02-MORPHOLOGY.md)
 - [Polish case and aspect in use](../world-languages/31-POLISH-CASE-ASPECT-IN-USE.md)
+
+## Small contrasts in Japanese descriptions
+
+- [A ticket that wasn’t expensive](../world-languages/A-TICKET-THAT-WASNT-EXPENSIVE.md) · Which part of 高くなかった puts a Japanese price judgment in the past?

@@ -15,3 +15,7 @@ Test a second page with just one mention. Reporting both trials gives a class a 
 - [Digitization priorities in Chronicling America](../library-information-science/DIGITIZATION-PRIORITIES-IN-CHRONICLING-AMERICA.md)
 - [A follow-up question at the old ferry landing](A-FOLLOW-UP-QUESTION-AT-THE-OLD-FERRY-LANDING.md) · How can an oral historian test a remembered closing date without putting a date in the narrator’s mouth?
 - [A mother’s name in Suriname’s registers of enslaved people](../social-history/A-MOTHERS-NAME-IN-SURINAMES-REGISTERS-OF-ENSLAVED-PEOPLE.md) · Why is a maternal relationship sometimes easier to trace after 1848?
+
+## Historical inquiries in Papers Past
+
+- [Putting a Gisborne advertisement back on the front page](PUTTING-A-GISBORNE-ADVERTISEMENT-BACK-ON-THE-FRONT-PAGE.md) · What can the page image tell us about an advertisement that the article transcript leaves out?

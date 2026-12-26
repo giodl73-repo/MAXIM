@@ -11,3 +11,7 @@ The archives lists proceedings by municipality, including former municipalities 
 ## See also
 
 - [Historical Geography](00-OVERVIEW.md)
+
+## What counts as an explanation of the past
+
+- [A cancellation that makes sense before the rain](../historiography/A-CANCELLATION-THAT-MAKES-SENSE-BEFORE-THE-RAIN.md) · Can a historian explain a council’s unpopular decision using a forecast that turned out to be wrong?

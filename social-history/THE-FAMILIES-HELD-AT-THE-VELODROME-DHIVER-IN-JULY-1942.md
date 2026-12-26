@@ -14,3 +14,7 @@ For a memorial caption, identify which stage each figure describes. The smaller 
 
 - [European Holocaust literature](../literature/EUROPEAN-HOLOCAUST-LITERATURE.md)
 - [Two kinds of Red Cross card in the First World War](../military-history/TWO-KINDS-OF-RED-CROSS-CARD-IN-THE-FIRST-WORLD-WAR.md) · Why could a family’s letter and a prisoner list leave similar-looking numbers in the wartime index?
+
+## Jewish refuge in wartime Europe
+
+- [Hanne Hirsch’s journey from Gurs to Le Chambon](HANNE-HIRSCHS-JOURNEY-FROM-GURS-TO-LE-CHAMBON.md) · What changed for one Jewish teenager when a children’s aid organization reached a French internment camp?

@@ -347,3 +347,7 @@ The Grand Duchy of Lithuania at its peak (Vytautas, c. 1400) stretched from the 
 
 **The Jagiellonians were everywhere**
 At peak, one family ruled: Poland, Lithuania, Bohemia, Hungary. Four of the largest kingdoms of East-Central Europe under one dynasty. Had Mohács gone differently, the Habsburgs might never have dominated Central Europe.
+
+## Building the Baltic republics
+
+- [Seven women elected and nine serving in Estonia](../political-history/SEVEN-WOMEN-ELECTED-AND-NINE-SERVING-IN-ESTONIA.md) · How could 173 people sit in Estonia’s 120-seat Constituent Assembly?

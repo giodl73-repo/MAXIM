@@ -14,3 +14,7 @@ Place the creation of Petróleos Mexicanos after the order. The state had taken 
 
 - [Mexico after the Revolution](MEXICO-AFTER-THE-REVOLUTION.md)
 - [The two histories of a Mixtec ruler](THE-TWO-HISTORIES-OF-A-MIXTEC-RULER.md) · What makes a seated figure in the Codex Zouche-Nuttall identifiable as Eight Deer Jaguar Claw?
+
+## Institutions and public choices in Chile
+
+- [Two transfers of Chilean copper ownership](TWO-TRANSFERS-OF-CHILEAN-COPPER-OWNERSHIP.md) · What remained for Salvador Allende to nationalize after Eduardo Frei had obtained majority stakes in copper mines?

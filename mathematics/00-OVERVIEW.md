@@ -686,3 +686,7 @@ See also [Mathematical induction](27-MATHEMATICAL-INDUCTION.md).
 See also [Graph isomorphism](GRAPH-ISOMORPHISM.md).
 
 See also [Affine transformations](AFFINE-TRANSFORMATIONS.md).
+
+## Constructions with a straightedge and compass
+
+- [Two centers for the same triangle](TWO-CENTERS-FOR-THE-SAME-TRIANGLE.md) · Why does a circle through three corners sometimes have its center on the edge of the triangle?

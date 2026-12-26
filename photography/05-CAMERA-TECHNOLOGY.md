@@ -352,3 +352,7 @@ See also [Reciprocity failure in film photography](RECIPROCITY-FAILURE-IN-FILM-P
 - [Tilt and swing in a view camera](TILT-AND-SWING-IN-A-VIEW-CAMERA.md)
 - [Seating a sheet-film holder in a camera back](SEATING-A-SHEET-FILM-HOLDER-IN-A-CAMERA-BACK.md)
 - [Ground glass alignment and the film plane](GROUND-GLASS-ALIGNMENT-AND-THE-FILM-PLANE.md)
+
+## How early cameras worked
+
+- [Six sections inside a folding plate camera](SIX-SECTIONS-INSIDE-A-FOLDING-PLATE-CAMERA.md) · Which part of a small Lancaster camera expands when it comes out of its box?

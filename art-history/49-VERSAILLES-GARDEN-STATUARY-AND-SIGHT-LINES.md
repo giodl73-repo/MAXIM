@@ -38,3 +38,7 @@ A plan of the garden identifies which works share the axis. Comparing views alon
 ## Public authority in France
 
 - [A morning audience on the way to chapel at Versailles](../social-history/A-MORNING-AUDIENCE-ON-THE-WAY-TO-CHAPEL-AT-VERSAILLES.md) · Where could someone outside Louis XIV’s household hope to pass the king a note?
+
+## Displays of power at Versailles
+
+- [A French challenge to Venice in the Hall of Mirrors](../economic-history/A-FRENCH-CHALLENGE-TO-VENICE-IN-THE-HALL-OF-MIRRORS.md) · What industrial achievement could visitors see by turning away from the windows at Versailles?

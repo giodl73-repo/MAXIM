@@ -337,3 +337,7 @@ TIP: Buy 20–30% extra (waste from defect cutoff, jointing, planing)
 - [A repeating grain pattern in rotary veneer](A-REPEATING-GRAIN-PATTERN-IN-ROTARY-VENEER.md) · How can a rotating log give a single sheet repeated features whose spacing changes?
 - [Saw marks in historic building timber](SAW-MARKS-IN-HISTORIC-BUILDING-TIMBER.md) · Which traces can distinguish a reciprocating sawmill from a circular saw in a surviving plank?
 - [Grading a bale of cork](GRADING-A-BALE-OF-CORK.md) · Which defects change what a strip of harvested bark can become?
+
+## What a hardwood grade can tell a buyer
+
+- [A sound knot in a sound cutting](A-SOUND-KNOT-IN-A-SOUND-CUTTING.md) · How can a rectangle containing a visible knot count toward a lumber yield?

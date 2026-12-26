@@ -14,3 +14,7 @@ All three slices stand vertically. To check a label, ask what portions the plane
 
 - [10 — Diagnostics & Imaging](../medicine/10-DIAGNOSTICS-IMAGING.md)
 - [The two heads of the forearm bones](THE-TWO-HEADS-OF-THE-FOREARM-BONES.md) · Why do the heads of the radius and ulna appear at opposite ends of a forearm drawing?
+
+## Landmarks on a skeleton
+
+- [Where tears enter the nose](WHERE-TEARS-ENTER-THE-NOSE.md) · Which two bony landmarks help trace a route from the inner corner of an eye into the nose?

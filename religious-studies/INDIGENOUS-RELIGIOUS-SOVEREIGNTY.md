@@ -14,3 +14,7 @@ Article 12 of the United Nations Declaration on the Rights of Indigenous Peoples
 
 - [Indigenous religions](04-INDIGENOUS.md)
 - [Indigenous sovereignty and treaties in Canada](../historical-geography/INDIGENOUS-SOVEREIGNTY-AND-TREATIES-IN-CANADA.md)
+
+## Lakota country and the United States
+
+- [The missing consent in the Black Hills transfer](../historical-geography/THE-MISSING-CONSENT-IN-THE-BLACK-HILLS-TRANSFER.md) · How did a disputed agreement of 1876 become a congressional taking of Sioux land?

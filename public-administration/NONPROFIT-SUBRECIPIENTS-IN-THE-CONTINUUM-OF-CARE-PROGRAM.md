@@ -13,3 +13,7 @@ A person receiving a service may see only the organization delivering it. The ag
 ## See also
 
 - [Public service delivery agreements](PUBLIC-SERVICE-DELIVERY-AGREEMENTS.md)
+
+## The administration of old-age assistance in 1935
+
+- [A quarterly estimate with last winter’s adjustment](../sociology/A-QUARTERLY-ESTIMATE-WITH-LAST-WINTERS-ADJUSTMENT.md) · Why might a federal payment to a state differ from the coming quarter’s forecast?

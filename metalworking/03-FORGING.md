@@ -381,3 +381,7 @@ Despite the name "rolling," ring rolling is a forging process — it plastically
 ## Production tools and impressions
 
 - [Four transfers behind a raised letter on a coin](FOUR-TRANSFERS-BEHIND-A-RAISED-LETTER-ON-A-COIN.md) · Why does a mint make both a master die and a working die for one design?
+
+## Aluminum at the mill
+
+- [A ring that was both forged and rolled](A-RING-THAT-WAS-BOTH-FORGED-AND-ROLLED.md) · Why might two different forming departments claim the same aluminum bearing sleeve?

@@ -15,3 +15,7 @@ An unassuming meeting house could therefore serve a much larger district than so
 - [The Prague defenestration in its Bohemian setting](../historical-geography/THE-PRAGUE-DEFENESTRATION-IN-ITS-BOHEMIAN-SETTING.md)
 - [Dividing a common bill between Austria and Hungary](DIVIDING-A-COMMON-BILL-BETWEEN-AUSTRIA-AND-HUNGARY.md) · How would the financial terms of the 1867 Compromise affect a shared expense of a thousand florins?
 - [A mother with five children and two at home](../social-history/A-MOTHER-WITH-FIVE-CHILDREN-AND-TWO-AT-HOME.md) · How can I reconcile the child totals on a 1910 census return with the names listed in the household?
+
+## Sites of colonial settlement on the southern Atlantic coast
+
+- [The road that made Ebenezer hard to supply](../historical-geography/THE-ROAD-THAT-MADE-EBENEZER-HARD-TO-SUPPLY.md) · Why did a group of Protestant refugees in Georgia need a second site so soon after arriving?

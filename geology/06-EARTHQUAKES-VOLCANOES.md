@@ -284,3 +284,7 @@ tsunamis
 ## Related field evidence and processes
 
 - [Fault scarps and landform interpretation](FAULT-SCARPS-AND-LANDFORM-INTERPRETATION.md)
+
+## Institutions and public choices in Chile
+
+- [From the ruins of Chillán to industrial credit](../historical-geography/FROM-THE-RUINS-OF-CHILLAN-TO-INDUSTRIAL-CREDIT.md) · How did Chile’s 1939 earthquake help bring a national development corporation into being?

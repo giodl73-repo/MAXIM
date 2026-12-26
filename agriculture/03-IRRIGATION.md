@@ -331,3 +331,7 @@ NORTH CHINA PLAIN:
 **Salinization ≠ just in deserts** — Salinization occurs anywhere with irrigation + poor drainage + any evaporative water loss. The Imperial Valley (California), Murray-Darling Basin (Australia), and Po Valley (Italy) all have salinization problems despite non-desert climates.
 
 **Drip's economic case depends entirely on water price** — Where water is cheap (surface irrigation rights), drip's capital costs don't pay back. Where water is scarce/expensive (Israel, California), drip is economically compelling. Policy (water pricing reform) often matters more than technology.
+
+## Australian rights and public decisions
+
+- [Why Australia invoked defense powers for the Snowy Mountains scheme](../historical-geography/WHY-AUSTRALIA-INVOKED-DEFENSE-POWERS-FOR-THE-SNOWY-MOUNTAINS-SCHEME.md) · How did a dispute over irrigation become an argument about the vulnerability of coastal electricity supplies?

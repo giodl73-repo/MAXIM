@@ -15,3 +15,7 @@ Now seat three more substitutes beside existing delegates. No extra votes appear
 - [02 — Small Museum Governance and Public Trust](../museum-studies/02-SMALL-MUSEUM-GOVERNANCE-PUBLIC-TRUST.md)
 - [Who appears on a society’s roll of historians?](WHO-APPEARS-ON-A-SOCIETYS-ROLL-OF-HISTORIANS.md) · What could a list of Associate Fellows tell us about where historical work takes place?
 - [Two ballots on the Good Friday Agreement](../political-history/TWO-BALLOTS-ON-THE-GOOD-FRIDAY-AGREEMENT.md) · Why did voters on either side of the Irish border see different questions in May 1998?
+
+## The Royal Historical Society archives
+
+- [Dissent in the Royal Historical Society’s postbag](DISSENT-IN-THE-ROYAL-HISTORICAL-SOCIETYS-POSTBAG.md) · How did a member defend Charles Rogers when fellow historians wanted him out?

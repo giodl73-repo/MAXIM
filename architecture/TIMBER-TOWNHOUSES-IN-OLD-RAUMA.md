@@ -11,3 +11,7 @@ A timber facade can be repaired or renewed while the building retains its place 
 ## See also
 
 - [Architecture](00-OVERVIEW.md)
+
+## Houses and their plans
+
+- [Four rooms that traveled to Chestnut Street](../architecture-history/FOUR-ROOMS-THAT-TRAVELED-TO-CHESTNUT-STREET.md) · How can a Salem mansion dated 1821 contain a suite of rooms built in 1800?

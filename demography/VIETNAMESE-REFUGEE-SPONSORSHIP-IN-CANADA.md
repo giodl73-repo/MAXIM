@@ -11,3 +11,7 @@ Sponsorship was a route into a wider resettlement effort. A national admission t
 ## See also
 
 - [Forced migration](19-FORCED-MIGRATION.md)
+
+## Canada’s changing entry rules
+
+- [The Prague Spring refugees who landed at Gander](../historical-geography/THE-PRAGUE-SPRING-REFUGEES-WHO-LANDED-AT-GANDER.md) · Why did people travelling by air in 1968 enter the records of a Halifax ocean terminal?

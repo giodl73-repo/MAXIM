@@ -378,3 +378,7 @@ At R1 institutions, tenure, promotion, and prestige are driven by research outpu
 ## Siberia under imperial rule and in civil war
 
 - [The decade before the first classes at Tomsk University](../social-history/THE-DECADE-BEFORE-THE-FIRST-CLASSES-AT-TOMSK-UNIVERSITY.md) · Why did Siberia’s first university mark its founding ten years before students attended lectures?
+
+## Postwar federal programmes in practice
+
+- [The veterans outside the college photographs](../historical-geography/THE-VETERANS-OUTSIDE-THE-COLLEGE-PHOTOGRAPHS.md) · How much of the GI Bill’s teaching took place away from university campuses?

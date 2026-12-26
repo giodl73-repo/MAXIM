@@ -13,3 +13,7 @@ In a finished painting, the colors perceived by the viewer may be the combined e
 ## See also
 
 - [Ground layers in panel painting](GROUND-LAYERS-IN-PANEL-PAINTING.md)
+
+## Conserving paintings
+
+- [A strip of old varnish across Rubens’s landscape](A-STRIP-OF-OLD-VARNISH-ACROSS-RUBENSS-LANDSCAPE.md) · Which photograph best shows a color change caused by cleaning a painting?

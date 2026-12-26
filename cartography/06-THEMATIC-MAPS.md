@@ -572,3 +572,7 @@ The irresponsible thematic mapper chooses the combination that most strongly sup
 | Movement/flow | Flow map | Any non-flow type |
 | Two variables simultaneously | Bivariate choropleth | Overlapping single-variable |
 | Time change | Small multiples or animation | Single static map |
+
+## A changing front in the Spanish Civil War
+
+- [Madrid’s western approaches on two wartime maps](../historical-geography/MADRIDS-WESTERN-APPROACHES-ON-TWO-WARTIME-MAPS.md) · Why would an editor mapping the fighting in Madrid in 1936 put the university on the page?

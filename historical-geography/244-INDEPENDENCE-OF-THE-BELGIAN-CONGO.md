@@ -13,3 +13,7 @@ The independence ceremony marked the end of Belgian colonial sovereignty. The ne
 ## See also
 
 - [Decolonization in Africa](242-DECOLONIZATION-IN-AFRICA.md)
+
+## Political claims in eastern and central Africa
+
+- [A cinema ticket in Lumumba’s independence address](../political-history/A-CINEMA-TICKET-IN-LUMUMBAS-INDEPENDENCE-ADDRESS.md) · Why did Patrice Lumumba describe everyday exclusions during a ceremony marking the birth of the Republic of the Congo?

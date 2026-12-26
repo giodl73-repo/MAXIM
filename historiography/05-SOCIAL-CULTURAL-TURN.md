@@ -289,3 +289,7 @@ SUBALTERN STUDIES GROUP (1982)
 **Thick description is not the same as detailed description** -- Geertz's "thickness" is about the layers of meaning attached to a cultural practice, not just more detail about what happened. A very long description of every physical detail of the cat massacre would not be thick description. What makes it thick is the interpretive framework that explains what the behavior meant within its cultural context.
 
 **The Subaltern Studies critique does not mean history of marginalized people is impossible** -- Spivak's challenge is methodological: we should be self-conscious about the frameworks we impose when we claim to speak for others. It is a caution against naive recovery narratives, not a claim that such history should not be attempted. Subsequent subaltern studies historians continued the project while incorporating the critique.
+
+## Nursing in nineteenth-century accounts
+
+- [Witnesses to Mary Seacole’s work in the Crimea](../clinical-medicine/WITNESSES-TO-MARY-SEACOLES-WORK-IN-THE-CRIMEA.md) · What can a signed testimonial add to an account of wartime nursing?

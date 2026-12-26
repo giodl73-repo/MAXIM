@@ -11,3 +11,7 @@ The Orthodox Church in America's account of Great Lent distinguishes the sustain
 ## See also
 
 - [Christianity](09-CHRISTIANITY.md)
+
+## Power at the Byzantine court
+
+- [Sackcloth under imperial purple after the capture of Constantinople](../political-history/SACKCLOTH-UNDER-IMPERIAL-PURPLE-AFTER-THE-CAPTURE-OF-CONSTANTINOPLE.md) · What did Anna Comnena want readers to see beneath her father’s imperial clothes?

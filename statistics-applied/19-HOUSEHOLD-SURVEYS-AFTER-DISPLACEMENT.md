@@ -23,3 +23,7 @@ UNHCR’s Zambia sampling documentation provides an example of how household gro
 A household may move between listing and interview. Contact failures can then vary across places or groups. Report how the survey handled nonresponse and which weights were used. When comparing estimates across a settlement and an urban area, differences in coverage or selection can affect how confidently the figures represent each population. [@r35ForcedSurvey] [@r35ForcedZambia]
 
 See also [population registers and register-based censuses](18-REGISTER-BASED-CENSUSES.md).
+
+## Cherokee removal and its records
+
+- [The woman who died ten years before the Mullay Roll](../historical-geography/THE-WOMAN-WHO-DIED-TEN-YEARS-BEFORE-THE-MULLAY-ROLL.md) · How could a payment record from 1848 preserve the death of a woman on the removal route in 1838?

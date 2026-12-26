@@ -11,3 +11,7 @@ Try listing the immediate stimulus, the first feeling it evokes, and the earlier
 ## See also
 
 - [Memory in Proust’s Madeleine Episode](132-PROUST-MADELEINE-EPISODE.md)
+
+## Reading Madame de Sévigné’s letters to her daughter
+
+- [Letters read again at Chaulnes](LETTERS-READ-AGAIN-AT-CHAULNES.md) · How does Sévigné turn waiting for the post into a lesson in prose?

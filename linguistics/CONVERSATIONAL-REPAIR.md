@@ -13,3 +13,7 @@ Schegloff, Jefferson, and Sacks found that self-repair predominated in their con
 - [Pragmatics](05-PRAGMATICS.md)
 
 See also [Turn-taking in conversation](TURN-TAKING-IN-CONVERSATION.md).
+
+## What a symbol can carry in Sapir’s account
+
+- [The cry that tells a listener too much](THE-CRY-THAT-TELLS-A-LISTENER-TOO-MUCH.md) · If a cry conveys pain, has the person crying made a statement?

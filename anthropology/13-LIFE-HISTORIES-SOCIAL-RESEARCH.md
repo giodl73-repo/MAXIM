@@ -23,3 +23,7 @@ Suppose someone remembers starting a job after moving town. Cross-check the chro
 A researcher should record when the interview took place, who was present, how topics were selected, and what permissions govern later use. In comparing interviews, consider differences in age, setting, and the prompts used. The account can be evidence of lived experience and retrospective interpretation without serving as the only source for every event described. [@r35OhaPrinciples]
 
 See also [ethnographic fieldnotes and interpretation](09-ETHNOGRAPHIC-FIELDNOTES.md).
+
+## Reading a national biography collection
+
+- [The verdict inside a signed dictionary entry](../historiography/THE-VERDICT-INSIDE-A-SIGNED-DICTIONARY-ENTRY.md) · How should a reader cite a broad judgment of character found beside a date of birth?

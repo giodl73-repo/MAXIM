@@ -11,3 +11,7 @@ The region's boundary depends on what is being measured. A map of ski terrain id
 ## See also
 
 - [Geography of tourism](GEOGRAPHY-OF-TOURISM.md)
+
+## Travel and work along southern inland routes
+
+- [The logging camp under a Smokies summer retreat](../historical-geography/THE-LOGGING-CAMP-UNDER-A-SMOKIES-SUMMER-RETREAT.md) · How did a Tennessee logging district become a weekend destination for Knoxville families?

@@ -56,3 +56,7 @@ See also [Rowlandson’s Captivity Narrative in Print](ROWLANDSONS-CAPTIVITY-NAR
 ## Reading The Harvard Classics
 
 - [What earns a place on a five-foot shelf?](../library-information-science/WHAT-EARNS-A-PLACE-ON-A-FIVE-FOOT-SHELF.md) · Which rule for selecting books could explain why Adam Smith sits next to Charles Darwin?
+
+## American women in an 1893 collection
+
+- [Two editors inside one biographical entry](../historiography/TWO-EDITORS-INSIDE-ONE-BIOGRAPHICAL-ENTRY.md) · What changes when a person helping to select the lives in a collection also appears in its pages?

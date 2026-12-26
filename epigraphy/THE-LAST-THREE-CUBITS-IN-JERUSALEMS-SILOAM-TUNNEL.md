@@ -12,3 +12,7 @@ How did sound reach the workers? The translation offers different readings of a 
 
 - [Nabataean Water Systems at Petra](../archaeology/NABATAEAN-WATER-SYSTEMS-AT-PETRA.md)
 - [A settlement and eleven caves near Qumran](../archaeology/A-SETTLEMENT-AND-ELEVEN-CAVES-NEAR-QUMRAN.md) · Does the discovery of a scroll near Qumran tell us where its scribe lived?
+
+## Cities on the ancient tells
+
+- [A tunnel that held water at Hazor](../historical-geography/A-TUNNEL-THAT-HELD-WATER-AT-HAZOR.md) · Why would the builders of a tunnel at Bronze Age Hazor plaster its entire length?

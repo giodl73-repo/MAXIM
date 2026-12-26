@@ -60,3 +60,7 @@ See also [Central Asian Oasis Settlements](36-CENTRAL-ASIAN-OASES.md).
 - [Armenian Diaspora Settlements and Merchant Colonies](75-ARMENIAN-DIASPORA-MERCHANT-COLONIES.md)
 
 See also [Road Stations on the Georgian Military Road](ROAD-STATIONS-ON-THE-GEORGIAN-MILITARY-ROAD.md).
+
+## Power and settlement in the Caucasus
+
+- [A royal precinct above older Baku](A-ROYAL-PRECINCT-ABOVE-OLDER-BAKU.md) · Why would a history of Baku beginning at the Shirvanshahs’ palace start too late?

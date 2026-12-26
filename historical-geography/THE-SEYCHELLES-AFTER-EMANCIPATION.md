@@ -14,3 +14,7 @@ Read that complaint from the shore or a cultivated hillside. The official counte
 
 - [39 — Madagascar and Western Indian Ocean Networks](39-MADAGASCAR-INDIAN-OCEAN.md)
 - [The 1947 uprising in Madagascar](THE-1947-UPRISING-IN-MADAGASCAR.md) · Why do railway towns and rural districts enter different accounts of the revolt?
+
+## Freedom and labor in the Mascarene Islands
+
+- [Four generations in two marriages at Saint-Leu](FOUR-GENERATIONS-IN-TWO-MARRIAGES-AT-SAINT-LEU.md) · Why do two marriage records made an hour apart in 1849 reach so far into Réunion’s history of slavery?

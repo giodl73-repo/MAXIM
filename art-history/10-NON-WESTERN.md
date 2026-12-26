@@ -579,3 +579,7 @@ See also [Japanese ink painting](JAPANESE-INK-PAINTING.md).
 
 - [Qing court painting and workshops](QING-COURT-PAINTING-AND-WORKSHOPS.md)
 - [Mexican retablo painting](MEXICAN-RETABLO-PAINTING.md)
+
+## Wishes in Chinese decorative arts
+
+- [A peach still attached to its branch](A-PEACH-STILL-ATTACHED-TO-ITS-BRANCH.md) · How can the shape of a drinking cup invoke a story without showing any of its characters?

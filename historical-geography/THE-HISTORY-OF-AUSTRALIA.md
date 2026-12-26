@@ -17,3 +17,7 @@ See also [Indigenous Land Rights in Australian History](241-INDIGENOUS-LAND-RIGH
 ## Related reading
 
 - [Sydney Harbour Bridge and North Shore suburban travel](SYDNEY-HARBOUR-BRIDGE-AND-NORTH-SHORE-SUBURBAN-TRAVEL.md)
+
+## Australian routes and colonial expansion
+
+- [The view from Macquarie’s campsite at Bathurst](THE-VIEW-FROM-MACQUARIES-CAMPSITE-AT-BATHURST.md) · Why was a week spent choosing a town site followed by years of conflict on the surrounding plains?

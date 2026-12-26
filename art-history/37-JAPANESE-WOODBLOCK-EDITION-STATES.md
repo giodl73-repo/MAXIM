@@ -34,3 +34,7 @@ See also [woodblock printmaking](12-WOODBLOCK-PRINTMAKING.md).
 ## Details that identify a work
 
 - [Three heights in Hokusai’s Great Wave](THREE-HEIGHTS-IN-HOKUSAIS-GREAT-WAVE.md) · Which part of a flat print of the Great Wave stands highest above the sheet?
+
+## Reading relief prints
+
+- [White socks in relief under a lantern](WHITE-SOCKS-IN-RELIEF-UNDER-A-LANTERN.md) · How can the feel of a fabric come through in an area with no printed color?

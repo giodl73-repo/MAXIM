@@ -386,3 +386,7 @@ The redundancy model maps to fault-tolerant systems design: each cue is independ
 
 - [How experiments reveal birds’ magnetic inclination compass](../zoology/HOW-EXPERIMENTS-REVEAL-BIRDS-MAGNETIC-INCLINATION-COMPASS.md)
 - [Fuel and organ change in long-distance shorebird migration](../zoology/FUEL-AND-ORGAN-CHANGE-IN-LONG-DISTANCE-SHOREBIRD-MIGRATION.md)
+
+## Birds that look alike at a distance
+
+- [Two kinds of waxwing in a winter flock](TWO-KINDS-OF-WAXWING-IN-A-WINTER-FLOCK.md) · Where should you look on a fluffed-up waxwing when its size is hard to judge?

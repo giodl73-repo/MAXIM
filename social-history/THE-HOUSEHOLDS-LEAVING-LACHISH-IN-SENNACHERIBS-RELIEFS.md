@@ -12,3 +12,11 @@ Write a caption for one household in the relief. You can describe what the sculp
 
 - [Neo-Assyrian Provincial Organization](../historical-geography/155-NEO-ASSYRIAN-PROVINCES.md)
 - [The last three cubits in Jerusalem’s Siloam tunnel](../epigraphy/THE-LAST-THREE-CUBITS-IN-JERUSALEMS-SILOAM-TUNNEL.md) · What did the tunnel crews in Jerusalem know about each other before they broke through?
+
+## Cities on the ancient tells
+
+- [The square at the center of Beer Sheba](../historical-geography/THE-SQUARE-AT-THE-CENTER-OF-BEER-SHEBA.md) · How did the streets of an Iron Age town in Judah bring residents together?
+
+## Jerusalem in the war of 70 CE
+
+- [The ram called Nico at Jerusalem’s outer wall](../military-history/THE-RAM-CALLED-NICO-AT-JERUSALEMS-OUTER-WALL.md) · What had to happen after a Roman battering ram broke through the defenses of Jerusalem?

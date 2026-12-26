@@ -13,3 +13,7 @@ A winter with more severe weather can put different demands on crews and equipme
 ## See also
 
 - [Infrastructure Governance: Ownership, Regulation, Funding, and Policy](09-GOVERNANCE.md)
+
+## Siberia in the telegraph years
+
+- [Evergreens along the winter road from Yakutsk](../historical-geography/EVERGREENS-ALONG-THE-WINTER-ROAD-FROM-YAKUTSK.md) · What kept the imperial post moving when its road ran across river ice?

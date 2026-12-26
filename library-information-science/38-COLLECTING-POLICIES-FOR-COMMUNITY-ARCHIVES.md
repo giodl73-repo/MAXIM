@@ -13,3 +13,7 @@ When a collection is offered, the archive can record why it fits the scope, whic
 ## See also
 
 - [Community Archive Accession Agreements](21-COMMUNITY-ARCHIVE-ACCESSION-AGREEMENTS.md)
+
+## Canadian historical societies
+
+- [Where did the specimens go in Manitoba’s historical charter?](../historiography/WHERE-DID-THE-SPECIMENS-GO-IN-MANITOBAS-HISTORICAL-CHARTER.md) · What collecting responsibilities changed between two statements of a historical society’s purpose?

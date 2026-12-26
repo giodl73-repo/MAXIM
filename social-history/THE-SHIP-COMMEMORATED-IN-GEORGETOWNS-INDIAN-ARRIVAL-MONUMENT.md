@@ -15,3 +15,7 @@ In an album, give the ship model a caption about the beginning of recruitment fo
 - [The Leonidas and the beginning of Indian indenture in Fiji](../historical-geography/THE-LEONIDAS-AND-THE-BEGINNING-OF-INDIAN-INDENTURE-IN-FIJI.md)
 - [A mother’s name in Suriname’s registers of enslaved people](A-MOTHERS-NAME-IN-SURINAMES-REGISTERS-OF-ENSLAVED-PEOPLE.md) · Why is a maternal relationship sometimes easier to trace after 1848?
 - [Two destinations for prisoners arriving in French Guiana](TWO-DESTINATIONS-FOR-PRISONERS-ARRIVING-IN-FRENCH-GUIANA.md) · Why might a prisoner who landed at Saint-Laurent appear in a register from Saint-Jean?
+
+## The War of 1812 in the Canadas
+
+- [The fallen trees on a Châteauguay stamp](../historical-geography/THE-FALLEN-TREES-ON-A-CHATEAUGUAY-STAMP.md) · What did the Americans already know about the barricades pictured behind Charles de Salaberry?

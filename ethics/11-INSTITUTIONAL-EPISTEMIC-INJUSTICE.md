@@ -11,3 +11,7 @@ An adverse decision alone gives limited evidence about the source of a wrong. Us
 ## See also
 
 - [ethics](00-OVERVIEW.md)
+
+## Conflicting duties in everyday ethics
+
+- [A promise of anonymity in a one-person office](A-PROMISE-OF-ANONYMITY-IN-A-ONE-PERSON-OFFICE.md) · Can keeping a name secret still break a promise about identity?

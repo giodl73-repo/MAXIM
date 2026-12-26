@@ -39,3 +39,7 @@ UNESCO’s account distinguishes the shamans who perform the rite from the women
 ## Related practices and institutions
 
 - [Korean village guardian rites](KOREAN-VILLAGE-GUARDIAN-RITES.md)
+
+## King Jeongjo’s journey to Hwaseong
+
+- [The musicians behind a dragon flag in Joseon Korea](../social-history/THE-MUSICIANS-BEHIND-A-DRAGON-FLAG-IN-JOSEON-KOREA.md) · How far can a picture of musicians on the road identify the ceremony they served?

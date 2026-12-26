@@ -36,3 +36,7 @@ Partly folded, the book lets readers inspect neighboring buildings in a short se
 When comparing a copy with a digital reproduction, note whether the reproduction presents separate pages, folded openings, or the continuous sheet. That determines which relationships among the images remain visible. [@r3GettyRuscha]
 
 See also [woodblock printmaking](12-WOODBLOCK-PRINTMAKING.md) for another form where physical production shapes what a reader sees.
+
+## Color printing in layers
+
+- [A screenprint on either side of a lithograph](A-SCREENPRINT-ON-EITHER-SIDE-OF-A-LITHOGRAPH.md) · What can an artist’s account add to a museum label listing three techniques?

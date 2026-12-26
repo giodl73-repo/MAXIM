@@ -520,3 +520,7 @@ See also [Grammatical mood](GRAMMATICAL-MOOD.md).
 ## Related Linguistic Methods
 
 - [Acceptability Judgments](ACCEPTABILITY-JUDGMENTS.md)
+
+## Changing one piece of a sentence
+
+- [A speaker turns toward the gardener](A-SPEAKER-TURNS-TOWARD-THE-GARDENER.md) · How do a missing article and a shorter verb change who is being addressed?

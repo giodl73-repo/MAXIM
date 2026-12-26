@@ -21,3 +21,11 @@ A ruler already has equal intervals marked along its edge. Its numbers record ac
 ## Fractions in primary school
 
 - [Two fraction names for one spot on a ruler](TWO-FRACTION-NAMES-FOR-ONE-SPOT-ON-A-RULER.md) · What might a pupil understand about equivalent fractions before learning a rule for multiplying the numerator and denominator?
+
+## Inside Jacob Abbott’s school
+
+- [Eleven or one at the Mississippi](ELEVEN-OR-ONE-AT-THE-MISSISSIPPI.md) · What does a split answer reveal about a teacher’s last question?
+
+## Learning with Montessori’s materials
+
+- [The cylinder left over at the end](THE-CYLINDER-LEFT-OVER-AT-THE-END.md) · Why can a mistake stay hidden through several turns in a fitting exercise?

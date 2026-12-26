@@ -58,3 +58,11 @@ Trade between Harar and the Gulf of Aden is traced in [The Horn of Africa's High
 ## States and settlements of Arabia
 
 - [The city that rose above the wadi at Shibam](THE-CITY-THAT-ROSE-ABOVE-THE-WADI-AT-SHIBAM.md) · Why do the tall houses of Shibam and its Friday mosque carry different dates?
+
+## Arabian ports and their hinterlands
+
+- [Rooms for pilgrims in a Jeddah merchant’s tower](ROOMS-FOR-PILGRIMS-IN-A-JEDDAH-MERCHANTS-TOWER.md) · What did late nineteenth-century sea travel have to do with the arrangement of rooms in Jeddah?
+
+## Following an ancient sailing guide
+
+- [Which way is right at Berenice?](WHICH-WAY-IS-RIGHT-AT-BERENICE.md) · What happens to a Red Sea itinerary if a reader treats the author’s right hand as the east side of a map?

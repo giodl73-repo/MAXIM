@@ -434,3 +434,11 @@ TRANSPARENT STAIN:
 **Wood conditioner reduces color depth**: Pre-conditioner partially fills pores before stain goes on. This reduces blotching by evening absorption — but it also reduces how dark the stain gets. You may need to choose a darker stain color than usual to compensate for the conditioner's effect.
 
 **"Oil-based stain" means the carrier is oil**: It doesn't mean the colorant is different from water-based stain. Pigments and dyes are similar; the carrier is what changes penetration, dry time, and solvent compatibility. Oil penetrates deeper and takes longer to dry.
+
+## What a hardwood grade can tell a buyer
+
+- [Dark walnut with a faint boundary](../woodworking/DARK-WALNUT-WITH-A-FAINT-BOUNDARY.md) · Can a buyer identify an all-heartwood walnut board from a uniformly dark sample?
+
+## Inside a bentwood chair
+
+- [Wood grain under a black chair finish](../furniture/WOOD-GRAIN-UNDER-A-BLACK-CHAIR-FINISH.md) · Why would a furniture factory stain a bentwood chair black and still add a clear surface finish?

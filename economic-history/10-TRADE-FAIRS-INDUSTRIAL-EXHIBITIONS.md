@@ -11,3 +11,7 @@ Trade fairs can serve buyers and sellers directly, while large public exhibition
 ## See also
 
 - [economic history](00-OVERVIEW.md)
+
+## Industrial exhibitions in Meiji Japan
+
+- [The Asian exhibition that stayed national in 1890](THE-ASIAN-EXHIBITION-THAT-STAYED-NATIONAL-IN-1890.md) · Whom did Japanese organizers still hope to attract after abandoning plans for an Asian fair?

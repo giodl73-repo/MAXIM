@@ -11,3 +11,7 @@ Inspection has a second purpose beyond diagnosing the process. The drawing or ap
 ## See also
 
 - [Manufacturing](00-OVERVIEW.md)
+
+## Reading a bronze cast
+
+- [The holes left by a sculptor’s supports](../art-history/THE-HOLES-LEFT-BY-A-SCULPTORS-SUPPORTS.md) · Does every small opening in a bronze figure indicate a failure of the metal to fill the mold?

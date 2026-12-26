@@ -48,3 +48,7 @@ See also [the pre-Columbian Americas](16-AMERICAS-PRE-COLUMBIAN.md).
 - Identify the site, year, participants, and surviving source.
 - Map the rivers, crossing points, or markets named in the record.
 - Use subsequent evidence to assess how a provision operated.
+
+## Ports and islands in Florida history
+
+- [A white flag and a prison transfer from St. Augustine](A-WHITE-FLAG-AND-A-PRISON-TRANSFER-FROM-ST-AUGUSTINE.md) · Why did George Catlin paint the Seminole leader Osceola in South Carolina?

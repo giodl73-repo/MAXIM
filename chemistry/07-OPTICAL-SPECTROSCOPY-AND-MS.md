@@ -233,3 +233,7 @@ require it to predict the observed IR bands and MS fragments. A structure that
   structural evidence, its absence is too.
 - **M+2 ≈ 100% is bromine, not "two chlorines."** Two Cl gives M+2 ≈ 65% and a
   distinct M+4; one Br gives near-equal M/M+2. Read the whole isotope envelope.
+
+## Which molecular drawings are different?
+
+- [An oxygen between two carbons or at the end](AN-OXYGEN-BETWEEN-TWO-CARBONS-OR-AT-THE-END.md) · What drawing would distinguish an alcohol from an ether if both labels gave C₂H₆O?

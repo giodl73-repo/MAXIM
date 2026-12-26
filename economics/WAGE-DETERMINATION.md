@@ -13,3 +13,11 @@ An offer of $24 per hour for 30 hours pays $720 a week before deductions. An off
 ## See also
 
 - [Labor monopsony and hiring frictions](25-LABOR-MONOPSONY-HIRING-FRICTIONS.md)
+
+## Work and wages in imperial Germany
+
+- [Saturday wages and a monthly rent in Berlin](../social-history/SATURDAY-WAGES-AND-A-MONTHLY-RENT-IN-BERLIN.md) · How did one Berlin molder’s family keep the rent separate from the weekly household allowance?
+
+## Compensating differences in Adam Smith
+
+- [The collier’s eight hours and the smith’s twelve](THE-COLLIERS-EIGHT-HOURS-AND-THE-SMITHS-TWELVE.md) · What does a comparison of two workdays leave out of an account of skill?

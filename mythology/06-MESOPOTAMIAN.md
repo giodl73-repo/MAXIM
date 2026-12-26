@@ -551,3 +551,7 @@ CONTRAST WITH OTHER TRADITIONS:
 **Tiamat is not simply "evil"**: Tiamat is primordial salt water — a necessary cosmic principle. She becomes violent only after Apsu (her consort) is killed unprovoked by Ea. The combat's violence is the violence of cosmic order being imposed on primordial chaos — Babylon's order over older, undifferentiated power. She is cosmologically essential: her body is the world.
 
 **Me are not commandments**: The Me are not ethical laws; they are powers and structures of civilization — kingship, music, the descent to the underworld, treachery, coitus, righteousness. Both positive and negative attributes of human life are divine decrees. Mesopotamian religion had no strong moral dualism.
+
+## The working accounts of the Third Dynasty of Ur
+
+- [Seven oxen for two festivals at Umma](../historical-geography/SEVEN-OXEN-FOR-TWO-FESTIVALS-AT-UMMA.md) · Did the cattle supplied for royal sacrifice replace the regular offerings to the god Shara?

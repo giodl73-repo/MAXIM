@@ -14,3 +14,7 @@ Independence followed a separate chronology. Jamaica became independent in 1962 
 
 - [Caribbean plantation economies](23-CARIBBEAN-PLANTATION-ECONOMIES.md)
 - [Emancipation and apprenticeship in the British Caribbean](EMANCIPATION-AND-APPRENTICESHIP-IN-THE-BRITISH-CARIBBEAN.md)
+
+## Political change in the British Caribbean
+
+- [Two American restrictions that crowded Nassau’s harbour](TWO-AMERICAN-RESTRICTIONS-THAT-CROWDED-NASSAUS-HARBOUR.md) · Why did the end of a war and the repeal of a law each threaten Bahamian business?

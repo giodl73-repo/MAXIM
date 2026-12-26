@@ -15,3 +15,7 @@ A surviving garment shows what could be made and worn, and a known wearer places
 ## Customs of remembrance
 
 - [A path of petals between a grave and a home](A-PATH-OF-PETALS-BETWEEN-A-GRAVE-AND-A-HOME.md) · What does an inventory of offerings miss about the journeys families prepare for the Day of the Dead?
+
+## Visiting cards in Emily Post’s world
+
+- [A returned dinner invitation in place of a call](A-RETURNED-DINNER-INVITATION-IN-PLACE-OF-A-CALL.md) · When did Emily Post expect the rules in etiquette books to fail as descriptions of practice?

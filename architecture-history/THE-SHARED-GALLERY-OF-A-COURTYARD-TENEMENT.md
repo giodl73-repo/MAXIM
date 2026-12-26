@@ -16,3 +16,7 @@ In a later Vienna development called Miss Sargfabrik, the gallery widens and dra
 ## Rooms and routes through a house
 
 - [A Sydney kitchen reached by an outside stair](A-SYDNEY-KITCHEN-REACHED-BY-AN-OUTSIDE-STAIR.md) · Why would a family spend winter evenings downstairs in a basement kitchen reached from outside?
+
+## Street and housing services in reform accounts
+
+- [The same air shaft on a return visit](../sociology/THE-SAME-AIR-SHAFT-ON-A-RETURN-VISIT.md) · What changed between Riis’s two accounts of a Tenth Ward building?

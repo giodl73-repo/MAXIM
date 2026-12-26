@@ -12,3 +12,7 @@ A route that is fast along one segment can still be slow if it connects poorly w
 
 - [Road and highway transportation](02-ROAD-HIGHWAY.md)
 - [Public transport infrastructure](PUBLIC-TRANSPORT-INFRASTRUCTURE.md)
+
+## Cherokee removal and its records
+
+- [The overland approach to a Cherokee river journey](../historical-geography/THE-OVERLAND-APPROACH-TO-A-CHEROKEE-RIVER-JOURNEY.md) · How did low water force a group from Georgia onto the road to Waterloo in 1838?

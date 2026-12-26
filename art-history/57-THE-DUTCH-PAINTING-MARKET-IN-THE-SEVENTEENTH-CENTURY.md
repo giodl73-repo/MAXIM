@@ -18,3 +18,7 @@ Household inventories and dealers' records show that history paintings circulate
 ## Related articles
 
 - [Domestic thresholds in Pieter de Hooch’s paintings](DOMESTIC-THRESHOLDS-IN-PIETER-DE-HOOCHS-PAINTINGS.md)
+
+## Households and civic life in the Dutch Republic
+
+- [The unnamed boy in Amsterdam’s District VIII](../social-history/THE-UNNAMED-BOY-IN-AMSTERDAMS-DISTRICT-VIII.md) · How did a young servant become the only unidentified person in a Dutch civic guard portrait?

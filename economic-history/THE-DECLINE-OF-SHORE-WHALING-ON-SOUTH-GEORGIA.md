@@ -14,3 +14,7 @@ The government’s history also describes catches taken beyond the jurisdiction 
 
 - [Public Administration of Fisheries](../public-administration/68-PUBLIC-ADMINISTRATION-OF-FISHERIES.md)
 - [The cemetery above Rupert’s Bay on Saint Helena](../social-history/THE-CEMETERY-ABOVE-RUPERTS-BAY-ON-SAINT-HELENA.md) · What happened to people brought to Saint Helena after the Royal Navy intercepted slave ships?
+
+## South Atlantic island settlements
+
+- [A refuge in the church at Grytviken](../historical-geography/A-REFUGE-IN-THE-CHURCH-AT-GRYTVIKEN.md) · How did an old whaling settlement shelter research staff during the fighting on South Georgia in 1982?

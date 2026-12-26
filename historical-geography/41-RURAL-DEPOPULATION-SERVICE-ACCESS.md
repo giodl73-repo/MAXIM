@@ -55,3 +55,7 @@ See also [the rural–urban fringe](32-RURAL-URBAN-FRINGE.md).
 See also [Island Capitals and Centralization](47-ISLAND-CAPITALS-CENTRALIZATION.md).
 
 See also [Natural population decrease](../demography/NATURAL-POPULATION-DECREASE.md).
+
+## Work and memory in the southern Appalachians
+
+- [Steam engines kept Thurmond busy between trains](STEAM-ENGINES-KEPT-THURMOND-BUSY-BETWEEN-TRAINS.md) · How could a railway town lose jobs even if trains continued through the New River Gorge?

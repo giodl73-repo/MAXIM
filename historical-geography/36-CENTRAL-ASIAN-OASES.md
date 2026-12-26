@@ -73,3 +73,7 @@ See also [Central Asian Independence after the Soviet Union](270-CENTRAL-ASIAN-I
 ## States and settlements of Arabia
 
 - [The rise of Diriyah as the first Saudi capital](../political-history/THE-RISE-OF-DIRIYAH-AS-THE-FIRST-SAUDI-CAPITAL.md) · What made an oasis settlement in central Arabia a seat of political authority?
+
+## Water and settlement across Asia
+
+- [The dotted line leading to a village in Iran](../geography/THE-DOTTED-LINE-LEADING-TO-A-VILLAGE-IN-IRAN.md) · Why would a chain of crater-like hollows cross apparently dry ground toward irrigated fields?

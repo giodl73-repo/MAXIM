@@ -374,3 +374,7 @@ The platform problem:
 **"Presence" in VR does not guarantee empathy.** Mel Slater's research shows that presence (feeling of being there) is measurable and achievable. Empathy is separate. VR can produce presence without producing changed behavior or durable empathy. The "empathy machine" claim for VR is overstated.
 
 **Narrative podcasts are serialized journalism, not radio.** Serial was built for on-demand listening, not broadcast scheduling. The listener controls pace; episodes can be released all at once (binge model) or weekly. The serialized structure is a deliberate design choice for listener commitment, not a broadcast necessity.
+
+## Canadian historical societies
+
+- [A student podcast in a historical federation’s prize list](../historiography/A-STUDENT-PODCAST-IN-A-HISTORICAL-FEDERATIONS-PRIZE-LIST.md) · Where would the British Columbia Historical Federation place a podcast made for a history seminar?

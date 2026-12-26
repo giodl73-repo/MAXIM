@@ -14,3 +14,7 @@ Changes in sequence, emphasis or point of view may reflect the conventions of th
 
 - [Narrative Theory](01-NARRATIVE-THEORY.md)
 - [Drama](03-DRAMA.md)
+
+## Reading the shape of a plot with Aristotle
+
+- [A message that would frighten a listener in the dark](A-MESSAGE-THAT-WOULD-FRIGHTEN-A-LISTENER-IN-THE-DARK.md) · How could a reader test whether an effect depends on stage spectacle?

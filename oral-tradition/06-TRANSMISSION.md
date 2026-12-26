@@ -405,3 +405,7 @@ IMPLICATION:
 ## Comparing folktale variants
 
 - [A rooster in a tale indexed under a donkey](A-ROOSTER-IN-A-TALE-INDEXED-UNDER-A-DONKEY.md) · How could a collector find Maud Long’s story without knowing what kind of animal Jack carried?
+
+## Fables in two English tellings
+
+- [Which way does the water run in the wolf’s accusation](WHICH-WAY-DOES-THE-WATER-RUN-IN-THE-WOLFS-ACCUSATION.md) · Can a familiar fable keep its outcome while changing the lamb’s strongest defense?

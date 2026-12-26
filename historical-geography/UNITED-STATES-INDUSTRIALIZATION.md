@@ -17,3 +17,7 @@ Expanding production also brought disputes over pay, hours, safety, and control 
 ## Local power in the American Northeast
 
 - [The boarding bill behind the Lowell turnout](THE-BOARDING-BILL-BEHIND-THE-LOWELL-TURNOUT.md) · Why did a higher charge for meals and lodging lead Lowell mill workers to strike in 1836?
+
+## Reforming federal institutions
+
+- [The steel strike behind a New Deal court decision](THE-STEEL-STRIKE-BEHIND-A-NEW-DEAL-COURT-DECISION.md) · Why did a 1919 dispute help the Supreme Court decide the reach of a federal labour law in 1937?

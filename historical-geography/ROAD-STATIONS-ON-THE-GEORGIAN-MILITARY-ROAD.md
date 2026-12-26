@@ -11,3 +11,11 @@ A road station provides evidence of organized service along the route. To identi
 ## See also
 
 - [Caucasus Trade Corridors](33-CAUCASUS-TRADE-CORRIDORS.md)
+
+## Power and settlement in the Caucasus
+
+- [A door upstairs in the towers of Svaneti](A-DOOR-UPSTAIRS-IN-THE-TOWERS-OF-SVANETI.md) · How did families at Chazhashi fit defence into the daily work of a mountain household?
+
+## Working lives around the Great Lakes
+
+- [The Indigenous trails beside an Indiana trading post](THE-INDIGENOUS-TRAILS-BESIDE-AN-INDIANA-TRADING-POST.md) · Why did a trading post on the Little Calumet River also make a useful stagecoach stop?

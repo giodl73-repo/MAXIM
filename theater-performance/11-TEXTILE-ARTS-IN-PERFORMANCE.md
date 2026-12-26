@@ -56,3 +56,7 @@ See also [stagecraft](06-STAGECRAFT.md).
 ## Further reading in MAXIM
 
 - [Chinese Opera Costumes and Gesture](15-CHINESE-OPERA-COSTUMES-GESTURE.md)
+
+## Following the action on stage
+
+- [Color and voice in an Iranian passion play](COLOR-AND-VOICE-IN-AN-IRANIAN-PASSION-PLAY.md) · What can costume and vocal delivery tell a newcomer about opposing roles in taʿzia?

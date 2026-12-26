@@ -12,3 +12,7 @@ Try writing a caption for a document issued by the authority. Give its full name
 
 - [Controlled Vocabularies — A Type System for Subjects](../library-information-science/03-CONTROLLED-VOCABULARIES.md)
 - [Which version of the Swiss historical dictionary?](WHICH-VERSION-OF-THE-SWISS-HISTORICAL-DICTIONARY.md) · Why might a link to the right historical dictionary entry take a reader to a different text?
+
+## Using a digital history encyclopedia
+
+- [Reporting two accession dates on one encyclopedia page](REPORTING-TWO-ACCESSION-DATES-ON-ONE-ENCYCLOPEDIA-PAGE.md) · What would an editor need to check a contradictory date in the Hammurabi entry?

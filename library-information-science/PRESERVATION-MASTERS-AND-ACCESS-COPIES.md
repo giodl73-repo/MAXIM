@@ -13,3 +13,7 @@ The archive needs to know which original a master represents and which version w
 ## See also
 
 - [Archives & Preservation — Keeping the Record Authentic](06-ARCHIVES-AND-PRESERVATION.md)
+
+## Reading a MARC record at the desk
+
+- [The year on the microfilm box](THE-YEAR-ON-THE-MICROFILM-BOX.md) · Which date should a reader use to order the filmed issues of a newspaper?

@@ -39,3 +39,7 @@ See also [Cape Town and the Indian Ocean dispersal routes](53-CAPE-TOWN-INDIAN-O
 
 - [Ryukyu Island Ports and Tributary Exchange](61-RYUKYU-PORTS-TRIBUTARY-EXCHANGE.md)
 - [The Malacca Strait's Orang Laut Communities](66-MALACCA-STRAIT-ORANG-LAUT.md)
+
+## A voyage across ninth-century Asia
+
+- [A scale bar and a blue bottle aboard the Belitung ship](A-SCALE-BAR-AND-A-BLUE-BOTTLE-ABOARD-THE-BELITUNG-SHIP.md) · Can a merchant ship’s small possessions reveal who travelled between western Asia and China?

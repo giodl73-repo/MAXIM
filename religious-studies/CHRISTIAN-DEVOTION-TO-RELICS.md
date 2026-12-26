@@ -10,3 +10,7 @@ A small reliquary at a church may be accompanied by documentation identifying th
 
 - [Christianity](09-CHRISTIANITY.md)
 - [Icons in Eastern Christian Prayer](91-ICONS-EASTERN-CHRISTIAN-PRAYER.md)
+
+## England’s monasteries under Henry VIII
+
+- [Two explanations for the relic removed from Hailes](../social-history/TWO-EXPLANATIONS-FOR-THE-RELIC-REMOVED-FROM-HAILES.md) · What happened to the official account of the Holy Blood between its examination and a sermon in London?

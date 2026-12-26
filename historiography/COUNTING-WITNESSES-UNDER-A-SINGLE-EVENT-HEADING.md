@@ -15,3 +15,7 @@ Make a column for participation and another for allegiance. Put a question mark 
 - [Primary and secondary sources](../library-information-science/26-PRIMARY-AND-SECONDARY-SOURCES.md)
 - [An event that lasts longer than the next chapter](AN-EVENT-THAT-LASTS-LONGER-THAN-THE-NEXT-CHAPTER.md) · Why does a chronological collection jump backward after a presidential farewell?
 - [Counting the Tungrian soldiers at Vindolanda](../social-history/COUNTING-THE-TUNGRIAN-SOLDIERS-AT-VINDOLANDA.md) · Why does a report listing 752 soldiers leave only 265 fit for duty at their base?
+
+## Reading The Red True Story Book
+
+- [Counting on fingers in two accounts of expeditions](COUNTING-ON-FINGERS-IN-TWO-ACCOUNTS-OF-EXPEDITIONS.md) · When does a raised finger stand for many people and when does it mean one?

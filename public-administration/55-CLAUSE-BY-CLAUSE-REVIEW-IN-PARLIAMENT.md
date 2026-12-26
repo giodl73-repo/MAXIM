@@ -14,3 +14,7 @@ The version of a bill introduced into the chamber may differ from the version re
 
 - [Legislative Committee Jurisdictions](../political-science/10-LEGISLATIVE-COMMITTEE-JURISDICTIONS.md)
 - [Legislative Committees and Public Hearings](10-LEGISLATIVE-COMMITTEES-PUBLIC-HEARINGS.md)
+
+## Evidence and decisions in legislatures
+
+- [The alternative wording that sends a bill back](../political-science/THE-ALTERNATIVE-WORDING-THAT-SENDS-A-BILL-BACK.md) · What happens to a textual disagreement after both houses have given a bill a third reading?

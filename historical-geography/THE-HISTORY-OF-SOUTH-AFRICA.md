@@ -15,3 +15,7 @@ Opposition came from political organizations, unions, community groups, and inte
 ## Local records of African history
 
 - [The first walk in Alexandra’s 1957 bus boycott](../social-history/THE-FIRST-WALK-IN-ALEXANDRAS-1957-BUS-BOYCOTT.md) · Who organized the first day of the Alexandra bus boycott in South Africa?
+
+## Gatherings and resistance in South Africa
+
+- [Seventeen people and five tents in Durban](../political-history/SEVENTEEN-PEOPLE-AND-FIVE-TENTS-IN-DURBAN.md) · How did occupying a vacant plot turn a large protest against land restrictions into a court case?

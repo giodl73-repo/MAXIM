@@ -25,3 +25,7 @@ The federal government's principles describe an inherent right of self-governmen
 ## Decisions about territory in Canada
 
 - [Where the 1752 treaty placed Mi’kmaw trade](WHERE-THE-1752-TREATY-PLACED-MIKMAW-TRADE.md) · Did a promise of a trading post on the Shubenacadie River require people to take all their goods there?
+
+## Lakota country and the United States
+
+- [The thinning of Sitting Bull’s Canadian camp](THE-THINNING-OF-SITTING-BULLS-CANADIAN-CAMP.md) · Why did the return from Canada take years after the battle of the Little Bighorn?

@@ -17,3 +17,7 @@ A 1906 atlas map places Siam between British Burma and French Indochina, with th
 ## See also
 
 - [Maritime Southeast Asian trade](28-MARITIME-SOUTHEAST-ASIAN-TRADE.md)
+
+## Trading on Singapore’s streets
+
+- [Night stalls first in Singapore’s hawker rules](NIGHT-STALLS-FIRST-IN-SINGAPORES-HAWKER-RULES.md) · Why would two vendors trading on the same road face different registration rules in 1910?

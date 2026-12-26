@@ -348,3 +348,7 @@ Applications:
 - [Support settlement and indeterminate frames](SUPPORT-SETTLEMENT-AND-INDETERMINATE-FRAMES.md)
 - [Temporary works and construction sequencing](TEMPORARY-WORKS-AND-CONSTRUCTION-SEQUENCING.md)
 - [Retrofit surveys for existing buildings](RETROFIT-SURVEYS-FOR-EXISTING-BUILDINGS.md)
+
+## Reading a bridge in profile
+
+- [The sideways movement of a suspended roadway](THE-SIDEWAYS-MOVEMENT-OF-A-SUSPENDED-ROADWAY.md) · Does a published deck deflection of 8.4 meters mean the roadway moved that far in a storm?

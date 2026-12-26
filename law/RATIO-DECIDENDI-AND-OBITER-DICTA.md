@@ -9,3 +9,7 @@ Suppose a court decides that a particular notice was too late under a procedural
 ## See also
 
 - [Overruling and distinguishing precedent](OVERRULING-AND-DISTINGUISHING-PRECEDENT.md)
+
+## Paths through a criminal trial
+
+- [A disputed taking in the Winship hearing](A-DISPUTED-TAKING-IN-THE-WINSHIP-HEARING.md) · How could the same evidence yield two outcomes in a juvenile proceeding?

@@ -55,3 +55,7 @@ See also [Baltic port cities and commercial law](43-BALTIC-PORTS-COMMERCIAL-LAW.
 ## Northern seas and settlements
 
 - [The Norwegian stockfish trade through Bergen](THE-NORWEGIAN-STOCKFISH-TRADE-THROUGH-BERGEN.md) · How did a seasonal catch in the north support merchants far down the coast?
+
+## Early Atlantic settlements in Canada
+
+- [The cod trade behind the walls of Louisbourg](THE-COD-TRADE-BEHIND-THE-WALLS-OF-LOUISBOURG.md) · Why did France need a new harbour on Cape Breton after the Treaty of Utrecht?

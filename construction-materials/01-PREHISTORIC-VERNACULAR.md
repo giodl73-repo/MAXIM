@@ -575,3 +575,7 @@ See [Durable Repair of Earthen Buildings](11-DURABLE-REPAIR-EARTHEN-BUILDINGS.md
 ## Carpentry in historic buildings
 
 - [Light between the logs of a corncrib](LIGHT-BETWEEN-THE-LOGS-OF-A-CORNCRIB.md) · How can open joints in a log wall tell us what the building once held?
+
+## Reading a wall in layers
+
+- [Flagstone underfoot in an adobe house](../masonry/FLAGSTONE-UNDERFOOT-IN-AN-ADOBE-HOUSE.md) · Does a stone floor suggest that an early adobe house had a stone basement?

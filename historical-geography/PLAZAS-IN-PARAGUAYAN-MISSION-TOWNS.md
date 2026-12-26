@@ -11,3 +11,7 @@ At Trinidad, the surviving layout gives another view of how a mission organized 
 ## See also
 
 - [The Viceroyalty of the Río de la Plata](167-RIO-DE-LA-PLATA-VICEROYALTY.md)
+
+## Authority along the Río de la Plata
+
+- [When the leaders of Paraguay’s Comunero revolt changed sides](WHEN-THE-LEADERS-OF-PARAGUAYS-COMUNERO-REVOLT-CHANGED-SIDES.md) · How did planters who resisted a royal decision end up calling for royal help?

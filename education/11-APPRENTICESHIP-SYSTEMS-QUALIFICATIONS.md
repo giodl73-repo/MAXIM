@@ -46,3 +46,7 @@ An apprenticeship certificate can describe occupational competence. Its value ac
 ## Related education policies and practices
 
 - [Assessment against occupational standards in English apprenticeships](ASSESSMENT-AGAINST-OCCUPATIONAL-STANDARDS-IN-ENGLISH-APPRENTICESHIPS.md)
+
+## School work in Booker T. Washington’s memoir
+
+- [A watch behind the fourth batch of bricks](A-WATCH-BEHIND-THE-FOURTH-BATCH-OF-BRICKS.md) · What sustained a teaching workshop through repeated losses at Tuskegee?

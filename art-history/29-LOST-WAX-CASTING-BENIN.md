@@ -23,3 +23,7 @@ Compare the visible surface of a court casting with photographs of its underside
 Shared technique establishes a useful point of comparison among objects. Specific workshop attribution requires more evidence, such as securely associated historical records, recurring construction details, or comparison with objects of documented origin. Likewise, the way an object was cast and its original placement at court are different questions. Evidence for each can be used together while keeping the conclusions proportional to the record. [@r35MetBeninCasting] [@r35PittBenin]
 
 See also [Benin court brass and display context](15-BENIN-COURT-BRASS-DISPLAY.md).
+
+## Reading a bronze cast
+
+- [A ridge on the inside of a hollow bronze](A-RIDGE-ON-THE-INSIDE-OF-A-HOLLOW-BRONZE.md) · Why might a thin fin of metal record a crack in something that no longer survives?

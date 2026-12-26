@@ -407,3 +407,11 @@ MULTILATERALISM UNDER STRESS (2016-2024)
 **ITU vs. ICANN is not a proxy war for "internet freedom"**: The ITU vs. multi-stakeholder debate is framed as authoritarian vs. free internet governance. But ITU governance could be designed with civil liberties protections; and ICANN's multi-stakeholder model has its own accountability problems. The substance is about who controls the domain name system and routing, which has real governance implications but isn't solely about free speech.
 
 **BRICS is not an alternative to G7**: BRICS has no secretariat, no enforcement mechanism, no shared currency, and no genuine institutional infrastructure. It is a political platform for coordination and signaling among the member states. The New Development Bank (NDB) is a real institution, but it is small relative to the World Bank.
+
+## From Bandung to Belgrade
+
+- [A principle travels from bilateral talks to Bandung](../historical-geography/A-PRINCIPLE-TRAVELS-FROM-BILATERAL-TALKS-TO-BANDUNG.md) · How did an understanding between India and China become useful to governments across Asia and Africa?
+
+## A treaty from conference to archive
+
+- [A working timetable before a treaty takes effect](../law/A-WORKING-TIMETABLE-BEFORE-A-TREATY-TAKES-EFFECT.md) · Why might two governments already be exchanging reports under a pending convention?

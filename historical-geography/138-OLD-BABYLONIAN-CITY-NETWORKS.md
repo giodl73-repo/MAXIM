@@ -34,3 +34,11 @@ Contacts could persist through changing alliances and conquests. A city that was
 ## Records of ancient Mesopotamia and Iran
 
 - [The rejected copper in an Old Babylonian letter](../economic-history/THE-REJECTED-COPPER-IN-AN-OLD-BABYLONIAN-LETTER.md) · Why did Nanni insist on choosing copper ingots himself?
+
+## Using a digital history encyclopedia
+
+- [Who gets the first date on Hammurabi’s timeline?](../historiography/WHO-GETS-THE-FIRST-DATE-ON-HAMMURABIS-TIMELINE.md) · Why does a timeline for the Code of Hammurabi open centuries before his reign?
+
+## Livelihoods in Hammurabi’s Babylonian laws
+
+- [Who lost the rent when a Babylonian harvest failed?](../economic-history/WHO-LOST-THE-RENT-WHEN-A-BABYLONIAN-HARVEST-FAILED.md) · How could two families farming neighboring fields suffer different losses in the same storm?

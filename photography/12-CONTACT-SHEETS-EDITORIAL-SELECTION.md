@@ -55,3 +55,7 @@ See also [Robert Frank’s New Orleans Contact Sheet](ROBERT-FRANK-NEW-ORLEANS-C
 ## Reading a photographic print
 
 - [Twelve positions of a horse on one sheet](TWELVE-POSITIONS-OF-A-HORSE-ON-ONE-SHEET.md) · How can a reader separate the horse’s forward travel from changes in the position of its legs?
+
+## How early cameras worked
+
+- [A place for notes on a roll-film camera](A-PLACE-FOR-NOTES-ON-A-ROLL-FILM-CAMERA.md) · What could an early Vest Pocket Kodak record about a picture before the owner had a print?

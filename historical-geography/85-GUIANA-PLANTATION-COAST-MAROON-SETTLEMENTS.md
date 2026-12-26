@@ -54,3 +54,7 @@ A colonial map may emphasize plantations, military posts, and routes important t
 ## Records of the Guianas
 
 - [A mother’s name in Suriname’s registers of enslaved people](../social-history/A-MOTHERS-NAME-IN-SURINAMES-REGISTERS-OF-ENSLAVED-PEOPLE.md) · Why is a maternal relationship sometimes easier to trace after 1848?
+
+## Colonial power in the Guianas
+
+- [The two plantations where the Berbice uprising began](THE-TWO-PLANTATIONS-WHERE-THE-BERBICE-UPRISING-BEGAN.md) · How did a revolt on the Canje River draw troops from several colonial powers?

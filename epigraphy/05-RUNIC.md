@@ -361,3 +361,7 @@ MAGIC SPECIALISTS vs. MONUMENT CARVERS:
 ## Evidence from Scandinavian kingdoms
 
 - [A family memorial and a royal claim at Jelling](../political-history/A-FAMILY-MEMORIAL-AND-A-ROYAL-CLAIM-AT-JELLING.md) · How did Harald Bluetooth attach a claim about Denmark to the memory of his parents?
+
+## Denmark in the Viking Age
+
+- [The carver’s place in the Glavendrup household](../historical-geography/THE-CARVERS-PLACE-IN-THE-GLAVENDRUP-HOUSEHOLD.md) · Who besides a wife and sons claimed a connection with the man commemorated on Funen?

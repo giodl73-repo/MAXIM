@@ -14,3 +14,7 @@ Suppose the sentence in our example excludes every part drawn in dashes. Trace o
 
 - [Matching a drawing to a specification](MATCHING-A-DRAWING-TO-A-SPECIFICATION.md)
 - [Three dates on a toy brick patent](THREE-DATES-ON-A-TOY-BRICK-PATENT.md) · Which date belongs beside the filing of the United States application for a toy building brick?
+
+## Inside a patent collection
+
+- [Two millionth patents in the same national collection](TWO-MILLIONTH-PATENTS-IN-THE-SAME-NATIONAL-COLLECTION.md) · How did a vehicle tire and a dispensing comb each become US patent number one million?

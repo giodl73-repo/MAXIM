@@ -37,3 +37,11 @@ Sargon and his successors took control of southern cities and extended their aut
 ## Records of ancient Mesopotamia and Iran
 
 - [The cities named in the Cyrus Cylinder](../political-history/THE-CITIES-NAMED-IN-THE-CYRUS-CYLINDER.md) · Which restorations does Cyrus actually claim after taking Babylon?
+
+## Livelihoods in Hammurabi’s Babylonian laws
+
+- [When a Babylonian boatbuilder had to start again](WHEN-A-BABYLONIAN-BOATBUILDER-HAD-TO-START-AGAIN.md) · Who bore the expense when a new boat took on water during its first year?
+
+## Inside the Assyrian royal court
+
+- [The visitors at the opening of the palace at Kalhu](THE-VISITORS-AT-THE-OPENING-OF-THE-PALACE-AT-KALHU.md) · How many people in Assurnasirpal’s banquet count actually lived in his new capital?

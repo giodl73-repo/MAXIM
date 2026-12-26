@@ -574,3 +574,7 @@ See also [Thermal Expansion Joints in Built Structures](12-THERMAL-EXPANSION-JOI
 - [Step flashing and the end of a roof-wall joint](STEP-FLASHING-AND-THE-END-OF-A-ROOF-WALL-JOINT.md)
 - [Underlayment beneath asphalt shingles](UNDERLAYMENT-BENEATH-ASPHALT-SHINGLES.md)
 - [Pan and cover tiles on clay roofs](PAN-AND-COVER-TILES-ON-CLAY-ROOFS.md)
+
+## The material behind a familiar surface
+
+- [A pink column with black and white grains](A-PINK-COLUMN-WITH-BLACK-AND-WHITE-GRAINS.md) · How could a column lose much of its pink color while retaining its original stone chips?

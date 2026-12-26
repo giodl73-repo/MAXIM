@@ -15,3 +15,11 @@ A graph that plots a single population against both thresholds would blur a chan
 - [The Louisiana Purchase and territorial government](220-LOUISIANA-PURCHASE-AND-TERRITORIAL-GOVERNMENT.md)
 - [The nine years at issue when Hiram Revels entered the Senate](THE-NINE-YEARS-AT-ISSUE-WHEN-HIRAM-REVELS-ENTERED-THE-SENATE.md) · Why did a vote cast in Ohio matter when Mississippi sent Hiram Revels to Washington?
 - [More votes than voters in Belgium’s 1894 election](../political-history/MORE-VOTES-THAN-VOTERS-IN-BELGIUMS-1894-ELECTION.md) · How could an expansion of the Belgian electorate leave some men with three votes?
+
+## Enslavement and the scope of emancipation
+
+- [The exception at the end of the Northwest Ordinance](../social-history/THE-EXCEPTION-AT-THE-END-OF-THE-NORTHWEST-ORDINANCE.md) · Whose claim could cross the territorial boundary despite a prohibition of slavery?
+
+## When the same name covers different ground
+
+- [An Iowa address inside Michigan Territory](AN-IOWA-ADDRESS-INSIDE-MICHIGAN-TERRITORY.md) · When could a spot west of the Mississippi appear inside Michigan on a political map?

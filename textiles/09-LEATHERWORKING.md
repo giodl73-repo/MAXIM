@@ -425,3 +425,7 @@ THE TRADE HIERARCHY:
 **Suede is split leather, not a fiber**: Suede is the napped flesh-side split of a hide, not a fiber or material type. Suede shoes = split leather (back side) napped to raise fibers. The word "suede" comes from "gants de Suède" (gloves from Sweden, which popularized the napped-leather glove style).
 
 **Saddle stitch is not the same as machine stitch**: Hand saddle stitch (two needles, one thread) creates a stitch that won't unravel if one side is cut. Machine lockstitch creates a stitch that WILL unravel along the seam if any part is cut (each loop interlocks with the bobbin thread in a chain). This is why handmade saddlery and quality leather goods use saddle stitch.
+
+## What happened to the hide
+
+- [Two ways a skin can finish drying](../leatherworking/TWO-WAYS-A-SKIN-CAN-FINISH-DRYING.md) · What part of manufacture helps explain the different feel of rawhide and soft buckskin?

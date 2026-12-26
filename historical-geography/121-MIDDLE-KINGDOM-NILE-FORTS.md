@@ -40,3 +40,7 @@ See also [Urartian Fortress Settlements at Erebuni and Teishebaini](URARTIAN-FOR
 - [The homecoming of Sinuhe](../literature/THE-HOMECOMING-OF-SINUHE.md) · Why does the story devote so much attention to changing clothes at the end of an exile?
 - [The petitions of the Eloquent Peasant](../literature/THE-PETITIONS-OF-THE-ELOQUENT-PEASANT.md) · Why does a ruler who admires a complaint allow it to be repeated?
 - [The debating trees in an Egyptian love song](../literature/THE-DEBATING-TREES-IN-AN-EGYPTIAN-LOVE-SONG.md) · How does a garden become a participant in a meeting between lovers?
+
+## Travel and work along southern inland routes
+
+- [The canoes behind the barricade at Horseshoe Bend](THE-CANOES-BEHIND-THE-BARRICADE-AT-HORSESHOE-BEND.md) · How did troops reach Tohopeka while the barricade across the peninsula was still holding?

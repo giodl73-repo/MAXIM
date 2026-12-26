@@ -15,3 +15,11 @@ Putting this late example alongside earlier Ottoman expansion helps distinguish 
 ## Communities and borders in Europe
 
 - [The bridge keepers who gave Mostar its name](THE-BRIDGE-KEEPERS-WHO-GAVE-MOSTAR-ITS-NAME.md) · How can a crossing in Bosnia be centuries older than the bridge visible today?
+
+## Neighbours in the Ottoman Balkans
+
+- [Two authorities in Bucharest in 1741](../social-history/TWO-AUTHORITIES-IN-BUCHAREST-IN-1741.md) · What made the ruler of Wallachia seem both powerful and dependent to a French visitor?
+
+## Ottoman towns in local testimony
+
+- [Two days between a rice riot and fresh supplies in Istanbul](../economic-history/TWO-DAYS-BETWEEN-A-RICE-RIOT-AND-FRESH-SUPPLIES-IN-ISTANBUL.md) · Why did the end of a crowd protest in 1758 leave Istanbul’s food problem unresolved?

@@ -43,3 +43,7 @@ See also [Bookmobile services](BOOKMOBILE-SERVICES.md).
 ## Reading and readers’ services
 
 - [Shared reading in public library early literacy programmes](SHARED-READING-IN-PUBLIC-LIBRARY-EARLY-LITERACY-PROGRAMMES.md)
+
+## Library buildings
+
+- [A bridge carrying three floors of library](../architecture/A-BRIDGE-CARRYING-THREE-FLOORS-OF-LIBRARY.md) · How does Helsinki’s Oodi use the spaces below, within and above its great arch?

@@ -3,10 +3,12 @@
 <a href="READING-MAPS.md"><img src="design/maxim-mark.svg" alt="MAXIM radial mark for the reference library" width="104"></a>
 
 MAXIM is a reference library for the moment when you want to understand a
-subject well enough to ask a better question. Each guide starts with a map
-of the territory, works down into the details, and ends with a short guide
-to choosing what to use. The diagrams inside the guides use text so they
-can travel with a printed copy or a plain-text file.
+subject well enough to ask a better question. Its **10,000 Markdown guides**
+range from introductions to entire fields to close readings of a map, a
+museum object or a page from a public record.
+
+Try one of the [96 new five-stop reading paths](context/waves/road-to-10000/READING-PATHS.md)
+or [browse the collection by Dewey class](context/waves/road-to-10000/COVERAGE-AT-10000.md).
 
 ## Take a reading path
 
@@ -20,8 +22,9 @@ the [subject index](index.md).
 
 The library is arranged as 13 sections and 52 volumes, like a deck of cards.
 Its subjects run from mathematics and computing to history, art, and the
-natural world. The [foreword](FOREWORD.md) explains the organization, and
-the [coverage tracker](TRACKER.md) shows the state of each part of the library.
+natural world. The [foreword](FOREWORD.md) explains the organization.
+The [Dewey report](context/waves/road-to-10000/COVERAGE-AT-10000.md)
+shows how the collection has grown.
 
 **Review roles:** This repo uses
 [ROLES](https://github.com/giodl73-repo/CHARTER/tree/main/projects/roles), the `.roles` convention for
@@ -40,7 +43,7 @@ headings. See [search architecture and build instructions](docs/search.md).
 |---|---|
 | New to the library | [`FOREWORD.md`](FOREWORD.md) — why it exists, how to use it |
 | Looking for a specific topic | [`index.md`](index.md) — linked entry points for every section |
-| Wondering what's covered | [`TRACKER.md`](TRACKER.md) — full status, 217 directories |
+| Wondering what's covered | [Dewey division counts](context/waves/road-to-10000/DIVISIONS.tsv) across all five waves |
 | Looking for a reading path | [`READING-MAPS.md`](READING-MAPS.md) — 13 curated routes through the library |
 | Curious about cross-connections | [`CONCEPT-INDEX.md`](CONCEPT-INDEX.md) — ideas that recur across sections |
 | Building physical volumes | [`BILL-OF-MATERIALS.md`](BILL-OF-MATERIALS.md) · [`VOLUMES.md`](VOLUMES.md) · [`COLOPHON.md`](COLOPHON.md) |
@@ -49,7 +52,7 @@ headings. See [search architecture and build instructions](docs/search.md).
 
 ## The 13 Sections
 
-Each section has its own landing page with a landscape diagram, directory map, and curated entry points. For per-directory file counts and coverage detail, see [`TRACKER.md`](TRACKER.md).
+Each section has its own landing page with a landscape diagram, directory map, and curated entry points. The 10,000 guides span 246 subject directories. [`TRACKER.md`](TRACKER.md) records the earlier directory reviews.
 
 | # | Section | Landing Page |
 |---|---|---|
@@ -149,7 +152,14 @@ Types: `stub` · `structure` · `audience` · `diagram` · `bridge` · `content`
 
 ## How This Was Made
 
-Written in February 2026 with AI assistance. The author directed structure, style, audience, and scope. The AI did the heavy lifting of composition across 217 directories and ~2,170 files. Every guide was then reviewed, tagged for issues, and revised until clean. See [`HISTORY.md`](HISTORY.md) for session history and [`FOREWORD.md`](FOREWORD.md) for the philosophy.
+The first edition began in February 2026 with about 2,170 files across 217
+directories. The author directed the structure, style, audience and scope.
+AI assisted with drafting, review and revision. [`HISTORY.md`](HISTORY.md)
+records that work, and the [foreword](FOREWORD.md) explains the philosophy.
+
+The [expansion from 7,500 to 10,000 guides](context/waves/road-to-10000/PLAN.md)
+added five waves of 500. The [coverage report](context/waves/road-to-10000/COVERAGE-AT-10000.md)
+explains how we chose subjects, checked citations and counted guides.
 
 ---
 

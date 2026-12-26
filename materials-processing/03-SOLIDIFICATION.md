@@ -417,3 +417,7 @@ Applications of simulation:
 **Continuous casting vs ingot casting**: Modern steel and aluminum production uses continuous casting (mold is short, metal continuously withdraws as it solidifies — producing slab, billet, bloom). Ingot casting (liquid poured into a large mold, solidifies as a block) is used for special alloys, large forgings. Continuous casting is faster, more uniform, less segregation.
 
 **Single crystal is not glassy**: A single crystal turbine blade IS a crystal — a single, continuous, perfect crystal lattice. It's not amorphous (glass) — it has the same FCC structure as ordinary Ni alloys. The difference is the absence of grain boundaries, which are the weak links for high-temperature creep and thermal fatigue.
+
+## Reading the old iron furnaces
+
+- [A grade hidden inside a piece of cast iron](../metalworking/A-GRADE-HIDDEN-INSIDE-A-PIECE-OF-CAST-IRON.md) · What did a founder learn by looking at a broken face of iron?

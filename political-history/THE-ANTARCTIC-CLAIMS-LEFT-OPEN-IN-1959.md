@@ -14,3 +14,7 @@ A historian can therefore record the opening as an extension of a country’s sc
 
 - [Sources of international law](../law/SOURCES-OF-INTERNATIONAL-LAW.md)
 - [Two periods of farming in southern Greenland](../historical-geography/TWO-PERIODS-OF-FARMING-IN-SOUTHERN-GREENLAND.md) · Did the same farming tradition continue unbroken at Kujataa?
+
+## Relocation and building in the polar regions
+
+- [The aerial photographs behind the choice of Mawson station](../historical-geography/THE-AERIAL-PHOTOGRAPHS-BEHIND-THE-CHOICE-OF-MAWSON-STATION.md) · How did photographs taken by a United States expedition help Australia establish a continental Antarctic station?

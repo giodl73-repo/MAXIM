@@ -14,3 +14,7 @@ The provisions transferring Company territories concern areas it governed. Other
 
 - [71 — The Punjab Canal Colonies](71-PUNJAB-CANAL-COLONIES.md)
 - [The Mughal Empire](204-MUGHAL-EMPIRE.md)
+
+## On the road to Dandi
+
+- [Loyalty turned upside down at Borsad](../political-history/LOYALTY-TURNED-UPSIDE-DOWN-AT-BORSAD.md) · Why did Gandhi begin a speech against British rule by describing his former enthusiasm for the empire?

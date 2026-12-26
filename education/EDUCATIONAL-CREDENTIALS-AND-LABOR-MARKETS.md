@@ -11,3 +11,11 @@ Credentials can matter especially when a worker enters a job and an employer has
 ## See also
 
 - [Education](00-OVERVIEW.md)
+
+## American women in an 1893 collection
+
+- [A diploma that failed to open the next door](../historiography/A-DIPLOMA-THAT-FAILED-TO-OPEN-THE-NEXT-DOOR.md) · Does the first woman’s graduation establish a lasting change in admission policy?
+
+## Compensating differences in Adam Smith
+
+- [An apprenticeship as an expensive machine](../economics/AN-APPRENTICESHIP-AS-AN-EXPENSIVE-MACHINE.md) · Which costs does Smith expect a learned occupation to repay?

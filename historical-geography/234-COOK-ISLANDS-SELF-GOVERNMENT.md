@@ -14,3 +14,7 @@ The Cook Islands makes its own decisions in its own affairs. New Zealand has con
 
 - [Decolonization in the Pacific Islands](224-DECOLONIZATION-IN-THE-PACIFIC-ISLANDS.md)
 - [Palauan Independence](230-PALAUAN-INDEPENDENCE.md)
+
+## Pacific island families and administrations
+
+- [Why the second Cook Islands contingent stayed in the Middle East](WHY-THE-SECOND-COOK-ISLANDS-CONTINGENT-STAYED-IN-THE-MIDDLE-EAST.md) · How did a temporary posting near Suez become the destination for a company recruited across the Cook Islands?

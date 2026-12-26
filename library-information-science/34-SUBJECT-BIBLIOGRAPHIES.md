@@ -37,3 +37,7 @@ The same research guide separately points to collections at other institutions. 
 - [Finding natural philosophy in a history of science bibliography](FINDING-NATURAL-PHILOSOPHY-IN-A-HISTORY-OF-SCIENCE-BIBLIOGRAPHY.md) · Which routes into a bibliography connect an older subject name with modern disciplines?
 - [Book chapters in the MLA International Bibliography](BOOK-CHAPTERS-IN-THE-MLA-INTERNATIONAL-BIBLIOGRAPHY.md) · Why might a search find a chapter even when its collection title omits the search term?
 - [Finding Hawaiian koa under an earlier botanical name](FINDING-HAWAIIAN-KOA-UNDER-AN-EARLIER-BOTANICAL-NAME.md) · How can an old name reopen a search in a modern botanical bibliography?
+
+## The Royal Historical Society archives
+
+- [A historical bibliography that outlasted its editor](../historiography/A-HISTORICAL-BIBLIOGRAPHY-THAT-OUTLASTED-ITS-EDITOR.md) · What kept a project to list British history books alive after war and the death of its editor?

@@ -21,3 +21,7 @@ A Tribunal report records findings and can recommend redress. A negotiated deed 
 See also [New Zealand settler colonialism](NEW-ZEALAND-SETTLER-COLONIALISM.md).
 
 See also [The Treaty of Waitangi](238-TREATY-OF-WAITANGI.md).
+
+## Public action in New Zealand
+
+- [The nights between Te Hāpua and Parliament](THE-NIGHTS-BETWEEN-TE-HAPUA-AND-PARLIAMENT.md) · How did the stops on Whina Cooper’s 1975 land march help carry its message across the North Island?

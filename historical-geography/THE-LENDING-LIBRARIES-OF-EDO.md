@@ -12,3 +12,7 @@ Imagine buying the second installment and finding seventy-three still to come. A
 
 - [The Tokugawa shogunate](THE-TOKUGAWA-SHOGUNATE.md)
 - [The public life of a circulating-library novel](../printing-publishing/THE-PUBLIC-LIFE-OF-A-CIRCULATING-LIBRARY-NOVEL.md) · Can a loan record tell us who wrote in the margin of a shared novel?
+
+## Streets and rivers of Edo
+
+- [The biggest bookshop on a highway through Edo](THE-BIGGEST-BOOKSHOP-ON-A-HIGHWAY-THROUGH-EDO.md) · Why could a customer visiting Suharaya also claim to have walked part of the Tokaido?

@@ -35,3 +35,7 @@ The inscription covers Batad, Bangaan, Nagacadan, Hungduan, and central Mayoyao.
 ## Places and people in Iberian history
 
 - [The rebuilt vineyards of the upper Douro](../economic-history/THE-REBUILT-VINEYARDS-OF-THE-UPPER-DOURO.md) · How can the shape of a Portuguese vineyard reveal a break in production?
+
+## African settlements in their landscapes
+
+- [The two kinds of stone lines on Konso hills](../geography/THE-TWO-KINDS-OF-STONE-LINES-ON-KONSO-HILLS.md) · Which walls follow farmland and which enclose a town in southern Ethiopia?

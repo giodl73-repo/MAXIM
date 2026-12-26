@@ -16,3 +16,7 @@ An advance party of fifty-one reached the island in April 1963. The main group o
 - [The first six buildings at Stanley’s government dockyard](../historical-geography/THE-FIRST-SIX-BUILDINGS-AT-STANLEYS-GOVERNMENT-DOCKYARD.md) · Which services could a new capital in the Falkland Islands provide from half a dozen buildings?
 - [A follow-up question at the old ferry landing](../historiography/A-FOLLOW-UP-QUESTION-AT-THE-OLD-FERRY-LANDING.md) · How can an oral historian test a remembered closing date without putting a date in the narrator’s mouth?
 - [Where the Discovery expedition spent the winter](WHERE-THE-DISCOVERY-EXPEDITION-SPENT-THE-WINTER.md) · Why would a party build a large Antarctic hut and sleep aboard ship?
+
+## South Atlantic island settlements
+
+- [The agreement to share profits on Tristan da Cunha](../historical-geography/THE-AGREEMENT-TO-SHARE-PROFITS-ON-TRISTAN-DA-CUNHA.md) · How could a shipwreck far from Tristan test a promise about the division of profits on the island?

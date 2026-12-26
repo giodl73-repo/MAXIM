@@ -9,3 +9,11 @@ A registration notice can establish that a person is recorded for future eligibi
 ## See also
 
 - [Voting rights and electoral access](VOTING-RIGHTS-AND-ELECTORAL-ACCESS.md)
+
+## Citizenship in constitutional amendments
+
+- [The age threshold in a constitutional amendment](THE-AGE-THRESHOLD-IN-A-CONSTITUTIONAL-AMENDMENT.md) · How is the voting-age provision constructed differently from the amendment on sex?
+
+## Black communities and public power in the lower South
+
+- [Detroit’s part in an Alabama tent settlement](../historical-geography/DETROITS-PART-IN-AN-ALABAMA-TENT-SETTLEMENT.md) · Why did former residents of Lowndes County send tons of supplies back from Michigan in 1966?

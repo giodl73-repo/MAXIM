@@ -14,3 +14,7 @@ Leave a gap between the recapture and the rebuilt fort on a settlement timeline.
 
 - [Apalachee and Mission San Luis](178-APALACHEE-AND-MISSION-SAN-LUIS.md)
 - [Two paths into Washington’s emancipation records](TWO-PATHS-INTO-WASHINGTONS-EMANCIPATION-RECORDS.md) · Why might an 1862 freedom record be filed under a formerly enslaved Washingtonian’s own surname?
+
+## The War of 1812 in the Canadas
+
+- [The company Richard Pierpoint proposed](THE-COMPANY-RICHARD-PIERPOINT-PROPOSED.md) · What became of a Black Loyalist’s proposal for a militia company in Upper Canada?

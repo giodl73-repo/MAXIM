@@ -16,3 +16,7 @@ The Palauan case connects two scales of history. The international trusteeship g
 
 - [Decolonization in the Pacific Islands](224-DECOLONIZATION-IN-THE-PACIFIC-ISLANDS.md)
 - [Formation of the Federated States of Micronesia](229-FORMATION-OF-THE-FEDERATED-STATES-OF-MICRONESIA.md)
+
+## Pacific islands from the shoreline in
+
+- [The strip of deep water west of Babeldaob](../geography/THE-STRIP-OF-DEEP-WATER-WEST-OF-BABELDAOB.md) · How can a reader tell a barrier reef from a fringing reef on opposite sides of Palau’s largest island?

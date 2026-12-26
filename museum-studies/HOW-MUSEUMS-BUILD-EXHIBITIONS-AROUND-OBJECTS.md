@@ -25,3 +25,11 @@ See also [Accessible exhibition design](ACCESSIBLE-EXHIBITION-DESIGN.md).
 ## How a collection hangs together
 
 - [An empty frame in the Gardner’s Dutch Room](AN-EMPTY-FRAME-IN-THE-GARDNERS-DUTCH-ROOM.md) · How do visitors learn what happened to a painting in a gallery without permanent labels?
+
+## A collector’s room as a viewing device
+
+- [The second hanging behind a gallery wall](THE-SECOND-HANGING-BEHIND-A-GALLERY-WALL.md) · How did Sir John Soane fit 118 paintings into a room just thirteen feet by twelve?
+
+## Work and memory in the southern Appalachians
+
+- [When the farm at Oconaluftee came together](../historical-geography/WHEN-THE-FARM-AT-OCONALUFTEE-CAME-TOGETHER.md) · Could the family in the Davis House have used every outbuilding now standing beside it?

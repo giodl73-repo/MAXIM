@@ -14,3 +14,7 @@ Now imagine being handed the loose engraving. A matching bridge in a second prin
 
 - [Newspapers and Periodicals: First Newspapers, Coffeehouse Culture, Penny Press, Yellow Journalism, Wire Services](06-NEWSPAPERS-PERIODICALS.md)
 - [When a magazine announces a new series](WHEN-A-MAGAZINE-ANNOUNCES-A-NEW-SERIES.md) · Does a change of series always send a magazine’s volume count back to one?
+
+## How a periodical addresses its subscribers
+
+- [Sixty-three engravings and a vanished hall](SIXTY-THREE-ENGRAVINGS-AND-A-VANISHED-HALL.md) · What evidence supports a periodical’s boast that it has increased its illustrations?

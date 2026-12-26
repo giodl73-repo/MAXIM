@@ -14,3 +14,7 @@ Languages can use a special possessive pattern for a set of nouns that includes 
 
 - [Syntax](03-SYNTAX.md)
 - [Grammatical Case](GRAMMATICAL-CASE.md)
+
+## Speakers and possessions in Māori
+
+- [A pen becomes several pens in Māori](../world-languages/A-PEN-BECOMES-SEVERAL-PENS-IN-MAORI.md) · What disappears from tāku when a writer borrows another pen?

@@ -22,3 +22,7 @@ Bengali prose had manuscript uses before modern print expanded its readership. L
 ## What the audience has to supply
 
 - [The handprint at Mini’s wedding](THE-HANDPRINT-AT-MINIS-WEDDING.md) · Why does Tagore let a father unfold a piece of paper before he sees the bride?
+
+## Childhood games in Tagore’s The Crescent Moon
+
+- [The moon on the roof in Clouds and Waves](THE-MOON-ON-THE-ROOF-IN-CLOUDS-AND-WAVES.md) · How does a child accept two invitations to play while staying at home?

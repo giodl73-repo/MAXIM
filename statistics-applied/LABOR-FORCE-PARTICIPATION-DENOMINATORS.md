@@ -11,3 +11,11 @@ An age-specific rate uses the labor force and population for that age group. Com
 ## See also
 
 - [Statistics Applied](00-OVERVIEW.md)
+
+## American women in an 1893 collection
+
+- [Six offices and a classroom in one woman’s life](../historiography/SIX-OFFICES-AND-A-CLASSROOM-IN-ONE-WOMANS-LIFE.md) · How does the scale of a business disappear when a biographical collection counts people one at a time?
+
+## The 2021 census in England and Wales
+
+- [A larger working-age group with a smaller share](../demography/A-LARGER-WORKING-AGE-GROUP-WITH-A-SMALLER-SHARE.md) · How can a population rise by over a million and lose ground in the same table?

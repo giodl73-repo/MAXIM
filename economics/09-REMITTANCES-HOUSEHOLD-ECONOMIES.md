@@ -56,3 +56,7 @@ See also [labor migration and recruitment](07-LABOR-MIGRATION-RECRUITMENT.md).
 See also [Household Remittances and Exchange Costs](24-REMITTANCE-EXCHANGE-COSTS.md).
 
 See also [Household Remittance Payout Channels](HOUSEHOLD-REMITTANCE-PAYOUT-CHANNELS.md).
+
+## Labor and migration in the industrial world
+
+- [From a Japanese labor agreement to a Brazilian household](../historical-geography/FROM-A-JAPANESE-LABOR-AGREEMENT-TO-A-BRAZILIAN-HOUSEHOLD.md) · Why did a plan to earn money abroad and return to Japan sometimes lead to permanent settlement in Brazil?

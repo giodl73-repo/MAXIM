@@ -13,3 +13,7 @@ A commission can make the surrounding architecture part of a work's conception. 
 ## See also
 
 - [34 — Polychromy in Ancient Mediterranean Sculpture](34-POLYCHROMY-ANCIENT-SCULPTURE.md)
+
+## Reading a bronze cast
+
+- [The edge that holds a sculpture to its base](THE-EDGE-THAT-HOLDS-A-SCULPTURE-TO-ITS-BASE.md) · How can an overlap around a footplate reveal the way a bronze figure was assembled?

@@ -17,3 +17,7 @@ A decathlon combines ten events over two days. Under Technical Rule 39, marks an
 ## See also
 
 - [Ancient athletics](01-ANCIENT-ATHLETICS.md)
+
+## Clues on the scoreboard
+
+- [The gap that mattered in the Paris heptathlon](THE-GAP-THAT-MATTERED-IN-THE-PARIS-HEPTATHLON.md) · How could Katarina Johnson-Thompson beat Nafissatou Thiam by more than five seconds in the final race and finish second overall?

@@ -17,3 +17,7 @@ Electoral reforms and opposition gains gradually changed the system. In 2000, Vi
 ## Sources for Mexican history
 
 - [From an oil strike to Mexico’s 1938 expropriation](FROM-AN-OIL-STRIKE-TO-MEXICOS-1938-EXPROPRIATION.md) · How did a dispute over work in the oilfields become a change in control of the industry?
+
+## The revolution inside Mexico
+
+- [Who could travel to the feminist congress in Mérida?](WHO-COULD-TRAVEL-TO-THE-FEMINIST-CONGRESS-IN-MERIDA.md) · Why were teachers so prominent among delegates debating women’s rights in Yucatán in 1916?

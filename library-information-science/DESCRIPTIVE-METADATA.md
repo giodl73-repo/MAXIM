@@ -12,3 +12,11 @@ The person who donated the photograph and the person who took it may be differen
 
 - [Cataloging and metadata](02-CATALOGING-AND-METADATA.md)
 - [Controlled vocabularies](03-CONTROLLED-VOCABULARIES.md)
+
+## Recording oral history in Aotearoa New Zealand
+
+- [The railway tunnel at 03.50 in an oral history abstract](../historiography/THE-RAILWAY-TUNNEL-AT-03-50-IN-AN-ORAL-HISTORY-ABSTRACT.md) · Where would a researcher start listening for a father’s railway work in a long family interview?
+
+## Reading a MARC record at the desk
+
+- [A long map description behind a short summary](A-LONG-MAP-DESCRIPTION-BEHIND-A-SHORT-SUMMARY.md) · How could a search find a ship whose name is missing from the catalog preview?

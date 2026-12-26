@@ -12,3 +12,7 @@ Suppose a shopfront visible in a 1938 photograph is missing from the reconstruct
 
 - [Postwar Housing Reconstruction in Western Europe](../historical-geography/141-POSTWAR-HOUSING-WESTERN-EUROPE.md)
 - [The shipyard boards that carried twenty-one demands in Gdańsk](THE-SHIPYARD-BOARDS-THAT-CARRIED-TWENTY-ONE-DEMANDS-IN-GDANSK.md) · Why would an error on the reverse of a strike board help identify the original?
+
+## Jewish refuge in wartime Europe
+
+- [Two kinds of underground aid in occupied Warsaw](TWO-KINDS-OF-UNDERGROUND-AID-IN-OCCUPIED-WARSAW.md) · How can extensive civilian help in hiding coexist with accounts of limited aid to the Warsaw ghetto fighters?

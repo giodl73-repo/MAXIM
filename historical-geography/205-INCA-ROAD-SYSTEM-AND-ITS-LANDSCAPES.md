@@ -13,3 +13,7 @@ A **tambo**, or roadside station, could support travelers and state traffic by p
 ## See also
 
 - [Inca Imperial Provinces and Administrative Centers](114-INCA-PROVINCES-ADMINISTRATIVE-CENTERS.md)
+
+## Contested claims in Peruvian history
+
+- [The changing work of the mita in Peru](THE-CHANGING-WORK-OF-THE-MITA-IN-PERU.md) · Why does the same Andean word appear in accounts of Inca roads and Spanish colonial mines?

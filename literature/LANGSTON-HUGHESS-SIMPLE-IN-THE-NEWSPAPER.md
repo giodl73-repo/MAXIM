@@ -11,3 +11,7 @@ The newspaper placement establishes when readers could encounter an installment.
 ## See also
 
 - [Small-Press Publishing in the Harlem Renaissance](101-HARLEM-RENAISSANCE-SMALL-PRESSES.md)
+
+## Neighborhood change in midwestern cities
+
+- [The name above a Cleveland neighborhood theater](../historical-geography/THE-NAME-ABOVE-A-CLEVELAND-NEIGHBORHOOD-THEATER.md) · Did the community center in which Langston Hughes worked bear the name Karamu from the beginning?

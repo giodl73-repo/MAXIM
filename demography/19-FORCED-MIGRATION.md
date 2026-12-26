@@ -39,3 +39,7 @@ See also [Vietnamese refugee sponsorship in Canada](VIETNAMESE-REFUGEE-SPONSORSH
 ## Records of the Guianas
 
 - [Two destinations for prisoners arriving in French Guiana](../social-history/TWO-DESTINATIONS-FOR-PRISONERS-ARRIVING-IN-FRENCH-GUIANA.md) · Why might a prisoner who landed at Saint-Laurent appear in a register from Saint-Jean?
+
+## Cherokee removal and its records
+
+- [Where the Cherokee trail began before the depots](../historical-geography/WHERE-THE-CHEROKEE-TRAIL-BEGAN-BEFORE-THE-DEPOTS.md) · What part of forced removal disappears when a map begins at one of three official trailheads?

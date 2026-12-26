@@ -52,3 +52,7 @@ See also [philosophy of testimony](12-PHILOSOPHY-OF-TESTIMONY.md).
 - State what evidence could settle the question and what remains open.
 
 See also [John Dewey and Pragmatist Inquiry](DEWEY-AND-PRAGMATIST-INQUIRY.md).
+
+## Pragmatism in William James’s lectures
+
+- [A philosopher chooses two temperaments](A-PHILOSOPHER-CHOOSES-TWO-TEMPERAMENTS.md) · What is accomplished by sorting philosophical preferences into two columns?

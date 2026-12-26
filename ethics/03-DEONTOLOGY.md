@@ -466,3 +466,7 @@ The formula says "never as a means ONLY." It's permissible to use someone as a m
 ## The limits of disclosure
 
 - [What the grain merchant saw on the way to Rhodes](WHAT-THE-GRAIN-MERCHANT-SAW-ON-THE-WAY-TO-RHODES.md) · Does an honest seller owe buyers news of the ships on the horizon?
+
+## Ethical choices in the Sermon on the Mount
+
+- [Two debts in a single petition](../religious-studies/TWO-DEBTS-IN-A-SINGLE-PETITION.md) · How does a request for forgiveness become a claim about the petitioner’s conduct?

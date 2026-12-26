@@ -69,3 +69,11 @@ See also [Counterfactual theories of causation](COUNTERFACTUAL-THEORIES-OF-CAUSA
 ## Arguments from the British Isles
 
 - [Mary Shepherd and the beginning of a change](MARY-SHEPHERD-AND-THE-BEGINNING-OF-A-CHANGE.md) · Why does Shepherd think a new event needs a cause even before we have seen a similar event twice?
+
+## What counts as an explanation of the past
+
+- [The cigarette errand in E. H. Carr’s road accident](../historiography/THE-CIGARETTE-ERRAND-IN-E-H-CARRS-ROAD-ACCIDENT.md) · Why does Carr give a historian a reason to set aside a fact that helped bring two people to the same corner?
+
+## Purpose in Aristotle’s Physics
+
+- [Rain on a field of cut grain](RAIN-ON-A-FIELD-OF-CUT-GRAIN.md) · Does an outcome that helps a crop explain why rain falls?

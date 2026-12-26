@@ -418,3 +418,7 @@ buyers. The majority paper production was already the standard.
 Henry and Sealy Fourdrinier did not profit — their patents were infringed and
 the Parliamentary committee that promised compensation never paid. Henry died
 in relative poverty. Bryan Donkin, the actual engineer, fared better.
+
+## From rag sorting to the wet sheet
+
+- [The mold that had to return to the vat](THE-MOLD-THAT-HAD-TO-RETURN-TO-THE-VAT.md) · How quickly did the next worker need a wet sheet off a papermaking mold?

@@ -543,3 +543,7 @@ look like: [[[clause] clause] main verb].
 See also [Japonic languages](JAPONIC-LANGUAGES.md).
 
 See also [Japanese honorific language](JAPANESE-HONORIFIC-LANGUAGE.md).
+
+## Small contrasts in Japanese descriptions
+
+- [A clean room and a high window](A-CLEAN-ROOM-AND-A-HIGH-WINDOW.md) · Why does きれい need な before a Japanese noun despite its last vowel?

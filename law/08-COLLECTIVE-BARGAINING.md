@@ -59,3 +59,7 @@ See also [Labor Migration and Recruitment](../economics/07-LABOR-MIGRATION-RECRU
 ## The Pacific and Caribbean sides of the northern Andes
 
 - [Negotiation and memory in the 1928 banana strike](../historical-geography/NEGOTIATION-AND-MEMORY-IN-THE-1928-BANANA-STRIKE.md) · Why was a list of concessions in November 1928 insufficient to tell how the banana strike ended?
+
+## Work and wages in imperial Germany
+
+- [The week Berlin seamstresses tried working for half pay](../social-history/THE-WEEK-BERLIN-SEAMSTRESSES-TRIED-WORKING-FOR-HALF-PAY.md) · Why did a wartime wage cut bring three garment workers to the owner’s office?

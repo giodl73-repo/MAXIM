@@ -13,3 +13,7 @@ Mexican secularization in the 1830s changed control over the institutions and th
 - [Historical geography](00-OVERVIEW.md)
 
 See also [Presidios on Mexico’s Silver Road](PRESIDIOS-ON-MEXICOS-SILVER-ROAD.md).
+
+## Work and settlement in California
+
+- [The garrison that left San Francisco for Sonoma](THE-GARRISON-THAT-LEFT-SAN-FRANCISCO-FOR-SONOMA.md) · How could a military post expand while its buildings were falling into disrepair?

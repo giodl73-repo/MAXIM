@@ -15,3 +15,11 @@ Richard Hallock distinguishes ordinary travel rations from evidence for fast mes
 ## Records of ancient Mesopotamia and Iran
 
 - [The women who supervised work around Persepolis](../social-history/THE-WOMEN-WHO-SUPERVISED-WORK-AROUND-PERSEPOLIS.md) · How can a ration tablet distinguish a supervisor from other workers?
+
+## The working accounts of the Third Dynasty of Ur
+
+- [The extra portion of beer on a messenger tablet](../economic-history/THE-EXTRA-PORTION-OF-BEER-ON-A-MESSENGER-TABLET.md) · Why does an issue for fourteen travelers list five more measures of beer than their standard allowance?
+
+## Government under Ashoka
+
+- [Eight krosas between wells on Ashoka’s roads](EIGHT-KROSAS-BETWEEN-WELLS-ON-ASHOKAS-ROADS.md) · Why did Ashoka play down the importance of his roadside building program?

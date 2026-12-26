@@ -17,3 +17,7 @@ The National Park Service assumed custody when the memorial was dedicated in 198
 ## Communities of the Plains and Mountain West
 
 - [Two kinds of stone at Little Bighorn](../historical-geography/TWO-KINDS-OF-STONE-AT-LITTLE-BIGHORN.md) · Why do markers of identical shape appear in different colours on the Montana battlefield?
+
+## Teaching historical judgment
+
+- [Two counts of deaths and the significance of Erebus](../historiography/TWO-COUNTS-OF-DEATHS-AND-THE-SIGNIFICANCE-OF-EREBUS.md) · What does a class miss by ranking historical events solely by the number of lives lost?

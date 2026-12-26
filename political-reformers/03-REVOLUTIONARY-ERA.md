@@ -394,3 +394,7 @@ He lost the Battle of Long Island, the Battle of Brandywine, the Battle of Germa
 
 **"Robespierre was simply a monster."**
 He was a genuine idealist with a coherent if catastrophic framework. The Terror emerged from a real crisis (invasion, civil war, counter-revolution) filtered through an ideology with no error-correction mechanism. The lesson is not that Robespierre was uniquely evil but that any political system that mistakes self-righteousness for virtue and removes feedback mechanisms will arrive at the same place.
+
+## Federal authority in the early republic
+
+- [Two presidential warnings during the Whiskey Rebellion](../historical-geography/TWO-PRESIDENTIAL-WARNINGS-DURING-THE-WHISKEY-REBELLION.md) · What changed between Washington’s August and September proclamations in 1794?

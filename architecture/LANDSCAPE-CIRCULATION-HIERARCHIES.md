@@ -17,3 +17,7 @@ A visitor coming from a main entrance may need a clear route to a play area or g
 ## Reading a designed landscape
 
 - [A street that disappears under Central Park](A-STREET-THAT-DISAPPEARS-UNDER-CENTRAL-PARK.md) · How could two routes cross on a park map without their travelers ever meeting?
+
+## Structures along a garden walk
+
+- [A distant temple that becomes a sheltered stop](A-DISTANT-TEMPLE-THAT-BECOMES-A-SHELTERED-STOP.md) · How can one small garden building give a walk direction and then interrupt it?

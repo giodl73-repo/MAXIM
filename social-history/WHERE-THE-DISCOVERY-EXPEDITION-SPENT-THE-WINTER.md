@@ -15,3 +15,7 @@ A surviving object inside the hut could belong to one of those later visits. The
 - [Polar Exploration — Franklin, Nansen, Amundsen, Scott, Shackleton](../explorers/05-ARCTIC-ANTARCTIC.md)
 - [The change of hands at Laurie Island’s weather station](../history-of-science/THE-CHANGE-OF-HANDS-AT-LAURIE-ISLANDS-WEATHER-STATION.md) · Why do histories of the South Orkney observatory give both 1903 and 1904 as starting dates?
 - [Two editors on a Hakluyt Society volume](../historiography/TWO-EDITORS-ON-A-HAKLUYT-SOCIETY-VOLUME.md) · Who decides how a newly proposed edition of a voyage account will take shape?
+
+## Relocation and building in the polar regions
+
+- [The roof missing from a storehouse at Cape Adare](../historical-geography/THE-ROOF-MISSING-FROM-A-STOREHOUSE-AT-CAPE-ADARE.md) · Why would replacing a missing roof risk erasing evidence of how an Antarctic expedition left its base?

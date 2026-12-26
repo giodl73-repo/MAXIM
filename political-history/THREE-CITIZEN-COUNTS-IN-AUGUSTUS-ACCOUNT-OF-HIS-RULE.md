@@ -15,3 +15,11 @@ A defensible replacement caption would give the increase in registered citizens 
 - [Rome from Republic to Principate](../historical-geography/187-ROME-FROM-REPUBLIC-TO-PRINCIPATE.md)
 - [A Roman householder’s right to aqueduct water](A-ROMAN-HOUSEHOLDERS-RIGHT-TO-AQUEDUCT-WATER.md) · What would a Roman water commissioner need to see before accepting a private connection?
 - [A hundred households under Joseph II’s toleration patent](A-HUNDRED-HOUSEHOLDS-UNDER-JOSEPH-IIS-TOLERATION-PATENT.md) · Could eighty Lutheran households in one Austrian village qualify for a place of worship in 1781?
+
+## Alexandria in Strabo’s day
+
+- [Antony’s retreat in the middle of Alexandria’s harbor](ANTONYS-RETREAT-IN-THE-MIDDLE-OF-ALEXANDRIAS-HARBOR.md) · Where did Mark Antony plan to withdraw from public life after Actium?
+
+## Promises and public works under Augustus
+
+- [Who qualified for Augustus’ gifts of sixty denarii?](../economic-history/WHO-QUALIFIED-FOR-AUGUSTUS-GIFTS-OF-SIXTY-DENARII.md) · Could a newly freed Roman claim a promised cash distribution by joining the citizen rolls?

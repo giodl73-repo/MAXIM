@@ -13,3 +13,7 @@ A heading can link related records even where the titles printed on their covers
 ## See also
 
 - [Cataloguing Multilingual Editions](CATALOGUING-MULTILINGUAL-EDITIONS.md)
+
+## Reading Buddhist verses and travel accounts
+
+- [A pilgrim stays to learn the language of a rule](../religious-studies/A-PILGRIM-STAYS-TO-LEARN-THE-LANGUAGE-OF-A-RULE.md) · Why did finding a monastic text delay Faxian’s return?

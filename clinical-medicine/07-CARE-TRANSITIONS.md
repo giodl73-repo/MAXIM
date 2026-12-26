@@ -435,3 +435,7 @@ See also [Hospital Discharge Planning](40-HOSPITAL-DISCHARGE-PLANNING.md).
 See also [Care Transitions after Critical Illness](48-CARE-TRANSITIONS-AFTER-CRITICAL-ILLNESS.md).
 
 See also [Hospital-at-Home Services](49-HOSPITAL-AT-HOME-SERVICES.md).
+
+## Nursing in nineteenth-century accounts
+
+- [What happened while the nurse was at supper](WHAT-HAPPENED-WHILE-THE-NURSE-WAS-AT-SUPPER.md) · Why does Florence Nightingale defend an absence in a chapter about nursing lapses?

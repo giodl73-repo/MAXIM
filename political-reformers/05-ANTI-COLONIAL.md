@@ -395,3 +395,15 @@ The one-party state and cult of personality are real. But his intellectual contr
 
 **"African socialism failed because socialism always fails."**
 It failed for specific reasons: forced villagization disrupts existing agricultural systems that work; nationalization without competent management produces decline; donor-dependency replaced productive exchange. The lessons are about implementation, not the general proposition. Scandinavian social democracy did not fail in the same period.
+
+## On the road to Dandi
+
+- [Gandhi’s instructions for a march without him](../political-history/GANDHIS-INSTRUCTIONS-FOR-A-MARCH-WITHOUT-HIM.md) · Why did a speech before the Salt March devote so much attention to what would happen after an arrest?
+
+## Political claims in eastern and central Africa
+
+- [A Tanzanian councillor’s second income](../political-history/A-TANZANIAN-COUNCILLORS-SECOND-INCOME.md) · How far into an official’s household did the leadership rules adopted at Arusha reach?
+
+## Gatherings and resistance in South Africa
+
+- [The five shillings behind a Johannesburg bonfire](../political-history/THE-FIVE-SHILLINGS-BEHIND-A-JOHANNESBURG-BONFIRE.md) · Why did Gandhi ask people to think about the next day before burning registration certificates in 1908?

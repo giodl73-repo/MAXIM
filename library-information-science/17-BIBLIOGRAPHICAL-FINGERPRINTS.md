@@ -25,3 +25,7 @@ A match can help connect a copy to a known edition, especially when the title pa
 See also [national bibliographies](16-NATIONAL-BIBLIOGRAPHIES.md).
 
 See also [Medieval Manuscript Quire Signatures](MEDIEVAL-MANUSCRIPT-QUIRE-SIGNATURES.md).
+
+## Charles Darwin in the Freeman bibliography
+
+- [The folded maps in Darwin’s coral bibliography](THE-FOLDED-MAPS-IN-DARWINS-CORAL-BIBLIOGRAPHY.md) · Can a count of three folding maps date a copy of Darwin’s book on reefs?

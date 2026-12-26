@@ -9,3 +9,7 @@ A local vote can determine which shortlisted person becomes the candidate. How t
 ## See also
 
 - [Political parties](POLITICAL-PARTIES.md)
+
+## Reforming the Westminster Parliament
+
+- [The first woman elected and the first woman seated at Westminster](../political-history/THE-FIRST-WOMAN-ELECTED-AND-THE-FIRST-WOMAN-SEATED-AT-WESTMINSTER.md) · Why do two women have a claim to a parliamentary first in the British Commons?

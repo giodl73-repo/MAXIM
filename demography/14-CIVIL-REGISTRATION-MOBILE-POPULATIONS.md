@@ -51,3 +51,7 @@ Mobile civil registration units or referrals from health facilities can reduce t
 ## Public authority in France
 
 - [How Paris replaced the registers lost in 1871](../social-history/HOW-PARIS-REPLACED-THE-REGISTERS-LOST-IN-1871.md) · Why might a record of a Paris birth in 1840 have been created decades later?
+
+## Canada’s changing entry rules
+
+- [A Canadian birth and a compulsory Chinese registration](../historical-geography/A-CANADIAN-BIRTH-AND-A-COMPULSORY-CHINESE-REGISTRATION.md) · Why did the Chinese Immigration Act of 1923 produce identification records for people already born in Canada?

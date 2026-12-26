@@ -353,3 +353,7 @@ Osage orange heartwood is bright orange-yellow and extremely dense. Poplar heart
 
 **Tyloses are not disease.**
 Tyloses are bubble-like ingrowths from adjacent parenchyma cells into vessel lumens, deliberately blocking them during heartwood formation. In white oak they make the wood impermeable (hence barrel-making use). They are a feature, not a defect.
+
+## Five ways to recognize a monocot
+
+- [The rings on the outside of a palm](../botany/THE-RINGS-ON-THE-OUTSIDE-OF-A-PALM.md) · Could you date a palm by counting the horizontal bands on its trunk?

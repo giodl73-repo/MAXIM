@@ -507,3 +507,11 @@ INTERWAR LESSON:
 ## Siberia under imperial rule and in civil war
 
 - [The disputed railway east of Lake Baikal in 1919](THE-DISPUTED-RAILWAY-EAST-OF-LAKE-BAIKAL-IN-1919.md) · Why did guarding trains in Siberia bring American troops into conflict with Cossack forces?
+
+## Following relatives through Canadian records
+
+- [The troopship list and the battalion diary](../social-history/THE-TROOPSHIP-LIST-AND-THE-BATTALION-DIARY.md) · Why might a relative appear by name on the way overseas and disappear from the record of an entire campaign?
+
+## The wartime nursing workforce
+
+- [Australian nurses in two Indian hospitals](../clinical-medicine/AUSTRALIAN-NURSES-IN-TWO-INDIAN-HOSPITALS.md) · What can a Christmas ward photograph tell us about where Australian nurses served in the First World War?

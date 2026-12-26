@@ -38,3 +38,7 @@ The Makah maintained permanent villages and used seasonal fishing sites on the O
 ## Local power in the American Northeast
 
 - [Who could make peace at Plymouth in 1621?](WHO-COULD-MAKE-PEACE-AT-PLYMOUTH-IN-1621.md) · How far beyond Pokanoket did Ousamequin’s agreement with Plymouth extend?
+
+## Six Nations diplomacy
+
+- [The river turn at Fort Stanwix in 1768](THE-RIVER-TURN-AT-FORT-STANWIX-IN-1768.md) · Where did the line negotiated by the Six Nations depart from British instructions?

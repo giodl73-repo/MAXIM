@@ -16,3 +16,7 @@ A common measure makes the two lists comparable. It cannot supply the judgments 
 
 - [The Columbian Exchange — The Most Consequential Food Event in History](04-COLUMBIAN-EXCHANGE.md)
 - [The tin of coconut in Mary Kennedy Core’s cookbook](THE-TIN-OF-COCONUT-IN-MARY-KENNEDY-CORES-COOKBOOK.md) · Whose kitchen did a shortcut with packaged coconut anticipate?
+
+## Reading a baking experiment
+
+- [Why a pie dough gets folded like a letter](WHY-A-PIE-DOUGH-GETS-FOLDED-LIKE-A-LETTER.md) · What can two folds add to a pie crust already rolled to the right thickness?

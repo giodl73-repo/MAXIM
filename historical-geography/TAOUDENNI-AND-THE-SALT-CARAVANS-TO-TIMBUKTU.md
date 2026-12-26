@@ -13,3 +13,11 @@ Caravans carried salt out of a mining district where extraction took place. At T
 ## Moroccan cities and changes of rule
 
 - [Why Essaouira was called the port of Timbuktu](WHY-ESSAOUIRA-WAS-CALLED-THE-PORT-OF-TIMBUKTU.md) · What did the name of an inland city tell merchants about a Moroccan Atlantic port?
+
+## Rulers and writers of the western Sahel
+
+- [A disputed date for a visitor to Timbuktu](A-DISPUTED-DATE-FOR-A-VISITOR-TO-TIMBUKTU.md) · How can the identity of a German traveler expose an error in the dating of a West African manuscript?
+
+## Using a digital history encyclopedia
+
+- [A photographer, an uploader and a mosque in Timbuktu](../historiography/A-PHOTOGRAPHER-AN-UPLOADER-AND-A-MOSQUE-IN-TIMBUKTU.md) · Whom should a reader credit for a mosque photograph found through the Mali Empire entry?

@@ -53,3 +53,11 @@ See also [public records and administrative transparency](03-PUBLIC-RECORDS-TRAN
 - Name the committee, inquiry, and dated document.
 - Attribute every statement to the witness, committee, or responding body.
 - Verify action separately from a recommendation or response.
+
+## Evidence and decisions in legislatures
+
+- [Three questions for a departmental inquiry](../political-science/THREE-QUESTIONS-FOR-A-DEPARTMENTAL-INQUIRY.md) · How can the same public program generate separate questions about spending, policy and administration?
+
+## Historical inquiries in Papers Past
+
+- [The parliamentary session behind a Patea report](../historiography/THE-PARLIAMENTARY-SESSION-BEHIND-A-PATEA-REPORT.md) · Which identifiers take a second reader back to the same nineteenth-century parliamentary paper?

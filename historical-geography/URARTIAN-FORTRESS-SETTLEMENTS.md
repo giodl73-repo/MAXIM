@@ -12,3 +12,7 @@ The two sites also show why the foundation of a fortress and the later use of it
 
 - [Middle Kingdom Egypt and Nile Frontier Forts](121-MIDDLE-KINGDOM-NILE-FORTS.md)
 - [Achaemenid Imperial Routes and Provincial Centers](105-ACHAEMENID-ROUTES-CENTERS.md)
+
+## Cities on the ancient tells
+
+- [The widening defenses of Hazor](THE-WIDENING-DEFENSES-OF-HAZOR.md) · How did the area protected by Hazor’s walls change across successive cities?

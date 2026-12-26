@@ -280,3 +280,7 @@ See also [Photographic portraiture](PHOTOGRAPHIC-PORTRAITURE.md).
 
 - [Charles Aubry’s studio still lifes for designers](CHARLES-AUBRYS-STUDIO-STILL-LIFES-FOR-DESIGNERS.md)
 - [Cropmarks in aerial photographs of fields](CROPMARKS-IN-AERIAL-PHOTOGRAPHS-OF-FIELDS.md)
+
+## How early cameras worked
+
+- [The round snapshots from a rectangular camera](THE-ROUND-SNAPSHOTS-FROM-A-RECTANGULAR-CAMERA.md) · Why would a photographer have to send away an entire camera after exposing the film?

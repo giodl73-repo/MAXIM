@@ -28,3 +28,7 @@ See also [Central Asian oasis settlements](36-CENTRAL-ASIAN-OASES.md).
 
 - [Kyrgyz return to Semirech’e after the revolt of 1916](KYRGYZ-RETURN-TO-SEMIRECHE-AFTER-THE-REVOLT-OF-1916.md)
 - [The Ferghana Valley as a Russian imperial province in 1876](THE-FERGHANA-VALLEY-AS-A-RUSSIAN-IMPERIAL-PROVINCE-IN-1876.md)
+
+## Afghan cities under changing rulers
+
+- [British goods at Kabul by way of Saint Petersburg](../economic-history/BRITISH-GOODS-AT-KABUL-BY-WAY-OF-SAINT-PETERSBURG.md) · How could a British article in an Afghan bazaar have reached the city from the north?

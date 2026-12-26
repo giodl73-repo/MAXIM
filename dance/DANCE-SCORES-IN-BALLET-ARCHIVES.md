@@ -15,3 +15,7 @@ The Dance Notation Bureau describes keeping preservation copies of scores on aci
 ## See also
 
 - [Dance notation and reconstruction](../theater-performance/13-DANCE-NOTATION-RECONSTRUCTION.md)
+
+## The work behind an orchestral performance
+
+- [How a bowing decision reaches the last desk](../music-theory/HOW-A-BOWING-DECISION-REACHES-THE-LAST-DESK.md) · Who carries a string leader’s marked directions through a whole section before rehearsal?

@@ -467,3 +467,7 @@ The 14 morphemes are acquired in a consistent order, but this doesn't mean you h
 
 **Bilingual code-switching is systematic, not deficit:**
 In bilingual communities, code-switching (mixing languages within a sentence or conversation) is rule-governed and can serve social and expressive functions unavailable in either language alone. It is not a failure to separate the languages.
+
+## What a symbol can carry in Sapir’s account
+
+- [The child in a different speech community](THE-CHILD-IN-A-DIFFERENT-SPEECH-COMMUNITY.md) · What did Sapir hope to learn by changing a child’s imagined surroundings?

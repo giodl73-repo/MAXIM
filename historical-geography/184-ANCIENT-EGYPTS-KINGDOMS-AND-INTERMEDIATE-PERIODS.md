@@ -54,3 +54,11 @@ A period boundary summarizes changes that could unfold over several reigns. Duri
 ## Work and power along the Nile
 
 - [Where the broken figures of Hatshepsut stood](../archaeology/WHERE-THE-BROKEN-FIGURES-OF-HATSHEPSUT-STOOD.md) · How can two royal figures wearing the same crown belong to different parts of a temple?
+
+## Ancient architectural forms
+
+- [What a pyramid silhouette leaves out](../architecture-history/WHAT-A-PYRAMID-SILHOUETTE-LEAVES-OUT.md) · How does a plan of Djoser’s complex change the picture of early monumental architecture in Egypt?
+
+## Work and households in New Kingdom Egypt
+
+- [The trainees requested in a journal from Gurob](../economic-history/THE-TRAINEES-REQUESTED-IN-A-JOURNAL-FROM-GUROB.md) · Why did an Egyptian official invoke an earlier reign when asking for workers?

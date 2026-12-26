@@ -36,3 +36,11 @@ When a child leaves a kōhanga, record the language used in their next school an
 
 - [World Languages](00-OVERVIEW.md)
 - [Hawaiian Orthography and Revitalization Institutions](61-HAWAIIAN-ORTHOGRAPHY-REVITALIZATION-INSTITUTIONS.md)
+
+## Historical inquiries in Papers Past
+
+- [Looking beyond books for early printing in te reo Māori](../historiography/LOOKING-BEYOND-BOOKS-FOR-EARLY-PRINTING-IN-TE-REO-MAORI.md) · Where might a nineteenth-century notice in te reo Māori appear if a search of digitized books fails?
+
+## Speakers and possessions in Māori
+
+- [A book beside the listener](A-BOOK-BESIDE-THE-LISTENER.md) · Why do the Māori words tēnei and tēnā distinguish two nearby objects?

@@ -406,3 +406,7 @@ Gottfredson and Hirschi say self-control is stable after childhood -- not that i
 
 **Differential Association Is Not "Bad Companions"**
 The folk version is "you become like who you hang out with." Sutherland's version is more precise: the balance of *definitions* (attitudes toward violation) that are transmitted matters, not simply peer delinquency levels. A highly religious friend transmitting strong anti-crime definitions outweighs casual criminal association.
+
+## The changing regime at Eastern State
+
+- [The hood in a visitor’s prison narrative](THE-HOOD-IN-A-VISITORS-PRISON-NARRATIVE.md) · Which parts of a release scene did Dickens actually witness?

@@ -11,3 +11,7 @@ English sometimes conveys this difference with a tag, emphasis, or wording such 
 ## See also
 
 - [Japanese](10-JAPANESE.md)
+
+## Small contrasts in Japanese descriptions
+
+- [Another student in a Japanese introduction](ANOTHER-STUDENT-IN-A-JAPANESE-INTRODUCTION.md) · How does も tell the listener which statement to carry forward?

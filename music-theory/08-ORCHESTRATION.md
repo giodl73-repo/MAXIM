@@ -383,3 +383,7 @@ See also [Chamber Music and Small Ensembles](11-CHAMBER-MUSIC-SMALL-ENSEMBLES.md
 
 - [Two manuals, several voices in a French harpsichord](TWO-MANUALS-SEVERAL-VOICES-IN-A-FRENCH-HARPSICHORD.md) · How can a player change the sound of a repeated phrase without hitting the keys harder?
 - [The stops of a pipe organ](THE-STOPS-OF-A-PIPE-ORGAN.md) · How can pressing one key admit several pitches without changing the written melody?
+
+## The work behind an orchestral performance
+
+- [Putting the second violins across the stage](PUTTING-THE-SECOND-VIOLINS-ACROSS-THE-STAGE.md) · How could moving one section make a musical exchange easier to follow?

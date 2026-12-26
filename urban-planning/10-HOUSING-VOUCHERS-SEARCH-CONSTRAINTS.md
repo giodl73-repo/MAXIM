@@ -37,3 +37,11 @@ If 100 households receive vouchers and 60 sign leases, the lease rate is 60 perc
 
 - [Housing](03-HOUSING.md)
 - [Public Program Take-Up and Administrative Burden](../public-administration/27-PROGRAM-TAKE-UP-ADMINISTRATIVE-BURDEN.md)
+
+## Street and housing services in reform accounts
+
+- [Nine empty apartments during a visit](../sociology/NINE-EMPTY-APARTMENTS-DURING-A-VISIT.md) · How much could Riis learn about demand from a walk through a model housing block?
+
+## Neighborhood change in midwestern cities
+
+- [The months between buying and occupying a Detroit house](../historical-geography/THE-MONTHS-BETWEEN-BUYING-AND-OCCUPYING-A-DETROIT-HOUSE.md) · Why did the Sweet family postpone moving into their new home on Garland Street in 1925?

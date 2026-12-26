@@ -12,3 +12,7 @@ A cup in Toledo offers a different ending. A crowd circles the outside carrying 
 
 - [20 — Ancient Greek Vase Painting and Workshop Attribution](../art-history/20-GREEK-VASE-PAINTING-ATTRIBUTION.md)
 - [The reserved white of a blue-and-white dish](THE-RESERVED-WHITE-OF-A-BLUE-AND-WHITE-DISH.md) · How can the unpainted surface become the main figure in a porcelain design?
+
+## Reading mosaic floors
+
+- [Feathers drawn in lines of tesserae](../art-history/FEATHERS-DRAWN-IN-LINES-OF-TESSERAE.md) · How can lines of mosaic pieces give a mythical creature two convincing textures?

@@ -14,3 +14,7 @@ A historian searching for another early invention can begin with the inventor an
 
 - [02 — IP & Patent Law](../law/02-IP-PATENT.md)
 - [The improvement behind a familiar object](THE-IMPROVEMENT-BEHIND-A-FAMILIAR-OBJECT.md) · How can two nineteenth-century patents with nearly identical pictures describe different changes?
+
+## Inside a patent collection
+
+- [Two presidents’ signatures nearly two centuries apart](TWO-PRESIDENTS-SIGNATURES-NEARLY-TWO-CENTURIES-APART.md) · Why does a presidential signature carry different historical weight on a patent dated 1790 and a cover dated 1976?

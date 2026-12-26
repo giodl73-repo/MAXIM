@@ -446,3 +446,7 @@ Faraday rotation is non-reciprocal — the rotation does not reverse on back-pro
 **Mirror handedness reversal**: A mirror reverses handedness. Right circular becomes left circular on reflection. The Mueller matrix for a mirror has -1 in the S3 diagonal position. This matters for retroreflector designs and free-space optical links.
 
 **Birefringent vs. dichroic polarizers**: A waveplate (birefringent element) shifts phase between polarization components without absorbing. A polarizer (dichroic, like Polaroid sheet) absorbs one component. These are different devices with different loss profiles.
+
+## Tracing light through familiar scenes
+
+- [River stones behind a reflection of clouds](RIVER-STONES-BEHIND-A-REFLECTION-OF-CLOUDS.md) · How can turning a filter make the bottom of a river easier to see while admitting less light?

@@ -57,3 +57,7 @@ See also [Textile Weave Structures](../textiles/06-WEAVE-STRUCTURES.md).
 - [Indonesian Batik Patterning and Regional Attribution](22-INDONESIAN-BATIK-REGIONAL-ATTRIBUTION.md)
 
 See also [Slit-Tapestry Weaving in Anatolian Kilims](30-ANATOLIAN-KILIM-SLIT-TAPESTRY.md).
+
+## Housework in a furnished home
+
+- [From beating a carpet to sweeping it in place](../social-history/FROM-BEATING-A-CARPET-TO-SWEEPING-IT-IN-PLACE.md) · What changed in the cleaning routine when a carpet could stay on the floor?

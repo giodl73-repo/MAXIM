@@ -9,3 +9,7 @@ When a ketubah is read in a wedding ceremony, the reading makes terms attached t
 ## See also
 
 - [Judaism](11-JUDAISM.md)
+
+## Comparing Lutheran and Reformed confessions
+
+- [Children at the font in two Protestant confessions](CHILDREN-AT-THE-FONT-IN-TWO-PROTESTANT-CONFESSIONS.md) · What qualifications disappear in a yes-or-no table about infant baptism?

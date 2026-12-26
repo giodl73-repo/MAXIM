@@ -49,3 +49,7 @@ See also [Byzantine and Islamic architecture](02-BYZANTINE-ISLAMIC.md).
 ## Further reading in MAXIM
 
 - [Islamic Geometric Ornament in Built Space](11-ISLAMIC-GEOMETRIC-ORNAMENT-BUILT-SPACE.md)
+
+## Architectural fragments
+
+- [A row of arches just below the ceiling](A-ROW-OF-ARCHES-JUST-BELOW-THE-CEILING.md) · Can a twenty-inch-high arcade help reconstruct the decoration of a room?

@@ -403,3 +403,7 @@ Close but not identical. GMT (Greenwich Mean Time) is a timezone; UTC is a times
 
 **"Atomic clocks don't drift."**
 All clocks drift; atomic clocks drift extremely slowly. NIST-F2's accuracy is ±3×10^-16 — it would gain or lose one second in ~300 million years. But it does have a finite drift. The real advantage is reproducibility: any cesium-133 atom anywhere in the universe has the same transition frequency — unlike a pendulum whose period depends on local gravity, or a quartz crystal whose frequency depends on cut angle and temperature history.
+
+## Unfamiliar clocks and hands
+
+- [Three intervals in a clock that sounds the time](THREE-INTERVALS-IN-A-CLOCK-THAT-SOUNDS-THE-TIME.md) · How can one longcase clock mark quarter hours, hours and three-hour intervals without giving contradictory signals?

@@ -11,3 +11,7 @@ A team can sometimes meet the request directly and sometimes coordinate with an 
 ## See also
 
 - [Christian Chaplaincy in Hospitals](84-CHRISTIAN-CHAPLAINCY-IN-HOSPITALS.md)
+
+## Comparing Lutheran and Reformed confessions
+
+- [An unworthy minister and a valid rite](AN-UNWORTHY-MINISTER-AND-A-VALID-RITE.md) · How do two Protestant confessions separate a minister’s character from sacramental efficacy?

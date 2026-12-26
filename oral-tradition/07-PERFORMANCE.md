@@ -396,3 +396,7 @@ MEMORY IN THE BODY:
 ## Tall tales in print
 
 - [The holes missing from Paul Bunyan’s order](THE-HOLES-MISSING-FROM-PAUL-BUNYANS-ORDER.md) · What makes a shipment of cheese belong beside the creation of Lake Superior?
+
+## Fables in two English tellings
+
+- [The lion’s roar or the passing mouse](THE-LIONS-ROAR-OR-THE-PASSING-MOUSE.md) · How does a small rescuer find the animal that once spared its life?

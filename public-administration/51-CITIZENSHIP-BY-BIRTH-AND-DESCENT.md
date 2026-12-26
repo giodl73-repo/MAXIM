@@ -37,3 +37,11 @@ A person born in one country to parents who are nationals of another may have po
 ## Power and participation in United States history
 
 - [A citizenship act and two refused registrations](../historical-geography/A-CITIZENSHIP-ACT-AND-TWO-REFUSED-REGISTRATIONS.md) · Why were Navajo veterans still seeking registration as voters in 1946 after the Indian Citizenship Act of 1924?
+
+## Colonial power in the Guianas
+
+- [Two dates of residence at Suriname’s independence](../historical-geography/TWO-DATES-OF-RESIDENCE-AT-SURINAMES-INDEPENDENCE.md) · Why could a change of sovereignty in Indonesia figure in Surinamese citizenship in 1975?
+
+## Citizenship in constitutional amendments
+
+- [Two memberships in one citizenship clause](../political-science/TWO-MEMBERSHIPS-IN-ONE-CITIZENSHIP-CLAUSE.md) · How did the Fourteenth Amendment connect national and state citizenship in its opening sentence?

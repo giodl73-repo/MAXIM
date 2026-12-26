@@ -34,3 +34,8 @@ Later interpretations ask how double consciousness relates to self-knowledge, po
 ## Life writing in the United States
 
 - [A chapter’s two openings in The Souls of Black Folk](../literature/A-CHAPTERS-TWO-OPENINGS-IN-THE-SOULS-OF-BLACK-FOLK.md) · How do a literary epigraph and a musical phrase prepare different ways of hearing the prose?
+
+## Institutions and racial boundaries in Du Bois
+
+- [The calling card refused in a schoolhouse](../sociology/THE-CALLING-CARD-REFUSED-IN-A-SCHOOLHOUSE.md) · How can a game between children expose a social boundary?
+- [The business of a congregation in Du Bois’s account](../sociology/THE-BUSINESS-OF-A-CONGREGATION-IN-DU-BOISS-ACCOUNT.md) · What would disappear from a study that counted only attendance at worship?

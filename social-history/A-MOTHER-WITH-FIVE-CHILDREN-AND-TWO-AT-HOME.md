@@ -16,3 +16,7 @@ Make a provisional entry for each child with a separate place for evidence of pa
 
 - [An age that changes between two censuses](AN-AGE-THAT-CHANGES-BETWEEN-TWO-CENSUSES.md)
 - [The bracket joining two Irish census families](THE-BRACKET-JOINING-TWO-IRISH-CENSUS-FAMILIES.md) · What did a bracket next to two heads of family mean on Ireland’s 1911 house return?
+
+## Following relatives through Canadian records
+
+- [The employer on a child’s immigration record](THE-EMPLOYER-ON-A-CHILDS-IMMIGRATION-RECORD.md) · How could a family historian follow a child in Canada after finding the ship that brought her there?

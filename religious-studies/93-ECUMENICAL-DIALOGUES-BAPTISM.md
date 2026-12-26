@@ -27,3 +27,7 @@ See also [church councils and the reception of rulings](85-CHURCH-COUNCILS-RECEP
 ## Related church government and dialogue
 
 - [The Porvoo Agreement and mutual recognition of ministry](THE-PORVOO-AGREEMENT-AND-MUTUAL-RECOGNITION-OF-MINISTRY.md)
+
+## Catholic teaching in Lumen Gentium
+
+- [The council and the head of the college](THE-COUNCIL-AND-THE-HEAD-OF-THE-COLLEGE.md) · Which relation makes a meeting of bishops an ecumenical council in Lumen Gentium?

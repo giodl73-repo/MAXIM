@@ -11,3 +11,7 @@ Italian regional names also preserve other traces of Roman land administration. 
 ## See also
 
 - [Standard Italian](STANDARD-ITALIAN.md)
+
+## Decisions of Republican Rome on bronze and stone
+
+- [When rent near Genua could be paid in grain and wine](../economic-history/WHEN-RENT-NEAR-GENUA-COULD-BE-PAID-IN-GRAIN-AND-WINE.md) · Did the same charge apply on both sides of the boundaries fixed by Roman arbitrators near Genua?

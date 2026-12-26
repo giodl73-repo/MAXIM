@@ -12,3 +12,11 @@ At Munmyo, the Confucian shrine at Sungkyunkwan in Seoul, Seokjeon Daeje honors 
 
 - [Confucian ancestral rites and the household](68-CONFUCIAN-ANCESTRAL-RITES-HOUSEHOLD.md)
 - [Confucian philosophy](../philosophy/CONFUCIAN-PHILOSOPHY.md)
+
+## Households of the Zhou lords
+
+- [Which instruments stayed in place in Marquis Yi’s tomb](../social-history/WHICH-INSTRUMENTS-STAYED-IN-PLACE-IN-MARQUIS-YIS-TOMB.md) · How much of a Zhou lord’s ceremonial ensemble could excavators restore from the arrangement underground?
+
+## King Jeongjo’s journey to Hwaseong
+
+- [Five people and one flag on the road to the capital](../social-history/FIVE-PEOPLE-AND-ONE-FLAG-ON-THE-ROAD-TO-THE-CAPITAL.md) · Why did the twin dragons at the head of a Korean royal procession require a mounted bearer and four people on foot?

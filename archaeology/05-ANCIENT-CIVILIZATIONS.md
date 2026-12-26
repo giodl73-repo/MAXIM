@@ -348,3 +348,11 @@ INFORMATION MANAGEMENT AS STATE DRIVER:
 ## Evidence from early Chinese courts and households
 
 - [The miniature watchtower of an Eastern Han estate](THE-MINIATURE-WATCHTOWER-OF-AN-EASTERN-HAN-ESTATE.md) · What sort of household could a watchtower in an Eastern Han burial represent?
+
+## Roman cities and routes in Hispania
+
+- [The two forums on the slope of Tarraco](../historical-geography/THE-TWO-FORUMS-ON-THE-SLOPE-OF-TARRACO.md) · Where would a visitor look for the business of a province and where for the affairs of the colony?
+
+## Cities of the Indus civilization
+
+- [The twelve chambers of Harappa’s supposed granary](../historical-geography/THE-TWELVE-CHAMBERS-OF-HARAPPAS-SUPPOSED-GRANARY.md) · How much of the case for storing grain on Mound F comes from Harappa itself?

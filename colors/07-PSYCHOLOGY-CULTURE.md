@@ -419,3 +419,7 @@ WCAG 3.0 / APCA (Advanced Perceptual Contrast Algorithm):
 **Synesthesia mappings don't transfer between synesthetes:** Two grapheme-color synesthetes both see "A" as a color, but different colors. There is no universal "A = red" — each person's mapping is idiosyncratic and stable. This is one of the key findings that distinguishes genuine synesthesia from metaphor or cultural association.
 
 **"Color psychology" literature quality is highly variable:** Some findings are robust and replicated (simultaneous contrast, warm/cool spatial effects, lightness perception). Many specific claims (color increases appetite, color improves productivity, color affects test scores) have low replication rates and should be treated with skepticism proportional to effect size claimed.
+
+## Canadian arms and flags
+
+- [The older shield inside Saskatchewan’s flag](../social-history/THE-OLDER-SHIELD-INSIDE-SASKATCHEWANS-FLAG.md) · Which elements of Saskatchewan’s flag predate its proclamation in 1969?

@@ -54,3 +54,7 @@ See also [The history of Central America](THE-HISTORY-OF-CENTRAL-AMERICA.md).
 ## Crossings in North America
 
 - [A southeast passage to the Pacific in Panama](../geography/A-SOUTHEAST-PASSAGE-TO-THE-PACIFIC-IN-PANAMA.md) · Why does a ship bound from the Caribbean to the Pacific finish farther east in Panama?
+
+## Changing governments in Central America
+
+- [The twenty years between two Panama Canal handovers](THE-TWENTY-YEARS-BETWEEN-TWO-PANAMA-CANAL-HANDOVERS.md) · How could the Canal Zone government disappear in 1979 while a US agency remained responsible for canal operations?

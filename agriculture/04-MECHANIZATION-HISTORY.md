@@ -333,3 +333,11 @@ CONSEQUENCES:
 ## Insects as sources of materials and pollination
 
 - [Sericulture schools and the Tomioka silk industry](SERICULTURE-SCHOOLS-AND-THE-TOMIOKA-SILK-INDUSTRY.md)
+
+## Fieldwork before the modern combine
+
+- [The horses behind Patrick Bell’s reaper](THE-HORSES-BEHIND-PATRICK-BELLS-REAPER.md) · Which features of Bell’s surviving reaper record changes made during use?
+
+## The Klondike beyond the rush
+
+- [The works behind a Klondike gold dredge](../historical-geography/THE-WORKS-BEHIND-A-KLONDIKE-GOLD-DREDGE.md) · What had to change around Dawson before companies could mine ground that individual miners left behind?

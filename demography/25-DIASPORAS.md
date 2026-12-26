@@ -15,3 +15,7 @@ An institution can preserve a connection while adapting to local circumstances. 
 - [Migration](04-MIGRATION.md)
 - [75 — Armenian Diaspora Settlements and Merchant Colonies](../historical-geography/75-ARMENIAN-DIASPORA-MERCHANT-COLONIES.md)
 - [Jewish diaspora communities and institutions](../religious-studies/166-JEWISH-DIASPORA-COMMUNITIES-AND-INSTITUTIONS.md)
+
+## Labor and migration in the industrial world
+
+- [Two gold discoveries a generation apart](../historical-geography/TWO-GOLD-DISCOVERIES-A-GENERATION-APART.md) · How did goldfields in Australia and South Africa alter the destinations open to nineteenth-century European migrants?

@@ -15,3 +15,11 @@ Lift the second sheet on and off. One layer gives the rain a direction. With bot
 - [Registration in color woodblock printing](REGISTRATION-IN-COLOR-WOODBLOCK-PRINTING.md)
 - [A title page that became plate 43](A-TITLE-PAGE-THAT-BECAME-PLATE-43.md) · How does moving one print into the middle of a series change the way a reader meets it?
 - [Twelve positions of a horse on one sheet](../photography/TWELVE-POSITIONS-OF-A-HORSE-ON-ONE-SHEET.md) · How can a reader separate the horse’s forward travel from changes in the position of its legs?
+
+## Views of Edo in print
+
+- [A hawk above the marsh at Fukagawa](A-HAWK-ABOVE-THE-MARSH-AT-FUKAGAWA.md) · How can a large bird make a distant expanse of snow seem even larger on a small print?
+
+## Streets and rivers of Edo
+
+- [Many local names for the Sumida River](../historical-geography/MANY-LOCAL-NAMES-FOR-THE-SUMIDA-RIVER.md) · How could two Edo residents describe a trip along the same river without using the same river name?

@@ -38,3 +38,7 @@ At the end of the account, Thucydides considers how people remembered an old ver
 ## History and observation in Greek prose
 
 - [The changing meanings of words at Corcyra](THE-CHANGING-MEANINGS-OF-WORDS-AT-CORCYRA.md) · Why does Thucydides pause a history of civil conflict to discuss the language of praise?
+
+## Costs of the Peloponnesian War
+
+- [Space for the country people behind the walls of Athens](../historical-geography/SPACE-FOR-THE-COUNTRY-PEOPLE-BEHIND-THE-WALLS-OF-ATHENS.md) · Where did a farming household take its belongings and livestock when Attica faced invasion?

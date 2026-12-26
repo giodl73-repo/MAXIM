@@ -14,3 +14,7 @@ Move the second label to the wrist end. The two names now identify a pair of rou
 
 - [Musculoskeletal System](01-MUSCULOSKELETAL.md)
 - [The cups at the tips of kidney pyramids](THE-CUPS-AT-THE-TIPS-OF-KIDNEY-PYRAMIDS.md) · Which spaces in a cutaway kidney carry urine toward the ureter?
+
+## Reading a joint or a passage
+
+- [The long bone at the base of the thumb](THE-LONG-BONE-AT-THE-BASE-OF-THE-THUMB.md) · Why does the thumb seem to have three bones on a drawing that labels only two phalanges?

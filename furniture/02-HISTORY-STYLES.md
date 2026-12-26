@@ -483,3 +483,11 @@ See 03-BAUHAUS-MODERNISM.md for the continuation.
 - [Regional clues in a small Pennsylvania high chest](REGIONAL-CLUES-IN-A-SMALL-PENNSYLVANIA-HIGH-CHEST.md)
 - [Workshop marks on New York furniture by Phyfe and Lannuier](WORKSHOP-MARKS-ON-NEW-YORK-FURNITURE-BY-PHYFE-AND-LANNUIER.md)
 - [Inventory marks and a dispersed suite of French chairs](INVENTORY-MARKS-AND-A-DISPERSED-SUITE-OF-FRENCH-CHAIRS.md)
+
+## Furnishing a room for daily life
+
+- [A bedroom set without a mattress](A-BEDROOM-SET-WITHOUT-A-MATTRESS.md) · Which parts of a furnished bedroom remained to buy after a household ordered a chamber set?
+
+## Decorating a room
+
+- [A decorative suite beyond the furniture](A-DECORATIVE-SUITE-BEYOND-THE-FURNITURE.md) · What makes a mirror and window trim belong with a set of chairs in a Connecticut sitting room?

@@ -12,3 +12,7 @@ Now let the sun back into the first picture. A broken orange track descends from
 
 - [06 — Impressionism and Post-Impressionism](06-IMPRESSIONISM-POST.md)
 - [An ordinary road in a Dutch landscape](AN-ORDINARY-ROAD-IN-A-DUTCH-LANDSCAPE.md) · How does the bend of a sandy track lead the eye into a scene with no central monument?
+
+## Land and water in paintings
+
+- [Working boats beneath an enormous sky](WORKING-BOATS-BENEATH-AN-ENORMOUS-SKY.md) · How does a low horizon help locate a viewer among vessels in a Dutch seascape?

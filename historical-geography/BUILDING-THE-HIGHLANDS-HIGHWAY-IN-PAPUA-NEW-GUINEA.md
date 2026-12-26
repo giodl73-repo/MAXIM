@@ -13,3 +13,7 @@ The highway made Lae a point where freight could move between maritime shipping 
 ## See also
 
 - [Papua New Guinea's Independence](226-PAPUA-NEW-GUINEAS-INDEPENDENCE.md)
+
+## New Guinea and the Solomon Islands
+
+- [The carriers beyond the air drop at Myola](THE-CARRIERS-BEYOND-THE-AIR-DROP-AT-MYOLA.md) · Why did finding a place to drop supplies from aircraft leave so much carrying to do on the Kokoda Track?

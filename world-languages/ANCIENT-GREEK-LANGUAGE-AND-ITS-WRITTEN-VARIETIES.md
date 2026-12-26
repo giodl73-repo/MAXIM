@@ -27,3 +27,7 @@ An Attic grammar is a useful starting point for much classical prose. For a loca
 - [The Ancient Greek article](THE-ANCIENT-GREEK-ARTICLE.md)
 - [The Greek optative](THE-GREEK-OPTATIVE.md)
 - [Ancient Greek word order and focus](ANCIENT-GREEK-WORD-ORDER-AND-FOCUS.md)
+
+## Reading the marks in Attic Greek
+
+- [Three shapes for sigma on a Greek page](THREE-SHAPES-FOR-SIGMA-ON-A-GREEK-PAGE.md) · How many different consonants do the curved letters in στάσις represent?

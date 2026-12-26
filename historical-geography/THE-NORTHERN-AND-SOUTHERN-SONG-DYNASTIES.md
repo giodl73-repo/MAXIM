@@ -22,3 +22,7 @@ The Jin captured the northern capital and took two Song emperors prisoner. A sur
 
 - [Southern Song maritime trade](109-SOUTHERN-SONG-MARITIME-TRADE.md)
 - [Printing and examinations in Song China](194-PRINTING-AND-EXAMINATIONS-IN-SONG-CHINA.md)
+
+## Street life in Song China
+
+- [A view from a gate in a Song city](../social-history/A-VIEW-FROM-A-GATE-IN-A-SONG-CITY.md) · Why is the city gate an unreliable place to end a history of commerce in Song China?

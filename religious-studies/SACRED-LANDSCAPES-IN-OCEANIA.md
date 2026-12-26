@@ -15,3 +15,7 @@ At Puʻuhonua o Hōnaunau on Hawaiʻi Island, the coastal landscape includes roy
 - [Indigenous religious traditions](04-INDIGENOUS.md)
 - [Hawaiian religious traditions](165-HAWAIIAN-RELIGIOUS-TRADITIONS.md)
 - [Māori religious traditions](170-MAORI-RELIGIOUS-TRADITIONS.md)
+
+## Villages and crossings on the Great Plains
+
+- [The breathing entrance to Wind Cave](../historical-geography/THE-BREATHING-ENTRANCE-TO-WIND-CAVE.md) · What kind of discovery can a guide’s nineteenth-century journal establish about a place known through Lakota tradition?

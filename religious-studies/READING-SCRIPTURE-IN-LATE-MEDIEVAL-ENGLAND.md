@@ -13,3 +13,7 @@ A manuscript establishes that someone produced and preserved a copy. A rule esta
 ## See also
 
 - [Religious authority](158-RELIGIOUS-AUTHORITY.md)
+
+## Reading decisions in Hebrew narrative
+
+- [The readers between a discovered book and a king](THE-READERS-BETWEEN-A-DISCOVERED-BOOK-AND-A-KING.md) · Who first handles, reads and reports the book in the temple repair story?

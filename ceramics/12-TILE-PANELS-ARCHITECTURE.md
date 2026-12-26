@@ -11,3 +11,7 @@ A museum panel may be made up of units separated from a building. Its scale, edg
 ## See also
 
 - [ceramics](00-OVERVIEW.md)
+
+## Evidence from the pottery works
+
+- [A tile pattern pressed from below](A-TILE-PATTERN-PRESSED-FROM-BELOW.md) · How can a raised design inside a tile mold leave a colored pattern level with the surface?

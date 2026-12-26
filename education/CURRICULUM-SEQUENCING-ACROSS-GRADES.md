@@ -13,3 +13,7 @@ In Year 3 pupils use diagrams to recognize and show equivalent fractions with sm
 ## What a curriculum promises
 
 - [The lesson that vanishes from the timetable](THE-LESSON-THAT-VANISHES-FROM-THE-TIMETABLE.md) · Where can a topic be named in a curriculum yet receive no time in a school week?
+
+## Connections in Dewey’s school curriculum
+
+- [The lesson between vegetables and meat](THE-LESSON-BETWEEN-VEGETABLES-AND-MEAT.md) · Why did eggs come next in a sequence of school kitchen activities?

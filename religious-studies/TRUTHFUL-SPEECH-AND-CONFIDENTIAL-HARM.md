@@ -14,3 +14,7 @@ Return to the neighbor. Checking the words against a transcript might settle whe
 
 - [Truthfulness in Jain ethics](TRUTHFULNESS-IN-JAIN-ETHICS.md)
 - [Stewardship toward people yet to come](STEWARDSHIP-TOWARD-PEOPLE-YET-TO-COME.md) · Which reasons do religious writers offer for protecting resources that the present generation could use?
+
+## Objects as witnesses in biblical narratives
+
+- [The bread presented at Gibeon’s negotiations](THE-BREAD-PRESENTED-AT-GIBEONS-NEGOTIATIONS.md) · How can convincing evidence of age support a false claim about distance?

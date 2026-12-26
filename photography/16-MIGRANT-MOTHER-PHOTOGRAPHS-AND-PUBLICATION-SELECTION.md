@@ -36,3 +36,7 @@ Comparing the photographs reveals these visual differences. It does not tell us,
 ## A source on the classroom table
 
 - [The thumb in a classroom photograph](../historiography/THE-THUMB-IN-A-CLASSROOM-PHOTOGRAPH.md) · How can students tell a second exposure from a second version of the same photograph?
+
+## City photographs in context
+
+- [One face turned outward in White Angel Breadline](ONE-FACE-TURNED-OUTWARD-IN-WHITE-ANGEL-BREADLINE.md) · How does Dorothea Lange distinguish one man from a tightly packed crowd without naming him?

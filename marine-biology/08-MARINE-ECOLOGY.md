@@ -415,3 +415,7 @@ return when O₂ recovers — unless the zone persists and sediment becomes perm
 ## Related reading
 
 - [Animal cleaning symbioses](../zoology/ANIMAL-CLEANING-SYMBIOSES.md)
+
+## Accounting for the catch
+
+- [The difference between a landed pound and a live pound](../ecology/THE-DIFFERENCE-BETWEEN-A-LANDED-POUND-AND-A-LIVE-POUND.md) · Why can a federal fishery table give a different weight from the one recorded at the dock?

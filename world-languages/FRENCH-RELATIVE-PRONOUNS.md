@@ -14,3 +14,7 @@ To distinguish the forms, mentally insert the antecedent into the subordinate cl
 
 - [French language reference](04-FRENCH.md)
 - [French agreement in compound tenses](FRENCH-AGREEMENT-IN-COMPOUND-TENSES.md)
+
+## What a French pronoun replaces
+
+- [The coat chosen by celle or celui](THE-COAT-CHOSEN-BY-CELLE-OR-CELUI.md) · Why does a change of French noun affect the word for the one?

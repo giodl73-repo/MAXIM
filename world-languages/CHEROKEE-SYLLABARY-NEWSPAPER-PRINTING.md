@@ -15,3 +15,7 @@ The type and the page layout answer different questions. The type supplied the c
 ## Local records of the south central United States
 
 - [Two Cherokee governments and the Act of Union](../historical-geography/TWO-CHEROKEE-GOVERNMENTS-AND-THE-ACT-OF-UNION.md) · What happened to unfinished business when Cherokee governments united in Indian Territory in 1839?
+
+## Ports and islands in Florida history
+
+- [The readers hired by Tampa’s cigar workers](../historical-geography/THE-READERS-HIRED-BY-TAMPAS-CIGAR-WORKERS.md) · How did news from Cuba reach cigar rollers while their hands were occupied?

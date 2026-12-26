@@ -352,3 +352,7 @@ LYOTARD AND GRAND NARRATIVES
 ## How historians explain a change
 
 - [What a historian can say about 1618](WHAT-A-HISTORIAN-CAN-SAY-ABOUT-1618.md) · How can a historian know something about a day that even a perfect observer of that day could not have known?
+
+## The questions Polybius asks of history
+
+- [How far back to go before Rome crosses the sea](HOW-FAR-BACK-TO-GO-BEFORE-ROME-CROSSES-THE-SEA.md) · Why does an ancient historian who prizes explanations deliberately stop following a chain of causes?

@@ -9,3 +9,7 @@ The main temple, the street, and the destination organize encounters in differen
 ## See also
 
 - [Hindu Traditions](12-HINDU-TRADITIONS.md)
+
+## Reading Buddhist verses and travel accounts
+
+- [The king takes off his crown at Khotan](THE-KING-TAKES-OFF-HIS-CROWN-AT-KHOTAN.md) · How does a pilgrim’s account arrange royal participation around a moving image?

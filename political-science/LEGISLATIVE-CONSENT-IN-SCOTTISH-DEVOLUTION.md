@@ -19,3 +19,7 @@ See also [Devolution under the Scotland Act of 1998](DEVOLUTION-UNDER-THE-SCOTLA
 ## Records of Scotland and Ireland
 
 - [The Scottish appeal to the pope at Arbroath](../political-history/THE-SCOTTISH-APPEAL-TO-THE-POPE-AT-ARBROATH.md) · Whose authority did the Declaration of Arbroath invoke in 1320?
+
+## Scotland and the Union of 1707
+
+- [Sixteen seats for the Scottish peerage](../political-history/SIXTEEN-SEATS-FOR-THE-SCOTTISH-PEERAGE.md) · Did recognition as a peer of Great Britain carry a seat in Parliament for every Scottish peer in 1707?

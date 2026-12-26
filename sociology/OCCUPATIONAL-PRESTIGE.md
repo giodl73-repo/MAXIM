@@ -17,3 +17,7 @@ The meaning of a job title can vary by country or period. Its duties, training, 
 ## Related sociological questions
 
 - [Social class and occupational categories](SOCIAL-CLASS-AND-OCCUPATIONAL-CATEGORIES.md)
+
+## New Mexico places and their changing uses
+
+- [The school houses behind Bathtub Row](../historical-geography/THE-SCHOOL-HOUSES-BEHIND-BATHTUB-ROW.md) · What did a bathtub reveal about rank in wartime Los Alamos?

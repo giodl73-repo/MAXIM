@@ -390,3 +390,7 @@ Paraphrase acceptable               Verbatim transcript standard
 ## A source on the classroom table
 
 - [A follow-up question at the old ferry landing](../historiography/A-FOLLOW-UP-QUESTION-AT-THE-OLD-FERRY-LANDING.md) · How can an oral historian test a remembered closing date without putting a date in the narrator’s mouth?
+
+## Researching oral accounts of slavery
+
+- [Finding Wallace Quarterman in a folklore expedition](../historiography/FINDING-WALLACE-QUARTERMAN-IN-A-FOLKLORE-EXPEDITION.md) · Why look among recordings of songs and church services for a man’s recollections of enslavement?

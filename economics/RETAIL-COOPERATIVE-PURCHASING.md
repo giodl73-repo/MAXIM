@@ -11,3 +11,7 @@ To understand a cooperative's role in a market, identify what members buy togeth
 ## See also
 
 - [Credit Cooperatives and Member Ownership](32-CREDIT-COOPERATIVE-OWNERSHIP.md)
+
+## What a warehouse label identifies
+
+- [The same order in a larger case](../manufacturing/THE-SAME-ORDER-IN-A-LARGER-CASE.md) · How can ordering three cases of an unchanged product increase a shop’s stock by twelve units?

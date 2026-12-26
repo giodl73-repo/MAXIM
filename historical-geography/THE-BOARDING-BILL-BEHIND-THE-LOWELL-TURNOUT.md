@@ -14,3 +14,11 @@ Compare the cost of an idle loom in the two years. A warehouse full of unsold cl
 
 - [United States industrialization](UNITED-STATES-INDUSTRIALIZATION.md)
 - [Who could make peace at Plymouth in 1621?](WHO-COULD-MAKE-PEACE-AT-PLYMOUTH-IN-1621.md) · How far beyond Pokanoket did Ousamequin’s agreement with Plymouth extend?
+
+## Work in northeastern industrial towns
+
+- [Eight days between a walkout and a reopening in Pawtucket](EIGHT-DAYS-BETWEEN-A-WALKOUT-AND-A-REOPENING-IN-PAWTUCKET.md) · Did the women who shut the Pawtucket mills in 1824 win back their pay?
+
+## Reading an industrial site
+
+- [Three dates in a single mill basement](../engineers-inventors/THREE-DATES-IN-A-SINGLE-MILL-BASEMENT.md) · How could a wheel pit from 1853 hold machinery for a power system introduced decades later?

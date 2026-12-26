@@ -24,3 +24,11 @@ See also [Urban regions](URBAN-REGIONS.md).
 ## African landscapes and regional connections
 
 - [Fishing villages and the boundary of Lake Malawi National Park](FISHING-VILLAGES-AND-THE-BOUNDARY-OF-LAKE-MALAWI-NATIONAL-PARK.md)
+
+## Towns in medieval Iberia
+
+- [Why Benidorm needed a second settlement charter](../historical-geography/WHY-BENIDORM-NEEDED-A-SECOND-SETTLEMENT-CHARTER.md) · What changed between grants to settlers at Benidorm in 1325 and 1666?
+
+## Water and settlement across Asia
+
+- [Looking outward from Hahoe and Yangdong](LOOKING-OUTWARD-FROM-HAHOE-AND-YANGDONG.md) · Which parts of a Korean village would disappear from a map that stopped at the last house?

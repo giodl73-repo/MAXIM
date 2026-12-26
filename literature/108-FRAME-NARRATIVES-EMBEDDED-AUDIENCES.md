@@ -40,3 +40,7 @@ See also [Interruption in Jacques le fataliste](INTERRUPTION-IN-JACQUES-LE-FATAL
 ## Stories from the Nile Valley
 
 - [A sailor before the serpent king](A-SAILOR-BEFORE-THE-SERPENT-KING.md) · How does the story inside The Shipwrecked Sailor prepare the listener for an uncertain return?
+
+## Promises and proofs in Lang’s Arabian Nights
+
+- [The question that puts a giant back in a jar](THE-QUESTION-THAT-PUTS-A-GIANT-BACK-IN-A-JAR.md) · Why does the fisherman ask for proof of something he saw himself?

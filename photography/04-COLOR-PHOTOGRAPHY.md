@@ -412,3 +412,7 @@ Slides are positives with very limited latitude — what you see in the scan is 
 ## Landscape, still life and photographic essays
 
 - [Underwater photography and the loss of red light](UNDERWATER-PHOTOGRAPHY-AND-THE-LOSS-OF-RED-LIGHT.md)
+
+## Making a view from photographs
+
+- [Six infrared images in one view of the Pillars of Creation](SIX-INFRARED-IMAGES-IN-ONE-VIEW-OF-THE-PILLARS-OF-CREATION.md) · What relationship does the color of a Webb image have to the wavelengths the camera recorded?

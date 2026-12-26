@@ -12,3 +12,7 @@ That omission puts the reader outside a circle of listeners inside the fiction. 
 
 - [The frame of Attar's Conference of the Birds](THE-FRAME-OF-ATTARS-CONFERENCE-OF-THE-BIRDS.md)
 - [The worn edges of Poe’s purloined letter](THE-WORN-EDGES-OF-POES-PURLOINED-LETTER.md) · What turns Dupin’s suspicion about the letter in the card rack into confidence?
+
+## Promises and proofs in Lang’s Arabian Nights
+
+- [The fourth cast in the fisherman’s tale](THE-FOURTH-CAST-IN-THE-FISHERMANS-TALE.md) · How does a rule about daily work put a limit on the suspense?

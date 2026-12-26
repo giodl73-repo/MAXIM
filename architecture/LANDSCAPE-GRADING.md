@@ -19,3 +19,7 @@ The illustrative signed elevation change is −0.30 m. Dividing by 15.00 m and m
 ## Reading a designed landscape
 
 - [A temple on a former quarry in Paris](A-TEMPLE-ON-A-FORMER-QUARRY-IN-PARIS.md) · How did an open quarry and a tunnel entrance become two different scenes in the Parc des Buttes-Chaumont?
+
+## New landscapes on old sites
+
+- [A hill between an expressway and a harbor walk](A-HILL-BETWEEN-AN-EXPRESSWAY-AND-A-HARBOR-WALK.md) · Why raise ground along one side of a park promenade and slope it toward the water on the other?

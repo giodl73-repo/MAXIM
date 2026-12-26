@@ -19,3 +19,7 @@ In the OECD framework, spending is public when it is managed by general governme
 See also [Social welfare](SOCIAL-WELFARE.md).
 
 See also [Public pensions](../economics/PUBLIC-PENSIONS.md).
+
+## The administration of old-age assistance in 1935
+
+- [Local offices inside one state assistance plan](LOCAL-OFFICES-INSIDE-ONE-STATE-ASSISTANCE-PLAN.md) · How could statewide coverage coexist with a county welfare office in the 1935 scheme?

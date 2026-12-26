@@ -64,3 +64,7 @@ See also [Post-Enumeration Surveys](POST-ENUMERATION-SURVEYS.md).
 ## Related articles
 
 - [Resolving nonresponse in the 2020 U.S. census](RESOLVING-NONRESPONSE-IN-THE-2020-U-S-CENSUS.md)
+
+## Following a family through US census records
+
+- [The numbers written over a veteran’s answer](../social-history/THE-NUMBERS-WRITTEN-OVER-A-VETERANS-ANSWER.md) · What should a family historian make of 2-1-0-0 in the military columns of the 1910 census?

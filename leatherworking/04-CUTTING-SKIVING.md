@@ -355,3 +355,7 @@ CONSISTENT HOLE SPACING:
 **Edge beveling must be done before any edge finishing.** You cannot burnish a sharp 90° corner — the fibers won't consolidate properly. The bevel chamfers the corner, creating the surface that burnishes. Beveling also removes the sharpest part of the edge that would catch on things and cause premature wear.
 
 **Marble matters more for heavy leather.** On thin garment leather (2–3 oz), a self-healing mat is adequate. On 7–9 oz saddle or belt leather, you need the hardness and flatness of marble — the leather is stiff enough that a soft surface causes the cut to deflect slightly, and the heavy knife requires firm support to cut cleanly in one stroke.
+
+## From flat leather to a finished shoe
+
+- [The first outline on a shoemaker’s last](THE-FIRST-OUTLINE-ON-A-SHOEMAKERS-LAST.md) · Why would a pattern cutter draw a shoe on a wooden form before making a flat template?

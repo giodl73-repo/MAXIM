@@ -520,3 +520,7 @@ The trade distinction is blurring. Most contemporary metalsmiths work in all pre
 | Enamel work on a piece | Enamellist specialist (not standard bench jeweler) |
 | Insurance appraisal | Certified appraiser (GIA GG + appraiser credential) |
 | Estate jewelry valuation | Auction house specialist (Sotheby's, Christie's) |
+
+## Details in gold jewelry
+
+- [A chain built from figures of eight](A-CHAIN-BUILT-FROM-FIGURES-OF-EIGHT.md) · Which part of an elaborate gold necklace gives the clearest clue to its method of assembly?

@@ -14,3 +14,7 @@ With those pages separated, an image of early Kyiv can convey both its connectio
 
 - [25 — Eastern Orthodox Christianity and Conciliar Authority](../religious-studies/25-EASTERN-ORTHODOX-CONCILIAR-AUTHORITY.md)
 - [A reply on the same piece of birch bark in Novgorod](../social-history/A-REPLY-ON-THE-SAME-PIECE-OF-BIRCH-BARK-IN-NOVGOROD.md) · How many journeys might be preserved on one medieval letter?
+
+## Learning and statehood in Ukraine
+
+- [The short life of a law faculty in Kamianets-Podilskyi](../social-history/THE-SHORT-LIFE-OF-A-LAW-FACULTY-IN-KAMIANETS-PODILSKYI.md) · Could a student entering the new Ukrainian university in October 1918 have enrolled in law?

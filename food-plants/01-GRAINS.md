@@ -327,3 +327,11 @@ RESULTS (1960-1990):
 **The Green Revolution ≠ GMO.** Borlaug used conventional hybridization and selection. No genetic engineering. The semi-dwarf genes were present in traditional Japanese varieties.
 
 **White rice ≠ bad rice.** Milling removes bran and germ → removes fiber, B vitamins, minerals. The tradeoff: white rice stores much longer without rancidity (germ oils go rancid). In food security contexts, milling is often worth the nutrient loss.
+
+## Fieldwork before the modern combine
+
+- [The wheat left behind a self-rake reaper](../agriculture/THE-WHEAT-LEFT-BEHIND-A-SELF-RAKE-REAPER.md) · What was still loose on the ground after a self-rake reaper had passed?
+
+## What leaves a grain mill
+
+- [A miller’s case for larger flakes of bran](../culinary-history/A-MILLERS-CASE-FOR-LARGER-FLAKES-OF-BRAN.md) · Why would a flour mill want part of a wheat kernel to resist breaking up?

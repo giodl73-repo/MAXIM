@@ -14,3 +14,7 @@ John’s descent from the pulpit gave the order a second master. Since masters u
 
 - [Christian religious orders and lay associates](CHRISTIAN-RELIGIOUS-ORDERS-AND-LAY-ASSOCIATES.md)
 - [Electing an abbess and appointing a prioress at Fontevraud](ELECTING-AN-ABBESS-AND-APPOINTING-A-PRIORESS-AT-FONTEVRAUD.md) · Why could an elected abbess face a challenge when she named a prioress?
+
+## Life under the Rule of Benedict
+
+- [The Lenten book issued to each monk](THE-LENTEN-BOOK-ISSUED-TO-EACH-MONK.md) · What can a rule for reading reveal about a monastery’s supply of books?

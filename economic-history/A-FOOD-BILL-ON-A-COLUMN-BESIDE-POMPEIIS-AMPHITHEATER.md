@@ -12,3 +12,7 @@ Try the alternative of one *as* apiece for wine and cheese. It raises the subtot
 
 - [Workshops in Roman Pompeii and the Fullonica of Stephanus](../historical-geography/WORKSHOPS-IN-ROMAN-POMPEII-AND-THE-FULLONICA-OF-STEPHANUS.md)
 - [The elephant beside the name of Sabratha at Ostia](THE-ELEPHANT-BESIDE-THE-NAME-OF-SABRATHA-AT-OSTIA.md) · Can a floor mosaic at Ostia tell us what a particular ship carried from North Africa?
+
+## Work and households in the last years of Pompeii
+
+- [A Pompeian shop before and after the earthquake](../historical-geography/A-POMPEIAN-SHOP-BEFORE-AND-AFTER-THE-EARTHQUAKE.md) · Which traces of a business on the Via dell’Abbondanza belong to the years before the eruption?

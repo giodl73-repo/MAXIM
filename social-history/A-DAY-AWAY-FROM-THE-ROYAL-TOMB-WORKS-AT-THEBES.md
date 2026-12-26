@@ -12,3 +12,7 @@ How many sick workers does Pennub’s entry add to a count? Zero on the evidence
 
 - [Riverbank grain collection in Ramesside Egypt](../historical-geography/RIVERBANK-GRAIN-COLLECTION-IN-RAMESSIDE-EGYPT.md)
 - [Where the broken figures of Hatshepsut stood](../archaeology/WHERE-THE-BROKEN-FIGURES-OF-HATSHEPSUT-STOOD.md) · How can two royal figures wearing the same crown belong to different parts of a temple?
+
+## Work and households in New Kingdom Egypt
+
+- [Hiring a donkey in the royal tomb workers’ village](../economic-history/HIRING-A-DONKEY-IN-THE-ROYAL-TOMB-WORKERS-VILLAGE.md) · Why do donkeys appear in legal records as well as accounts at Deir el-Medina?

@@ -321,3 +321,7 @@ Ultra-processed food characteristics:
 ## Household recipes as evidence
 
 - [The tin of coconut in Mary Kennedy Core’s cookbook](THE-TIN-OF-COCONUT-IN-MARY-KENNEDY-CORES-COOKBOOK.md) · Whose kitchen did a shortcut with packaged coconut anticipate?
+
+## Afghan cities under changing rulers
+
+- [Fruit tins and wool cloth in 1930s Kandahar](../economic-history/FRUIT-TINS-AND-WOOL-CLOTH-IN-1930S-KANDAHAR.md) · How much can two factory descriptions tell us about the pace of industrialization in Kandahar?

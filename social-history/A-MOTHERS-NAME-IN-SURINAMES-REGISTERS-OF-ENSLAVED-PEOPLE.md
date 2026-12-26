@@ -15,3 +15,7 @@ Treat a compatible mother and daughter as a lead until you can check movements b
 - [85 — The Guiana Plantation Coast and Maroon Settlements](../historical-geography/85-GUIANA-PLANTATION-COAST-MAROON-SETTLEMENTS.md)
 - [The streets that followed shell ridges in Paramaribo](../historical-geography/THE-STREETS-THAT-FOLLOWED-SHELL-RIDGES-IN-PARAMARIBO.md) · How did builders extend the Dutch colonial capital of Suriname beyond naturally drained land?
 - [A newspaper search with a known answer](../historiography/A-NEWSPAPER-SEARCH-WITH-A-KNOWN-ANSWER.md) · What can a missed word on a page you have already found tell you about a newspaper search?
+
+## Colonial power in the Guianas
+
+- [A second working term for Javanese migrants in Suriname](../historical-geography/A-SECOND-WORKING-TERM-FOR-JAVANESE-MIGRANTS-IN-SURINAME.md) · When did the first contract cease to explain a Javanese worker’s presence in Suriname?

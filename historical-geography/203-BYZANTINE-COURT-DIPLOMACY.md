@@ -36,3 +36,15 @@ The chapter names September and October dates for receptions. The year and the c
 ## Institutions and cities of Italy
 
 - [A bridge among the churches of Norman Palermo](A-BRIDGE-AMONG-THE-CHURCHES-OF-NORMAN-PALERMO.md) · What does the Admiral’s Bridge add to a history of Norman rule in Sicily?
+
+## Denmark in the Viking Age
+
+- [A Byzantine official’s seal in a Danish marketplace](A-BYZANTINE-OFFICIALS-SEAL-IN-A-DANISH-MARKETPLACE.md) · How far can a lead fragment at Tissø trace the travels of Theodosios?
+
+## The Habsburg court in Vienna
+
+- [The six chamberlains on duty in Vienna](../social-history/THE-SIX-CHAMBERLAINS-ON-DUTY-IN-VIENNA.md) · Why did a long list of imperial chamberlains tell so little about who was at court on a given day?
+
+## Power at the Byzantine court
+
+- [A new place in the Byzantine order of honours](../political-history/A-NEW-PLACE-IN-THE-BYZANTINE-ORDER-OF-HONOURS.md) · How did Alexius I keep a promise to one relative while giving his elder brother a higher rank?

@@ -55,3 +55,7 @@ See also [the historical geography overview](00-OVERVIEW.md).
 - To interpret the declaration, identify the speakers, the audience, and the commitment the document records.
 
 See also [Caribbean Plantation Economies](23-CARIBBEAN-PLANTATION-ECONOMIES.md).
+
+## Revolution around the Atlantic
+
+- [Haiti as a promise and a warning](HAITI-AS-A-PROMISE-AND-A-WARNING.md) · Why did the Haitian Revolution make some Atlantic elites more hesitant about independence?

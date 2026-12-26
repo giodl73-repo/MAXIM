@@ -15,3 +15,7 @@ Write a headline that keeps both the unit and the date clear. *MoMA plans new di
 - [A private Vermeer on loan at the Rijksmuseum](A-PRIVATE-VERMEER-ON-LOAN-AT-THE-RIJKSMUSEUM.md)
 - [A door hinge among the paintings at the Barnes](A-DOOR-HINGE-AMONG-THE-PAINTINGS-AT-THE-BARNES.md) · What could a piece of household ironwork teach a visitor looking at paintings in Philadelphia?
 - [Where the broken figures of Hatshepsut stood](../archaeology/WHERE-THE-BROKEN-FIGURES-OF-HATSHEPSUT-STOOD.md) · How can two royal figures wearing the same crown belong to different parts of a temple?
+
+## A collector’s room as a viewing device
+
+- [A museum label on the far side of a painting](A-MUSEUM-LABEL-ON-THE-FAR-SIDE-OF-A-PAINTING.md) · What does moving a caption behind a glass easel ask a museum visitor to do?

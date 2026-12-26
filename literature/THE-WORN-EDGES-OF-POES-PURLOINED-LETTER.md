@@ -15,3 +15,7 @@ Reread the explanation up to the point where Dupin first notices the rack. His t
 - [The detective novel](THE-DETECTIVE-NOVEL.md)
 - [The dust swept away in Antigone](THE-DUST-SWEPT-AWAY-IN-ANTIGONE.md) · Why does the guard have to tell Creon about the same body twice?
 - [The alphabet Malvolio wants in Twelfth Night](THE-ALPHABET-MALVOLIO-WANTS-IN-TWELFTH-NIGHT.md) · How does Malvolio turn a failed spelling test into proof of Olivia’s affection?
+
+## Listening to Poe’s narrator
+
+- [The last sound of Fortunato’s bells](THE-LAST-SOUND-OF-FORTUNATOS-BELLS.md) · What changes when the same costume makes a sound twice in the catacombs?

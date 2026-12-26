@@ -12,3 +12,7 @@ Model the arrangement with just four country cards, Canada, Morocco, Peru and Za
 
 - [International Institutions: UN, WTO, IMF](06-INTERNATIONAL-INSTITUTIONS.md)
 - [A century between a minister and an ambassador in Switzerland](A-CENTURY-BETWEEN-A-MINISTER-AND-AN-AMBASSADOR-IN-SWITZERLAND.md) · Why would a list of ambassadors miss a century of diplomatic relations between the United States and Switzerland?
+
+## A treaty from conference to archive
+
+- [Sixty votes for the text of a convention](../law/SIXTY-VOTES-FOR-THE-TEXT-OF-A-CONVENTION.md) · What could a two-thirds majority settle at an international conference?

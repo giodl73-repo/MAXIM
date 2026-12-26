@@ -11,3 +11,7 @@ After 1845, parochial boards acquired responsibility for poor relief. Representa
 ## See also
 
 - [Christianity](09-CHRISTIANITY.md)
+
+## Augustine on preaching
+
+- [The moment applause stopped in Caesarea](THE-MOMENT-APPLAUSE-STOPPED-IN-CAESAREA.md) · Why did Augustine value tears above applause during one sermon?

@@ -602,3 +602,7 @@ studio. The late work — the dark, almost monochromatic panels — is sometimes
 as presaging his death. This biographical reading risks reducing the formal choices
 to symptom. The dark panels also solve formal problems Rothko had been working on;
 they are not simply documents of depression.
+
+## Looking across different kinds of art
+
+- [An eye in motion and a moving work](AN-EYE-IN-MOTION-AND-A-MOVING-WORK.md) · How can a still photograph and a suspended mobile both organize movement?

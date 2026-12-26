@@ -15,3 +15,7 @@ A dark line could result from a single impression with a mixed ink. The little s
 - [37 — Japanese Woodblock Edition States](37-JAPANESE-WOODBLOCK-EDITION-STATES.md)
 - [The free hand at a Javanese saron](../music-theory/THE-FREE-HAND-AT-A-JAVANESE-SARON.md) · What job does the player’s other hand do after a metal key sounds?
 - [Two slants of rain on Hiroshige’s bridge](TWO-SLANTS-OF-RAIN-ON-HIROSHIGES-BRIDGE.md) · Why do the streaks in Hiroshige’s sudden shower cross one another?
+
+## Views of Edo in print
+
+- [A red signature in a snow scene](A-RED-SIGNATURE-IN-A-SNOW-SCENE.md) · What does the name label contribute to the color scheme of Hiroshige’s temple view?

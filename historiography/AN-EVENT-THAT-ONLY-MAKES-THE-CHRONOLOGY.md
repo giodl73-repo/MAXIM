@@ -14,3 +14,7 @@ Before calling an event missing, say where you looked. A chapter, a dated mentio
 
 - [Building Chronologies from Historical Correspondence](14-CHRONOLOGIES-FROM-CORRESPONDENCE.md)
 - [The audience for a collection of world events](THE-AUDIENCE-FOR-A-COLLECTION-OF-WORLD-EVENTS.md) · How can the first six chapter headings tell us whom the editors imagined reading their world history?
+
+## Reading The Red True Story Book
+
+- [The prince’s war in the book that came second](THE-PRINCES-WAR-IN-THE-BOOK-THAT-CAME-SECOND.md) · In what order should a reader join the two parts of Prince Charlie’s adventures?

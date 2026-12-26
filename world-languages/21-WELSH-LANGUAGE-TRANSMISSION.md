@@ -61,3 +61,7 @@ For another comparison of evidence about a Celtic language, see [Irish Dialects 
 ## Related language structure
 
 - [Welsh soft mutation after possessives](WELSH-SOFT-MUTATION-AFTER-POSSESSIVES.md)
+
+## The courts of medieval Wales
+
+- [How a new castle moved an Anglesey community](../social-history/HOW-A-NEW-CASTLE-MOVED-AN-ANGLESEY-COMMUNITY.md) · Why did people from Llanfaes end up living beside an old court of the Welsh princes?

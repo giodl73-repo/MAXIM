@@ -14,3 +14,11 @@ The final rubric identifies the use of water and the naming of the Father, Son a
 
 - [Christian sacraments](CHRISTIAN-SACRAMENTS.md)
 - [Three ways a manuscript can continue after Mark 16:8](THREE-WAYS-A-MANUSCRIPT-CAN-CONTINUE-AFTER-MARK-16-8.md) · Where would an editor put the shorter ending in a copy that also has the longer one?
+
+## England in the Anglo-Saxon Chronicle
+
+- [The king who stood sponsor for his opponent](../political-history/THE-KING-WHO-STOOD-SPONSOR-FOR-HIS-OPPONENT.md) · How did Alfred become part of the baptism of Guthrum after the fighting in Wessex?
+
+## Rites in the Didache and Justin Martyr
+
+- [The part of the rite carried to absent members](THE-PART-OF-THE-RITE-CARRIED-TO-ABSENT-MEMBERS.md) · Where does Justin Martyr’s account of distribution extend beyond the gathering?

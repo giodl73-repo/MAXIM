@@ -537,3 +537,7 @@ PESTICIDE ENVIRONMENTAL FATE:
 **Economic Threshold logic prevents resistance too** — Spraying below ET not only wastes money; it also applies selection pressure without fully controlling the population, accelerating resistance while not achieving economic benefit. IPM's economic discipline and resistance discipline align: less spraying = better outcomes both ways.
 
 **Phosphorus is fundamentally non-renewable at human timescales** — Unlike nitrogen (Haber-Bosch can be powered by renewables), phosphorus must come from phosphate rock. There is no synthetic alternative. This makes P supply — geographically concentrated in Morocco — a genuine long-term food security constraint that doesn't have a technology fix, only recycling and efficiency improvements.
+
+## Working landscapes of Norway and Finland
+
+- [The ferry in Norway’s fertilizer trade](../historical-geography/THE-FERRY-IN-NORWAYS-FERTILIZER-TRADE.md) · What part did a ferry play in turning mountain water into an export industry at Rjukan and Notodden?

@@ -18,3 +18,7 @@ The published guide illustrates the information the markup needs to preserve. A 
 ## Related articles
 
 - [Finding aids for mixed-media collections](FINDING-AIDS-FOR-MIXED-MEDIA-COLLECTIONS.md)
+
+## An office record through time
+
+- [Two measurements for a row of office files](../public-administration/TWO-MEASUREMENTS-FOR-A-ROW-OF-OFFICE-FILES.md) · Why does a records inventory ask both how much space a series occupies and how quickly it grows?

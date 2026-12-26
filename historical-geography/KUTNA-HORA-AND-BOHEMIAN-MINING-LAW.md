@@ -11,3 +11,15 @@ The date of a legal text establishes when a framework was issued. A local disput
 ## See also
 
 - [Historical Geography](00-OVERVIEW.md)
+
+## Working landscapes of Norway and Finland
+
+- [The royal boundary around a Norwegian copper town](THE-ROYAL-BOUNDARY-AROUND-A-NORWEGIAN-COPPER-TOWN.md) · Why does the history of Røros extend beyond the houses rebuilt after 1679?
+
+## Historic communities in Slovakia and Moravia
+
+- [The ponds that supplied a Slovak mining town](THE-PONDS-THAT-SUPPLIED-A-SLOVAK-MINING-TOWN.md) · Why would the decline of metal mining affect works built to provide drinking water at Banská Štiavnica?
+
+## The Klondike beyond the rush
+
+- [The name on the Klondike Discovery Claim](THE-NAME-ON-THE-KLONDIKE-DISCOVERY-CLAIM.md) · Does the registration of a gold claim tell us who found the gold?

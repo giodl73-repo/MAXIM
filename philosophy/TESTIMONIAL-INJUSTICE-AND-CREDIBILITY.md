@@ -17,3 +17,7 @@ If reports from a group are routinely discounted, an organization can miss relev
 ## Related questions in epistemology
 
 - [Hermeneutical injustice and shared interpretive resources](HERMENEUTICAL-INJUSTICE-AND-SHARED-INTERPRETIVE-RESOURCES.md)
+
+## Testing a historical inference
+
+- [A boast mistaken for a confession](../historiography/A-BOAST-MISTAKEN-FOR-A-CONFESSION.md) · How can an admission that appears damaging to a ruler have been intended to win credit?

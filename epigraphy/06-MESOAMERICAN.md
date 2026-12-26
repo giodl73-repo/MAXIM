@@ -344,3 +344,7 @@ Significance:
 **Not all Maya codices were destroyed.** De Landa burned hundreds; four survive (three definitively, one recently authenticated). Additionally, many Post-Classic inscriptions survive on stone. The Classic Maya corpus is primarily in stone (stelae, lintels, stairways, buildings).
 
 **Zapotec may be older than Maya.** Monte Alban inscriptions (~500 BCE) predate the earliest clearly dated Maya inscriptions (~300 BCE). The relationship between Zapotec and Maya writing is an active research area.
+
+## Carving jade
+
+- [The second use of a polished jadeite blade](../art-history/THE-SECOND-USE-OF-A-POLISHED-JADEITE-BLADE.md) · Which traces on an Olmec carving point to a change in the way the stone was carried?

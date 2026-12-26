@@ -45,3 +45,7 @@ A letter with a date, sender, recipient, and place of delivery demonstrates one 
 - [Eastern and Western Armenian Standards](../world-languages/34-ARMENIAN-EASTERN-WESTERN-STANDARDS.md) discusses Armenian language standards and diaspora use.
 
 [Armenian Literature and the Manuscript Diaspora](../literature/66-ARMENIAN-LITERATURE-MANUSCRIPT-DIASPORA.md) traces a Gospel manuscript through New Julfa and its longer circulation.
+
+## Land and community in Idaho and Oregon
+
+- [The store and clinic that shared a building in John Day](THE-STORE-AND-CLINIC-THAT-SHARED-A-BUILDING-IN-JOHN-DAY.md) · What drew customers to Kam Wah Chung after the height of Chinese mining in eastern Oregon?

@@ -442,3 +442,7 @@ See also [Inspecting induction-hardened steel](INSPECTING-INDUCTION-HARDENED-STE
 ## Steel products from the mill
 
 - [Cold-rolled sheet that went through a heater](COLD-ROLLED-SHEET-THAT-WENT-THROUGH-A-HEATER.md) · Why might a mill heat a coil after going to the trouble of rolling the sheet cold?
+
+## Aluminum at the mill
+
+- [Why a mill stretches thick aluminum plate](WHY-A-MILL-STRETCHES-THICK-ALUMINUM-PLATE.md) · What work remains for a stretcher after the rolls have set the thickness of a plate?

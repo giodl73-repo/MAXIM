@@ -60,3 +60,7 @@ See also [orchestration](08-ORCHESTRATION.md).
 
 - [The horn in Beethoven’s Quintet for Piano and Winds](THE-HORN-IN-BEETHOVENS-QUINTET-FOR-PIANO-AND-WINDS.md) · How does the return of the piano tune help you find the horn’s song in the Andante?
 - [The extra bass in Schubert’s Trout Quintet](THE-EXTRA-BASS-IN-SCHUBERTS-TROUT-QUINTET.md) · What can the cello do when a double bass takes the lowest line?
+
+## What sets the sound in motion
+
+- [Three music racks on a single keyboard instrument](THREE-MUSIC-RACKS-ON-A-SINGLE-KEYBOARD-INSTRUMENT.md) · Who could use the two side racks on a small German positive organ?

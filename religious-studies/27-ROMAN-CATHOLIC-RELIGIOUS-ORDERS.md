@@ -51,3 +51,7 @@ For how two rules interpret the same passage from Acts about sharing goods, see 
 - Identify the rule, edition, and chapter.
 - Ask which aspect of communal life the provision regulates.
 - Match claims about observed practice to a place, date, and local record.
+
+## England’s monasteries under Henry VIII
+
+- [The pensions of Kirkham’s last canons](../social-history/THE-PENSIONS-OF-KIRKHAMS-LAST-CANONS.md) · Why did a valuation above the royal cutoff buy Kirkham Priory only three more years?

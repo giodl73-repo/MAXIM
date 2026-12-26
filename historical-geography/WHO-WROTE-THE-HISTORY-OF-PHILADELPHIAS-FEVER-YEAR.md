@@ -15,3 +15,7 @@ That arrangement changes the historical question. A revised judgment might refle
 - [History from Below: Workers and Everyday Life](../social-history/03-HISTORY-FROM-BELOW.md)
 - [The boarding bill behind the Lowell turnout](THE-BOARDING-BILL-BEHIND-THE-LOWELL-TURNOUT.md) · Why did a higher charge for meals and lodging lead Lowell mill workers to strike in 1836?
 - [Two prints of the Boston Massacre in a source lesson](../historiography/TWO-PRINTS-OF-THE-BOSTON-MASSACRE-IN-A-SOURCE-LESSON.md) · When do similar pictures give a history class only one line of evidence?
+
+## Federal authority in the early republic
+
+- [The senators who left Philadelphia early](THE-SENATORS-WHO-LEFT-PHILADELPHIA-EARLY.md) · How did the temporary capital affect the continuity of representation in the Senate during the 1790s?

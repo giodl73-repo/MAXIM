@@ -16,3 +16,7 @@ This is the value of recurring witnesses. A sponsor or marriage witness may conn
 ## Following families through administrative records
 
 - [The two addresses on a passenger manifest](THE-TWO-ADDRESSES-ON-A-PASSENGER-MANIFEST.md) · Whose address should I trace when a passenger names contacts on both sides of the Atlantic?
+
+## Following a family through US census records
+
+- [When a child vanishes under a stepfather’s surname](WHEN-A-CHILD-VANISHES-UNDER-A-STEPFATHERS-SURNAME.md) · How can a family historian trace a child who disappears from a name search after a parent remarries?

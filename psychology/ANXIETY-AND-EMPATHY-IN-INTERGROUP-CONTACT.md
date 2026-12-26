@@ -9,3 +9,7 @@ After a joint activity, participants can report how anxious they expect another 
 ## See also
 
 - [Intergroup contact](INTERGROUP-CONTACT.md)
+
+## Models of interaction in early social psychology
+
+- [An apology addressed to an imagined judge](../sociology/AN-APOLOGY-ADDRESSED-TO-AN-IMAGINED-JUDGE.md) · Why can embarrassment arise before anyone has expressed disapproval?

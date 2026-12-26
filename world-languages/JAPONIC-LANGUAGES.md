@@ -17,3 +17,7 @@ Ryukyuan varieties have often been called dialects of Japanese. In historical cl
 ## Related Japonic Coverage
 
 - [Ryukyuan Languages](RYUKYUAN-LANGUAGES.md)
+
+## Small contrasts in Japanese descriptions
+
+- [Heading toward Kyoto or naming the destination](HEADING-TOWARD-KYOTO-OR-NAMING-THE-DESTINATION.md) · What changes when へ replaces に after a Japanese place name?

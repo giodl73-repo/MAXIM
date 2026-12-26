@@ -11,3 +11,7 @@ Two Friends who both remain seated may therefore have made quite different judgm
 ## See also
 
 - [Religious silence as practice](RELIGIOUS-SILENCE-AS-PRACTICE.md)
+
+## Paired counsels in Gregory’s Pastoral Rule
+
+- [When silence becomes the difficult habit](WHEN-SILENCE-BECOMES-THE-DIFFICULT-HABIT.md) · Why can a pastoral rule criticize both excessive talk and excessive silence?

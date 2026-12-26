@@ -50,3 +50,15 @@ See also [Postal Money Orders and Remittances](POSTAL-MONEY-ORDERS-AND-REMITTANC
 ## Organizing rural services
 
 - [A rural mail petition reaches an inspector](A-RURAL-MAIL-PETITION-REACHES-AN-INSPECTOR.md) · Why could bringing the mail closer to farms put a village post office at risk?
+
+## Collecting the Penny Black
+
+- [A Penny Black mailed a day too soon](../art-history/A-PENNY-BLACK-MAILED-A-DAY-TOO-SOON.md) · Can a stamp on a dated letter prove that the stamp paid the postage?
+
+## Advertising through the US mail
+
+- [Twenty times the mail in a larger country](../historical-geography/TWENTY-TIMES-THE-MAIL-IN-A-LARGER-COUNTRY.md) · How much of the expansion of third-class mail can a population count explain?
+
+## Swiss routes and communications
+
+- [The slower carriage on a Swiss mountain pass](../social-history/THE-SLOWER-CARRIAGE-ON-A-SWISS-MOUNTAIN-PASS.md) · Why could a wealthy traveller in Graubünden pay more for a slower ride?

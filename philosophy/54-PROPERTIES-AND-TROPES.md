@@ -21,3 +21,11 @@ Suppose one leaf fades while the other stays green. On a trope account the first
 ## What a theory has to explain
 
 Some trope theories build objects out of associated tropes, while others allow subjects to bear them. A comparison can ask how each theory accounts for distinct objects that resemble one another, for a property change, and for recurring categories in science or everyday judgment. It helps to keep the theory of property instances separate from the larger theory of what objects are. [@r35Tropes]
+
+## Pragmatism in William James’s lectures
+
+- [A substance that survives every change of words](A-SUBSTANCE-THAT-SURVIVES-EVERY-CHANGE-OF-WORDS.md) · How would James test a dispute about an invisible bearer of properties?
+
+## Kinds of being in Aristotle’s Categories
+
+- [The whiteness of one horse](THE-WHITENESS-OF-ONE-HORSE.md) · Can something be particular without being a substance?

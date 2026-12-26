@@ -14,3 +14,7 @@ The courtesy form *Lei* can address a person of any gender. In *È arrivato?* an
 
 - [Standard Italian](STANDARD-ITALIAN.md)
 - [Subject omission in Italian](SUBJECT-OMISSION-IN-ITALIAN.md)
+
+## Small changes in an Italian noun phrase
+
+- [My brother and their brother in Italian](MY-BROTHER-AND-THEIR-BROTHER-IN-ITALIAN.md) · Why does fratello sometimes take an article next to a possessive?

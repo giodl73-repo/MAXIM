@@ -25,3 +25,7 @@ To compare two centers, identify the institutions attested at each and the kind 
 See also [Travel Rations on Achaemenid Roads](TRAVEL-RATIONS-ON-ACHAEMENID-ROADS.md).
 
 See also [Begram Storerooms and Kushan Exchange](BEGRAM-STOREROOMS-AND-KUSHAN-EXCHANGE.md).
+
+## Kingship in Achaemenid Iran
+
+- [Three ways through the gate of Xerxes](THREE-WAYS-THROUGH-THE-GATE-OF-XERXES.md) · How did a change of entrance alter the approach to the Persian court at Persepolis?

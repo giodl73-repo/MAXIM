@@ -364,3 +364,7 @@ ESCAPE AND RADIATE MODEL (Ehrlich & Raven, 1964):
 **Phenolics ≠ polyphenols ≠ antioxidants.** These are often conflated in popular writing. Phenolics (structural class) → polyphenols (multi-phenol compounds) → some have antioxidant activity in vitro. The in vivo relevance of antioxidant activity from dietary polyphenols is more complex than the ORAC (antioxidant capacity) scale used in marketing suggests.
 
 **Not all plant defense compounds are toxic to humans.** Many (caffeine, capsaicin, glucosinolates, terpenes) are below human toxicity thresholds at food doses. Some (solanine, cyanogenic glycosides, lectins) require cooking/processing. A few (ricin from castor bean, taxine from yew) are genuinely dangerous.
+
+## What the branch carries
+
+- [The branch hidden in a honey locust thorn](THE-BRANCH-HIDDEN-IN-A-HONEY-LOCUST-THORN.md) · How can a sharp point on a tree reveal its origin even when it has no tiny branches of its own?

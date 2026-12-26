@@ -17,3 +17,7 @@ The two scenes use the past at different scales. Scott adapts an account of a ba
 ## See also
 
 - [The novel](04-THE-NOVEL.md)
+
+## Reading the shape of a plot with Aristotle
+
+- [Herodotus in verse](HERODOTUS-IN-VERSE.md) · Would putting a history into meter turn it into a poem for Aristotle?

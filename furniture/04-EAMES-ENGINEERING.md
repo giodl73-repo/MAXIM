@@ -393,3 +393,7 @@ This maps directly to software product management: user need (guest), engineerin
 **Counterfeits are a genuine problem**: the fiberglass shell chairs are among the most counterfeited furniture objects in history. Chinese and other manufacturers produce near-identical shells at ~5–10% of authorized price. Detection requires checking weight, attachment geometry, glide quality, and — for historical pieces — the "Eames Herman Miller" mark stamped on the underside.
 
 **The Eames design process was not romantic improvisation**: Charles had strong mechanical intuition and understood manufacturing processes deeply. The prototyping process at the Eames Office was disciplined and iterative, similar to modern agile development — prototype, test, fail, revise, test again. The beauty of the output was a consequence of solving the technical problems correctly, not a separate aesthetic objective.
+
+## Inside a bentwood chair
+
+- [One chair number and two ways to bend the wood](ONE-CHAIR-NUMBER-AND-TWO-WAYS-TO-BEND-THE-WOOD.md) · Could two Thonet No. 14 chairs have different construction and both belong to the early production run?

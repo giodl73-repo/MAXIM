@@ -562,3 +562,7 @@ The person who produces tiles (in a factory or studio) and the person who instal
 | Studio ceramics education | Evaluate critique culture, kiln access, glaze chemistry, residency network, market support, and safety training. | Prestigious programs do not replace material/process competence. |
 | Meissen or export decoration | Track blank production, enamelling, subject specialization, export route, and decorating center. | Decoration site and body-production site may differ. |
 | Industrial tile production | Inspect powder preparation, dust pressing, press tonnage, drying, glazing, firing curve, and warpage control. | Large format magnifies small process errors. |
+
+## Evidence from the pottery works
+
+- [The repairer on a porcelain factory payroll](THE-REPAIRER-ON-A-PORCELAIN-FACTORY-PAYROLL.md) · Why might every new figure in an order pass through the hands of a repairer?

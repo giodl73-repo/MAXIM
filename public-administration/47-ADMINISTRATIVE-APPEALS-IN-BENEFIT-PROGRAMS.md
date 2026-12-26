@@ -11,3 +11,11 @@ Judicial review is a subsequent step in federal district court. The agency's reg
 ## See also
 
 - [Administrative Appeals and Standards of Review](17-ADMINISTRATIVE-APPEALS-STANDARDS.md)
+
+## Reading a dependent child case in 1935
+
+- [Two hearings in the files of a child aid program](../sociology/TWO-HEARINGS-IN-THE-FILES-OF-A-CHILD-AID-PROGRAM.md) · Was the family or the administering agency entitled to be heard?
+
+## Registers of homestead land
+
+- [A notice before land reverted](A-NOTICE-BEFORE-LAND-REVERTED.md) · How could an apparent absence from a homestead enter the register’s decision?

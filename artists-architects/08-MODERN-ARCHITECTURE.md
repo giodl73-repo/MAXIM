@@ -439,3 +439,7 @@ Mies is the most influential architect of the mid-20th century. His two phrases 
 **Mies' buildings are cold and inhuman** — This is a legitimate criticism of many buildings inspired by Mies. The original buildings (Barcelona Pavilion, Farnsworth House, Seagram Building) are exercises in restraint that achieve a specific kind of beauty through precision. The copies are often cold because they lack the original's proportional care, material quality, and structural honesty.
 
 **Wright was difficult to work with** — Yes. He was egocentric, frequently dishonest about costs, had affairs with clients' wives, and left multiple wives and families. Taliesin (his studio commune) had cult-like characteristics. His architecture is outstanding; his character was not. These are separable.
+
+## Houses and their plans
+
+- [Croquet balls at the edge of a roof](../architecture-history/CROQUET-BALLS-AT-THE-EDGE-OF-A-ROOF.md) · Which parts of the Weltzheimer-Johnson House belong to a familiar plan and which distinguish this commission?

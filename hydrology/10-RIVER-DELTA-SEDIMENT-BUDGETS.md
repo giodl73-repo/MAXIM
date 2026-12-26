@@ -47,3 +47,7 @@ See also [rivers and floodplains](04-RIVERS-FLOODPLAINS.md) and [coastal systems
 ## Related Hydrology Entries
 
 - [Sediment Storage in River Basins](17-SEDIMENT-STORAGE-IN-RIVER-BASINS.md)
+
+## South American landscapes from above
+
+- [The wandering brown edge in the Río de la Plata](../geography/THE-WANDERING-BROWN-EDGE-IN-THE-RIO-DE-LA-PLATA.md) · Which way does the muddy front move between spring and summer in the Río de la Plata?

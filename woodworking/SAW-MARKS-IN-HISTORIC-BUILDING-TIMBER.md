@@ -18,3 +18,7 @@ At the Springer house the survey also records pegged joints at the rafter peaks 
 ## Carpentry in historic buildings
 
 - [Four knife strokes on a timber frame](../construction-materials/FOUR-KNIFE-STROKES-ON-A-TIMBER-FRAME.md) · Why might a carpenter mark a fourth timber with four strokes even when a reader expects IV?
+
+## Working timber into a building
+
+- [A hand-hewn frame behind sawn boards](../construction-materials/A-HAND-HEWN-FRAME-BEHIND-SAWN-BOARDS.md) · Could an adze mark and the marks of a water-powered saw belong to the same building campaign?

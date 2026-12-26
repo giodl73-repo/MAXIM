@@ -38,3 +38,7 @@ Record the basket's catalogue number as well as the names used for the maker. Ma
 See also [Greek vase painting attribution](20-GREEK-VASE-PAINTING-ATTRIBUTION.md) for a distinct tradition in which the wording of an attribution carries evidentiary weight.
 
 See also [Basketry](BASKETRY.md).
+
+## Tlingit and Haida encounters
+
+- [The Haida crest pole given away twice](../historical-geography/THE-HAIDA-CREST-POLE-GIVEN-AWAY-TWICE.md) · What happened to the Yeltatzie family history represented on a pole collected for the St Louis exposition?

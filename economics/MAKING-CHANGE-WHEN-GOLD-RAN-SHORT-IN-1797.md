@@ -15,3 +15,11 @@ The total value in the customer’s hand has stayed constant. Changing its divis
 - [Monetary policy](MONETARY-POLICY.md)
 - [The opening stock of the Rochdale Pioneers](THE-OPENING-STOCK-OF-THE-ROCHDALE-PIONEERS.md) · Where would you look for the cooperative’s plans to build homes if the store inventory lists flour and butter?
 - [Where an Athenian merchant could challenge a silver coin](../economic-history/WHERE-AN-ATHENIAN-MERCHANT-COULD-CHALLENGE-A-SILVER-COIN.md) · Who had authority to settle a dispute over silver at the port of Piraeus?
+
+## Banking institutions in nineteenth-century argument
+
+- [The highway Adam Smith wanted to lift into the air](THE-HIGHWAY-ADAM-SMITH-WANTED-TO-LIFT-INTO-THE-AIR.md) · Why does Smith compare circulating paper to reclaiming road space?
+
+## Building the Baltic republics
+
+- [The Sunday that delayed Lithuania’s currency exchange](../economic-history/THE-SUNDAY-THAT-DELAYED-LITHUANIAS-CURRENCY-EXCHANGE.md) · Why was the first day to exchange old money for litas different from the date on the notes?

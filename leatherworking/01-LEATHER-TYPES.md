@@ -307,3 +307,7 @@ Appendix II = regulated (permit required for trade).
 **Top-grain is not top-quality.** The name misleads. "Top grain" means the grain was at the top (as opposed to split), but the buffing and heavy finishing that characterizes top grain reduces its long-term performance vs. full grain. The finish coat that makes top grain look uniform is also the part that eventually cracks and peels.
 
 **Vegan leather is not leather at all.** Products labeled "vegan leather" contain no animal products. They are various synthetic materials: PU (polyurethane), PVC (vinyl), mycelium-based, apple/pineapple fiber-based. Some of these are genuinely interesting materials, but calling them "leather" is purely marketing. They have different properties, different failure modes, and require different care than actual leather.
+
+## What happened to the hide
+
+- [A sheet made from leather particles](A-SHEET-MADE-FROM-LEATHER-PARTICLES.md) · What does a fifty percent threshold tell us about the structure of recycled leather fiber?

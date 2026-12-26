@@ -16,3 +16,7 @@ The effect downstream depends on where the facility sits, which areas drain to i
 - [Floodable Public Spaces and Drainage](35-FLOODABLE-PUBLIC-SPACES-AND-DRAINAGE.md)
 
 See also [Urban drainage system asset management](38-URBAN-DRAINAGE-ASSET-MANAGEMENT.md).
+
+## Water in designed landscapes
+
+- [Where the water goes after play at Pier 2](../architecture/WHERE-THE-WATER-GOES-AFTER-PLAY-AT-PIER-2.md) · What connects a water playground to the lawn beside it at Brooklyn Bridge Park?

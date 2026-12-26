@@ -59,3 +59,7 @@ See also [Baltic Port Cities and Commercial Law](43-BALTIC-PORTS-COMMERCIAL-LAW.
 See also [Shahbandars at Malacca](SHAHBANDARS-AT-MALACCA.md).
 
 See also [Maritime Southeast Asia](MARITIME-SOUTHEAST-ASIA.md).
+
+## A voyage across ninth-century Asia
+
+- [A string of Tang coins in the Java Sea](A-STRING-OF-TANG-COINS-IN-THE-JAVA-SEA.md) · What could a group of corroded coins say about payment on an Asian trading voyage?

@@ -13,3 +13,7 @@ The University of Michigan exhibit describes these early Manila texts as printed
 ## See also
 
 - [24 — Study and Transmission of Religious Texts](24-RELIGIOUS-TEXTS-TRANSMISSION.md)
+
+## Ocean crossings in the early modern world
+
+- [Manila before the silver ships from Acapulco](../historical-geography/MANILA-BEFORE-THE-SILVER-SHIPS-FROM-ACAPULCO.md) · Whom could a merchant have met in Manila before the Spanish galleon trade began?

@@ -397,3 +397,7 @@ Lower incarceration rates do not mean utopian crime-free societies. Germany has 
 
 **Recidivism Is Not Fixed**
 Common claim: recidivism is ~66% within 3 years. This measures *rearrest*, not reconviction or reincarceration. Many rearrests do not result in conviction. More importantly, recidivism varies enormously by offense type, age, program participation, housing stability, employment, and support services. It is not a fixed property of "criminals."
+
+## The changing regime at Eastern State
+
+- [The doors missing from an early cellblock](THE-DOORS-MISSING-FROM-AN-EARLY-CELLBLOCK.md) · How could a guard serve meals along a corridor without cell doors?

@@ -14,3 +14,7 @@ Traceability also leaves open the question of adequacy. Two well-documented resu
 
 - [Precision Metrology](../metalworking/09-PRECISION-METROLOGY.md)
 - [Where the meter began on a platinum-iridium bar](WHERE-THE-METER-BEGAN-ON-A-PLATINUM-IRIDIUM-BAR.md) · Where did the length of a line standard begin and end?
+
+## Reading SI notation on a label
+
+- [A litre that looks like eleven](A-LITRE-THAT-LOOKS-LIKE-ELEVEN.md) · What can the capital L rescue on a poorly printed package?

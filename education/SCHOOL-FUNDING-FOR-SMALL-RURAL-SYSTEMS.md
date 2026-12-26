@@ -9,3 +9,7 @@ A small rural district and a larger district may each serve a sparse population.
 ## See also
 
 - [School funding sources](37-SCHOOL-FUNDING-SOURCES.md)
+
+## School work in Booker T. Washington’s memoir
+
+- [Recitations in a former henhouse](RECITATIONS-IN-A-FORMER-HENHOUSE.md) · How many schoolrooms were hiding in Tuskegee’s first farm inventory?

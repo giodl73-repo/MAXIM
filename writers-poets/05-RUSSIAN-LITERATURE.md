@@ -415,3 +415,7 @@ Chekhov's four major plays (The Seagull, Uncle Vanya, Three Sisters, The Cherry 
 See also [Russian realism](RUSSIAN-REALISM.md).
 
 See also [Soviet literary samizdat](SOVIET-LITERARY-SAMIZDAT.md).
+
+## People and the weight of the past
+
+- [Tolstoy’s locomotive and the movements of nations](../historiography/TOLSTOYS-LOCOMOTIVE-AND-THE-MOVEMENTS-OF-NATIONS.md) · What is wrong with explaining a train’s motion by pointing to its turning wheels?

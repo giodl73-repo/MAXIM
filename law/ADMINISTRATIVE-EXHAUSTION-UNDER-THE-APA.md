@@ -11,3 +11,7 @@ The distinction helps identify what to look for in a case. A document proposing 
 ## See also
 
 - [Law](00-OVERVIEW.md)
+
+## Tracing a US statute through the books
+
+- [Where the rest of a homeland security act went](WHERE-THE-REST-OF-A-HOMELAND-SECURITY-ACT-WENT.md) · What does the word principally do in a classification note?

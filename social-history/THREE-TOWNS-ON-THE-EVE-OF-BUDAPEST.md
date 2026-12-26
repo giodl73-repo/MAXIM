@@ -13,3 +13,7 @@ A search confined to Budapest might miss records filed by the earlier towns. A s
 - [Ottoman Hungary and Border Administration](../historical-geography/157-OTTOMAN-HUNGARY-BORDERS.md)
 - [Radio Prague after the invasion of August 1968](RADIO-PRAGUE-AFTER-THE-INVASION-OF-AUGUST-1968.md) · How could listeners keep hearing Czechoslovak broadcasts after Soviet troops occupied the main radio building?
 - [A family’s vertical slice of a Fujian tulou](../architecture-history/A-FAMILYS-VERTICAL-SLICE-OF-A-FUJIAN-TULOU.md) · How could dozens of households share one courtyard without each household occupying a separate floor?
+
+## Jewish refuge in wartime Europe
+
+- [What a Swedish certificate could do in Budapest](WHAT-A-SWEDISH-CERTIFICATE-COULD-DO-IN-BUDAPEST.md) · Why did Raoul Wallenberg still have to intervene for people carrying papers of protection?

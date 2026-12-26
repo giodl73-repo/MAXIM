@@ -11,3 +11,11 @@ A plant can be moved, divided or replaced over the life of a collection. The ide
 ## See also
 
 - [horticulture](00-OVERVIEW.md)
+
+## New landscapes on old sites
+
+- [A botanical garden larger than its present namesake](../architecture/A-BOTANICAL-GARDEN-LARGER-THAN-ITS-PRESENT-NAMESAKE.md) · Why does the early garden at Fort Canning extend across several places on a modern visitor map?
+
+## Visitors in colonial Algeria
+
+- [A nursery for European cities in Algiers](../economic-history/A-NURSERY-FOR-EUROPEAN-CITIES-IN-ALGIERS.md) · Why might missing labels matter less to the operators of the Jardin d’Essai than to a visiting gardener?

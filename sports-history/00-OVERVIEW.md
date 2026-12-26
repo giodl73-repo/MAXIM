@@ -658,3 +658,7 @@ See also [Competitive pool swimming](COMPETITIVE-POOL-SWIMMING.md).
 See also [Road cycling competition](ROAD-CYCLING-COMPETITION.md).
 
 See also [Video review in football officiating](VIDEO-REVIEW-IN-FOOTBALL-OFFICIATING.md).
+
+## Reading equestrian results
+
+- [The burden Phar Lap carried back to Melbourne](THE-BURDEN-PHAR-LAP-CARRIED-BACK-TO-MELBOURNE.md) · Why should a comparison of Phar Lap’s three Melbourne Cups include a weight column?

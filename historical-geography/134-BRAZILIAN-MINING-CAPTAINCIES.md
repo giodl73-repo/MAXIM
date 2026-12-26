@@ -21,3 +21,7 @@ Record when a town acquired particular institutions and when the captaincy’s l
 ## Include the organization of labor
 
 Vila Rica’s population records document a mining society in which enslaved labor and racial classification mattered. A record of households or inhabitants can add social evidence to a map of gold-producing places. Its categories and coverage should be identified before it is used to compare towns or infer the whole workforce. [@r35VilaRicaPopulation]
+
+## Brazilian regions and national power
+
+- [What cattle trails carried into Brazil’s mining economy](WHAT-CATTLE-TRAILS-CARRIED-INTO-BRAZILS-MINING-ECONOMY.md) · Why would a history of eighteenth-century Minas Gerais follow a route south to the grasslands?

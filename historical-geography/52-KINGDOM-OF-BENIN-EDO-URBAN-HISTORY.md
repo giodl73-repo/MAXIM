@@ -48,3 +48,7 @@ See also [African kingdoms and trade](13-AFRICA-KINGDOMS.md) and [Benin court br
 - Specify whether the evidence concerns a site, the capital, or a wider settlement network.
 - Date the feature before using it to map a historical phase.
 - Separate archaeological context from later object provenance.
+
+## West African leadership in public memory
+
+- [A royal victory heard again at Benin’s palace](A-ROYAL-VICTORY-HEARD-AGAIN-AT-BENINS-PALACE.md) · Why were chiefs still sounding ivory clappers centuries after Esigie’s victory over the Igala kingdom?

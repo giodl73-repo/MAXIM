@@ -293,3 +293,11 @@ It probably helped by defining the outer boundary of the acceptable, making Linc
 
 **"Abolition was primarily a moral/religious movement."**
 Moral and religious arguments were essential. So were economic arguments (slavery's inefficiency; free labor economics), geopolitical arguments (US slavery weakening its standing), and legal arguments (natural law; constitutional interpretation). The eventual success required all of them operating simultaneously.
+
+## Enslavement and the scope of emancipation
+
+- [Bread for a lesson in reading](../social-history/BREAD-FOR-A-LESSON-IN-READING.md) · How did Frederick Douglass obtain instruction after teaching in the household stopped?
+
+## Congress and the expansion of slavery
+
+- [A petition the House could put aside without debate](../historical-geography/A-PETITION-THE-HOUSE-COULD-PUT-ASIDE-WITHOUT-DEBATE.md) · How did John Patton’s 1837 resolution allow a campaign against slavery to reach Congress without reaching the floor for discussion?

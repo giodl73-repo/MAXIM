@@ -12,3 +12,7 @@ Consider a sixteenth-century paper now cataloged in the archive. Its present add
 
 - [Spanish America](../historical-geography/208-SPANISH-AMERICA.md)
 - [The rebuilt vineyards of the upper Douro](THE-REBUILT-VINEYARDS-OF-THE-UPPER-DOURO.md) · How can the shape of a Portuguese vineyard reveal a break in production?
+
+## Towns in medieval Iberia
+
+- [Crossing a bridge with Barcelona goods in 1232](CROSSING-A-BRIDGE-WITH-BARCELONA-GOODS-IN-1232.md) · How far from the harbour could a Barcelona trader invoke the king’s toll exemption?

@@ -437,3 +437,7 @@ The folk etymology traces it to a Henry Work song (1875) about a grandfather's c
 
 **"Huygens' cycloidal cheeks are used in modern precision clocks."**
 No. The cycloidal cheeks require precise manufacturing of curved jaw plates and flexible suspension. In practice, keeping pendulum amplitude small (under 2°) and using the deadbeat escapement to minimize disturbance achieves better results with simpler geometry. The cycloidal correction is of order sin²(θ₀/2) ≈ θ₀²/4 — for θ₀ = 1°, this is negligible. Huygens' theoretical contribution was enormous; his specific mechanical solution was superseded.
+
+## Unfamiliar clocks and hands
+
+- [Two calendars on a four-dial clock](TWO-CALENDARS-ON-A-FOUR-DIAL-CLOCK.md) · Where does a reader look for the day of the week and the date on Roland Jarvis’s clock?

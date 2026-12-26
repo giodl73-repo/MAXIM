@@ -13,3 +13,11 @@ A timed report can add a different constraint, such as when an eclipse began rel
 ## See also
 
 - [Earth Motions](01-EARTH-MOTIONS.md)
+
+## Costs of the Peloponnesian War
+
+- [The lunar eclipse and the Athenian departure from Syracuse](../military-history/THE-LUNAR-ECLIPSE-AND-THE-ATHENIAN-DEPARTURE-FROM-SYRACUSE.md) · How did a delay over an eclipse change what Syracuse knew about the Athenian fleet?
+
+## Reading the face of the Moon
+
+- [The faint disk inside a crescent Moon](THE-FAINT-DISK-INSIDE-A-CRESCENT-MOON.md) · What would an observer on the Moon see in the sky when we can just make out the unlit part of a crescent?

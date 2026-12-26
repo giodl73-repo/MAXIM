@@ -12,3 +12,7 @@ Sketch the three stages with two small loops, one enclosing loop, then an additi
 
 - [The Maghreb](THE-MAGHREB.md)
 - [Andalusian families and the rebuilding of Tétouan](ANDALUSIAN-FAMILIES-AND-THE-REBUILDING-OF-TETOUAN.md) · How can a street plan help distinguish a long-standing crossing from a later movement of refugees?
+
+## Moroccan authority and foreign agreements
+
+- [A letter to the governor about a house in Meknes](A-LETTER-TO-THE-GOVERNOR-ABOUT-A-HOUSE-IN-MEKNES.md) · What did American missionaries in Meknes actually gain from negotiations with Morocco’s court in 1906?

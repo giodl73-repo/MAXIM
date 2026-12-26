@@ -37,3 +37,7 @@ See also [Collective Biography of Medieval Scribes](COLLECTIVE-BIOGRAPHY-OF-MEDI
 ## Reading a life in a national dictionary
 
 - [When two biographies describe one family tie](WHEN-TWO-BIOGRAPHIES-DESCRIBE-ONE-FAMILY-TIE.md) · How can I count siblings in a collective biography without counting their relationship twice?
+
+## What belongs in a life?
+
+- [A career that runs from pedigree to funeral](A-CAREER-THAT-RUNS-FROM-PEDIGREE-TO-FUNERAL.md) · What could a household witness add to a biography assembled from public appointments?

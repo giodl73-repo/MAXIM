@@ -14,3 +14,7 @@ Even a very clear plan can combine houses used at different times. It cannot sup
 
 - [73 — The Gulf's Pearling Towns](73-GULF-PEARLING-TOWNS.md)
 - [The emirate that joined the union in 1972](../political-history/THE-EMIRATE-THAT-JOINED-THE-UNION-IN-1972.md) · Why does a list of the founders of the United Arab Emirates contain six names?
+
+## Arabian ports and their hinterlands
+
+- [The sixteenth-century fort above Bahrain’s older harbour](THE-SIXTEENTH-CENTURY-FORT-ABOVE-BAHRAINS-OLDER-HARBOUR.md) · What does the Portuguese stronghold at Qal’at al-Bahrain contribute to a history of the island’s changing rulers?

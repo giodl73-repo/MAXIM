@@ -12,3 +12,11 @@ Try composing the shortest defensible caption. “An elephant marks the station 
 
 - [Roman Gold Mining at Las Médulas](../historical-geography/ROMAN-GOLD-MINING-AT-LAS-MEDULAS.md)
 - [Three citizen counts in Augustus’ account of his rule](../political-history/THREE-CITIZEN-COUNTS-IN-AUGUSTUS-ACCOUNT-OF-HIS-RULE.md) · Can the increase in citizens on Augustus’ census rolls tell us how fast the city of Rome grew?
+
+## Ports and inland towns of ancient North Africa
+
+- [The river works behind the port of Leptis Magna](../historical-geography/THE-RIVER-WORKS-BEHIND-THE-PORT-OF-LEPTIS-MAGNA.md) · Why does an account of the Roman harbor at Leptis Magna need to follow a channel inland?
+
+## Grain and other cargoes at Rome’s ports
+
+- [The warning underfoot in an Ostian fish shop](../historical-geography/THE-WARNING-UNDERFOOT-IN-AN-OSTIAN-FISH-SHOP.md) · Who was the envious creature addressed by a mosaic on the floor of a Roman market?

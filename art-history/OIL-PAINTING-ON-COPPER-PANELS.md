@@ -13,3 +13,7 @@ Copper does not respond to moisture like wood, although thin sheets can bend and
 ## See also
 
 - [Ground layers in panel painting](GROUND-LAYERS-IN-PANEL-PAINTING.md)
+
+## Conserving paintings
+
+- [The second canvas behind Charles I](THE-SECOND-CANVAS-BEHIND-CHARLES-I.md) · Which layer was being replaced when the National Gallery relined Van Dyck’s equestrian portrait?

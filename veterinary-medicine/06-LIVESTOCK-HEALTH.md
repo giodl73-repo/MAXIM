@@ -299,3 +299,7 @@ ASF is catastrophic to pigs but does not infect humans. The pandemic risk from s
 *influenza* (the mixing-vessel role), not ASF. Conflating the two misreads the threat. The
 non-domestic end of the species spectrum — wildlife and exotics — is the subject of
 `07-WILDLIFE-AND-EXOTICS.md`.
+
+## Reading livestock breed records
+
+- [Seven shades in a single horse color](../agriculture/SEVEN-SHADES-IN-A-SINGLE-HORSE-COLOR.md) · How can the Suffolk horse studbook allow only one coat color and still include pale and dark horses?

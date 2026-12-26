@@ -11,3 +11,7 @@ When comparing wedding processions, record the locality and period. The register
 ## See also
 
 - [Anthropology](00-OVERVIEW.md)
+
+## Visiting cards in Emily Post’s world
+
+- [Wedding cards from a guest who stayed away](WEDDING-CARDS-FROM-A-GUEST-WHO-STAYED-AWAY.md) · Why could two households receive a card from the same absent guest?

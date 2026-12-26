@@ -298,3 +298,11 @@ WIRE ROPE INTRODUCTION
 **Hemp did not disappear gradually.** The Manila hemp supply disruption of 1943 forced an almost overnight US Navy switch to nylon. Within a decade, natural fiber rope was essentially gone from high-strength applications. The transition took years in planning but was operationally immediate under wartime necessity.
 
 **Ropewalks were logistical masterpieces.** The Chatham ropewalk (1,135 ft, built 1791) produced rope in lengths up to 100 fathoms without splicing. The architectural requirement — a single unbroken building wider than a rope diameter — constrained ropewalk design worldwide. The naval ropewalk at Chatham is still standing and open as a museum.
+
+## Early Atlantic settlements in Canada
+
+- [A forge on the shore at L’Anse aux Meadows](../historical-geography/A-FORGE-ON-THE-SHORE-AT-LANSE-AUX-MEADOWS.md) · What makes ship repair a plausible use of the Norse settlement in Newfoundland?
+
+## Ireland in the Annals of Ulster
+
+- [Limerick’s distant fleets on the lakes of Ireland](../historical-geography/LIMERICKS-DISTANT-FLEETS-ON-THE-LAKES-OF-IRELAND.md) · How far beyond Ireland’s western ports did Limerick’s rivals have to look for its ships?

@@ -14,3 +14,7 @@ One Bull and older people who knew the songs and the conduct of the ceremony pre
 
 - [Religious Studies](00-OVERVIEW.md)
 - [Indigenous religions](04-INDIGENOUS.md)
+
+## Lakota country and the United States
+
+- [A district farmer’s case for livestock at Standing Rock](../historical-geography/A-DISTRICT-FARMERS-CASE-FOR-LIVESTOCK-AT-STANDING-ROCK.md) · How did John Grass use a position in the reservation administration to press for a change in livelihood?

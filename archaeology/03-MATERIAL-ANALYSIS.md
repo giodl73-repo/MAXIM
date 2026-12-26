@@ -372,3 +372,15 @@ MACRO-PLANT REMAINS (ARCHAEOBOTANY):
 **Stable isotopes reflect averages**: Bone collagen isotopes average ~10 years of diet (bone remodeling). Tooth enamel is fixed at formation (childhood). Hair (if preserved) gives seasonal resolution — each cm of hair represents ~1 month. The temporal resolution matters for interpreting results.
 
 **ZooMS vs. aDNA for bone ID**: ZooMS (collagen peptide) identifies species from very degraded bone where aDNA might be too fragmented to recover. ZooMS can't identify individuals or populations. aDNA gives individual-level genetic information. They're complementary: ZooMS for species ID in bulk, aDNA for targeted individual-level questions.
+
+## Dawenkou and Anyang burials
+
+- [A sharp jade ax without wear at Dawenkou](../historical-geography/A-SHARP-JADE-AX-WITHOUT-WEAR-AT-DAWENKOU.md) · Did the woman in Tomb 10 use her jade ax as an everyday tool?
+
+## Work and households in the last years of Pompeii
+
+- [The ear impression in a stable outside Pompeii](../historical-geography/THE-EAR-IMPRESSION-IN-A-STABLE-OUTSIDE-POMPEII.md) · What distinguishes the animal in the Civita Giuliana cast from a mule, and what suggests its value?
+
+## The Han burials at Mancheng
+
+- [Iron outnumbers bronze in a Han prince’s burial](../economic-history/IRON-OUTNUMBERS-BRONZE-IN-A-HAN-PRINCES-BURIAL.md) · Did bronze lose its place in an elite household when iron tools became common?

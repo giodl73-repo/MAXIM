@@ -13,3 +13,7 @@ Canals brought water to fields, and estate rail lines carried cut cane to mills.
 ## See also
 
 - [Historical Geography & the Feudal World — Overview](00-OVERVIEW.md)
+
+## Contested claims in Peruvian history
+
+- [The seasonal workers missing from Peru’s land transfers](THE-SEASONAL-WORKERS-MISSING-FROM-PERUS-LAND-TRANSFERS.md) · How could a reform redistribute half the arable land and still leave many agricultural workers outside it?

@@ -427,3 +427,7 @@ The ICC has no enforcement power. It depends on states to arrest and transfer de
 ## Following a release cohort
 
 - [Two release dates in one Scottish cohort](TWO-RELEASE-DATES-IN-ONE-SCOTTISH-COHORT.md) · How much calendar time can two people share if each receives a year of follow-up?
+
+## The changing regime at Eastern State
+
+- [Seven spokes and a shortage of cells](SEVEN-SPOKES-AND-A-SHORTAGE-OF-CELLS.md) · Why did Eastern State add buildings between the wings of its original plan?

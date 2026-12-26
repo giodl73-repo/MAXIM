@@ -14,3 +14,7 @@ Put the second listener in the upper gallery. Draw one line from the actor’s f
 
 - [Theatre audiences](THEATRE-AUDIENCES.md)
 - [A rehearsed interruption in an improvised comedy](A-REHEARSED-INTERRUPTION-IN-AN-IMPROVISED-COMEDY.md) · How could a returning spectator recognize a favorite joke in a new commedia dell’arte plot?
+
+## Following the action on stage
+
+- [Two walkways through a Kabuki audience](TWO-WALKWAYS-THROUGH-A-KABUKI-AUDIENCE.md) · How can two actors face one another across the spectators in a Kabuki theatre?

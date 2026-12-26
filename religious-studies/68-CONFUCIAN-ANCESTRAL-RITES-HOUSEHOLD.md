@@ -43,3 +43,11 @@ See also [Confucian ritual traditions](CONFUCIAN-RITUAL-TRADITIONS.md).
 ## See also
 
 - [Ancestral tablets at the Lunar New Year](ANCESTRAL-TABLETS-AT-THE-LUNAR-NEW-YEAR.md)
+
+## Households of the Zhou lords
+
+- [Two chambers for the Count of Yu and Jing Ji](../social-history/TWO-CHAMBERS-FOR-THE-COUNT-OF-YU-AND-JING-JI.md) · How many members of an early Zhou household can be identified from their burials at Rujiazhuang?
+
+## The Han burials at Mancheng
+
+- [Counting the pieces in Liu Sheng’s jade burial suit](../social-history/COUNTING-THE-PIECES-IN-LIU-SHENGS-JADE-BURIAL-SUIT.md) · What did the Mancheng discoveries add to written accounts of burial clothing for Han nobles?

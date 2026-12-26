@@ -14,3 +14,7 @@ What if the stick’s shadow was measured that morning and the post’s at noon?
 
 - [03 — Trigonometry: The Full Refresh](03-TRIG.md)
 - [A larger crescent and a smaller full Venus](../astronomy/A-LARGER-CRESCENT-AND-A-SMALLER-FULL-VENUS.md) · How can Venus look larger in a telescope at the same time that less of its face is lit?
+
+## Constructions with a straightedge and compass
+
+- [A triangle with a traveling tip](A-TRIANGLE-WITH-A-TRAVELING-TIP.md) · How can a long narrow triangle cover the same area as a short broad one?

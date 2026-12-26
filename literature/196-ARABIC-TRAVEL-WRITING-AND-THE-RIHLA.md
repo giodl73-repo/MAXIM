@@ -14,3 +14,7 @@ In the fourteenth century, Ibn Battuta related his travels to Ibn Juzayy, who pr
 
 - [10 — Arabic Literary Traditions](10-ARABIC-LITERARY-TRADITIONS.md)
 - [The classical Arabic ode](206-THE-CLASSICAL-ARABIC-ODE.md)
+
+## Promises and proofs in Lang’s Arabian Nights
+
+- [A traveler’s tale becomes an escape route for Sindbad](A-TRAVELERS-TALE-BECOMES-AN-ESCAPE-ROUTE-FOR-SINDBAD.md) · How can a story once dismissed as entertainment get a man out of a valley?

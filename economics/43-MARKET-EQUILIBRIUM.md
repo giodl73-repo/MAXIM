@@ -21,3 +21,7 @@ The change in demand is a **shift** because buyers want more at every listed pri
 ## See also
 
 - [Microeconomics — Markets, Equilibrium, Welfare](01-MICROECONOMICS.md)
+
+## Classical arguments about value and rent
+
+- [Water and a scarce painting in Ricardo’s first chapter](WATER-AND-A-SCARCE-PAINTING-IN-RICARDOS-FIRST-CHAPTER.md) · What must an object possess before scarcity can help explain its exchange value?

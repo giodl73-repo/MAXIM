@@ -14,3 +14,7 @@ Follow the timeline to 1922. Administration passed from the Admiralty to the Eas
 
 - [St Helena and South Atlantic Provisioning](../historical-geography/ST-HELENA-AND-SOUTH-ATLANTIC-PROVISIONING.md)
 - [The vote to return to Tristan da Cunha](../social-history/THE-VOTE-TO-RETURN-TO-TRISTAN-DA-CUNHA.md) · What had to happen between the evacuation of Tristan da Cunha and the islanders’ return?
+
+## South Atlantic island settlements
+
+- [The forest the garrison wanted on Ascension Island](../historical-geography/THE-FOREST-THE-GARRISON-WANTED-ON-ASCENSION-ISLAND.md) · What did planting trees on Green Mountain promise beyond the produce of a vegetable garden?

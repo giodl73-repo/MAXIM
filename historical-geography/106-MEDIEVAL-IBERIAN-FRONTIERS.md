@@ -38,3 +38,7 @@ See also [Western Europe](03-WESTERN-EUROPE.md).
 ## Places and people in Iberian history
 
 - [The workings of a caliphal capital outside Córdoba](THE-WORKINGS-OF-A-CALIPHAL-CAPITAL-OUTSIDE-CORDOBA.md) · How far beyond the palace did the builders of Medina Azahara have to reach?
+
+## Towns in medieval Iberia
+
+- [Dating a frontier code at Cuenca](DATING-A-FRONTIER-CODE-AT-CUENCA.md) · Does the capture of Cuenca in 1177 date the rules for governing the town?

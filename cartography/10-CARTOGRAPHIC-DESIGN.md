@@ -547,3 +547,7 @@ If the map will guide a threshold decision, see [Showing Uncertainty on Maps](11
 ## Following the clues on a map
 
 - [The view over Fort Atkinson in 1870](THE-VIEW-OVER-FORT-ATKINSON-IN-1870.md) · Which directions can you give from a bird’s-eye view of a town drawn without a uniform scale?
+
+## Reading maps of other worlds
+
+- [The red channel on a map of Mercury](THE-RED-CHANNEL-ON-A-MAP-OF-MERCURY.md) · Why would the same ground appear different in a color map and a relief image?

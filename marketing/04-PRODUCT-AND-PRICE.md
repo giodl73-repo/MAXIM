@@ -369,3 +369,7 @@ Setting price last, from cost, is the most common money-losing habit.
 ## How a print advertisement works
 
 - [A nickel drink beside a string of pearls](A-NICKEL-DRINK-BESIDE-A-STRING-OF-PEARLS.md) · How can an advertisement make a drink look luxurious and affordable at the same time?
+
+## What a warehouse label identifies
+
+- [The extra units printed on a bonus pack](../manufacturing/THE-EXTRA-UNITS-PRINTED-ON-A-BONUS-PACK.md) · Why can a temporary bonus change a retail item’s identity in the inventory system?

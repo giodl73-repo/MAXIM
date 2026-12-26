@@ -12,3 +12,7 @@ In his preface Monterroso lets the essay turn into a story and even a poem. The 
 
 - [The Latin American Boom](195-THE-LATIN-AMERICAN-BOOM.md)
 - [The toad in Juan José Arreola’s Bestiario](THE-TOAD-IN-JUAN-JOSE-ARREOLAS-BESTIARIO.md) · Where does an account of an animal turn into a judgment on human habits?
+
+## Fígaro’s essays on Spanish manners
+
+- [Díez or Díaz in Larra’s comedy of delay](DIEZ-OR-DIAZ-IN-LARRAS-COMEDY-OF-DELAY.md) · How much work can a single vowel undo?

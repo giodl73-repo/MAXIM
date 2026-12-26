@@ -12,3 +12,11 @@ Try writing a sentence from each card. “The family reported him missing” can
 
 - [World War I: Stalemate, Attrition, and the Search for Breakthrough](06-WORLD-WAR-I.md)
 - [The route the inspectors took through Terezín](../social-history/THE-ROUTE-THE-INSPECTORS-TOOK-THROUGH-TEREZIN.md) · What can the Red Cross delegation’s observations in June 1944 tell us about the people missing from its itinerary?
+
+## Following relatives through Canadian records
+
+- [The missing end of a wartime alphabet](../social-history/THE-MISSING-END-OF-A-WARTIME-ALPHABET.md) · Why would a search for a Canadian soldier named Turner fail in a register that still covers his unit?
+
+## Moving armies in the First World War
+
+- [The uncertain journey aboard a wartime hospital train](THE-UNCERTAIN-JOURNEY-ABOARD-A-WARTIME-HOSPITAL-TRAIN.md) · Could a First World War soldier expect medical staff to travel with him by rail?

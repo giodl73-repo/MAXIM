@@ -34,3 +34,7 @@ The printed image is evidence of those decisions as well as of its depicted subj
 ## The shape of an event collection
 
 - [How a frontispiece changes the first event](../historiography/HOW-A-FRONTISPIECE-CHANGES-THE-FIRST-EVENT.md) · Which scene meets a reader before the opening narrative of a collection of historical events?
+
+## The illustrations in a world history
+
+- [A Chinese print and a German engraving in the same museum](../historiography/A-CHINESE-PRINT-AND-A-GERMAN-ENGRAVING-IN-THE-SAME-MUSEUM.md) · What would disappear from two illustrations in Wells’s world history if only their museum credit survived?

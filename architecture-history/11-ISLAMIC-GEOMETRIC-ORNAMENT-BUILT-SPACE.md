@@ -36,3 +36,11 @@ The Alhambra's cut-tile decoration combines individually shaped pieces into larg
 When comparing two panels with stars, identify the repeating arrangement and the border before drawing conclusions from the shared motif. Similar stars can occur in different patterns and architectural settings. [@r3MetGeometry]
 
 See also [Ottoman tilework and architectural programs](10-OTTOMAN-TILEWORK-PROGRAMS.md).
+
+## Architectural fragments
+
+- [Two gazelles within a wooden lattice](TWO-GAZELLES-WITHIN-A-WOODEN-LATTICE.md) · Where does the image of an animal enter the repeating construction of a mashrabiyya?
+
+## Reading mosaic floors
+
+- [A rabbit amid rays of colored squares](../art-history/A-RABBIT-AMID-RAYS-OF-COLORED-SQUARES.md) · How does the pattern of a bath mosaic distinguish the middle panel from two others of similar shape?

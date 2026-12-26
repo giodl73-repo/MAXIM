@@ -14,3 +14,7 @@ The cancelled march belongs in a history of organising alongside the far better 
 
 - [Civil Rights: Douglass, Du Bois, MLK, Malcolm X, Rosa Parks, Mandela](../political-reformers/06-CIVIL-RIGHTS.md)
 - [A crowded delegation with a single vote](A-CROWDED-DELEGATION-WITH-A-SINGLE-VOTE.md) · Could a majority of delegates borrow money for the United States under the Articles of Confederation?
+
+## Postwar federal programmes in practice
+
+- [The two years of Truman’s military equality committee](THE-TWO-YEARS-OF-TRUMANS-MILITARY-EQUALITY-COMMITTEE.md) · Why does a history of military integration need dates beyond the executive order of July 1948?

@@ -14,3 +14,11 @@ Try a competing explanation. Could two officials have moved between villages? To
 
 - [Ancient Near East: Cuneiform, Sumerian, Akkadian, Ugaritic](../epigraphy/01-ANCIENT-NEAR-EAST.md)
 - [The households leaving Lachish in Sennacherib’s reliefs](../social-history/THE-HOUSEHOLDS-LEAVING-LACHISH-IN-SENNACHERIBS-RELIEFS.md) · How far can a historian follow the people shown leaving Lachish after the siege of 701 BCE?
+
+## Inside the Assyrian royal court
+
+- [The visiting bird readers on Assyria’s wine lists](../historical-geography/THE-VISITING-BIRD-READERS-ON-ASSYRIAS-WINE-LISTS.md) · Why did foreign specialists appear ahead of local scholars on the lists from Fort Shalmaneser?
+
+## Cities on the ancient tells
+
+- [Stable or storehouse at Megiddo](STABLE-OR-STOREHOUSE-AT-MEGIDDO.md) · Why have excavators read similar rows of pillars differently at Megiddo and Beer Sheba?

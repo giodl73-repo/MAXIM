@@ -7,3 +7,7 @@ Penn State researchers compared people's ability to distinguish chocolate textur
 ## A place at the table
 
 - [The little door in a chocolate pot lid](THE-LITTLE-DOOR-IN-A-CHOCOLATE-POT-LID.md) · How did a server keep a pot of chocolate frothy between cups?
+
+## How the body responds
+
+- [The return trip inside the stomach](../human-biology/THE-RETURN-TRIP-INSIDE-THE-STOMACH.md) · Why does some food move away from the stomach outlet just after a wave pushes it toward the outlet?

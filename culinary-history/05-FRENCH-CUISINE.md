@@ -306,3 +306,7 @@ LASTING IMPACT:
 ## A place at the table
 
 - [A circle of serving dishes around a tureen](A-CIRCLE-OF-SERVING-DISHES-AROUND-A-TUREEN.md) · Why would an eighteenth-century host need a new drawing of the dinner table for each course?
+
+## Early Atlantic settlements in Canada
+
+- [A collar passed around the table at Port-Royal](../historical-geography/A-COLLAR-PASSED-AROUND-THE-TABLE-AT-PORT-ROYAL.md) · Who supplied the feasts of the Order of Good Cheer during the winter of 1606–07?

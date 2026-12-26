@@ -9,3 +9,7 @@ The names give residents and visitors a way to locate a route relative to the tw
 ## See also
 
 - [Atafu and Tokelau Settlement History](ATAFU-AND-TOKELAU-SETTLEMENT-HISTORY.md)
+
+## European settlements at the water’s edge
+
+- [Venice beyond the Grand Canal](../geography/VENICE-BEYOND-THE-GRAND-CANAL.md) · How does the scale of a lagoon map change where a visitor looks for Venice?

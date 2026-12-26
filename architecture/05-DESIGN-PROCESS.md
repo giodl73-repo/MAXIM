@@ -568,3 +568,7 @@ BIM is a database of building objects with properties, not just geometry. A wall
 
 - [Construction sequencing for occupied building renovation](CONSTRUCTION-SEQUENCING-FOR-OCCUPIED-BUILDING-RENOVATION.md)
 - [Design drawings and construction specifications](DESIGN-DRAWINGS-AND-CONSTRUCTION-SPECIFICATIONS.md)
+
+## Houses and their plans
+
+- [The small house inside the Sondern-Adler plan](../architecture-history/THE-SMALL-HOUSE-INSIDE-THE-SONDERN-ADLER-PLAN.md) · What parts of a much enlarged Wright house belong to its original compact design?

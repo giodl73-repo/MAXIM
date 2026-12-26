@@ -15,3 +15,7 @@ A much earlier sorting case in the National Postal Museum illustrates the choice
 - [The call a liner leaves out](../transportation/THE-CALL-A-LINER-LEAVES-OUT.md) · How can skipping one port bring a weekly sailing schedule back into step?
 - [Two dates on a letter’s journey](../historical-geography/TWO-DATES-ON-A-LETTERS-JOURNEY.md) · What can a transit mark prove about a letter that the sender’s date cannot?
 - [Looking both ways across the Water Parterre](LOOKING-BOTH-WAYS-ACROSS-THE-WATER-PARTERRE.md) · How can two pools extend a view across the garden and also light the palace behind them?
+
+## Swiss routes and communications
+
+- [Three missing clerks at a Solothurn post office](../social-history/THREE-MISSING-CLERKS-AT-A-SOLOTHURN-POST-OFFICE.md) · How could a Swiss postal district still operating in October 1918 lose an entire neighbourhood branch?

@@ -495,3 +495,7 @@ Granulation = tiny spheres of metal bonded to the surface (decoration only, no s
 | Fine illustrated surface | Limoges painted enamel |
 | Production multiples from one master | Lost wax with rubber mold |
 | One-of-a-kind wearable art | Fabrication or direct wax carving |
+
+## Details in gold jewelry
+
+- [Tiny beads pressed into a gold earring](TINY-BEADS-PRESSED-INTO-A-GOLD-EARRING.md) · Why could two gold ornaments with similar beaded surfaces require different descriptions of technique?

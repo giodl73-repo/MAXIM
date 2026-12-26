@@ -347,3 +347,7 @@ See also [Collective Bargaining](08-COLLECTIVE-BARGAINING.md).
 ## Laws governing work and welfare
 
 - [A ten-year-old in the records of a coal mine](A-TEN-YEAR-OLD-IN-THE-RECORDS-OF-A-COAL-MINE.md) · Which school record could change the meaning of a boy’s name on a colliery payroll?
+
+## Financing unemployment compensation in 1935
+
+- [The vacancy created by a strike](../economics/THE-VACANCY-CREATED-BY-A-STRIKE.md) · Why might two refusals of work receive different treatment under the 1935 unemployment scheme?

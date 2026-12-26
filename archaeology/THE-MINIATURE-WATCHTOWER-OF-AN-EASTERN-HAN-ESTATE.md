@@ -12,3 +12,11 @@ Could the models give us an estimate of how many households in a village possess
 
 - [Ancient Civilizations: Comparative Urbanism](05-ANCIENT-CIVILIZATIONS.md)
 - [The prediction and the birth on a Shang oracle bone](../social-history/THE-PREDICTION-AND-THE-BIRTH-ON-A-SHANG-ORACLE-BONE.md) · Which part of the account of Lady Hao’s childbearing could only have been written after the birth?
+
+## The Han burials at Mancheng
+
+- [A banquet with room for guests in Liu Sheng’s tomb](../social-history/A-BANQUET-WITH-ROOM-FOR-GUESTS-IN-LIU-SHENGS-TOMB.md) · Why did a Western Han burial need a separate chamber for food and tableware?
+
+## Meketre’s household at Thebes
+
+- [Six oxen in a Theban official’s stable](../social-history/SIX-OXEN-IN-A-THEBAN-OFFICIALS-STABLE.md) · Why did the model makers put two oxen in a different room from the rest?

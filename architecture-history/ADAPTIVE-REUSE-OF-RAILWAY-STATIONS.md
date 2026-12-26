@@ -13,3 +13,7 @@ Rail passengers need paths toward departures and arrivals. Museum visitors need 
 ## Buildings for shared services
 
 - [The sorting floor behind a post office](../architecture/THE-SORTING-FLOOR-BEHIND-A-POST-OFFICE.md) · Why does the public counter describe so little of the building’s work?
+
+## People and records on British railways
+
+- [From the carriage roof to the guard’s van](../historical-geography/FROM-THE-CARRIAGE-ROOF-TO-THE-GUARDS-VAN.md) · What would a luggage trunk change about the plan of a passenger train?

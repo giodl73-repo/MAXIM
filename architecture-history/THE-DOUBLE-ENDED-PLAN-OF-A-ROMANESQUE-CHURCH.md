@@ -12,3 +12,7 @@ Draw an arrow to the high altar and another to the founders. The arrows point in
 
 - [Romanesque pilgrimage churches](ROMANESQUE-PILGRIMAGE-CHURCHES.md)
 - [The alternating supports at Durham Cathedral](THE-ALTERNATING-SUPPORTS-AT-DURHAM-CATHEDRAL.md) · How do massive round piers and compound supports organize the bays of the nave?
+
+## The courts of medieval Wales
+
+- [The tower on Puffin Island and the priory at Penmon](../historical-geography/THE-TOWER-ON-PUFFIN-ISLAND-AND-THE-PRIORY-AT-PENMON.md) · Why do two neighboring Welsh monasteries with early origins preserve so much work from the twelfth century?

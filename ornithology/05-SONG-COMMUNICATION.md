@@ -331,3 +331,7 @@ Spectrograms of birdsong are short-time Fourier transforms (STFT) — exactly th
 ## Related bird biology
 
 - [How social tutors shape zebra finch song learning](../zoology/HOW-SOCIAL-TUTORS-SHAPE-ZEBRA-FINCH-SONG-LEARNING.md)
+
+## Birds that look alike at a distance
+
+- [A black bird with a diamond at the end of its silhouette](A-BLACK-BIRD-WITH-A-DIAMOND-AT-THE-END-OF-ITS-SILHOUETTE.md) · What can a flight photograph tell you about a bird heard calling out of sight?

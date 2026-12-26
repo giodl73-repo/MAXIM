@@ -39,3 +39,7 @@ A city's cabildo could continue dealing with municipal business while judicial a
 ## Places and people in Iberian history
 
 - [The merchants’ hall that became Seville’s archive](../economic-history/THE-MERCHANTS-HALL-THAT-BECAME-SEVILLES-ARCHIVE.md) · Where in Seville did officials once oversee trade with the Americas?
+
+## Revolution around the Atlantic
+
+- [Which Atlantic merchants gained freedom to sell?](WHICH-ATLANTIC-MERCHANTS-GAINED-FREEDOM-TO-SELL.md) · How could commercial reforms increase the reach of Spanish sellers while disappointing producers in the Americas?

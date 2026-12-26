@@ -14,3 +14,7 @@ Look just before the sentence for something already mentioned, a contrast, or an
 
 - [Latin language reference](14-LATIN-CONSTRUCTED.md)
 - [Latin relative clauses](LATIN-RELATIVE-CLAUSES.md)
+
+## Inside a Latin vocabulary entry
+
+- [A war filed under two Latin verbs](A-WAR-FILED-UNDER-TWO-LATIN-VERBS.md) · Why search for bellum inside entries beginning with g and i?

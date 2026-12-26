@@ -14,3 +14,11 @@ The mapmakers give each projection its reference scale in a different place, at 
 
 - [04 — Map Projections](04-PROJECTIONS.md)
 - [The view over Fort Atkinson in 1870](THE-VIEW-OVER-FORT-ATKINSON-IN-1870.md) · Which directions can you give from a bird’s-eye view of a town drawn without a uniform scale?
+
+## Reading the face of the Moon
+
+- [How the bright rays of Tycho acquired a tentative date](../astronomy/HOW-THE-BRIGHT-RAYS-OF-TYCHO-ACQUIRED-A-TENTATIVE-DATE.md) · Why would anyone look for the age of a lunar crater in glass collected far from its rim?
+
+## Reading maps of other worlds
+
+- [Which distances survive a circular map of Pluto?](WHICH-DISTANCES-SURVIVE-A-CIRCULAR-MAP-OF-PLUTO.md) · Can a ruler measure the separation of any two dark patches on a polar map of Pluto?

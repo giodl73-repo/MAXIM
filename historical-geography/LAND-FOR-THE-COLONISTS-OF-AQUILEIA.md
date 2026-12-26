@@ -12,3 +12,11 @@ Excavation north of the later forum changes the question. Archaeologists have id
 
 - [Rome from Republic to Principate](187-ROME-FROM-REPUBLIC-TO-PRINCIPATE.md)
 - [Campaign notices on Pompeian walls](CAMPAIGN-NOTICES-ON-POMPEIAN-WALLS.md) · Whose support can be heard in a painted recommendation for a candidate?
+
+## Promises and public works under Augustus
+
+- [Who received the money for a Roman veteran’s farm?](../economic-history/WHO-RECEIVED-THE-MONEY-FOR-A-ROMAN-VETERANS-FARM.md) · How much of the money Augustus claimed to spend on military settlement went directly to discharged soldiers?
+
+## Roman cities and routes in Hispania
+
+- [A larger territory for the capital at Mérida](A-LARGER-TERRITORY-FOR-THE-CAPITAL-AT-MERIDA.md) · Did the title of capital mean the same thing throughout the Roman history of Augusta Emerita?

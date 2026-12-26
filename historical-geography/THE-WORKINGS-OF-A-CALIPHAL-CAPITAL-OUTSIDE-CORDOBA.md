@@ -14,3 +14,7 @@ The two sketches suggest different demands on the caliphal administration. Stone
 
 - [106 — Medieval Iberia and Shifting Frontier Zones](106-MEDIEVAL-IBERIAN-FRONTIERS.md)
 - [The merchants’ hall that became Seville’s archive](../economic-history/THE-MERCHANTS-HALL-THAT-BECAME-SEVILLES-ARCHIVE.md) · Where in Seville did officials once oversee trade with the Americas?
+
+## Towns in medieval Iberia
+
+- [Churches beyond the walls of Ávila](CHURCHES-BEYOND-THE-WALLS-OF-AVILA.md) · How much of medieval Ávila would disappear from a map traced along its defences?

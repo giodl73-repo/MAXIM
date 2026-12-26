@@ -50,3 +50,11 @@ Velázquez's standing portrait of Philip IV shows the king in black court dress 
 ## Color across the canvas
 
 - [The green curtain behind Vermeer’s girl](THE-GREEN-CURTAIN-BEHIND-VERMEERS-GIRL.md) · What can a change of color tell us about a space that looks empty today?
+
+## The sitter and the portrait
+
+- [The shoulder strap that changed after the Salon](THE-SHOULDER-STRAP-THAT-CHANGED-AFTER-THE-SALON.md) · What did viewers in 1884 see in Sargent’s portrait of Virginie Gautreau that a museum visitor can no longer see?
+
+## American women in an 1893 collection
+
+- [A portrait painter and a physician as students](../historiography/A-PORTRAIT-PAINTER-AND-A-PHYSICIAN-AS-STUDENTS.md) · What does the order of study and teaching reveal in two accounts of women’s education?

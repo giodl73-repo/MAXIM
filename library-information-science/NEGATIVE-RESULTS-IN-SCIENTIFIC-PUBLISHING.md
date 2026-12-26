@@ -13,3 +13,7 @@ The meaning of a finding depends on the estimate and how precise it is. A narrow
 ## See also
 
 - [Experimental Design — RCTs, Power Analysis, Factorial, Blocking](../statistics-applied/01-EXPERIMENTAL-DESIGN.md)
+
+## How scientists worked together
+
+- [Who chose which discoveries reached the press in 1752?](../history-of-science/WHO-CHOSE-WHICH-DISCOVERIES-REACHED-THE-PRESS-IN-1752.md) · When did publication in Philosophical Transactions become a collective decision?

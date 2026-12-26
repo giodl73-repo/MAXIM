@@ -15,3 +15,11 @@ Imagine a map that colours only the land where people live. Even if the number o
 - [Urban regions](../geography/URBAN-REGIONS.md)
 - [A household average that survives the wrong numerator](A-HOUSEHOLD-AVERAGE-THAT-SURVIVES-THE-WRONG-NUMERATOR.md) · How can two calculations reproduce the same published average household size in the Philippines?
 - [A county line between two tax returns](../demography/A-COUNTY-LINE-BETWEEN-TWO-TAX-RETURNS.md) · Why can one family move appear in two county tables and leave the state totals untouched?
+
+## Trading on Singapore’s streets
+
+- [A map of illegal hawking after the last relocation](../historical-geography/A-MAP-OF-ILLEGAL-HAWKING-AFTER-THE-LAST-RELOCATION.md) · How could Singapore finish moving its street hawkers in 1986 and still map hawking on public land in 1987?
+
+## United States census comparisons
+
+- [A rising micropolitan count and a falling share](../demography/A-RISING-MICROPOLITAN-COUNT-AND-A-FALLING-SHARE.md) · How can fewer than half of small regional centers grow while their combined population increases?
