@@ -1,8 +1,8 @@
 # Reference Library
 
-A personal reference library organized by field. Each guide follows the same format: layered ASCII diagrams, mental models, practical comparisons, and decision cheat sheets.
+MAXIM contains **10,000 guides** across 246 subject directories. Start with a field below, follow a five-stop reading path, or see how the collection is distributed across Dewey classes.
 
-See [TRACKER.md](TRACKER.md) for full status, session history, and coverage map.
+[Five-stop reading paths](context/waves/road-to-10000/READING-PATHS.md) · [Dewey coverage](context/waves/road-to-10000/COVERAGE-AT-10000.md)
 
 ---
 

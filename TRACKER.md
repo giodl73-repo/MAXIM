@@ -1,5 +1,7 @@
 # Reference Library — Tracker
 
+This tracker records the earlier directory reviews. For the current 10,000-guide inventory and remaining classification work, see the [Dewey coverage report](context/waves/road-to-10000/COVERAGE-AT-10000.md).
+
 **Status key:** ✅ Complete | 🔬 In review (authored work awaiting final review or sign-off) | 🔜 Stubs (files exist, content to write) | ❌ Not started
 
 Each directory has a `STATUS.md` with its full file list.

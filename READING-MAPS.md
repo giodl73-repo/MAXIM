@@ -2,7 +2,7 @@
 
 *13 guided paths through the 52-volume MAXIM reference library. Each path starts in one section and radiates outward — following the ideas, not the shelves.*
 
-**How to read these maps**: Each stop is a volume (card). The line shows the recommended order. Branches show optional detours. One sentence per stop says why it's next.
+Each stop on these maps is a volume. Follow the line in order and take the branches that interest you. For a shorter route through individual guides, choose one of the [96 five-stop reading paths](context/waves/road-to-10000/READING-PATHS.md).
 
 ---
 
