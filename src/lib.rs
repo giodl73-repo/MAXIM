@@ -63,6 +63,14 @@ pub struct DeweyResults<'a> {
 }
 
 #[derive(Debug, Serialize)]
+pub struct GuidePage<'a> {
+    #[serde(flatten)]
+    pub matches: DeweyResults<'a>,
+    pub page: usize,
+    pub pages: usize,
+}
+
+#[derive(Debug, Serialize)]
 pub struct LearningResults<'a> {
     #[serde(flatten)]
     pub matches: DeweyResults<'a>,
@@ -273,6 +281,48 @@ impl Index {
         limit: usize,
     ) -> DeweyResults<'_> {
         self.search_impl(query, section, dewey, limit, true, false)
+    }
+
+    pub fn browse_guides(
+        &self,
+        section: &str,
+        dewey: &str,
+        page: usize,
+        size: usize,
+    ) -> GuidePage<'_> {
+        let mut divisions = BTreeMap::new();
+        let mut guides = Vec::new();
+        for (doc, entry) in self.entries.iter().enumerate() {
+            if entry.url.contains('#') || (!section.is_empty() && entry.section != section) {
+                continue;
+            }
+            let division = self.divisions.get(doc).map_or("", String::as_str);
+            if !division.is_empty() {
+                *divisions.entry(division).or_default() += 1;
+            }
+            if division.starts_with(dewey) {
+                guides.push(entry);
+            }
+        }
+        let total = guides.len();
+        let size = size.clamp(1, MAX_RESULTS);
+        let pages = total.div_ceil(size);
+        let page = page.clamp(1, pages.max(1));
+        guides.sort_by_cached_key(|entry| entry.title.to_lowercase());
+        let hits = guides
+            .into_iter()
+            .skip((page - 1) * size)
+            .take(size)
+            .map(|entry| Hit { entry, score: 0.0 })
+            .collect();
+        GuidePage {
+            matches: DeweyResults {
+                results: Results { total, hits },
+                divisions,
+            },
+            page,
+            pages,
+        }
     }
 
     pub fn search_learning(
@@ -654,6 +704,16 @@ mod browser {
             serde_json::to_string(&self.inner.search_dewey(query, section, dewey, limit))
                 .expect("finite scores")
         }
+        pub fn browse_guides(
+            &self,
+            section: &str,
+            dewey: &str,
+            page: usize,
+            size: usize,
+        ) -> String {
+            serde_json::to_string(&self.inner.browse_guides(section, dewey, page, size))
+                .expect("guide serialization")
+        }
         pub fn search_learning(
             &self,
             query: &str,
@@ -736,6 +796,35 @@ mod tests {
         assert_eq!(result.matches.divisions, BTreeMap::from([("530", 2)]));
         let short = index.search_learning("sky blue", "", "7", 10);
         assert_eq!(short.matches.results.hits[0].entry.url, "c/");
+    }
+
+    #[test]
+    fn browse_filters_guide_pages_and_clamps_navigation() {
+        let index = Index::build_classified([
+            (
+                entry("Zinc", "", "chemistry", "chemistry/zinc/"),
+                "540".into(),
+            ),
+            (
+                entry("Zinc section", "", "chemistry", "chemistry/zinc/#sources"),
+                "540".into(),
+            ),
+            (
+                entry("aluminum", "", "chemistry", "chemistry/aluminum/"),
+                "540".into(),
+            ),
+            (
+                entry("Atoms", "", "physics", "physics/atoms/"),
+                "530".into(),
+            ),
+        ]);
+        let first = index.browse_guides("chemistry", "5", 1, 1);
+        assert_eq!(first.matches.results.total, 2);
+        assert_eq!(first.matches.results.hits[0].entry.title, "aluminum");
+        assert_eq!(first.matches.divisions, BTreeMap::from([("540", 2)]));
+        let last = index.browse_guides("chemistry", "540", usize::MAX, 1);
+        assert_eq!((last.page, last.pages), (2, 2));
+        assert_eq!(last.matches.results.hits[0].entry.title, "Zinc");
     }
 
     fn entry(title: &str, text: &str, section: &str, url: &str) -> Entry {

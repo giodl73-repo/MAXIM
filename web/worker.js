@@ -134,6 +134,10 @@ self.onmessage = async ({ data }) => {
         type: 'ready', preview: true, generation, count: titles.count(),
         sections: JSON.parse(titles.sections()), ms: performance.now() - start,
       });
+    } else if (data.type === 'browse' && (titles || fullIndex) && data.generation === generation) {
+      const index = titles || fullIndex;
+      const page = JSON.parse(index.browse_guides(data.section, data.dewey, data.page, data.limit));
+      self.postMessage({type: 'browse-results', id: data.id, generation, ...page});
     } else if (data.type === 'search' && (titles || fullIndex) && data.generation === generation) {
       if (!fullIndex) {
         sendResults(titles, data, true);

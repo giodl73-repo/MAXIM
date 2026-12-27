@@ -43,12 +43,16 @@ const INITIALIZATION_TIMEOUT_MS = 120_000, SEARCH_TIMEOUT_MS = 15_000;
 let worker, ready = false, request = 0, generation = 0, limit = 20, timer;
 let bootTimer, computeTimer, activeRequest = null, pending = null;
 const params = new URLSearchParams(location.search);
+const requestedPage = Number(params.get('page'));
+let guidePage = Number.isSafeInteger(requestedPage) && requestedPage > 0 ? requestedPage : 1;
+const pageSize = 20;
+let focusBrowsePage = false;
 query.value = (params.get('q') || '').slice(0, 512);
 
 function clearResults() {
   results.replaceChildren();
   alternatives.replaceChildren(); alternatives.hidden = true;
-  $('#more').hidden = true;
+  $('#more').hidden = true; $('#guide-pages').hidden = true;
 }
 function retire() {
   generation++;
@@ -84,15 +88,24 @@ function dispatch() {
   catch { fail('Search could not run.'); }
 }
 function search() {
+  focusBrowsePage = false;
   clearTimeout(timer);
   invalidate();
   if (!ready) return;
   const q = query.value.trim();
+  const browsing = !q && !!(section.value || dewey.value);
   const next = new URL(location.href);
   q ? next.searchParams.set('q', q) : next.searchParams.delete('q');
   section.value ? next.searchParams.set('module', section.value) : next.searchParams.delete('module');
   dewey.value ? next.searchParams.set('dewey', dewey.value) : next.searchParams.delete('dewey');
+  browsing && guidePage > 1 ? next.searchParams.set('page', guidePage) : next.searchParams.delete('page');
   history.replaceState(null, '', next);
+  if (browsing) {
+    status.textContent = 'Finding guides…';
+    pending = {type: 'browse', section: section.value, dewey: dewey.value, page: Math.min(guidePage, 0xffffffff), limit: pageSize, id: request, generation};
+    dispatch();
+    return;
+  }
   if (!q) {
     deweyOptions();
     $('#results-title').textContent = 'A world of connections';
@@ -129,17 +142,34 @@ function excerpt(text, keywords) {
 function offer(label, action) {
   const button = document.createElement('button');
   button.textContent = label;
-  button.addEventListener('click', () => { action(); limit = 20; search(); });
+  button.addEventListener('click', () => { action(); limit = 20; guidePage = 1; search(); });
   alternatives.append(button);
   alternatives.hidden = false;
 }
-function render(data, preview = false) {
+function render(data, preview = false, browsing = false) {
   if (data.id !== request) return;
   results.replaceChildren();
-  $('#results-title').textContent = data.total ? 'Your next discovery' : 'Try another path';
-  status.textContent = data.total ? `${data.total.toLocaleString()} entries · ${data.ms.toFixed(1)} ms · showing ${data.hits.length}` : 'No matches. Try fewer words or choose all modules.';
+  if (!browsing) {
+    $('#results-title').textContent = data.total ? 'Your next discovery' : 'Try another path';
+    status.textContent = data.total ? `${data.total.toLocaleString()} entries · ${data.ms.toFixed(1)} ms · showing ${data.hits.length}` : 'No matches. Try fewer words or choose all modules.';
+  }
   deweyOptions(data.divisions || {});
-  if (preview) {
+  if (browsing) {
+    guidePage = data.page;
+    const url = new URL(location.href);
+    guidePage > 1 ? url.searchParams.set('page', guidePage) : url.searchParams.delete('page');
+    history.replaceState(null, '', url);
+    $('#results-title').textContent = 'Browse guides';
+    status.textContent = data.total
+      ? `${data.total.toLocaleString()} guides · page ${data.page} of ${data.pages}`
+      : 'No guides match these filters.';
+    $('#guide-pages').hidden = data.pages <= 1;
+    $('#prev-page').disabled = data.page <= 1;
+    $('#next-page').disabled = data.page >= data.pages;
+    if (!data.total && section.value && dewey.value) {
+      offer('Show all subjects in this module', () => { dewey.value = ''; });
+    }
+  } else if (preview) {
     status.textContent = data.total
       ? `${data.total.toLocaleString()} title matches · loading full-text search…`
       : 'Looking in all guide text…';
@@ -171,20 +201,31 @@ function render(data, preview = false) {
       guide.textContent = entry.guideTitle;
       article.append(guide);
     }
-    if (entry.text) article.append(text);
+    if (entry.text && !browsing) article.append(text);
     results.append(article);
   }
-  $('#more').hidden = preview || data.hits.length >= data.total || limit >= 100;
+  $('#more').hidden = browsing || preview || data.hits.length >= data.total || limit >= 100;
+  if (browsing && focusBrowsePage) {
+    focusBrowsePage = false;
+    $('#results-title').focus();
+  }
 }
-$('#search-form').addEventListener('submit', (event) => { event.preventDefault(); clearTimeout(timer); limit = 20; search(); });
+$('#search-form').addEventListener('submit', (event) => { event.preventDefault(); clearTimeout(timer); limit = 20; guidePage = 1; search(); });
 query.addEventListener('input', () => {
-  clearTimeout(timer); invalidate(); limit = 20;
+  clearTimeout(timer); invalidate(); limit = 20; guidePage = 1;
   if (ready) status.textContent = 'Waiting for your search…';
   timer = setTimeout(search, 180);
 });
 for (const filter of [section, dewey]) {
-  filter.addEventListener('change', () => { limit = 20; search(); });
+  filter.addEventListener('change', () => { limit = 20; guidePage = 1; search(); });
 }
+function moveGuidePage(offset) {
+  guidePage += offset;
+  search();
+  focusBrowsePage = true;
+}
+$('#prev-page').addEventListener('click', () => moveGuidePage(-1));
+$('#next-page').addEventListener('click', () => moveGuidePage(1));
 $('#more').addEventListener('click', () => { limit += 20; search(); });
 document.querySelectorAll('[data-query]').forEach((button) => button.addEventListener('click', () => { query.value = button.dataset.query; limit = 20; search(); query.focus(); }));
 function start() {
@@ -216,13 +257,14 @@ function start() {
         search();
       } else if (data.type === 'preview-results' && data.id === activeRequest) {
         render(data, true);
-      } else if (data.type === 'results' && data.id === activeRequest) {
-        if (!fullReady && data.count != null) {
+      } else if (['results', 'browse-results'].includes(data.type) && data.id === activeRequest) {
+        const browsing = data.type === 'browse-results';
+        if (!browsing && !fullReady && data.count != null) {
           $('#engine').textContent = `${data.count.toLocaleString()} entries · Rust + WebAssembly · searches stay on your device`;
         }
-        fullReady = true;
+        if (!browsing) fullReady = true;
         clearTimeout(computeTimer); activeRequest = null; $('#stop').hidden = true;
-        render(data); dispatch();
+        render(data, false, browsing); dispatch();
       } else if (data.type === 'error' && (data.id == null || data.id === activeRequest)) fail('Search could not load or run.');
     };
     worker.postMessage({ type: 'init', generation: epoch });

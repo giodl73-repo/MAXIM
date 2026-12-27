@@ -91,10 +91,14 @@ build manifest before decompression. The worker also verifies the WASM bytes
 before initialization.
 
 Dewey filters use the article assignments in the release ledgers. The subject
-menu offers the ten classes and their divisions by name, with query counts calculated
-within the current module before applying the selected Dewey filter. The
-selection is stored in the URL. Counts are search matches, which can include
-multiple indexed sections from the same guide in full-text mode.
+menu offers the ten classes and their divisions by name. Counts reflect the
+current module before applying the selected Dewey filter.
+
+Starting with a module or subject and an empty search box opens an alphabetical
+list with 20 titles per page. Browsing counts guides and starts from the
+compact title index. Full text loads when the reader enters a query, and its
+counts can include multiple sections from the same guide. The URL stores the
+filters and the current browse page.
 
 When an unaccented spelling gives weak results, Explore can try an accented
 spelling found in the guide titles and show the keywords it used. A zero-hit

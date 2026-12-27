@@ -24,6 +24,8 @@ test('real WASM searches guides under a project prefix', async ({ page }) => {
   await expect(page.locator('#status')).toContainText('Use up to 16');
   await page.locator('#query').fill('');
   await page.locator('#query').press('Enter');
+  await expect(page.locator('#status')).toContainText(/guides .*page 1 of/);
+  await page.locator('#section').selectOption('');
   await expect(page.locator('#status')).toContainText('Choose a starting point');
   expect(errors).toEqual([]);
 });
@@ -132,4 +134,24 @@ test('the first results favor distinct guides over repeated sections', async ({p
   const paths = await page.locator('.result h3 a').evaluateAll(links => links.slice(0, 3).map(link => new URL(link.href).pathname));
   expect(paths).toHaveLength(3);
   expect(new Set(paths).size).toBe(3);
+});
+
+test('browse a Dewey division and share a page without fetching full text', async ({page}) => {
+  let downloaded = false;
+  page.on('request', request => { if (request.url().endsWith('/index.json.gz')) downloaded = true; });
+  await page.goto('/MAXIM/explore/');
+  await page.locator('#dewey').selectOption('910');
+  await expect(page.locator('#status')).toContainText(/guides .*page 1 of/);
+  await expect(page.locator('.result')).toHaveCount(20);
+  const first = await page.locator('.result h3 a').first().getAttribute('href');
+  await page.getByRole('button', {name: 'Next page'}).click();
+  await expect(page).toHaveURL(/dewey=910&page=2/);
+  await expect(page.locator('#status')).toContainText('page 2 of');
+  await expect(page.locator('#results-title')).toBeFocused();
+  await expect(page.locator('.result h3 a').first()).not.toHaveAttribute('href', first);
+  await page.reload();
+  await expect(page.locator('#status')).toContainText('page 2 of');
+  await page.getByRole('button', {name: 'Previous page'}).click();
+  await expect(page.locator('.result h3 a').first()).toHaveAttribute('href', first);
+  expect(downloaded).toBe(false);
 });
