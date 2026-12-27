@@ -55,15 +55,16 @@ def main():
         run(sys.executable, "-X", "utf8", "-m", "mkdocs", "build", "-f", ".mkdocs/mkdocs.yml", "-d", str(build))
         run(sys.executable, "-X", "utf8", "tools/build-search.py", "--site", str(build))
         explore = build / "explore"
-        run("cargo", "run", "--locked", "--release", "--bin", "maxim-index", "--", str(explore / "entries.json"), str(explore / "index.json"))
+        for source, output in [("entries", "index"), ("titles", "title-index")]:
+            raw = explore / f"{output}.json"
+            run("cargo", "run", "--locked", "--release", "--bin", "maxim-index", "--", str(explore / f"{source}.json"), str(raw))
+            (explore / f"{output}.json.gz").write_bytes(gzip.compress(raw.read_bytes(), compresslevel=9, mtime=0))
+            raw.unlink()
+            (explore / f"{source}.json").unlink()
         run("cargo", "build", "--locked", "--release", "--target", "wasm32-unknown-unknown", "--lib", "--features", "wasm")
         metadata = json.loads(subprocess.check_output(["cargo", "metadata", "--no-deps", "--format-version", "1"], cwd=ROOT))
         wasm = Path(metadata["target_directory"]) / "wasm32-unknown-unknown/release/maxim_search.wasm"
         run("wasm-bindgen", str(wasm), "--target", "web", "--out-dir", str(explore / "pkg"))
-        raw = explore / "index.json"
-        (explore / "index.json.gz").write_bytes(gzip.compress(raw.read_bytes(), compresslevel=9, mtime=0))
-        raw.unlink()
-        (explore / "entries.json").unlink()
         (build / ".nojekyll").touch()
         manifest = add_delivery(build, data, modes, head, rust_policy)
         verify_site(build, digest((build / BUILD_MANIFEST).read_bytes()), head)

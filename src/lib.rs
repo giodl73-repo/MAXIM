@@ -38,6 +38,8 @@ impl From<Posting> for (usize, u32) {
 pub struct Index {
     version: u32,
     entries: Vec<Entry>,
+    #[serde(default, skip_serializing_if = "Vec::is_empty")]
+    divisions: Vec<String>,
     terms: BTreeMap<String, Vec<Posting>>,
 }
 
@@ -53,6 +55,13 @@ pub struct Results<'a> {
     pub hits: Vec<Hit<'a>>,
 }
 
+#[derive(Debug, Serialize)]
+pub struct DeweyResults<'a> {
+    #[serde(flatten)]
+    pub results: Results<'a>,
+    pub divisions: BTreeMap<&'a str, usize>,
+}
+
 pub fn tokenize(text: &str) -> Vec<String> {
     text.split(|c: char| !c.is_alphanumeric())
         .filter(|s| !s.is_empty())
@@ -63,6 +72,16 @@ pub fn tokenize(text: &str) -> Vec<String> {
 impl Index {
     /// Build deterministically in input order. Titles carry extra ranking weight.
     pub fn build(entries: Vec<Entry>) -> Self {
+        Self::build_classified(entries.into_iter().map(|entry| (entry, String::new())))
+    }
+
+    pub fn build_classified(entries: impl IntoIterator<Item = (Entry, String)>) -> Self {
+        let (entries, divisions): (Vec<_>, Vec<_>) = entries.into_iter().unzip();
+        let divisions = if divisions.iter().all(String::is_empty) {
+            Vec::new()
+        } else {
+            divisions
+        };
         let mut terms: BTreeMap<String, Vec<Posting>> = BTreeMap::new();
         for (doc, entry) in entries.iter().enumerate() {
             let mut counts: BTreeMap<String, usize> = BTreeMap::new();
@@ -95,6 +114,7 @@ impl Index {
         Self {
             version: VERSION,
             entries,
+            divisions,
             terms,
         }
     }
@@ -108,6 +128,16 @@ impl Index {
         let index: Self = serde_json::from_str(json).map_err(|e| e.to_string())?;
         if index.version != VERSION {
             return Err("Unsupported search index version".into());
+        }
+        if (!index.divisions.is_empty() && index.divisions.len() != index.entries.len())
+            || index.divisions.iter().any(|code| {
+                !code.is_empty()
+                    && (code.len() != 3
+                        || !code.ends_with('0')
+                        || !code.bytes().all(|b| b.is_ascii_digit()))
+            })
+        {
+            return Err("Invalid search index Dewey divisions".into());
         }
         for postings in index.terms.values() {
             let mut previous = None;
@@ -139,9 +169,33 @@ impl Index {
     /// All distinct query words must match. No stemming, fuzzy or phrase syntax.
     /// Limit is clamped to 100; section is an exact optional module identifier.
     pub fn search(&self, query: &str, section: &str, limit: usize) -> Results<'_> {
-        let empty = || Results {
-            total: 0,
-            hits: vec![],
+        self.search_impl(query, section, "", limit, false).results
+    }
+
+    pub fn search_dewey(
+        &self,
+        query: &str,
+        section: &str,
+        dewey: &str,
+        limit: usize,
+    ) -> DeweyResults<'_> {
+        self.search_impl(query, section, dewey, limit, true)
+    }
+
+    fn search_impl(
+        &self,
+        query: &str,
+        section: &str,
+        dewey: &str,
+        limit: usize,
+        facets: bool,
+    ) -> DeweyResults<'_> {
+        let empty = || DeweyResults {
+            results: Results {
+                total: 0,
+                hits: vec![],
+            },
+            divisions: BTreeMap::new(),
         };
         if query.len() > 512 {
             return empty();
@@ -160,6 +214,7 @@ impl Index {
         lists.sort_by_key(|list| list.len());
         let mut hits = Vec::new();
         let mut total = 0;
+        let mut divisions = BTreeMap::new();
         let limit = limit.min(MAX_RESULTS);
         for candidate in lists[0] {
             let entry = &self.entries[candidate.doc];
@@ -178,6 +233,13 @@ impl Index {
                 }
             }
             if matched {
+                let division = self.divisions.get(candidate.doc).map_or("", String::as_str);
+                if facets && !division.is_empty() {
+                    *divisions.entry(division).or_default() += 1;
+                }
+                if !division.starts_with(dewey) {
+                    continue;
+                }
                 total += 1;
                 if limit == 0 {
                     continue;
@@ -192,7 +254,89 @@ impl Index {
                 hits.truncate(limit);
             }
         }
-        Results { total, hits }
+        DeweyResults {
+            results: Results { total, hits },
+            divisions,
+        }
+    }
+
+    pub fn suggest(&self, query: &str, section: &str, dewey: &str) -> Option<String> {
+        if query.len() > 512 {
+            return None;
+        }
+        let words = tokenize(query);
+        if words.len() > MAX_QUERY_TOKENS {
+            return None;
+        }
+        let unknown: Vec<_> = words
+            .iter()
+            .enumerate()
+            .filter(|(_, word)| !self.terms.contains_key(*word))
+            .collect();
+        if let [(position, word)] = unknown.as_slice() {
+            let letters: Vec<_> = word.chars().collect();
+            if (3..=32).contains(&letters.len()) {
+                let mut candidates: Vec<_> = self
+                    .terms
+                    .iter()
+                    .filter(|(term, _)| {
+                        term.len().abs_diff(word.len()) <= 4 && one_edit(&letters, term)
+                    })
+                    .collect();
+                candidates
+                    .sort_by_key(|(term, postings)| (std::cmp::Reverse(postings.len()), *term));
+                for (term, _) in candidates.into_iter().take(32) {
+                    let mut corrected = words.clone();
+                    corrected[*position].clone_from(term);
+                    let corrected = corrected.join(" ");
+                    if self
+                        .search_impl(&corrected, section, dewey, 0, false)
+                        .results
+                        .total
+                        > 0
+                    {
+                        return Some(corrected);
+                    }
+                }
+            }
+        }
+
+        if words.len() >= 2 {
+            return (0..words.len())
+                .filter_map(|omit| {
+                    let shorter = words
+                        .iter()
+                        .enumerate()
+                        .filter(|(i, _)| *i != omit)
+                        .map(|(_, word)| word.as_str())
+                        .collect::<Vec<_>>()
+                        .join(" ");
+                    let count = self
+                        .search_impl(&shorter, section, dewey, 0, false)
+                        .results
+                        .total;
+                    (count > 0).then_some((count, shorter))
+                })
+                .min()
+                .map(|(_, shorter)| shorter);
+        }
+        None
+    }
+}
+
+fn one_edit(source: &[char], candidate: &str) -> bool {
+    let target: Vec<_> = candidate.chars().collect();
+    let a = source
+        .iter()
+        .zip(&target)
+        .take_while(|(a, b)| a == b)
+        .count();
+    match (&source[a..], &target[a..]) {
+        ([x, y, rest @ ..], [z, w, tail @ ..]) if x == w && y == z && rest == tail => true,
+        ([_, rest @ ..], [_, tail @ ..]) if rest == tail => true,
+        ([_, rest @ ..], tail) if rest == tail => true,
+        (tail, [_, rest @ ..]) => rest == tail,
+        _ => false,
     }
 }
 
@@ -223,12 +367,57 @@ mod browser {
         pub fn search(&self, query: &str, section: &str, limit: usize) -> String {
             serde_json::to_string(&self.inner.search(query, section, limit)).expect("finite scores")
         }
+        pub fn search_dewey(
+            &self,
+            query: &str,
+            section: &str,
+            dewey: &str,
+            limit: usize,
+        ) -> String {
+            serde_json::to_string(&self.inner.search_dewey(query, section, dewey, limit))
+                .expect("finite scores")
+        }
+        pub fn suggest(&self, query: &str, section: &str, dewey: &str) -> Option<String> {
+            self.inner.suggest(query, section, dewey)
+        }
     }
 }
 
 #[cfg(test)]
 mod tests {
     use super::*;
+    #[test]
+    fn dewey_counts_and_suggestions_respect_the_module() {
+        let index = Index::build_classified([
+            (
+                entry("Ocean current", "circulation", "ocean", "a/"),
+                "550".into(),
+            ),
+            (
+                entry("Ocean history", "navigation", "ocean", "b/"),
+                "910".into(),
+            ),
+            (
+                entry("Ocean travel", "exploration", "travel", "c/"),
+                "910".into(),
+            ),
+        ]);
+        let index = Index::from_json(&index.to_json().unwrap()).unwrap();
+        let report = index.search_dewey("ocean", "ocean", "5", 20);
+        assert_eq!(report.results.total, 1);
+        assert_eq!(report.divisions, BTreeMap::from([("550", 1), ("910", 1)]));
+        assert_eq!(index.search_dewey("ocean", "", "910", 20).results.total, 2);
+        assert_eq!(
+            index.suggest("ocean curent", "", "550").as_deref(),
+            Some("ocean current")
+        );
+        assert_eq!(
+            index.suggest("ocean navigation", "", "550").as_deref(),
+            Some("ocean")
+        );
+        assert_eq!(index.suggest("curent", "", "910"), None);
+    }
+
     fn entry(title: &str, text: &str, section: &str, url: &str) -> Entry {
         Entry {
             title: title.into(),

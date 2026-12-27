@@ -48,8 +48,53 @@ test('mobile search is usable and has no horizontal overflow', async ({ page }) 
 
 test('failed index download offers a readable recovery route', async ({ page }) => {
   await page.route('**/explore/index.json.gz', route => route.fulfill({ status: 503, body: 'unavailable' }));
-  await page.goto('/MAXIM/explore/');
+  await page.goto('/MAXIM/explore/?q=entropy');
   await expect(page.locator('#status')).toContainText('Retry search');
   await expect(page.getByRole('button', { name: 'Retry search', exact: true })).toBeVisible();
   await expect(page.getByRole('link', { name: 'Read the library' })).toBeVisible();
+});
+
+test('cold mobile search shows title results while full text is downloading', async ({page}) => {
+  await page.setViewportSize({width: 390, height: 844});
+  let release;
+  const held = new Promise(resolve => { release = resolve; });
+  let requested = false;
+  await page.route('**/explore/index.json.gz', async route => {
+    requested = true;
+    await held;
+    await route.continue();
+  });
+  try {
+    await page.goto('/MAXIM/explore/');
+    await expect(page.locator('#submit')).toBeEnabled();
+    expect(requested).toBe(false);
+    await page.locator('#query').fill('entropy');
+    await page.locator('#query').press('Enter');
+    await expect(page.locator('#status')).toContainText('title matches');
+    await expect(page.locator('.result').first()).toBeVisible();
+  } finally {
+    release();
+  }
+  await expect(page.locator('#status')).toContainText('entries', {timeout: 90_000});
+});
+
+test('Dewey filters persist and zero-hit corrections are opt-in', async ({page}) => {
+  await page.goto('/MAXIM/explore/?q=history&dewey=9');
+  await expect(page.locator('#status')).toContainText('entries', {timeout: 90_000});
+  await expect(page.locator('#dewey')).toHaveValue('9');
+  await expect(page.locator('#dewey option[value="9"]')).toHaveText(/History and geography \([1-9]/);
+  await page.locator('#dewey').selectOption('910');
+  await expect(page).toHaveURL(/dewey=910/);
+  await expect(page.locator('#status')).toContainText('entries');
+
+  await page.locator('#dewey').selectOption('');
+  await page.locator('#query').fill('entropyy');
+  await page.locator('#query').press('Enter');
+  await expect(page.locator('#status')).toContainText('No matches');
+  const correction = page.getByRole('button', {name: 'Try “entropy”'});
+  await expect(correction).toBeVisible();
+  await expect(page.locator('#query')).toHaveValue('entropyy');
+  await correction.click();
+  await expect(page.locator('#query')).toHaveValue('entropy');
+  await expect(page.locator('#status')).toContainText('entries');
 });

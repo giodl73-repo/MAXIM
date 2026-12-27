@@ -76,22 +76,28 @@ Do not assume a new Python/Markdown environment regenerates an old index exactly
   or weights before use. The UI renders text nodes, confines result URLs to the
   site, ignores stale replies, and displays a usable failure state.
 
-Search runs in a worker with a two-minute initialization deadline for the full
-index and a fifteen-second computation deadline. Stop search terminates the
-worker; Retry search creates a new one while preserving the query and module.
-Edits clear visible results immediately. Request IDs and worker generations
-prevent earlier replies from replacing the current search. Library navigation
-and download links remain available when search cannot run.
+Search starts with a compact, publication-built guide-title index. The first
+query searches titles immediately and loads the complete index on demand. The
+worker releases the title index once full-text search is ready. Both indexes
+are compressed with deterministic gzip and verified against digests from the
+build manifest before decompression. The worker also verifies the WASM bytes
+before initialization.
 
-Posting weights use fixed-point thousandths and compact tuple serialization.
-The index is delivered as deterministic gzip and decompressed in the worker with
-the browser's `DecompressionStream` API. An unsupported browser gets the normal
-load-failure message and library navigation.
+Dewey filters use the article assignments in the release ledgers. The subject
+menu offers the ten classes and their divisions, with query counts calculated
+within the current module before applying the selected Dewey filter. The
+selection is stored in the URL. Counts are search matches, which can include
+multiple indexed sections from the same guide in full-text mode.
 
-The initial index retains entry text for excerpts. Size and startup memory are
-the main scaling costs; inspect measured corpus/bundle sizes before adding
-sharding or binary compression. Do not describe this as a full-text database,
-an offline cache, a factual certification engine, or zero-copy loading.
+Zero-hit full-text queries can suggest a one-edit spelling correction or a
+shorter query when it has matches under the active filters. Suggestions require
+an explicit selection. With a filter active, readers can also search all
+modules and subjects with the original query.
+
+Stop search terminates the worker. Retry search starts a new worker and retains
+the query and filters. Initial loading has a two-minute deadline, and later
+full-text searches have a fifteen-second deadline. Requests and worker
+generations keep older results from replacing newer searches.
 
 The query interface is the primary entry finder. Material navigation pruning
 keeps guide pages from embedding the complete library navigation repeatedly.

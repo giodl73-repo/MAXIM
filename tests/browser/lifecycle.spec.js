@@ -67,6 +67,16 @@ test('a failed actual index download retries successfully in a fresh worker', as
   expect(await page.evaluate(() => window.workerObservations.length)).toBe(2);
 });
 
+for (const asset of ['index.json.gz', 'title-index.json.gz', 'pkg/maxim_search_bg.wasm']) {
+  test(`search rejects changed bytes for ${asset}`, async ({page}) => {
+    await observeWorkers(page);
+    await page.route(`**/explore/${asset}`, route => route.fulfill({ body: 'changed release asset' }));
+    await page.goto('/MAXIM/explore/?q=entropy');
+    await stopped(page, 'Search could not load or run');
+    await expect(page.locator('#submit')).toBeDisabled();
+  });
+}
+
 test('initialization deadline actually closes a stalled worker', async ({page}) => {
   await observeWorkers(page);
   await fixture(page, 'self.onmessage=()=>{};');
