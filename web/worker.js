@@ -1,5 +1,5 @@
 import init, { SearchIndex } from './pkg/maxim_search.js';
-let titles, loadingFullIndex, fullIndex, generation;
+let titles, guideTitles, accentedTerms, loadingFullIndex, fullIndex, generation;
 
 async function verifiedBytes(path, expectedDigest) {
   const response = await fetch(path, { cache: 'no-cache' });
@@ -16,11 +16,62 @@ async function loadIndex(path, digest) {
   return new SearchIndex(await new Response(stream).text());
 }
 
+const words = text => text.toLowerCase().match(/[\p{L}\p{N}]+/gu) || [];
+const withoutAccents = text => text.normalize('NFD').replace(/\p{M}/gu, '');
+
+function guideVocabulary(titlesByUrl) {
+  const forms = new Map();
+  for (const title of Object.values(titlesByUrl)) {
+    for (const term of words(title)) {
+      const plain = withoutAccents(term);
+      if (plain === term) continue;
+      if (!forms.has(plain)) forms.set(plain, new Set());
+      forms.get(plain).add(term);
+    }
+  }
+  return forms;
+}
+
+function titleMatches(result, keywords) {
+  const expected = new Set(words(keywords));
+  return result.hits.slice(0, 3).some(({entry}) => {
+    const title = guideTitles[entry.url.split('#', 1)[0]] || '';
+    const found = new Set(words(`${title} ${entry.title}`));
+    return [...expected].every(word => found.has(word));
+  });
+}
+
 function sendResults(index, data, preview) {
   const start = performance.now();
-  const result = JSON.parse(index.search_dewey(data.query, data.section, data.dewey, data.limit));
-  const suggestion = !preview && !result.total
-    ? index.suggest(data.query, data.section, data.dewey) : null;
+  const run = query => JSON.parse(index.search_learning(query, data.section, data.dewey, data.limit));
+  let result = run(data.query);
+  if (!titleMatches(result, result.keywords)) {
+    const candidates = words(result.keywords);
+    let attempts = 0;
+    alternate: for (const [position, word] of candidates.entries()) {
+      for (const spelling of accentedTerms.get(word) || []) {
+        if (++attempts > 4) break alternate;
+        const corrected = [...candidates];
+        corrected[position] = spelling;
+        const spellingQuery = corrected.join(' ');
+        const alternative = run(spellingQuery);
+        if (titleMatches(alternative, spellingQuery)) {
+          result = alternative;
+          break alternate;
+        }
+      }
+    }
+  }
+  let suggestion = null;
+  if (!preview && !result.total) {
+    suggestion = index.suggest(result.keywords, data.section, data.dewey);
+  } else if (!preview && result.total <= 5 && !titleMatches(result, result.keywords)) {
+    const broader = index.suggest(result.keywords, data.section, data.dewey);
+    if (broader && titleMatches(run(broader), broader)) suggestion = broader;
+  }
+  for (const {entry} of result.hits) {
+    entry.guideTitle = guideTitles[entry.url.split('#', 1)[0]];
+  }
   self.postMessage({
     type: preview ? 'preview-results' : 'results', generation, id: data.id,
     ...result, suggestion, count: index.count(), ms: performance.now() - start,
@@ -39,6 +90,8 @@ self.onmessage = async ({ data }) => {
       ]);
       const stream = new Blob([titleIndex]).stream().pipeThrough(new DecompressionStream('gzip'));
       titles = new SearchIndex(await new Response(stream).text());
+      guideTitles = JSON.parse(titles.guide_titles());
+      accentedTerms = guideVocabulary(guideTitles);
       self.postMessage({
         type: 'ready', preview: true, generation, count: titles.count(),
         sections: JSON.parse(titles.sections()), ms: performance.now() - start,

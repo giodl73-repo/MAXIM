@@ -8,7 +8,7 @@ test('real WASM searches guides under a project prefix', async ({ page }) => {
   expect((await wasm).status()).toBe(200);
   await expect(page.locator('#submit')).toBeEnabled({ timeout: 90_000 });
   await expect(page.locator('.result').first()).toBeVisible();
-  await expect(page.locator('#status')).toContainText('entries');
+  await expect(page.locator('#status')).toContainText('entries', {timeout: 90_000});
   const target = await page.locator('.result h3 a').first().getAttribute('href');
   expect(new URL(target).pathname).toMatch(/^\/MAXIM\//);
   const response = await page.request.get(target);
@@ -83,6 +83,7 @@ test('Dewey filters persist and zero-hit corrections are opt-in', async ({page})
   await expect(page.locator('#status')).toContainText('entries', {timeout: 90_000});
   await expect(page.locator('#dewey')).toHaveValue('9');
   await expect(page.locator('#dewey option[value="9"]')).toHaveText(/History and geography \([1-9]/);
+  await expect(page.locator('#dewey option[value="910"]')).toHaveText(/Geography and travel/);
   await page.locator('#dewey').selectOption('910');
   await expect(page).toHaveURL(/dewey=910/);
   await expect(page.locator('#status')).toContainText('entries');
@@ -97,4 +98,19 @@ test('Dewey filters persist and zero-hit corrections are opt-in', async ({page})
   await correction.click();
   await expect(page.locator('#query')).toHaveValue('entropy');
   await expect(page.locator('#status')).toContainText('entries');
+});
+
+test('natural questions show the search keywords and the source guide', async ({page}) => {
+  await page.goto('/MAXIM/explore/?q=why%20is%20the%20sky%20blue');
+  await expect(page.locator('#status')).toContainText('keywords: sky blue', {timeout: 90_000});
+  await expect(page.locator('#query')).toHaveValue('why is the sky blue');
+  await expect(page.locator('.result h3').first()).toContainText(/Scattering/i);
+  await expect(page.locator('.result .guide-title').first()).toBeVisible();
+});
+
+test('unaccented topic searches can find the accented guide title', async ({page}) => {
+  await page.goto('/MAXIM/explore/?q=el%20nino');
+  await expect(page.locator('#status')).toContainText(/keywords: el ni\u00f1o/, {timeout: 90_000});
+  await expect(page.locator('#query')).toHaveValue('el nino');
+  await expect(page.locator('.result h3').first()).toContainText(/El Ni\u00f1o/i);
 });

@@ -61,9 +61,15 @@ Do not assume a new Python/Markdown environment regenerates an old index exactly
 - The native `maxim-index entries.json index.json` binary builds sorted posting
   lists once, at publication time. Browser startup deserializes and validates
   the index; queries do not tokenize the corpus again.
-- Matching is case-insensitive Unicode alphanumeric token intersection. All
-  distinct words must occur in the same entry. There is no stemming, typo
-  tolerance, phrase syntax, or semantic/vector search in v1.
+- Native exact search uses case-insensitive Unicode alphanumeric token
+  intersection. The interactive search removes common question words when a
+  query reads like an English question. It prefers results that match every
+  remaining keyword. If none qualify, it can match a subset of the keywords
+  or surface a heading with the most specific term. The original question
+  stays visible, and readers can clear subject and module filters together.
+- Interactive ranking gives less weight to generic reference and navigation
+  headings and more weight to matches in the guide's route. Section results
+  show their parent guide title when it is available.
 - Ranking combines document-frequency weighting, saturating term frequency,
   body-length normalization, and a title boost. It is lexical relevance, not
   factual confidence or Gold certification.
@@ -84,15 +90,16 @@ build manifest before decompression. The worker also verifies the WASM bytes
 before initialization.
 
 Dewey filters use the article assignments in the release ledgers. The subject
-menu offers the ten classes and their divisions, with query counts calculated
+menu offers the ten classes and their divisions by name, with query counts calculated
 within the current module before applying the selected Dewey filter. The
 selection is stored in the URL. Counts are search matches, which can include
 multiple indexed sections from the same guide in full-text mode.
 
-Zero-hit full-text queries can suggest a one-edit spelling correction or a
-shorter query when it has matches under the active filters. Suggestions require
-an explicit selection. With a filter active, readers can also search all
-modules and subjects with the original query.
+When an unaccented spelling gives weak results, Explore can try an accented
+spelling found in the guide titles and show the keywords it used. A zero-hit
+query can suggest a one-edit correction. A query with only a few weak results
+can suggest a broader topic when a guide title supports it. These suggestions
+ask the reader before replacing the query.
 
 Stop search terminates the worker. Retry search starts a new worker and retains
 the query and filters. Initial loading has a two-minute deadline, and later

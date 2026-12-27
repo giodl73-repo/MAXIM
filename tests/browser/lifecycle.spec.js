@@ -62,7 +62,7 @@ test('a failed actual index download retries successfully in a fresh worker', as
   await page.locator('#retry').click();
   await expect(page.locator('.result').first()).toBeVisible({timeout:90_000});
   await expect(page.locator('#section')).toHaveValue('languages');
-  await expect(page.locator('#engine')).toContainText(/\b[1-9][\d,]* entries\b/);
+  await expect(page.locator('#engine')).toContainText(/\b[1-9][\d,]* entries\b/, {timeout: 90_000});
   expect(attempts).toBe(2);
   expect(await page.evaluate(() => window.workerObservations.length)).toBe(2);
 });

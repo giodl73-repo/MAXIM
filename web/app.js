@@ -6,6 +6,19 @@ const classes = [
   'Social sciences', 'Language', 'Science and mathematics',
   'Technology and applied sciences', 'Arts and recreation', 'Literature', 'History and geography',
 ];
+// Reader-facing labels in Dewey division order.
+const divisionNames = [
+  ['General works and computing', 'Bibliographies', 'Libraries and information', 'Encyclopedias', 'Unassigned', 'Magazines and journals', 'Organizations and museums', 'News and publishing', 'Quotations and collections', 'Manuscripts and rare books'],
+  ['Philosophy', 'Metaphysics', 'Knowledge and human nature', 'Parapsychology and occultism', 'Schools of philosophy', 'Psychology', 'Logic', 'Ethics', 'Ancient and Eastern philosophy', 'Modern Western philosophy'],
+  ['Religion', 'Philosophy of religion', 'The Bible', 'Christian theology', 'Christian practice', 'Pastoral practice', 'Church and society', 'History of Christianity', 'Christian denominations', 'Other religions'],
+  ['Social sciences', 'Statistics', 'Politics and government', 'Economics', 'Law', 'Public administration', 'Social services', 'Education', 'Commerce and transport', 'Customs and folklore'],
+  ['Language', 'Linguistics', 'English', 'Germanic languages', 'French and related languages', 'Italian and related languages', 'Spanish and Portuguese', 'Latin', 'Classical Greek', 'Other languages'],
+  ['Science', 'Mathematics', 'Astronomy', 'Physics', 'Chemistry', 'Earth sciences', 'Fossils and prehistoric life', 'Life sciences', 'Plants', 'Animals'],
+  ['Technology', 'Medicine and health', 'Engineering', 'Agriculture', 'Home and family', 'Management and business', 'Chemical engineering', 'Manufacturing', 'Manufactured products', 'Building and construction'],
+  ['Arts', 'Landscape and urban design', 'Architecture', 'Sculpture and ceramics', 'Drawing and decorative arts', 'Painting', 'Printmaking', 'Photography and digital art', 'Music', 'Sports and performing arts'],
+  ['Literature', 'American literature in English', 'English literature', 'Germanic literature', 'French literature', 'Italian literature', 'Spanish and Portuguese literature', 'Latin literature', 'Classical Greek literature', 'Other literatures'],
+  ['General history', 'Geography and travel', 'Biography and genealogy', 'Ancient history and archaeology', 'Europe', 'Asia', 'Africa', 'North America', 'South America', 'Oceania and other regions'],
+];
 let fullReady = false;
 function deweyOptions(counts) {
   const selected = dewey.value || new URLSearchParams(location.search).get('dewey');
@@ -19,7 +32,9 @@ function deweyOptions(counts) {
     const label = (text, count) => counts ? `${text} (${count.toLocaleString()})` : text;
     const total = divisions.reduce((sum, division) => sum + (counts?.[division] || 0), 0);
     group.append(new Option(label(`${code}00–${code}99 · ${name}`, total), code));
-    for (const division of divisions) group.append(new Option(label(`Division ${division}`, counts?.[division] || 0), division));
+    divisions.forEach((division, offset) => {
+      group.append(new Option(label(`${divisionNames[index][offset]} (${division})`, counts?.[division] || 0), division));
+    });
     dewey.append(group);
   });
   if (Array.from(dewey.options).some(option => option.value === selected)) dewey.value = selected;
@@ -93,9 +108,9 @@ function search() {
   pending = { type: 'search', query: q, section: section.value, dewey: dewey.value, limit, id: request, generation };
   dispatch();
 }
-function highlight(parent, text) {
+function highlight(parent, text, keywords) {
   // Text nodes only: guide content and queries never become HTML.
-  const words = [...new Set(query.value.toLocaleLowerCase().match(/[\p{L}\p{N}]+/gu) || [])];
+  const words = [...new Set(keywords.toLocaleLowerCase().match(/[\p{L}\p{N}]+/gu) || [])];
   const expression = words.length ? new RegExp(`(${words.join('|')})`, 'giu') : null;
   for (const chunk of expression ? text.split(expression) : [text]) {
     if (words.includes(chunk.toLocaleLowerCase())) {
@@ -103,9 +118,11 @@ function highlight(parent, text) {
     } else parent.append(document.createTextNode(chunk));
   }
 }
-function excerpt(text) {
-  const word = query.value.toLocaleLowerCase().match(/[\p{L}\p{N}]+/u)?.[0];
-  const position = word ? text.toLocaleLowerCase().indexOf(word) : 0;
+function excerpt(text, keywords) {
+  const words = keywords.toLocaleLowerCase().match(/[\p{L}\p{N}]+/gu) || [];
+  const lower = text.toLocaleLowerCase();
+  const positions = words.map(word => lower.indexOf(word)).filter(position => position >= 0);
+  const position = positions.length ? Math.min(...positions) : 0;
   const start = Math.max(0, position - 70), end = Math.min(text.length, start + 300);
   return `${start ? '…' : ''}${text.slice(start, end)}${end < text.length ? '…' : ''}`;
 }
@@ -126,11 +143,15 @@ function render(data, preview = false) {
     status.textContent = data.total
       ? `${data.total.toLocaleString()} title matches · loading full-text search…`
       : 'Looking in all guide text…';
-  } else if (!data.total) {
+  } else {
     if (data.suggestion) offer(`Try “${data.suggestion}”`, () => { query.value = data.suggestion; });
-    if (section.value || dewey.value) offer('Search all modules and subjects', () => {
+    if ((!data.total || data.question) && (section.value || dewey.value)) offer('Search all modules and subjects', () => {
       section.value = ''; dewey.value = '';
     });
+  }
+  const keywords = data.keywords || query.value;
+  if (data.keywords && data.keywords !== query.value && !preview && data.total) {
+    status.textContent += ` · keywords: ${data.keywords}`;
   }
   const base = new URL('../', location.href);
   for (const { entry } of data.hits) {
@@ -139,12 +160,18 @@ function render(data, preview = false) {
     const article = document.createElement('article'); article.className = 'result';
     const module = document.createElement('span'); module.className = 'module'; module.textContent = entry.section.replaceAll('-', ' ');
     const heading = document.createElement('h3'), link = document.createElement('a'); link.href = url.href;
-    highlight(link, entry.title); heading.append(link);
-    const text = document.createElement('p'); highlight(text, excerpt(entry.text));
-    const path = document.createElement('a'); path.className = 'path'; path.href = url.href; path.textContent = `${entry.url} ↗`;
+    highlight(link, entry.title, keywords); heading.append(link);
+    const text = document.createElement('p');
+    highlight(text, excerpt(entry.text, keywords), keywords);
     article.append(module, heading);
+    if (entry.guideTitle && entry.guideTitle !== entry.title) {
+      const guide = document.createElement('p');
+      guide.className = 'guide-title';
+      guide.textContent = entry.guideTitle;
+      article.append(guide);
+    }
     if (entry.text) article.append(text);
-    article.append(path); results.append(article);
+    results.append(article);
   }
   $('#more').hidden = preview || data.hits.length >= data.total || limit >= 100;
 }
