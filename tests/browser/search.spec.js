@@ -155,3 +155,57 @@ test('browse a Dewey division and share a page without fetching full text', asyn
   await expect(page.locator('.result h3 a').first()).toHaveAttribute('href', first);
   expect(downloaded).toBe(false);
 });
+
+test('titles-only links restore the mode and avoid full-text downloads', async ({page}) => {
+  let downloads = 0;
+  page.on('request', request => { if (request.url().endsWith('/index.json.gz')) downloads++; });
+  await page.goto('/MAXIM/explore/?q=entropy&mode=titles');
+  const mode = page.getByRole('checkbox', {name: 'Search guide titles only'});
+  await expect(mode).toBeChecked();
+  await expect(page.locator('#status')).toContainText(/title matches .* showing/);
+  await expect(page.locator('.result h3').first()).toContainText(/entropy/i);
+  await page.reload();
+  await expect(mode).toBeChecked();
+  await expect(page.locator('#status')).toContainText('title matches');
+  expect(downloads).toBe(0);
+  await mode.uncheck();
+  await expect(page).not.toHaveURL(/mode=titles/);
+  await expect(page.locator('#status')).toContainText('entries', {timeout: 90_000});
+  expect(downloads).toBe(1);
+  await mode.check();
+  await expect(page.locator('#status')).toContainText(/title matches .* showing/);
+  expect(downloads).toBe(1);
+});
+
+test('switching a running search to titles-only keeps the title matches', async ({page}) => {
+  let release;
+  let downloads = 0;
+  const held = new Promise(resolve => { release = resolve; });
+  await page.route('**/explore/index.json.gz', async route => {
+    if (++downloads > 1) {
+      await route.continue();
+      return;
+    }
+    await held;
+    await route.fulfill({status: 503, body: 'cancelled request'});
+  });
+  try {
+    const requested = page.waitForRequest('**/explore/index.json.gz');
+    await page.goto('/MAXIM/explore/?q=entropy');
+    await requested;
+    const aborted = page.waitForEvent('requestfailed', {
+      predicate: request => request.url().endsWith('/index.json.gz'),
+    });
+    await page.getByRole('checkbox', {name: 'Search guide titles only'}).check();
+    expect((await aborted).failure().errorText).toMatch(/ABORTED/);
+    await expect(page.locator('#status')).toContainText(/title matches .* showing/);
+    await expect(page.locator('#stop')).toBeHidden();
+  } finally {
+    release();
+  }
+  await expect(page.locator('#retry-full')).toBeHidden();
+  await expect(page).toHaveURL(/mode=titles/);
+  await page.getByRole('checkbox', {name: 'Search guide titles only'}).uncheck();
+  await expect(page.locator('#status')).toContainText('entries', {timeout: 90_000});
+  expect(downloads).toBe(2);
+});

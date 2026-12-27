@@ -1,6 +1,6 @@
 const $ = (selector) => document.querySelector(selector);
 const query = $('#query'), section = $('#section'), status = $('#status'), results = $('#results');
-const dewey = $('#dewey'), alternatives = $('#alternatives');
+const dewey = $('#dewey'), alternatives = $('#alternatives'), titlesOnly = $('#titles-only');
 const classes = [
   'Information and general works', 'Philosophy and psychology', 'Religion',
   'Social sciences', 'Language', 'Science and mathematics',
@@ -48,6 +48,7 @@ let guidePage = Number.isSafeInteger(requestedPage) && requestedPage > 0 ? reque
 const pageSize = 20;
 let focusBrowsePage = false;
 query.value = (params.get('q') || '').slice(0, 512);
+titlesOnly.checked = params.get('mode') === 'titles';
 
 function clearResults() {
   results.replaceChildren();
@@ -68,7 +69,7 @@ function retire() {
 function fail(message) {
   retire();
   $('#submit').disabled = true;
-  section.disabled = true; dewey.disabled = true;
+  section.disabled = true; dewey.disabled = true; titlesOnly.disabled = true;
   clearResults();
   $('#stop').hidden = true; $('#retry').hidden = false;
   $('#results-title').textContent = 'Choose another path';
@@ -98,6 +99,7 @@ function search(retryFull = false) {
   q ? next.searchParams.set('q', q) : next.searchParams.delete('q');
   section.value ? next.searchParams.set('module', section.value) : next.searchParams.delete('module');
   dewey.value ? next.searchParams.set('dewey', dewey.value) : next.searchParams.delete('dewey');
+  titlesOnly.checked ? next.searchParams.set('mode', 'titles') : next.searchParams.delete('mode');
   browsing && guidePage > 1 ? next.searchParams.set('page', guidePage) : next.searchParams.delete('page');
   history.replaceState(null, '', next);
   if (browsing) {
@@ -118,7 +120,7 @@ function search(retryFull = false) {
     return;
   }
   status.textContent = 'Searching…';
-  pending = { type: 'search', query: q, retryFull, section: section.value, dewey: dewey.value, limit, id: request, generation };
+  pending = { type: 'search', query: q, retryFull, titleOnly: titlesOnly.checked, section: section.value, dewey: dewey.value, limit, id: request, generation };
   dispatch();
 }
 function highlight(parent, text, keywords) {
@@ -150,7 +152,8 @@ function render(data, preview = false, browsing = false) {
   if (data.id !== request) return;
   results.replaceChildren();
   const titleFallback = data.type === 'title-results';
-  if (!browsing && !titleFallback) {
+  const titleOnly = data.type === 'title-only-results';
+  if (!browsing && !titleFallback && !titleOnly) {
     $('#results-title').textContent = data.total ? 'Your next discovery' : 'Try another path';
     status.textContent = data.total ? `${data.total.toLocaleString()} entries · ${data.ms.toFixed(1)} ms · showing ${data.hits.length}` : 'No matches. Try fewer words or choose all modules.';
   }
@@ -170,6 +173,12 @@ function render(data, preview = false, browsing = false) {
     if (!data.total && section.value && dewey.value) {
       offer('Show all subjects in this module', () => { dewey.value = ''; });
     }
+  } else if (titleOnly) {
+    $('#results-title').textContent = 'Guide title results';
+    status.textContent = data.total
+      ? `${data.total.toLocaleString()} title matches · showing ${data.hits.length}`
+      : 'No title matches. Try another term or search the full text.';
+    if (!data.total) offer('Search full text', () => { titlesOnly.checked = false; });
   } else if (titleFallback) {
     $('#results-title').textContent = 'Guide title results';
     status.textContent = data.total
@@ -226,7 +235,7 @@ query.addEventListener('input', () => {
   if (ready) status.textContent = 'Waiting for your search…';
   timer = setTimeout(() => search(), 180);
 });
-for (const filter of [section, dewey]) {
+for (const filter of [section, dewey, titlesOnly]) {
   filter.addEventListener('change', () => { limit = 20; guidePage = 1; search(); });
 }
 function moveGuidePage(offset) {
@@ -241,7 +250,7 @@ document.querySelectorAll('[data-query]').forEach((button) => button.addEventLis
 function start() {
   retire(); clearResults();
   const epoch = generation;
-  $('#submit').disabled = true; section.disabled = true; dewey.disabled = true;
+  $('#submit').disabled = true; section.disabled = true; dewey.disabled = true; titlesOnly.disabled = true;
   $('#stop').hidden = false; $('#retry').hidden = true;
   status.textContent = 'Loading guide titles…';
   $('#results-title').textContent = 'A world of connections';
@@ -262,15 +271,16 @@ function start() {
         const selected = new URLSearchParams(location.search).get('module');
         if (data.sections.includes(selected)) section.value = selected;
         deweyOptions();
-        $('#submit').disabled = false; section.disabled = false; dewey.disabled = false; $('#stop').hidden = true;
+        $('#submit').disabled = false; section.disabled = false; dewey.disabled = false; titlesOnly.disabled = false; $('#stop').hidden = true;
         $('#engine').textContent = `${data.count.toLocaleString()} ${data.preview ? 'guide titles' : 'entries'} · Rust + WebAssembly · searches stay on your device`;
         search();
       } else if (data.type === 'preview-results' && data.id === activeRequest) {
         render(data, true);
-      } else if (['results', 'browse-results', 'title-results'].includes(data.type) && data.id === activeRequest) {
+      } else if (['results', 'browse-results', 'title-results', 'title-only-results'].includes(data.type) && data.id === activeRequest) {
         const browsing = data.type === 'browse-results';
-        if (data.type === 'results' && !fullReady && data.count != null) {
-          $('#engine').textContent = `${data.count.toLocaleString()} entries · Rust + WebAssembly · searches stay on your device`;
+        if (data.count != null) {
+          const unit = data.type === 'results' ? 'entries' : 'guide titles';
+          $('#engine').textContent = `${data.count.toLocaleString()} ${unit} · Rust + WebAssembly · searches stay on your device`;
         }
         if (data.type === 'results') fullReady = true;
         clearTimeout(computeTimer); activeRequest = null; $('#stop').hidden = true;

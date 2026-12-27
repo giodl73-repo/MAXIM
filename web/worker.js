@@ -12,8 +12,8 @@ async function verifiedBytes(path, expectedDigest, signal) {
   if (hex !== expectedDigest) throw new Error(`Search asset differs from its build: ${path}`);
   return bytes;
 }
-async function loadIndex(path, digest) {
-  const bytes = await verifiedBytes(path, digest, AbortSignal.timeout(FULL_DOWNLOAD_TIMEOUT_MS));
+async function loadIndex(path, digest, signal) {
+  const bytes = await verifiedBytes(path, digest, signal);
   const stream = new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'));
   return new SearchIndex(await new Response(stream).text());
 }
@@ -119,6 +119,13 @@ function sendResults(index, data, type) {
   });
 }
 
+function startFullDownload() {
+  const controller = new AbortController();
+  const signal = AbortSignal.any([controller.signal, AbortSignal.timeout(FULL_DOWNLOAD_TIMEOUT_MS)]);
+  const promise = loadIndex('./index.json.gz', '__INDEX_GZIP_SHA256__', signal).catch(() => null);
+  return {controller, promise};
+}
+
 self.onmessage = async ({ data }) => {
   try {
     if (data.type === 'init') {
@@ -137,11 +144,18 @@ self.onmessage = async ({ data }) => {
         type: 'ready', preview: true, generation, count: titles.count(),
         sections: JSON.parse(titles.sections()), ms: performance.now() - start,
       });
-    } else if (data.type === 'browse' && (titles || fullIndex) && data.generation === generation) {
-      const index = titles || fullIndex;
-      const page = JSON.parse(index.browse_guides(data.section, data.dewey, data.page, data.limit));
+    } else if (data.type === 'browse' && titles && data.generation === generation) {
+      const page = JSON.parse(titles.browse_guides(data.section, data.dewey, data.page, data.limit));
       self.postMessage({type: 'browse-results', id: data.id, generation, ...page});
-    } else if (data.type === 'search' && (titles || fullIndex) && data.generation === generation) {
+    } else if (data.type === 'search' && titles && data.generation === generation) {
+      if (data.titleOnly) {
+        if (loadingFullIndex && !fullIndex) {
+          loadingFullIndex.controller.abort();
+          loadingFullIndex = null;
+        }
+        sendResults(titles, data, 'title-only-results');
+        return;
+      }
       if (data.retryFull && fullUnavailable) {
         fullUnavailable = false;
         loadingFullIndex = null;
@@ -152,18 +166,18 @@ self.onmessage = async ({ data }) => {
       }
       if (!fullIndex) {
         sendResults(titles, data, 'preview-results');
-        loadingFullIndex ??= loadIndex('./index.json.gz', '__INDEX_GZIP_SHA256__').catch(() => {
-          fullUnavailable = true;
-          return null;
-        });
-        const loaded = await loadingFullIndex;
+        const download = loadingFullIndex ??= startFullDownload();
+        const loaded = await download.promise;
+        if (loadingFullIndex !== download) {
+          // An explicit titles-only search cancelled this request.
+          return;
+        }
         if (!loaded) {
+          fullUnavailable = true;
           sendResults(titles, data, 'title-results');
           return;
         }
         fullIndex = loaded;
-        titles?.free();
-        titles = null;
       }
       sendResults(fullIndex, data, 'results');
     }

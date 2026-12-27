@@ -84,9 +84,10 @@ Do not assume a new Python/Markdown environment regenerates an old index exactly
   site, ignores stale replies, and displays a usable failure state.
 
 Search starts with a compact, publication-built guide-title index. The first
-query searches titles immediately and loads the complete index on demand. The
-worker releases the title index once full-text search is ready. Both indexes
-are compressed with deterministic gzip and verified against digests from the
+query searches titles immediately and loads the complete index on demand.
+The **Search guide titles only** option keeps the search on the compact
+index and cancels a full-text download in progress. The query, filters and
+title mode can be shared in the URL. Both indexes are compressed with deterministic gzip and verified against digests from the
 build manifest before decompression. The worker also verifies the WASM bytes
 before initialization.
 
