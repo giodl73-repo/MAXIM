@@ -69,7 +69,8 @@ Do not assume a new Python/Markdown environment regenerates an old index exactly
   stays visible, and readers can clear subject and module filters together.
 - Interactive ranking gives less weight to generic reference and navigation
   headings and more weight to matches in the guide's route. Section results
-  show their parent guide title when it is available.
+  show their parent guide title when it is available. The displayed page puts
+  the first match from each guide before repeat matches from the same guide.
 - Ranking combines document-frequency weighting, saturating term frequency,
   body-length normalization, and a title boost. It is lexical relevance, not
   factual confidence or Gold certification.
@@ -99,7 +100,10 @@ When an unaccented spelling gives weak results, Explore can try an accented
 spelling found in the guide titles and show the keywords it used. A zero-hit
 query can suggest a one-edit correction. A query with only a few weak results
 can suggest a broader topic when a guide title supports it. These suggestions
-ask the reader before replacing the query.
+ask the reader before replacing the query. Explore can also offer a related
+library term for common wording, such as `bicameral` for questions about
+two houses of parliament. It checks for matches under the current filters
+before offering the term.
 
 Stop search terminates the worker. Retry search starts a new worker and retains
 the query and filters. Initial loading has a two-minute deadline, and later

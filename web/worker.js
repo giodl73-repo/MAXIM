@@ -35,10 +35,40 @@ function guideVocabulary(titlesByUrl) {
 function titleMatches(result, keywords) {
   const expected = new Set(words(keywords));
   return result.hits.slice(0, 3).some(({entry}) => {
-    const title = guideTitles[entry.url.split('#', 1)[0]] || '';
+    const title = guideTitles[guideRoute(entry)] || '';
     const found = new Set(words(`${title} ${entry.title}`));
     return [...expected].every(word => found.has(word));
   });
+}
+
+// Terms used by the library for common reader wording. Each suggestion is
+// checked against the current module and Dewey selection before it is shown.
+const relatedTopics = [
+  [/\btides?\b.*\b(?:change|rise|fall|day|daily)\b/u, 'tides'],
+  [/\btwo (?:houses|chambers)\b.*\b(?:parliament|legislature|congress)\b/u, 'bicameral'],
+  [/\b(?:raising|raise|higher) interest rates\b.*\binflation\b/u, 'interest rates inflation'],
+  [/\blanguages? change (?:over )?time\b/u, 'language change'],
+  [/\bhome ventilation\b/u, 'building ventilation'],
+  [/\bweb accessibility\b/u, 'WCAG'],
+  [/\bjazz improvisation\b/u, 'jazz theory'],
+  [/\bbread fermentation\b/u, 'sourdough'],
+];
+
+const guideRoute = entry => entry.url.split('#', 1)[0];
+
+function groupResults(hits) {
+  const guides = new Set();
+  const first = [];
+  const more = [];
+  for (const hit of hits) {
+    const route = guideRoute(hit.entry);
+    if (guides.has(route)) more.push(hit);
+    else {
+      guides.add(route);
+      first.push(hit);
+    }
+  }
+  return [...first, ...more];
 }
 
 function sendResults(index, data, preview) {
@@ -69,12 +99,20 @@ function sendResults(index, data, preview) {
     const broader = index.suggest(result.keywords, data.section, data.dewey);
     if (broader && titleMatches(run(broader), broader)) suggestion = broader;
   }
+  let relatedTopic = null;
+  if (!preview) {
+    const normalized = words(data.query).join(' ');
+    const match = relatedTopics.find(([pattern]) => pattern.test(normalized));
+    if (match && run(match[1]).total) relatedTopic = match[1];
+  }
+  if (relatedTopic?.toLowerCase() === suggestion?.toLowerCase()) suggestion = null;
+  result.hits = groupResults(result.hits);
   for (const {entry} of result.hits) {
-    entry.guideTitle = guideTitles[entry.url.split('#', 1)[0]];
+    entry.guideTitle = guideTitles[guideRoute(entry)];
   }
   self.postMessage({
     type: preview ? 'preview-results' : 'results', generation, id: data.id,
-    ...result, suggestion, count: index.count(), ms: performance.now() - start,
+    ...result, suggestion, relatedTopic, count: index.count(), ms: performance.now() - start,
   });
 }
 

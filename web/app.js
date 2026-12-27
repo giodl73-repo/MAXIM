@@ -144,6 +144,7 @@ function render(data, preview = false) {
       ? `${data.total.toLocaleString()} title matches · loading full-text search…`
       : 'Looking in all guide text…';
   } else {
+    if (data.relatedTopic) offer(`Related topic: ${data.relatedTopic}`, () => { query.value = data.relatedTopic; });
     if (data.suggestion) offer(`Try “${data.suggestion}”`, () => { query.value = data.suggestion; });
     if ((!data.total || data.question) && (section.value || dewey.value)) offer('Search all modules and subjects', () => {
       section.value = ''; dewey.value = '';

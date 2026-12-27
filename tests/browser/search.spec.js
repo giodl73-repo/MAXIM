@@ -114,3 +114,22 @@ test('unaccented topic searches can find the accented guide title', async ({page
   await expect(page.locator('#query')).toHaveValue('el nino');
   await expect(page.locator('.result h3').first()).toContainText(/El Ni\u00f1o/i);
 });
+
+test('everyday wording offers library terms without rewriting the question', async ({page}) => {
+  const question = 'why do some countries have two houses of parliament';
+  await page.goto(`/MAXIM/explore/?q=${encodeURIComponent(question)}`);
+  const topic = page.getByRole('button', {name: 'Related topic: bicameral'});
+  await expect(topic).toBeVisible({timeout: 90_000});
+  await expect(page.locator('#query')).toHaveValue(question);
+  await topic.click();
+  await expect(page.locator('#query')).toHaveValue('bicameral');
+  await expect(page.locator('.result h3').first()).toContainText(/bicameral/i);
+});
+
+test('the first results favor distinct guides over repeated sections', async ({page}) => {
+  await page.goto('/MAXIM/explore/?q=ocean%20acidification');
+  await expect(page.locator('#status')).toContainText('entries', {timeout: 90_000});
+  const paths = await page.locator('.result h3 a').evaluateAll(links => links.slice(0, 3).map(link => new URL(link.href).pathname));
+  expect(paths).toHaveLength(3);
+  expect(new Set(paths).size).toBe(3);
+});
