@@ -53,21 +53,37 @@ async function stopped(page, message) {
   await expect(page.getByRole('link', {name:'Read the library'})).toBeVisible();
 }
 
-test('a failed actual index download retries successfully in a fresh worker', async ({page}) => {
+test('failed full text preserves title search and retries without replacing the worker', async ({page}) => {
   await observeWorkers(page);
   let attempts = 0;
   await page.route('**/explore/index.json.gz', route => ++attempts === 1 ? route.fulfill({status:503,body:'unavailable'}) : route.continue());
-  await page.goto('/MAXIM/explore/?q=rust%20ownership&module=languages');
-  await stopped(page, 'Search could not load or run');
-  await page.locator('#retry').click();
-  await expect(page.locator('.result').first()).toBeVisible({timeout:90_000});
+  await page.goto('/MAXIM/explore/?q=entropy');
+  await expect(page.locator('#status')).toContainText('Full text unavailable');
+  await expect(page.locator('.result').first()).toBeVisible();
+  await expect(page.locator('#submit')).toBeEnabled();
+  await page.locator('#query').fill('rust');
+  await page.locator('#section').selectOption('languages');
+  await expect(page.locator('#status')).toContainText('title matches');
+  await expect(page.locator('.result').first()).toBeVisible();
+  expect(attempts).toBe(1);
+  await page.locator('#retry-full').click();
   await expect(page.locator('#section')).toHaveValue('languages');
+  await expect(page.locator('#query')).toHaveValue('rust');
   await expect(page.locator('#engine')).toContainText(/\b[1-9][\d,]* entries\b/, {timeout: 90_000});
+  await expect(page.locator('#retry-full')).toBeHidden();
   expect(attempts).toBe(2);
-  expect(await page.evaluate(() => window.workerObservations.length)).toBe(2);
+  expect(await page.evaluate(() => window.workerObservations.length)).toBe(1);
 });
 
-for (const asset of ['index.json.gz', 'title-index.json.gz', 'pkg/maxim_search_bg.wasm']) {
+test('search rejects changed full-text bytes and keeps title results', async ({page}) => {
+  await page.route('**/explore/index.json.gz', route => route.fulfill({body:'changed release asset'}));
+  await page.goto('/MAXIM/explore/?q=entropy');
+  await expect(page.locator('#status')).toContainText('Full text unavailable');
+  await expect(page.locator('.result h3').first()).toContainText(/entropy/i);
+  await expect(page.locator('#submit')).toBeEnabled();
+});
+
+for (const asset of ['title-index.json.gz', 'pkg/maxim_search_bg.wasm']) {
   test(`search rejects changed bytes for ${asset}`, async ({page}) => {
     await observeWorkers(page);
     await page.route(`**/explore/${asset}`, route => route.fulfill({ body: 'changed release asset' }));

@@ -109,6 +109,10 @@ library term for common wording, such as `bicameral` for questions about
 two houses of parliament. It checks for matches under the current filters
 before offering the term.
 
+If the full-text download fails or exceeds its download deadline, the worker
+keeps the title index available. Readers can keep searching and browsing titles
+or retry full text with the same query and filters.
+
 Stop search terminates the worker. Retry search starts a new worker and retains
 the query and filters. Initial loading has a two-minute deadline, and later
 full-text searches have a fifteen-second deadline. Requests and worker

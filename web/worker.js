@@ -1,8 +1,10 @@
 import init, { SearchIndex } from './pkg/maxim_search.js';
 let titles, guideTitles, accentedTerms, loadingFullIndex, fullIndex, generation;
+let fullUnavailable = false;
+const FULL_DOWNLOAD_TIMEOUT_MS = 90_000;
 
-async function verifiedBytes(path, expectedDigest) {
-  const response = await fetch(path, { cache: 'no-cache' });
+async function verifiedBytes(path, expectedDigest, signal) {
+  const response = await fetch(path, { cache: 'no-cache', signal });
   if (!response.ok) throw new Error(`Search asset download failed: ${path} (${response.status})`);
   const bytes = await response.arrayBuffer();
   const digest = await crypto.subtle.digest('SHA-256', bytes);
@@ -11,7 +13,7 @@ async function verifiedBytes(path, expectedDigest) {
   return bytes;
 }
 async function loadIndex(path, digest) {
-  const bytes = await verifiedBytes(path, digest);
+  const bytes = await verifiedBytes(path, digest, AbortSignal.timeout(FULL_DOWNLOAD_TIMEOUT_MS));
   const stream = new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'));
   return new SearchIndex(await new Response(stream).text());
 }
@@ -71,7 +73,8 @@ function groupResults(hits) {
   return [...first, ...more];
 }
 
-function sendResults(index, data, preview) {
+function sendResults(index, data, type) {
+  const titlesOnly = type !== 'results';
   const start = performance.now();
   const run = query => JSON.parse(index.search_learning(query, data.section, data.dewey, data.limit));
   let result = run(data.query);
@@ -93,14 +96,14 @@ function sendResults(index, data, preview) {
     }
   }
   let suggestion = null;
-  if (!preview && !result.total) {
+  if (!titlesOnly && !result.total) {
     suggestion = index.suggest(result.keywords, data.section, data.dewey);
-  } else if (!preview && result.total <= 5 && !titleMatches(result, result.keywords)) {
+  } else if (!titlesOnly && result.total <= 5 && !titleMatches(result, result.keywords)) {
     const broader = index.suggest(result.keywords, data.section, data.dewey);
     if (broader && titleMatches(run(broader), broader)) suggestion = broader;
   }
   let relatedTopic = null;
-  if (!preview) {
+  if (!titlesOnly) {
     const normalized = words(data.query).join(' ');
     const match = relatedTopics.find(([pattern]) => pattern.test(normalized));
     if (match && run(match[1]).total) relatedTopic = match[1];
@@ -111,7 +114,7 @@ function sendResults(index, data, preview) {
     entry.guideTitle = guideTitles[guideRoute(entry)];
   }
   self.postMessage({
-    type: preview ? 'preview-results' : 'results', generation, id: data.id,
+    type, generation, id: data.id,
     ...result, suggestion, relatedTopic, count: index.count(), ms: performance.now() - start,
   });
 }
@@ -139,14 +142,30 @@ self.onmessage = async ({ data }) => {
       const page = JSON.parse(index.browse_guides(data.section, data.dewey, data.page, data.limit));
       self.postMessage({type: 'browse-results', id: data.id, generation, ...page});
     } else if (data.type === 'search' && (titles || fullIndex) && data.generation === generation) {
+      if (data.retryFull && fullUnavailable) {
+        fullUnavailable = false;
+        loadingFullIndex = null;
+      }
+      if (fullUnavailable) {
+        sendResults(titles, data, 'title-results');
+        return;
+      }
       if (!fullIndex) {
-        sendResults(titles, data, true);
-        loadingFullIndex ??= loadIndex('./index.json.gz', '__INDEX_GZIP_SHA256__');
-        fullIndex = await loadingFullIndex;
+        sendResults(titles, data, 'preview-results');
+        loadingFullIndex ??= loadIndex('./index.json.gz', '__INDEX_GZIP_SHA256__').catch(() => {
+          fullUnavailable = true;
+          return null;
+        });
+        const loaded = await loadingFullIndex;
+        if (!loaded) {
+          sendResults(titles, data, 'title-results');
+          return;
+        }
+        fullIndex = loaded;
         titles?.free();
         titles = null;
       }
-      sendResults(fullIndex, data, false);
+      sendResults(fullIndex, data, 'results');
     }
   } catch (error) {
     self.postMessage({ type: 'error', generation, id: data.id, message: String(error) });

@@ -52,7 +52,7 @@ query.value = (params.get('q') || '').slice(0, 512);
 function clearResults() {
   results.replaceChildren();
   alternatives.replaceChildren(); alternatives.hidden = true;
-  $('#more').hidden = true; $('#guide-pages').hidden = true;
+  $('#more').hidden = true; $('#guide-pages').hidden = true; $('#retry-full').hidden = true;
 }
 function retire() {
   generation++;
@@ -87,7 +87,7 @@ function dispatch() {
   try { worker.postMessage(message); }
   catch { fail('Search could not run.'); }
 }
-function search() {
+function search(retryFull = false) {
   focusBrowsePage = false;
   clearTimeout(timer);
   invalidate();
@@ -118,7 +118,7 @@ function search() {
     return;
   }
   status.textContent = 'Searching…';
-  pending = { type: 'search', query: q, section: section.value, dewey: dewey.value, limit, id: request, generation };
+  pending = { type: 'search', query: q, retryFull, section: section.value, dewey: dewey.value, limit, id: request, generation };
   dispatch();
 }
 function highlight(parent, text, keywords) {
@@ -149,7 +149,8 @@ function offer(label, action) {
 function render(data, preview = false, browsing = false) {
   if (data.id !== request) return;
   results.replaceChildren();
-  if (!browsing) {
+  const titleFallback = data.type === 'title-results';
+  if (!browsing && !titleFallback) {
     $('#results-title').textContent = data.total ? 'Your next discovery' : 'Try another path';
     status.textContent = data.total ? `${data.total.toLocaleString()} entries · ${data.ms.toFixed(1)} ms · showing ${data.hits.length}` : 'No matches. Try fewer words or choose all modules.';
   }
@@ -168,6 +169,15 @@ function render(data, preview = false, browsing = false) {
     $('#next-page').disabled = data.page >= data.pages;
     if (!data.total && section.value && dewey.value) {
       offer('Show all subjects in this module', () => { dewey.value = ''; });
+    }
+  } else if (titleFallback) {
+    $('#results-title').textContent = 'Guide title results';
+    status.textContent = data.total
+      ? `Full text unavailable · ${data.total.toLocaleString()} title matches`
+      : 'Full text unavailable · no title matches. Try a shorter topic or clear a filter.';
+    $('#retry-full').hidden = false;
+    if (!data.total && (section.value || dewey.value)) {
+      offer('Search titles in all subjects', () => { section.value = ''; dewey.value = ''; });
     }
   } else if (preview) {
     status.textContent = data.total
@@ -214,7 +224,7 @@ $('#search-form').addEventListener('submit', (event) => { event.preventDefault()
 query.addEventListener('input', () => {
   clearTimeout(timer); invalidate(); limit = 20; guidePage = 1;
   if (ready) status.textContent = 'Waiting for your search…';
-  timer = setTimeout(search, 180);
+  timer = setTimeout(() => search(), 180);
 });
 for (const filter of [section, dewey]) {
   filter.addEventListener('change', () => { limit = 20; guidePage = 1; search(); });
@@ -257,12 +267,12 @@ function start() {
         search();
       } else if (data.type === 'preview-results' && data.id === activeRequest) {
         render(data, true);
-      } else if (['results', 'browse-results'].includes(data.type) && data.id === activeRequest) {
+      } else if (['results', 'browse-results', 'title-results'].includes(data.type) && data.id === activeRequest) {
         const browsing = data.type === 'browse-results';
-        if (!browsing && !fullReady && data.count != null) {
+        if (data.type === 'results' && !fullReady && data.count != null) {
           $('#engine').textContent = `${data.count.toLocaleString()} entries · Rust + WebAssembly · searches stay on your device`;
         }
-        if (!browsing) fullReady = true;
+        if (data.type === 'results') fullReady = true;
         clearTimeout(computeTimer); activeRequest = null; $('#stop').hidden = true;
         render(data, false, browsing); dispatch();
       } else if (data.type === 'error' && (data.id == null || data.id === activeRequest)) fail('Search could not load or run.');
@@ -272,6 +282,7 @@ function start() {
 }
 $('#stop').addEventListener('click', () => fail('Search was stopped.'));
 $('#retry').addEventListener('click', start);
+$('#retry-full').addEventListener('click', () => search(true));
 window.addEventListener('pagehide', retire);
 window.addEventListener('pageshow', event => { if (event.persisted) start(); });
 start();

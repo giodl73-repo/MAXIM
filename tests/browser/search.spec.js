@@ -51,8 +51,8 @@ test('mobile search is usable and has no horizontal overflow', async ({ page }) 
 test('failed index download offers a readable recovery route', async ({ page }) => {
   await page.route('**/explore/index.json.gz', route => route.fulfill({ status: 503, body: 'unavailable' }));
   await page.goto('/MAXIM/explore/?q=entropy');
-  await expect(page.locator('#status')).toContainText('Retry search');
-  await expect(page.getByRole('button', { name: 'Retry search', exact: true })).toBeVisible();
+  await expect(page.locator('#status')).toContainText('Full text unavailable');
+  await expect(page.getByRole('button', { name: 'Retry full-text search', exact: true })).toBeVisible();
   await expect(page.getByRole('link', { name: 'Read the library' })).toBeVisible();
 });
 
