@@ -37,6 +37,7 @@ class SiteTests(unittest.TestCase):
         (cls.build / 'explore/pkg/maxim_search_bg.wasm').write_bytes(b'\0asm\x01\0\0\0')
         (cls.build / 'explore/pkg/maxim_search.js').write_bytes(b'// custody fixture\n')
         (cls.build / 'explore/index.json.gz').write_bytes(gzip.compress(b'{"version":1,"entries":[],"terms":{}}', mtime=0))
+        (cls.build / 'explore/title-index.json.gz').write_bytes((cls.build / 'explore/index.json.gz').read_bytes())
         (cls.build / 'index.html').write_bytes(b'<p>library fixture</p>')
         for name, raw in data.items():
             if name.startswith('assets/fonts/'):

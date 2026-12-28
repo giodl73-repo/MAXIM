@@ -1,3 +1,5 @@
+from collections import Counter
+import csv
 import importlib.util
 import tempfile
 import unittest
@@ -9,6 +11,16 @@ spec.loader.exec_module(module)
 
 
 class SearchBuildTests(unittest.TestCase):
+    def test_dewey_assignments_match_the_10000_guide_ledger(self):
+        ledger = Path(__file__).resolve().parents[1] / "context/waves/road-to-10000/DIVISIONS.tsv"
+        with ledger.open(encoding="utf-8", newline="") as handle:
+            expected = {
+                row["division"]: int(row["at_10000"])
+                for row in csv.DictReader(handle, delimiter="\t")
+            }
+        actual = Counter(module.catalog_divisions().values())
+        self.assertEqual(actual, Counter(expected))
+
     def test_only_real_guide_urls_and_unique_headings(self):
         with tempfile.TemporaryDirectory() as directory:
             site = Path(directory)

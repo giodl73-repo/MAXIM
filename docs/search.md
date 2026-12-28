@@ -61,9 +61,16 @@ Do not assume a new Python/Markdown environment regenerates an old index exactly
 - The native `maxim-index entries.json index.json` binary builds sorted posting
   lists once, at publication time. Browser startup deserializes and validates
   the index; queries do not tokenize the corpus again.
-- Matching is case-insensitive Unicode alphanumeric token intersection. All
-  distinct words must occur in the same entry. There is no stemming, typo
-  tolerance, phrase syntax, or semantic/vector search in v1.
+- Native exact search uses case-insensitive Unicode alphanumeric token
+  intersection. The interactive search removes common question words when a
+  query reads like an English question. It prefers results that match every
+  remaining keyword. If none qualify, it can match a subset of the keywords
+  or surface a heading with the most specific term. The original question
+  stays visible, and readers can clear subject and module filters together.
+- Interactive ranking gives less weight to generic reference and navigation
+  headings and more weight to matches in the guide's route. Section results
+  show their parent guide title when it is available. The displayed page puts
+  the first match from each guide before repeat matches from the same guide.
 - Ranking combines document-frequency weighting, saturating term frequency,
   body-length normalization, and a title boost. It is lexical relevance, not
   factual confidence or Gold certification.
@@ -76,22 +83,41 @@ Do not assume a new Python/Markdown environment regenerates an old index exactly
   or weights before use. The UI renders text nodes, confines result URLs to the
   site, ignores stale replies, and displays a usable failure state.
 
-Search runs in a worker with a two-minute initialization deadline for the full
-index and a fifteen-second computation deadline. Stop search terminates the
-worker; Retry search creates a new one while preserving the query and module.
-Edits clear visible results immediately. Request IDs and worker generations
-prevent earlier replies from replacing the current search. Library navigation
-and download links remain available when search cannot run.
+Search starts with a compact, publication-built guide-title index. The first
+query searches titles immediately and loads the complete index on demand.
+The **Search guide titles only** option keeps the search on the compact
+index and cancels a full-text download in progress. The query, filters and
+title mode can be shared in the URL. Both indexes are compressed with deterministic gzip and verified against digests from the
+build manifest before decompression. The worker also verifies the WASM bytes
+before initialization.
 
-Posting weights use fixed-point thousandths and compact tuple serialization.
-The index is delivered as deterministic gzip and decompressed in the worker with
-the browser's `DecompressionStream` API. An unsupported browser gets the normal
-load-failure message and library navigation.
+Dewey filters use the article assignments in the release ledgers. The subject
+menu offers the ten classes and their divisions by name. Counts reflect the
+current module before applying the selected Dewey filter.
 
-The initial index retains entry text for excerpts. Size and startup memory are
-the main scaling costs; inspect measured corpus/bundle sizes before adding
-sharding or binary compression. Do not describe this as a full-text database,
-an offline cache, a factual certification engine, or zero-copy loading.
+Starting with a module or subject and an empty search box opens an alphabetical
+list with 20 titles per page. Browsing counts guides and starts from the
+compact title index. Full text loads when the reader enters a query, and its
+counts can include multiple sections from the same guide. The URL stores the
+filters and the current browse page.
+
+When an unaccented spelling gives weak results, Explore can try an accented
+spelling found in the guide titles and show the keywords it used. A zero-hit
+query can suggest a one-edit correction. A query with only a few weak results
+can suggest a broader topic when a guide title supports it. These suggestions
+ask the reader before replacing the query. Explore can also offer a related
+library term for common wording, such as `bicameral` for questions about
+two houses of parliament. It checks for matches under the current filters
+before offering the term.
+
+If the full-text download fails or exceeds its download deadline, the worker
+keeps the title index available. Readers can keep searching and browsing titles
+or retry full text with the same query and filters.
+
+Stop search terminates the worker. Retry search starts a new worker and retains
+the query and filters. Initial loading has a two-minute deadline, and later
+full-text searches have a fifteen-second deadline. Requests and worker
+generations keep older results from replacing newer searches.
 
 The query interface is the primary entry finder. Material navigation pruning
 keeps guide pages from embedding the complete library navigation repeatedly.

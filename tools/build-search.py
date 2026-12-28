@@ -9,7 +9,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import unquote, urlsplit
 
-from guide_routes import guide_module
+from guide_routes import catalog_divisions, guide_module
 
 
 class PlainText(HTMLParser):
@@ -43,7 +43,8 @@ def entries_from_docs(docs, site):
         if location in seen:
             continue
         seen.add(location)
-        entries.append({"title": plain(doc["title"]), "url": location,
+        division = catalog_divisions().get(unquote(urlsplit(location).path).rstrip("/").removesuffix(".md"), "")
+        entries.append({"division": division, "title": plain(doc["title"]), "url": location,
                         "section": module, "text": plain(doc["text"])})
     return sorted(entries, key=lambda entry: entry["url"])
 
@@ -60,6 +61,9 @@ def main():
     destination = args.output or args.site / "explore/entries.json"
     destination.parent.mkdir(parents=True, exist_ok=True)
     destination.write_text(json.dumps(entries, ensure_ascii=False), encoding="utf-8")
+    if not args.output:
+        titles = [{**entry, "text": ""} for entry in entries if not urlsplit(entry["url"]).fragment]
+        (destination.parent / "titles.json").write_text(json.dumps(titles, ensure_ascii=False), encoding="utf-8")
     print(f"Prepared {len(entries)} entries across {len({e['section'] for e in entries})} modules")
 
 

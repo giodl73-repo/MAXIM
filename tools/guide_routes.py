@@ -6,25 +6,31 @@ import re
 from urllib.parse import unquote, urlsplit
 
 
-DELIVERY_WAVES = (5000, 5500, 6000, 6500, 7000, 7500, 8000, 10000)
+DELIVERY_WAVES = (5500, 6000, 6500, 7000, 7500, 8000, 10000)
+
+
+@cache
+def catalog_divisions():
+    waves = Path(__file__).resolve().parents[1] / "context/waves"
+    # The audited snapshot includes the revised assignments for the first 5,000 guides.
+    catalogs = [waves / "dewey-section-audit/DEWEY-ENTRIES.tsv"]
+    for milestone in DELIVERY_WAVES:
+        catalogs.extend(sorted((waves / f"road-to-{milestone}").glob("BATCH-*-DELIVERY.tsv")))
+    routes = {}
+    for catalog in catalogs:
+        with catalog.open(encoding="utf-8-sig", newline="") as handle:
+            for row in csv.DictReader(handle, delimiter="\t"):
+                code = row["dewey_section"]
+                path = row["entry_path"].removesuffix(".md")
+                if path in routes:
+                    raise ValueError(f"Duplicate Dewey assignment: {path}")
+                routes[path] = code[:2] + "0"
+    return routes
 
 
 @cache
 def catalog_routes():
-    waves = Path(__file__).resolve().parents[1] / "context/waves"
-    # The first 200 additions on the road to 5,000 are in this snapshot.
-    # Only batches 2–5 of that wave have separate delivery ledgers.
-    catalogs = [waves / "road-to-5000/DEWEY-ENTRIES.tsv"]
-    for milestone in DELIVERY_WAVES:
-        catalogs.extend(sorted((waves / f"road-to-{milestone}").glob("BATCH-*-DELIVERY.tsv")))
-    routes = set()
-    for catalog in catalogs:
-        with catalog.open(encoding="utf-8-sig", newline="") as handle:
-            routes.update(
-                row["entry_path"].removesuffix(".md")
-                for row in csv.DictReader(handle, delimiter="\t")
-            )
-    return routes
+    return set(catalog_divisions())
 
 
 def guide_module(location):
@@ -40,6 +46,6 @@ def guide_module(location):
         or not re.fullmatch(r"[a-z][a-z0-9-]*", parts[0])
     ):
         return None
-    if re.match(r"^[0-9]{2,}-", parts[1]) or path.rstrip("/").removesuffix(".md") in catalog_routes():
+    if re.match(r"^[0-9]{2,}-", parts[1]) or path.rstrip("/").removesuffix(".md") in catalog_divisions():
         return parts[0]
     return None

@@ -27,6 +27,9 @@ NOTICES = {
 def ui(raw, manifest):
     values = {'__SOURCE_COMMIT__': manifest['source_commit'], '__SOURCE_SHORT__': manifest['source_commit'][:12],
               '__INDEX_SHA256__': manifest['index']['raw_sha256'], '__INDEX_SHORT__': manifest['index']['raw_sha256'][:12]}
+    for token, key in [('__WASM_SHA256__', 'wasm'), ('__INDEX_GZIP_SHA256__', 'index'), ('__TITLE_SHA256__', 'title_index')]:
+        if token.encode() in raw:
+            raw = raw.replace(token.encode(), manifest[key]['sha256'].encode())
     for token, value in values.items():raw = raw.replace(token.encode(), value.encode())
     return raw
 
@@ -82,6 +85,9 @@ def add_delivery(build, data, modes, head, rust_policy=None):
                     wasm=descriptor('explore/pkg/maxim_search_bg.wasm', (build / 'explore/pkg/maxim_search_bg.wasm').read_bytes()),
                     adapter=descriptor('explore/pkg/maxim_search.js', (build / 'explore/pkg/maxim_search.js').read_bytes()),
                     scope='Complete site/source/download integrity, not authorship or factual certification. Original split software/content and third-party terms apply. Installed interpreter/pip/toolchain/Node/browser prerequisites are not bundled.')
+    title_path = 'explore/title-index.json.gz'
+    if (build / title_path).is_file():
+        manifest['title_index'] = descriptor(title_path, (build / title_path).read_bytes())
     for name in ['index.html', 'style.css', 'app.js', 'worker.js']:
         (build / 'explore' / name).write_bytes(ui(data['web/' + name], manifest))
     for name, original in NOTICES.items():(downloads / name).write_bytes(data[original])
@@ -124,6 +130,10 @@ def verify_site_data(files, expected_manifest_sha, expected_head):
         row = manifest[key]
         if row != descriptor(required, files[required]) | ({'raw_sha256': row['raw_sha256'], 'schema': row['schema']} if key == 'index' else {}):
             raise ValueError('Artifact descriptor differs: ' + key)
+    if 'title_index' in manifest:
+        title_path = 'explore/title-index.json.gz'
+        if manifest['title_index'] != descriptor(title_path, files[title_path]):
+            raise ValueError('Title index descriptor differs')
     if files[manifest['wasm']['path']][:8] != b'\0asm\x01\0\0\0':
         raise ValueError('WASM header mismatch')
     if manifest['index']['schema'] != 1 or index_digest(files[manifest['index']['path']]) != manifest['index']['raw_sha256']:
