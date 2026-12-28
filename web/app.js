@@ -178,7 +178,14 @@ function render(data, preview = false, browsing = false) {
     status.textContent = data.total
       ? `${data.total.toLocaleString()} title matches · showing ${data.hits.length}`
       : 'No title matches. Try another term or search the full text.';
-    if (!data.total) offer('Search full text', () => { titlesOnly.checked = false; });
+    if (!data.total) {
+      if (section.value || dewey.value) {
+        offer('Search titles in all modules and subjects', () => {
+          section.value = ''; dewey.value = '';
+        });
+      }
+      offer('Search full text', () => { titlesOnly.checked = false; });
+    }
   } else if (titleFallback) {
     $('#results-title').textContent = 'Guide title results';
     status.textContent = data.total

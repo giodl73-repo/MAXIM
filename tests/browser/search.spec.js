@@ -177,6 +177,18 @@ test('titles-only links restore the mode and avoid full-text downloads', async (
   expect(downloads).toBe(1);
 });
 
+test('a filtered title search can broaden without loading full text', async ({page}) => {
+  let downloads = 0;
+  page.on('request', request => { if (request.url().endsWith('/index.json.gz')) downloads++; });
+  await page.goto('/MAXIM/explore/?q=entropy&module=botany&dewey=580&mode=titles');
+  await expect(page.locator('#status')).toContainText('No title matches');
+  await page.getByRole('button', {name: 'Search titles in all modules and subjects'}).click();
+  await expect(page.locator('.result h3').first()).toContainText(/entropy/i);
+  await expect(page).toHaveURL(/q=entropy&mode=titles$/);
+  await expect(page.getByRole('checkbox', {name: 'Search guide titles only'})).toBeChecked();
+  expect(downloads).toBe(0);
+});
+
 test('switching a running search to titles-only keeps the title matches', async ({page}) => {
   let release;
   let downloads = 0;
