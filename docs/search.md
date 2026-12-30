@@ -142,3 +142,30 @@ colocated library as an advisory because no other workspace package consumes
 it. At base c47dc46f3, BICK enforcement passed after the role declaration.
 Seven locked tests, strict all-feature Clippy, formatting, and the locked
 wasm32 build check also passed.
+
+## Subject catalog
+
+Generate the optional sidecar with `tools/build-subject-catalog.py` in the
+locked MkDocs Python environment. Supply the published gzip index and the
+matching source commit. Use `--dewey-path` for an existing catalog TSV in that
+commit, and `--reviewed` for reviewed concept, subject, and passage assertions.
+
+~~~sh
+python tools/build-subject-catalog.py --revision SOURCE_COMMIT --index index.json.gz --output subject-catalog.json
+~~~
+
+The catalog joins one record per published guide with its article metadata and
+indexed passages. Guide IDs come from frontmatter or the source registry
+in `catalog/guide-source-ids.tsv`. The builder rejects conflicting assignments.
+When moving a registered guide, update its path in the registry and retain its
+ID. Use `--require-source-ids` to reject missing assignments. Without that
+flag, a path-derived ID is marked explicitly. Imported Dewey entries retain
+their original assignment basis. The generator records the uncompressed index
+hash, source commit, and registry hash.
+
+Title and heading candidates, acronym pairs and passage types are unreviewed
+proposals. Reviewed concepts identify a particular guide and anchor, with
+a rationale and the modules in which the association applies. The sidecar
+does not participate in Explore ranking by default.
+
+See the [search-quality plan](../context/waves/2026-12-30-search-quality/WAVE.md) for the next relevance and passage-linking work.
