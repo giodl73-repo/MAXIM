@@ -1,0 +1,261 @@
+{
+  "schema": "maxim.search-links.v1",
+  "concepts": {
+    "rip-cut": {
+      "label": "Rip cutting",
+      "aliases": [
+        "rip cut",
+        "ripcut",
+        "rip cuts",
+        "ripping wood"
+      ],
+      "subjects": [
+        "woodworking",
+        "furniture"
+      ],
+      "require_subject": true
+    },
+    "crosscut": {
+      "label": "Crosscutting wood",
+      "aliases": [
+        "cross cut",
+        "crosscut",
+        "cross cuts",
+        "crosscutting"
+      ],
+      "subjects": [
+        "woodworking",
+        "furniture"
+      ],
+      "require_subject": true
+    },
+    "test-validation": {
+      "label": "Test and validation sets",
+      "aliases": [
+        "test set and validation set",
+        "validation set and test set",
+        "test vs validation",
+        "validation vs test"
+      ],
+      "subjects": [
+        "data-science",
+        "statistics-applied",
+        "ai-engineering"
+      ]
+    },
+    "double-accidentals": {
+      "label": "Double accidentals",
+      "aliases": [
+        "double sharps",
+        "double flats",
+        "double accidentals"
+      ],
+      "subjects": [
+        "music-theory",
+        "codes"
+      ]
+    },
+    "dream-argument": {
+      "label": "Descartes’ dream argument",
+      "aliases": [
+        "dream argument",
+        "not dreaming",
+        "know if i am dreaming"
+      ],
+      "subjects": [
+        "philosophy",
+        "philosophers-thinkers"
+      ]
+    },
+    "pca": {
+      "label": "Principal component analysis",
+      "aliases": [
+        "principal component analysis",
+        "principal components",
+        "pca"
+      ],
+      "subjects": [
+        "mathematics",
+        "numerical-methods",
+        "data-science",
+        "statistics-applied",
+        "probability-statistics"
+      ]
+    },
+    "piano-finish": {
+      "label": "High-gloss piano finish",
+      "aliases": [
+        "piano black",
+        "high gloss piano finish"
+      ],
+      "subjects": [
+        "woodworking",
+        "coatings",
+        "furniture"
+      ]
+    },
+    "stats-degrees-of-freedom": {
+      "label": "Degrees of freedom in statistics",
+      "aliases": [
+        "degrees of freedom",
+        "residual df"
+      ],
+      "subjects": [
+        "statistics-applied",
+        "probability-statistics",
+        "data-science"
+      ]
+    },
+    "mechanical-degrees-of-freedom": {
+      "label": "Degrees of freedom in mechanics",
+      "aliases": [
+        "degrees of freedom"
+      ],
+      "subjects": [
+        "astronomy",
+        "physics"
+      ]
+    },
+    "godel-incompleteness": {
+      "label": "Gödel’s incompleteness theorem",
+      "aliases": [
+        "incompleteness theorem",
+        "gödel s incompleteness theorems"
+      ],
+      "subjects": [
+        "logic",
+        "philosophy",
+        "mathematics",
+        "mathematicians-logicians"
+      ]
+    }
+  },
+  "relationships": [
+    {
+      "source": "rip-cut",
+      "relation": "contrasts_with",
+      "target": "crosscut",
+      "evidence": "woodworking/02-HAND-TOOLS/#saw-geometry-and-use"
+    }
+  ],
+  "links": [
+    {
+      "id": "rip-crosscut",
+      "concepts": [
+        "rip-cut",
+        "crosscut"
+      ],
+      "guide_id": "maxim:woodworking:hand-tools",
+      "anchor": "saw-geometry-and-use",
+      "treatment": "comparison",
+      "evidence": "Contrasts rip and crosscut tooth geometry and the direction of cutting relative to the grain.",
+      "review_status": "reviewed",
+      "source_revision": "a1ad0eed5b9ec364bac74a68a9aa6df78322b36d",
+      "passage_sha256": "8b3be1e8ece1eabb2744d827776cc5343dd3d43b815008394ff85232639d397f"
+    },
+    {
+      "id": "validation-split",
+      "concepts": [
+        "test-validation"
+      ],
+      "guide_id": "maxim:data-science:sklearn",
+      "anchor": "traintest-split-and-cross-validation",
+      "treatment": "comparison",
+      "evidence": "Works through held-out testing and cross-validation for model selection.",
+      "review_status": "reviewed",
+      "source_revision": "a1ad0eed5b9ec364bac74a68a9aa6df78322b36d",
+      "passage_sha256": "0cbf4466167dd4776c0ff0cd3be3219fe7c196f77c824cdb0a0aaed9fa42dd43"
+    },
+    {
+      "id": "double-accidentals",
+      "concepts": [
+        "double-accidentals"
+      ],
+      "guide_id": "maxim:codes:musical-notation",
+      "anchor": "accidentals",
+      "treatment": "explanation",
+      "evidence": "Defines double-sharps and double-flats and their effects on pitch.",
+      "review_status": "reviewed",
+      "source_revision": "a1ad0eed5b9ec364bac74a68a9aa6df78322b36d",
+      "passage_sha256": "13e7d1787a9db26a8deb692d6b36064ec1a55c77dbd0220c3e788072ddc8136c"
+    },
+    {
+      "id": "dream-doubt",
+      "concepts": [
+        "dream-argument"
+      ],
+      "guide_id": "maxim:philosophers-thinkers:rationalists",
+      "anchor": "the-method-of-doubt",
+      "treatment": "explanation",
+      "evidence": "Explains how the dream hypothesis enters Descartes’ method of doubt.",
+      "review_status": "reviewed",
+      "source_revision": "a1ad0eed5b9ec364bac74a68a9aa6df78322b36d",
+      "passage_sha256": "1f04bea8c5da4b0a741530bd45693b29eb81fc92089f552512e69731ce0e742a"
+    },
+    {
+      "id": "pca-svd",
+      "concepts": [
+        "pca"
+      ],
+      "guide_id": "maxim:numerical-methods:eigenvalue-methods",
+      "anchor": "singular-value-decomposition-in-ml-context",
+      "treatment": "explanation",
+      "evidence": "Connects principal components, singular vectors of centered data, and variances.",
+      "review_status": "reviewed",
+      "source_revision": "a1ad0eed5b9ec364bac74a68a9aa6df78322b36d",
+      "passage_sha256": "7097b676dca6abc43ea3448569c6d3727c0c3c1ff5b39f7bc435023974e8486b"
+    },
+    {
+      "id": "piano-sheen",
+      "concepts": [
+        "piano-finish"
+      ],
+      "guide_id": "maxim:woodworking:finishing",
+      "anchor": "sheen-levels",
+      "treatment": "procedure",
+      "evidence": "Gives the coating, flattening and polishing sequence for a high-gloss piano finish; the color layer is outside this section.",
+      "review_status": "reviewed",
+      "source_revision": "a1ad0eed5b9ec364bac74a68a9aa6df78322b36d",
+      "passage_sha256": "4f447b5683c21b54269b0253a9e3d0fbf185308c4bf5cdd416952303b384b15a"
+    },
+    {
+      "id": "residual-df",
+      "concepts": [
+        "stats-degrees-of-freedom"
+      ],
+      "guide_id": "maxim:data-science:statistical-learning",
+      "anchor": "classical-statistics-ml-theory-bridge",
+      "treatment": "explanation",
+      "evidence": "Gives residual degrees of freedom as observations minus parameters.",
+      "review_status": "reviewed",
+      "source_revision": "a1ad0eed5b9ec364bac74a68a9aa6df78322b36d",
+      "passage_sha256": "45b48d810f77a72778d132f2035a8efecf20a58837e4514e75f6863c6130ec3f"
+    },
+    {
+      "id": "orbital-df",
+      "concepts": [
+        "mechanical-degrees-of-freedom"
+      ],
+      "guide_id": "maxim:astronomy:celestial-mechanics",
+      "anchor": "41-why-three-bodies-are-hard",
+      "treatment": "worked_example",
+      "evidence": "Compares the independent degrees of freedom left in two-body and three-body orbital models.",
+      "review_status": "reviewed",
+      "source_revision": "a1ad0eed5b9ec364bac74a68a9aa6df78322b36d",
+      "passage_sha256": "78d217a8b88cf75cbbe74999711a7289c146b41fdc96f1bae43be24923c0fd22"
+    },
+    {
+      "id": "godel-proof",
+      "concepts": [
+        "godel-incompleteness"
+      ],
+      "guide_id": "maxim:logic:godel",
+      "anchor": "first-incompleteness-theorem",
+      "treatment": "explanation",
+      "evidence": "States and motivates the first incompleteness theorem.",
+      "review_status": "reviewed",
+      "source_revision": "a1ad0eed5b9ec364bac74a68a9aa6df78322b36d",
+      "passage_sha256": "f7381ca305d7f87177674d1badfd29e93f47429a627f60de2cbe94355b056272"
+    }
+  ]
+}
