@@ -117,6 +117,27 @@ jobs:
             ${{ runner.temp }}/maxim-search-parity/stdout
             ${{ runner.temp }}/maxim-search-parity/stderr
             ${{ runner.temp }}/maxim-search-parity/results
+      - name: Validate Explore guide and passage ranking
+        env:
+          CARGO_NET_OFFLINE: 'false'
+        run: |
+          charter="$RUNNER_TEMP/maxim-search-charter"
+          git init -q "$charter"
+          git -C "$charter" fetch --quiet --depth 1 https://github.com/giodl73-repo/CHARTER.git bd90659d69852a596de0431514882133c6f6c7ba
+          git -C "$charter" checkout --quiet --detach FETCH_HEAD
+          node tools/capture-explore-search.mjs site/MAXIM/explore "$RUNNER_TEMP/maxim-explore-search-results.json"
+          CARGO_HOME="$RUNNER_TEMP/maxim-search-charter-cargo" cargo run --quiet --locked \
+            --manifest-path "$charter/projects/search/Cargo.toml" -- \
+            tools/explore-search-plan.json "$RUNNER_TEMP/maxim-explore-search-results.json" \
+            > "$RUNNER_TEMP/maxim-explore-search-report.json"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: explore-search-contract
+          path: |
+            tools/explore-search-plan.json
+            ${{ runner.temp }}/maxim-explore-search-results.json
+            ${{ runner.temp }}/maxim-explore-search-report.json
       - name: Browser smoke tests
         env:
           PLAYWRIGHT_JSON_OUTPUT_NAME: ${{ runner.temp }}/maxim-browser-report.json

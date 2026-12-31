@@ -1,0 +1,74 @@
+{
+  "schema": "charter.search-plan.v1",
+  "window": 5,
+  "cases": [
+    {
+      "id": "guide-title",
+      "query": "entropy",
+      "filters": {
+        "mode": "titles"
+      },
+      "expect": {
+        "kind": "ranked",
+        "ids": [
+          "information-theory/01-ENTROPY-INFORMATION/"
+        ],
+        "within": 1
+      }
+    },
+    {
+      "id": "joinery",
+      "query": "dovetail",
+      "filters": {
+        "module": "woodworking"
+      },
+      "expect": {
+        "kind": "ranked",
+        "ids": [
+          "woodworking/04-JOINERY/#dovetail"
+        ],
+        "within": 1
+      }
+    },
+    {
+      "id": "blue-sky",
+      "query": "why is the sky blue",
+      "expect": {
+        "kind": "ranked",
+        "ids": [
+          "colors/01-COLOR-PHYSICS/#mechanism-4-scattering"
+        ],
+        "within": 1
+      }
+    },
+    {
+      "id": "accent",
+      "query": "el nino",
+      "expect": {
+        "kind": "ranked",
+        "ids": [
+          "oceanography/12-EL-NINO-AND-SOUTHERN-OSCILLATION/"
+        ],
+        "within": 1
+      }
+    },
+    {
+      "id": "unknown",
+      "query": "zzzznomatchingentryzzzz",
+      "expect": {
+        "kind": "empty"
+      }
+    },
+    {
+      "id": "wrong-module",
+      "query": "dovetail",
+      "filters": {
+        "mode": "titles",
+        "module": "botany"
+      },
+      "expect": {
+        "kind": "empty"
+      }
+    }
+  ]
+}
